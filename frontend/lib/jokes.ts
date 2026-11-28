@@ -90,7 +90,6 @@ export const NO_COOKIE_JOKES = [
   "The only cookies here are the ones you brought to the gig.",
   "We don't know who you are. We're fine with that.",
   "No banners. The only flashing lights are at the gig.",
-  "Nothing to accept, nothing to reject. Just gigs.",
   "Zero tracking. We don't even know if you came back.",
   "No ads. Nobody would pay for an audience this gloomy anyway.",
   "We sell nothing, so we know nothing about you.",

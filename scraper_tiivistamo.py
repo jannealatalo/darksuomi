@@ -143,7 +143,8 @@ def fetch_concerts(api: str = API, place: str = PLACE_ID, venue: str = VENUE,
                 "venue": venue,
                 "city": city,
                 "date": start.strftime("%Y-%m-%dT%H:%M:00"),
-                "doors": start.strftime("%H:%M"),
+                # The event calendar gives the start time, not doors.
+                "starts": start.strftime("%H:%M"),
                 "ticketUrl": ticket or page,
                 "eventUrl": page,
             }

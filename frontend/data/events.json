@@ -157,7 +157,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-11-20T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://www.tiketti.fi/hellsinki-industrial-festival-2026-tiivistamo-helsinki-lippuja/114451",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq65k2rna",
     "age": "K-18",
@@ -184,7 +183,8 @@
       "synthpop",
       "alternative metal",
       "industrial metal"
-    ]
+    ],
+    "starts": "18:00"
   },
   {
     "artist": "Suomi Nauraa – Stand Up Show 20.11.",
@@ -506,7 +506,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-11-21T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://www.tiketti.fi/hellsinki-industrial-festival-2026-tiivistamo-helsinki-lippuja/114451",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq65k7yrm",
     "age": "K-18",
@@ -539,7 +538,8 @@
       "death metal",
       "industrial death metal",
       "nu metal"
-    ]
+    ],
+    "starts": "18:00"
   },
   {
     "artist": "Ho, Ho, Ho – It’s Divet Show!",
@@ -1067,14 +1067,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-11-25T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/arja-koriseva-x-auringon-lapset-sellosali-21703809/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpiorangm",
     "id": 396,
     "artists": [
       "Arja Koriseva X Auringon Lapset"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Post Pulse, Sees, These",
@@ -1180,14 +1180,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-11-26T18:30:00",
-    "doors": "18:30",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/queer-festivaali-pidot/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpio2cq4e",
     "id": 483,
     "artists": [
       "Queer-festivaali"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "18:30"
   },
   {
     "id": 267,
@@ -1285,7 +1285,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-11-27T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/vilma-jaeae-leija-lautamaja-sellosali-21717837/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpiotamvq",
     "id": 397,
@@ -1298,14 +1297,14 @@
       "pop",
       "want to see live"
     ],
-    "status": "sold out"
+    "status": "sold out",
+    "starts": "19:00"
   },
   {
     "artist": "Knipi - Sivellinvetoja",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-11-27T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/knipi-espoon-kulttuurikeskus-21658158/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpaeiuo3q",
     "id": 484,
@@ -1314,14 +1313,14 @@
     ],
     "genres": [
       "egotrippi"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Minttu",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-11-27T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/minttu-espoon-kulttuurikeskus-21718003/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpghasbqq",
     "id": 485,
@@ -1330,7 +1329,8 @@
     ],
     "genres": [
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Die Oberherren + Dharma Guns + Rob Coffinshaker",
@@ -1690,7 +1690,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-11-28T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/yona-kadonneet-helmet-sellosali-21717887/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpioy3jmy",
     "id": 398,
@@ -1701,14 +1700,14 @@
       "folk",
       "pop",
       "singer-songwriter"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Jenni Vartiainen: Vedenalaista",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-11-28T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/jenni-vartiainen-vedenalaista-konserttisalikiertue-2026-espoon-kulttuurikeskus-21553772/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:ago25rk6wa",
     "status": "sold out",
@@ -1719,14 +1718,14 @@
     "genres": [
       "pop",
       "alternative"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "ETTA",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-11-28T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/etta-espoon-kulttuurikeskus-21697108/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpdtyiami",
     "status": "cancelled",
@@ -1734,7 +1733,8 @@
     "artists": [
       "ETTA"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Lala Salama (klo 21) + Hites (klo 20)",
@@ -2049,7 +2049,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-11-29T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://www.tiketti.fi/info/palauttaminen",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agonz7gxqu",
     "age": "K-18",
@@ -2058,7 +2057,8 @@
       "MOON WALKER"
     ],
     "genres": [],
-    "status": "cancelled"
+    "status": "cancelled",
+    "starts": "18:00"
   },
   {
     "artist": "Cory Henry",
@@ -2266,7 +2266,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-02T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq2y3rxrm",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq2y3rxrm",
     "age": "S",
@@ -2286,7 +2285,8 @@
       "straight edge",
       "boston hardcore",
       "straight edge hardcore"
-    ]
+    ],
+    "starts": "18:00"
   },
   {
     "id": 12,
@@ -2476,7 +2476,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-12-03T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/the-69-eyes-sellosali-21719876/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpioz2p4m",
     "id": 400,
@@ -2487,7 +2486,8 @@
       "gothic rock",
       "gothic metal"
     ],
-    "status": "sold out"
+    "status": "sold out",
+    "starts": "19:00"
   },
   {
     "artist": "Lavina",
@@ -2666,7 +2666,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-04T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqpcnnuaa",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqpcnnuaa",
     "age": "S/K-18",
@@ -2680,14 +2679,14 @@
       "dance",
       "hip hop",
       "aor"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Samuli Edelmann: Piano & Laulut",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-04T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/samuli-edelmann/samuli-edelmann-piano-laulut-4234535/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpldnbkcy",
     "id": 489,
@@ -2696,7 +2695,8 @@
     ],
     "genres": [
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 272,
@@ -2883,7 +2883,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-12-05T15:00:00",
-    "doors": "15:00",
     "ticketUrl": "https://www.lippu.fi/event/noora-louhimo-joulun-hetki-sellosali-22136428/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqlhnxf6q",
     "id": 401,
@@ -2894,7 +2893,8 @@
       "heavy metal",
       "power metal",
       "rock"
-    ]
+    ],
+    "starts": "15:00"
   },
   {
     "artist": "FCF Wrestling: Showpainia! 5.12.2026",
@@ -3022,7 +3022,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-12-05T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/21330994",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agofw7utbm",
     "id": 402,
@@ -3034,14 +3033,14 @@
       "power metal",
       "rock"
     ],
-    "status": "sold out"
+    "status": "sold out",
+    "starts": "19:00"
   },
   {
     "artist": "Stam1na + Hyljätyt – Dirty Years 2026",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-05T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/stam1na/stam1na-dirty-years-2026-kiertue-4226888/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqed6qxmu",
     "id": 490,
@@ -3057,7 +3056,8 @@
       "punk",
       "hardcore punk"
     ],
-    "status": "sold out"
+    "status": "sold out",
+    "starts": "19:00"
   },
   {
     "artist": "Kotiteollisuus",
@@ -3132,7 +3132,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-05T20:00:00",
-    "doors": "20:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqgnmo7nm",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqgnmo7nm",
     "age": "K-18",
@@ -3140,7 +3139,8 @@
     "artists": [
       "Taistelu itsenäisyydestä"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "20:00"
   },
   {
     "artist": "Viikate 30 V -juhlakiertue, Kosmikud (EE)",
@@ -3253,7 +3253,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-12-08T13:30:00",
-    "doors": "13:30",
     "ticketUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpihgowse",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpihgowse",
     "price": "Vapaa pääsy",
@@ -3261,7 +3260,8 @@
     "artists": [
       "Iltapäiväkonsertti"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "13:30"
   },
   {
     "artist": "Alice – Amazing Circus Show",
@@ -3526,14 +3526,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-10T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://www.lippu.fi/event/olli-ahvenlahti-new-quintet-espoon-kulttuurikeskus-21610567/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:ago37uvkfe",
     "id": 493,
     "artists": [
       "Olli Ahvenlahti New Quintet"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "18:00"
   },
   {
     "artist": "Maija Vilkkumaa",
@@ -3601,7 +3601,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-12-10T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/oneviolin-sellosali-21719952/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpio2ydde",
     "id": 404,
@@ -3610,21 +3609,22 @@
     ],
     "genres": [
       "instrumental"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Rakkauden kielin",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-10T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/rakkauden-kielin/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpio5wj64",
     "id": 494,
     "artists": [
       "Rakkauden kielin"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Helsingi: Leave The Light On / Helsingi Choir",
@@ -3735,7 +3735,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-11T17:00:00",
-    "doors": "17:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/after-work-ranskalaisin-savelin/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpipdbstu",
     "id": 495,
@@ -3746,7 +3745,8 @@
       "jazz",
       "ambient",
       "instrumental"
-    ]
+    ],
+    "starts": "17:00"
   },
   {
     "artist": "Black Devils – 30th Anniversary Show",
@@ -3782,7 +3782,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-11T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqvhbvpoq",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqvhbvpoq",
     "age": "S/K-18",
@@ -3790,7 +3789,8 @@
     "artists": [
       "Alma Alanko"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "18:00"
   },
   {
     "id": 16,
@@ -3951,7 +3951,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-12T17:00:00",
-    "doors": "17:00",
     "ticketUrl": "https://www.lippu.fi/event/anna-airola-umo-pahkinansarkija-espoon-kulttuurikeskus-21623290/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:ago7cww6ae",
     "id": 496,
@@ -3962,7 +3961,8 @@
       "jazz",
       "big band",
       "contemporary jazz"
-    ]
+    ],
+    "starts": "17:00"
   },
   {
     "artist": "Arppa – Akustisesti saleissa",
@@ -4111,7 +4111,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-12T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/eva-manu-back-for-the-holidays-espoon-kulttuurikeskus-21646144/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:ago7yaf7vq",
     "id": 497,
@@ -4121,7 +4120,8 @@
     "genres": [
       "folk",
       "indie"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Jess By The Lake + Pohjolan Ilmari",
@@ -4426,7 +4426,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2026-12-16T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/a-w-yrjaenae-sellosali-21711054/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpio5uefm",
     "id": 405,
@@ -4436,7 +4435,8 @@
     "genres": [
       "alternative rock",
       "suomirock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Metallica ”Ride The Lightning” Tribute with producer Flemming Rasmussen",
@@ -4573,7 +4573,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-17T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/jore-marjaranta-olli-ahvenlahti-espoon-kulttuurikeskus-21717627/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agphfmsgky",
     "id": 499,
@@ -4584,7 +4583,8 @@
       "rock",
       "pop",
       "jazz"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Flok – Sydäntalvi",
@@ -4713,7 +4713,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-18T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/ina-forsman-motown-christmas-espoon-kulttuurikeskus-21752287/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agp7cjngxm",
     "id": 500,
@@ -4722,7 +4721,8 @@
     ],
     "genres": [
       "blues"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Luxury Toys + Jann Wilde & The Neon Comets",
@@ -4954,7 +4954,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-19T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/vesala-laulumailla-konserttisalikiertue-2026-espoon-kulttuurikeskus-21624557/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:ago7nfusmq",
     "status": "sold out",
@@ -4965,7 +4964,8 @@
     "genres": [
       "finnish pop",
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 22,
@@ -5031,7 +5031,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-19T22:00:00",
-    "doors": "22:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq7kuagpe",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq7kuagpe",
     "id": 319,
@@ -5040,7 +5039,8 @@
     ],
     "genres": [
       "r&b"
-    ]
+    ],
+    "starts": "22:00"
   },
   {
     "artist": "Öisin on kivempaa: DJ Mortti & DJ Villæriste",
@@ -5114,7 +5114,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2026-12-20T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/vesala-laulumailla-konserttisalikiertue-2026-espoon-kulttuurikeskus-21655042/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpcwgbiry",
     "status": "sold out",
@@ -5125,7 +5124,8 @@
     "genres": [
       "finnish pop",
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 554,
@@ -6133,7 +6133,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-14T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/drinkfloyd/drink-floyd-plays-pink-floyd-4247361/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqnoc2ncq",
     "id": 408,
@@ -6144,21 +6143,22 @@
       "progressive rock",
       "psychedelic rock",
       "classic rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Appalakkien kevät",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-01-14T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/appalakkien-kevat/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpippjfo4",
     "id": 505,
     "artists": [
       "Appalakkien kevät"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Tynnyri (Levyjulkkarit) + Angry Adults + Primitive Future",
@@ -6221,14 +6221,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-15T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/eventseries/hulda-huima-4251769/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqpl3grma",
     "id": 409,
     "artists": [
       "Lämpiöklubi"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Tamara Luonto + Joni Ekman Group + Albert",
@@ -6428,7 +6428,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2027-01-16T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq2zhxoya",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq2zhxoya",
     "age": "K-18",
@@ -6441,21 +6440,22 @@
     "genres": [
       "alternative metal",
       "metalcore"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Lämpiöklubi: SoulSisters: Swing Noir",
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-16T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/soulsisters/soulsisters-swing-noir-4264771/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqv4gkbqy",
     "id": 410,
     "artists": [
       "Lämpiöklubi"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Demonic Death Judge + Sunniva + Elektrus Erektus",
@@ -6606,7 +6606,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-19T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/21927205",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpuvnttee",
     "id": 411,
@@ -6615,7 +6614,8 @@
     ],
     "genres": [
       "jazz"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 36,
@@ -6665,28 +6665,28 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-01-21T18:30:00",
-    "doors": "18:30",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/baselin-herkut/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplmt462q",
     "id": 506,
     "artists": [
       "Baselin herkut"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "18:30"
   },
   {
     "artist": "Pekka Laine & The Enchanted",
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-21T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/pekka-laine-the-enchanted-pekka-laine-the-enchanted-sellosali-22195326/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqpzldrrm",
     "id": 412,
     "artists": [
       "Pekka Laine & The Enchanted"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "UNKIND 30 vuotta + Kürøishi",
@@ -6771,7 +6771,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-22T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/timo-kotipelto/timo-kotipelto-robustik-4199362/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqqwjdaka",
     "id": 413,
@@ -6782,14 +6781,14 @@
       "power metal",
       "heavy metal",
       "melodic metal"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Vermilia + Noiduin",
     "venue": "Kannusali",
     "city": "Espoo",
     "date": "2027-01-22T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/vermilia/vermilia-noiduin-4274188/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqwqv7yhy",
     "age": "K-18",
@@ -6803,7 +6802,8 @@
       "neofolk",
       "folk",
       "dark folk"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 37,
@@ -7071,14 +7071,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-28T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/sellosalin-lampioklubi/aizhan-sultan-4269282/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqvsj7d3i",
     "id": 414,
     "artists": [
       "Lämpiöklubi"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Rakkaudella Rauli – Tähtiin kirjoitettu tarina 29.1.2027",
@@ -7167,14 +7167,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-29T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/themoontwins/the-moontwins-4264740/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqv3tmurq",
     "id": 415,
     "artists": [
       "Lämpiöklubi"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Rare Maiden, Superunknowns",
@@ -7552,14 +7552,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-04T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/opiskelutoverit/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplmzrrqq",
     "id": 507,
     "artists": [
       "Opiskelutoverit"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Kaseva",
@@ -7582,7 +7582,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-05T17:00:00",
-    "doors": "17:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/after-work-bolognasta-wieniin/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplngx4xy",
     "id": 508,
@@ -7593,7 +7592,8 @@
       "jazz",
       "ambient",
       "instrumental"
-    ]
+    ],
+    "starts": "17:00"
   },
   {
     "artist": "Ane Brun (NO) – I Thought We Were The Same Nordic Tour 2027",
@@ -8030,14 +8030,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-02-10T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/ystavan-tahden/ystaevaen-taehden-mikko-toeyssy-nina-tapio-4255303/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqrwols7u",
     "id": 416,
     "artists": [
       "Mikko Töyssy & Nina Tapio"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "HOLLYWOOD UNDEAD",
@@ -8080,7 +8080,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-12T18:00:00",
-    "doors": "18:00",
     "ticketUrl": "https://www.lippu.fi/artist/mari-kalkun-viron-mieskuoro/mari-kalkun-viron-mieskuoro-4296920/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq7jemwai",
     "id": 612,
@@ -8090,7 +8089,8 @@
     "genres": [
       "folk",
       "estonia"
-    ]
+    ],
+    "starts": "18:00"
   },
   {
     "artist": "Silmien Takana -klubi: David Ramirez (US)",
@@ -8313,14 +8313,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-13T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.ticketmaster.fi/event/1037255272",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq2mmk7je",
     "id": 509,
     "artists": [
       "Elämäni biisi"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Metsatöll (EST)",
@@ -8415,7 +8415,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-02-17T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/verneri-pohjola-tuomo-prattala/verneri-pohjola-tuomo-praettaelae-4246603/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqmhoyzyu",
     "id": 417,
@@ -8425,7 +8424,8 @@
     "genres": [
       "jazz",
       "free jazz"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 50,
@@ -8477,7 +8477,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-02-18T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi//event/teleks-sellosali-22233387/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqtigfeo4",
     "id": 418,
@@ -8487,21 +8486,22 @@
     "genres": [
       "pop",
       "rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Hetken mysteeri",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-18T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/hetken-mysteeri/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplnjyale",
     "id": 510,
     "artists": [
       "Hetken mysteeri"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "K-40 Rave",
@@ -8530,7 +8530,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-19T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/kaseva-espoon-kulttuurikeskus-22389072/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq4bhoc7a",
     "id": 511,
@@ -8540,28 +8539,28 @@
     "genres": [
       "pop",
       "suomirock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Kiitos Katri Helena -konsertti",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-19T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/espoon-kulttuurikeskus-espoon-kulttuurikeskus-21549272/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agowqlw2qe",
     "id": 512,
     "artists": [
       "Kiitos Katri Helena"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "The 69 Eyes - Tour Acustica 2027",
     "venue": "Savoy-teatteri",
     "city": "Helsinki",
     "date": "2027-02-19T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "http://www.savoyteatteri.fi/fi/tapahtumat/event/FCB7C8A874500A3CC6BFF3D3C4A118A2/The_69_Eyes_-_Tour_Acustica_2027",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/kulke:69965",
     "id": 577,
@@ -8571,7 +8570,8 @@
     "genres": [
       "gothic rock",
       "gothic metal"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 51,
@@ -8640,7 +8640,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-20T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/iiro-robin-atte-trio/iiro-robin-atte-trio-4167599/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agpif34y7y",
     "id": 513,
@@ -8651,7 +8650,8 @@
     "genres": [
       "pop",
       "psychobilly"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 53,
@@ -8867,7 +8867,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-26T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.netticket.fi/classic-rock-show-next-chapter",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqb5otaqe",
     "id": 531,
@@ -8877,7 +8876,8 @@
     "genres": [
       "classic rock",
       "rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 55,
@@ -8967,7 +8967,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-02-27T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/maria-w-horn-melting-pillars-of-snow-espoon-kulttuurikeskus-22209841/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqpmoneli",
     "id": 514,
@@ -8978,7 +8977,8 @@
       "drone",
       "experimental",
       "ambient"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Penniless, Suosikki",
@@ -9229,7 +9229,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-03T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/johanna-forsti-pardon-ms-parton-espoon-kulttuurikeskus-22418726/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq47gayzi",
     "id": 515,
@@ -9237,7 +9236,8 @@
       "Pardon",
       "Ms. Parton"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Jonna Tervomaa - Talvehtijat",
@@ -9304,21 +9304,20 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-04T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/espoon-kulttuurikeskus/lauluni-aiheet-4294003/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq7hhfksa",
     "id": 516,
     "artists": [
       "Lauluni aiheet"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "After Work: Tulilintu",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-05T17:00:00",
-    "doors": "17:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/after-work-tulilintu/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplobp6ui",
     "id": 517,
@@ -9329,7 +9328,8 @@
       "jazz",
       "ambient",
       "instrumental"
-    ]
+    ],
+    "starts": "17:00"
   },
   {
     "artist": "MALEVO – Argentina-show",
@@ -9365,14 +9365,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-03-05T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/the-house-is-rockin-songs-of-tina-turner-and-elton-john-sellosali-22108129/?affiliate=TPH",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqnomwv2q",
     "id": 419,
     "artists": [
       "The House Is Rockin"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "id": 553,
@@ -9421,7 +9421,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2027-03-05T20:30:00",
-    "doors": "20:30",
     "ticketUrl": "https://www.tiketti.fi/tapahtuma/119018",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agpp6hqfhu",
     "age": "K-18",
@@ -9437,7 +9436,8 @@
       "garage rock",
       "grunge",
       "post-grunge"
-    ]
+    ],
+    "starts": "20:30"
   },
   {
     "artist": "Jonna Tervomaa",
@@ -9519,7 +9519,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-06T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/maustetytot-mt-unplugged-espoon-kulttuurikeskus-22119375/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqkr7shke",
     "id": 518,
@@ -9529,7 +9528,8 @@
     "genres": [
       "indie pop",
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Kauko Röyhkä: 90-luvun absurdismi",
@@ -9718,14 +9718,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-11T18:30:00",
-    "doors": "18:30",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/juuret-festivaali-muuttolinnut/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplogm4fi",
     "id": 519,
     "artists": [
       "Juuret-festivaali"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "18:30"
   },
   {
     "id": 62,
@@ -9958,7 +9958,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-13T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.tiketti.fi/the-69-eyes-tapiolasali-espoon-kulttuurikeskus-espoo-lippuja/121071",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq275yfim",
     "id": 520,
@@ -9968,7 +9967,8 @@
     "genres": [
       "gothic rock",
       "gothic metal"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 281,
@@ -10061,7 +10061,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-16T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/lucas-imbiriba-guitar-on-fire-espoon-kulttuurikeskus-22443328/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrbfl4n6m",
     "id": 656,
@@ -10075,7 +10074,8 @@
       "fingerstyle",
       "fingerstyle guitar",
       "spanish guitar"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "The Halo Effect – European Tour 2027",
@@ -10123,14 +10123,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-17T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrareatku",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrareatku",
     "id": 676,
     "artists": [
       "Kaunotar ja kummitus"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Ricky-Tick Big Band & Julkinen Sana -hyväntekeväisyyskonsertti 18.3.2027",
@@ -10208,21 +10208,20 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-03-18T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/heikki-hela-marzi-nyman/heikki-hela-marzi-nyman-hengen-pitimiksi-4269560/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqyp7hahy",
     "id": 420,
     "artists": [
       "Heikki Hela & Marzi Nyman"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Terveet Kädet + Armoton",
     "venue": "Kannusali",
     "city": "Espoo",
     "date": "2027-03-19T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/terveet-kadet/terveet-kaedet-armoton-4294294/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq65habb4",
     "age": "S/K-18",
@@ -10235,14 +10234,14 @@
       "hardcore punk",
       "punk",
       "hardcore"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "UMO Helsinki Jazz Orchestra & Satu Sopanen – Taikapeitto",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-20T15:00:00",
-    "doors": "15:00",
     "ticketUrl": "https://www.lippu.fi/event/umo-satu-sopanen-taikapeitto-espoon-kulttuurikeskus-22085535/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqias6zo4",
     "id": 521,
@@ -10254,7 +10253,8 @@
       "jazz",
       "piano",
       "instrumental"
-    ]
+    ],
+    "starts": "15:00"
   },
   {
     "artist": "KAJ på Kulturhuset",
@@ -10339,7 +10339,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-20T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/aliisa-syrja-espoon-kulttuurikeskus-22419072/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq64ol5bq",
     "id": 522,
@@ -10348,7 +10347,8 @@
     ],
     "genres": [
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 65,
@@ -10475,28 +10475,28 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-03-25T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/ida-elina-kantele-is-pop-sellosali-22055002/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqeeh2pfa",
     "id": 421,
     "artists": [
       "Ida Elina"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "artist": "Jeesuksen seitsemän sanaa ristillä",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-25T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/jeesuksen-seitseman-sanaa-ristilla/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agploijlo4",
     "id": 523,
     "artists": [
       "Jeesuksen seitsemän sanaa ristillä"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "id": 68,
@@ -10654,7 +10654,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-03-31T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/jonna-tervomaa-sellosali-22397627/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq6rflac4",
     "id": 431,
@@ -10664,14 +10663,14 @@
     "genres": [
       "pop",
       "rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Frigg",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-31T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrao6fuj4",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrao6fuj4",
     "id": 677,
@@ -10680,7 +10679,8 @@
     ],
     "genres": [
       "folk"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "id": 70,
@@ -10776,7 +10776,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-04-01T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/eventseries/muriel-grossmann-quartet-at-heikki-ruokangas-trio-4258875/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqrb22zpq",
     "id": 422,
@@ -10786,7 +10785,8 @@
     ],
     "genres": [
       "jazz"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Vexed With the Party Line",
@@ -10948,7 +10948,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-04-09T17:00:00",
-    "doors": "17:00",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/after-work-nuoruus/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplwbo2te",
     "id": 524,
@@ -10959,7 +10958,8 @@
       "jazz",
       "ambient",
       "instrumental"
-    ]
+    ],
+    "starts": "17:00"
   },
   {
     "artist": "Myrtsi + Oliver Bentley",
@@ -11026,7 +11026,6 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-04-14T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/laura-voutilainen-kerran-kevaeaellae-2-sellosali-22397383/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq4v75zui",
     "id": 423,
@@ -11036,7 +11035,8 @@
     "genres": [
       "pop",
       "iskelmä"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Spirit Possession (USA) + Support",
@@ -11152,7 +11152,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-04-17T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/haloo-helsinki-20-vuotisjuhlakiertue-2027-espoon-kulttuurikeskus-22057815/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqilllzo4",
     "status": "sold out",
@@ -11163,7 +11162,8 @@
     "genres": [
       "rock",
       "punk rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "joku iiris",
@@ -11258,7 +11258,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-04-18T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/haloo-helsinki-20-vuotisjuhlakiertue-2027-espoon-kulttuurikeskus-22068837/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqlg2x3mi",
     "status": "sold out",
@@ -11269,7 +11268,8 @@
     "genres": [
       "rock",
       "punk rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "RY X",
@@ -11390,7 +11390,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2027-04-21T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrbzgbgda",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrbzgbgda",
     "age": "S",
@@ -11402,7 +11401,8 @@
       "serbia",
       "rap",
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "DragonForce",
@@ -11434,14 +11434,14 @@
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-04-23T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/artist/sir-elwood-duo/sir-elwood-duo-4269531/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqxyytqui",
     "id": 424,
     "artists": [
       "Sir Elwood Duo"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "19:00"
   },
   {
     "id": 588,
@@ -11529,7 +11529,6 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2027-04-25T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://hangmassive.com/",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqa5fhtqq",
     "age": "K-18",
@@ -11541,7 +11540,8 @@
       "hang drum",
       "instrumental",
       "ambient"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Jake Bugg – Alamo – UK & European Tour",
@@ -11706,14 +11706,14 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-05-06T18:30:00",
-    "doors": "18:30",
     "ticketUrl": "https://tapiolasinfonietta.fi/konsertit/sakenoiva/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agplxlcmmq",
     "id": 527,
     "artists": [
       "Säkenöivä"
     ],
-    "genres": []
+    "genres": [],
+    "starts": "18:30"
   },
   {
     "id": 679,
@@ -11788,7 +11788,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-05-07T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.lippu.fi/event/mikko-kuustonen-espoon-kulttuurikeskus-22252039/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqrwbqusq",
     "id": 528,
@@ -11797,7 +11796,8 @@
     ],
     "genres": [
       "pop"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Sabaton",
@@ -11825,7 +11825,6 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-05-08T19:00:00",
-    "doors": "19:00",
     "ticketUrl": "https://www.tiketti.fi/tapahtuma/121848",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqzyinzci",
     "id": 529,
@@ -11835,7 +11834,8 @@
     "genres": [
       "classic rock",
       "rock"
-    ]
+    ],
+    "starts": "19:00"
   },
   {
     "artist": "Bianca del Rio – It Gets Bitter",

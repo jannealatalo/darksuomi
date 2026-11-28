@@ -76,6 +76,8 @@ def event_body(e: dict) -> dict:
         lines.append("Time not announced yet.")
     elif e.get("doors"):
         lines.append(f"Doors {e['doors']}")
+    elif e.get("starts"):
+        lines.append(f"Starts {e['starts']}")
     facts = [", ".join(e.get("genres", [])[:4]), e.get("price", ""), e.get("age", "")]
     if any(facts):
         lines.append(" · ".join(f for f in facts if f))

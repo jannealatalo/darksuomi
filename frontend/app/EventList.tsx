@@ -173,8 +173,9 @@ function EventItem({
 
       <p className="text-sm text-gray-300">
         <VenueName event={event} /> · {event.city}
-        {/* US sites give doors or show time, so just the time there. */}
-        {time && <> · {us ? time : `doors ${time}`}</>}
+        {/* US sites give doors or show time, so just the time there. Event
+            calendars (Espoo, Helsinki) give the start time, not doors. */}
+        {time && <> · {us ? time : `${event.starts ? "starts" : "doors"} ${time}`}</>}
         {event.age && <> · {event.age}</>}
         {price && <> · {price}</>}
         {status && (
