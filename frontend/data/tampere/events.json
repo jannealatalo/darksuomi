@@ -1643,6 +1643,55 @@
     ]
   },
   {
+    "artist": "Hullu!Klubi : Kuolema-duo, Vision 2000, Tähdet & Don, Sado Mode, Saara Heikkilä & Saki Yokayama",
+    "venue": "Vastavirta-klubi",
+    "city": "Tampere",
+    "date": "2026-12-27T17:00:00",
+    "ticketUrl": "https://vastavirta.net/",
+    "eventUrl": "https://vastavirta.net/#2026-12-27-1700",
+    "doors": "17:00",
+    "price": "Vapaa pääsy",
+    "room": "Terassi Pub Yläkerta",
+    "id": 252,
+    "artists": [
+      "Kuolema-duo",
+      "Vision",
+      "Tähdet & Don",
+      "Sado Mode",
+      "Saara Heikkilä & Saki Yokayama"
+    ],
+    "genres": [
+      "hardcore",
+      "hardcore punk",
+      "punk",
+      "dubstep",
+      "pop punk",
+      "pop-punk",
+      "rock",
+      "harsh ebm",
+      "aggrotech",
+      "ebm"
+    ]
+  },
+  {
+    "artist": "R4VITY-bingo",
+    "venue": "Vastavirta-klubi",
+    "city": "Tampere",
+    "date": "2026-12-30T20:00:00",
+    "ticketUrl": "https://vastavirta.net/",
+    "eventUrl": "https://vastavirta.net/#2026-12-30-2000",
+    "doors": "20:00",
+    "price": "Vapaa pääsy",
+    "room": "Terassi Pub Yläkerta",
+    "id": 253,
+    "artists": [
+      "R4VITY-bingo"
+    ],
+    "genres": [
+      "viihde"
+    ]
+  },
+  {
     "artist": "Skyjoggers, Pystyyn Kuolleet Hipit, Echolove (ee)",
     "venue": "Vastavirta-klubi",
     "city": "Tampere",

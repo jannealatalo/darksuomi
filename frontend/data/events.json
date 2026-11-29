@@ -760,23 +760,6 @@
     ]
   },
   {
-    "artist": "Loosen Jytädisko: DJ Anaheim",
-    "venue": "Bar Loose",
-    "city": "Helsinki",
-    "date": "2026-11-21T23:30:00",
-    "ticketUrl": "https://barloose.com/live/loosen-jytadisko-dj-anaheim/",
-    "eventUrl": "https://barloose.com/live/loosen-jytadisko-dj-anaheim/",
-    "price": "3,5€",
-    "id": 228,
-    "artists": [
-      "Loosen Jytädisko"
-    ],
-    "genres": [
-      "dj night"
-    ],
-    "venueDefault": "rock"
-  },
-  {
     "venue": "Dubrovnik",
     "city": "Helsinki",
     "date": "2026-11-22T00:00:00",
@@ -1985,23 +1968,6 @@
     ]
   },
   {
-    "artist": "Loosen Jytädisko: DJ John Curtain",
-    "venue": "Bar Loose",
-    "city": "Helsinki",
-    "date": "2026-11-28T23:30:00",
-    "ticketUrl": "https://barloose.com/live/loosen-jytadisko-dj-john-curtain-5/",
-    "eventUrl": "https://barloose.com/live/loosen-jytadisko-dj-john-curtain-5/",
-    "price": "3,5€",
-    "id": 235,
-    "artists": [
-      "Loosen Jytädisko"
-    ],
-    "genres": [
-      "dj night"
-    ],
-    "venueDefault": "rock"
-  },
-  {
     "id": 10,
     "artist": "Master Boot Record (ITA), Fulci (ITA), Arottenbit (ITA)",
     "venue": "Tavastia Klubi",
@@ -2042,7 +2008,7 @@
     "room": "Tavastia-klubi",
     "doors": "18:00",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "MOON WALKER (USA)",
@@ -2056,7 +2022,11 @@
     "artists": [
       "MOON WALKER"
     ],
-    "genres": [],
+    "genres": [
+      "rock",
+      "alternative rock",
+      "garage rock"
+    ],
     "status": "cancelled",
     "starts": "18:00"
   },
@@ -2086,8 +2056,8 @@
       "jazz",
       "funk"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "HEO On The Rocks",
@@ -2159,7 +2129,7 @@
     ],
     "venueDefault": "rock",
     "price": "18€ at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 11,
@@ -2180,7 +2150,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "55 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Anvil (CAN), Killer (BEL)",
@@ -2228,7 +2198,7 @@
     ],
     "venueDefault": "rock",
     "price": "20 € at the door",
-    "detailsFetched": "2026-11-21",
+    "detailsFetched": "2026-11-29",
     "status": "sold out"
   },
   {
@@ -2259,7 +2229,7 @@
       "folk"
     ],
     "price": "alk. 28,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "LOUDER: Søndag, Shere Khan, Limaiset Sedät",
@@ -2303,7 +2273,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "status": "cancelled",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Virve Rosti, Freeman & Menneisyyden Vangit",
@@ -2419,7 +2389,7 @@
     ],
     "venueDefault": "rock",
     "price": "12 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Aeonian Sorrow (FIN/GRE), As The Sun Falls, Halls Of Oblivion (GER)",
@@ -2469,7 +2439,7 @@
       "spoken word"
     ],
     "price": "alk. 27,90€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "The 69 Eyes",
@@ -2641,27 +2611,6 @@
     ]
   },
   {
-    "id": 13,
-    "artist": "Neljä Ruusua",
-    "venue": "Tavastia Klubi",
-    "city": "Helsinki",
-    "date": "2026-12-04T19:00:00",
-    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-04/nelja-ruusua/119854/",
-    "artists": [
-      "Neljä Ruusua"
-    ],
-    "genres": [
-      "rock",
-      "pop",
-      "suomirock"
-    ],
-    "age": "K-18",
-    "room": "Tavastia-klubi",
-    "doors": "19:00",
-    "status": "sold out",
-    "detailsFetched": "2026-11-21"
-  },
-  {
     "artist": "Sonia, Leyla",
     "venue": "Tiivistämö",
     "city": "Helsinki",
@@ -2699,6 +2648,33 @@
     "starts": "19:00"
   },
   {
+    "id": 13,
+    "artist": "Neljä Ruusua",
+    "venue": "Tavastia Klubi",
+    "city": "Helsinki",
+    "date": "2026-12-04T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-04/nelja-ruusua/119854/",
+    "artists": [
+      "Neljä Ruusua"
+    ],
+    "genres": [
+      "rock",
+      "pop",
+      "suomirock"
+    ],
+    "age": "K-18",
+    "room": "Tavastia-klubi",
+    "doors": "20:00",
+    "status": "sold out",
+    "detailsFetched": "2026-11-29",
+    "schedule": [
+      {
+        "time": "21:30",
+        "name": "Neljä Ruusua"
+      }
+    ]
+  },
+  {
     "id": 272,
     "artist": "LEFT",
     "venue": "Semifinal",
@@ -2719,7 +2695,7 @@
     ],
     "venueDefault": "rock",
     "price": "15 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "ALLT (SWE), Avralize (GER), Bite Down (SWE)",
@@ -2922,7 +2898,7 @@
       "stand-up"
     ],
     "price": "alk. 25,90€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "HECTOR 60V TAITEILIJAJUHLA",
@@ -2992,8 +2968,18 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "58 € at the door",
-    "detailsFetched": "2026-11-21",
-    "status": "sold out"
+    "detailsFetched": "2026-11-29",
+    "status": "sold out",
+    "schedule": [
+      {
+        "time": "20:00",
+        "name": "Blues Pills"
+      },
+      {
+        "time": "21:30",
+        "name": "Graveyard"
+      }
+    ]
   },
   {
     "artist": "Jokrates – missä sä haluisit olla? -albumikiertue",
@@ -3206,6 +3192,23 @@
     ]
   },
   {
+    "artist": "SuomiJytädisko: DJ Mortti",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-05T23:30:00",
+    "ticketUrl": "https://barloose.com/live/suomijytadisko-dj-mortti/",
+    "eventUrl": "https://barloose.com/live/suomijytadisko-dj-mortti/",
+    "venueDefault": "rock",
+    "price": "3,5€",
+    "id": 701,
+    "artists": [
+      "SuomiJytädisko"
+    ],
+    "genres": [
+      "dj night"
+    ]
+  },
+  {
     "artist": "Uli Jon Roth (GER) – The 50th Anniversary of VIRGIN KILLER",
     "venue": "On the Rocks",
     "city": "Helsinki",
@@ -3290,8 +3293,8 @@
       "progressive rock",
       "rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Ei pöllömpi pubivisa by Pöllö & Ode",
@@ -3411,7 +3414,7 @@
       "stand-up"
     ],
     "venueDefault": "rock",
-    "detailsFetched": "2026-11-21",
+    "detailsFetched": "2026-11-29",
     "status": "sold out"
   },
   {
@@ -3573,7 +3576,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "MARIANAS REST – The Last Dance: A Night of Remembrance",
@@ -3774,8 +3777,8 @@
       "rock and roll",
       "rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Alma Alanko + support (TBA)",
@@ -3810,7 +3813,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "St. Aurora – 6th Birthday Bash, Lust For Lily",
@@ -3927,6 +3930,23 @@
     ]
   },
   {
+    "artist": "Midnight City Club w/ DJ John Curtain",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-11T23:30:00",
+    "ticketUrl": "https://barloose.com/live/midnight-city-club-w-dj-john-curtain/",
+    "eventUrl": "https://barloose.com/live/midnight-city-club-w-dj-john-curtain/",
+    "venueDefault": "rock",
+    "price": "Vapaa pääsy!",
+    "id": 702,
+    "artists": [
+      "Midnight City Club"
+    ],
+    "genres": [
+      "dj night"
+    ]
+  },
+  {
     "id": 17,
     "artist": "Käärijä - Ikärajaton",
     "venue": "Tavastia Klubi",
@@ -3944,7 +3964,7 @@
     "room": "Tavastia-klubi",
     "doors": "15:00",
     "price": "50 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Anna Airola & UMO Jazz Orchestra: Pähkinänsärkijä",
@@ -3991,8 +4011,8 @@
       "pop",
       "indie rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Yllätysten ilta -stand up",
@@ -4020,7 +4040,7 @@
       "stand-up"
     ],
     "price": "alk. 26,50€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Turisti presents: Magic City Arena Tour",
@@ -4190,7 +4210,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Vainoa 10v. w/ Surut, Vvorse, Svarta Havet",
@@ -4273,6 +4293,23 @@
       "death metal",
       "blackened death metal"
     ]
+  },
+  {
+    "artist": "Loosen Jytädisko: DJ Anaheim",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-12T23:30:00",
+    "ticketUrl": "https://barloose.com/live/loosen-jytadisko-dj-anaheim/",
+    "eventUrl": "https://barloose.com/live/loosen-jytadisko-dj-anaheim/",
+    "price": "3,5€",
+    "id": 228,
+    "artists": [
+      "Loosen Jytädisko"
+    ],
+    "genres": [
+      "dj night"
+    ],
+    "venueDefault": "rock"
   },
   {
     "artist": "KREISI DISKO! DJs Mikke The Flamer & John Curtain",
@@ -4466,15 +4503,15 @@
       "hard rock"
     ],
     "price": "alk. 15,50€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Tappajatomaatit, Pakotie, Rähinäremmi",
     "venue": "Bar Loose",
     "city": "Helsinki",
     "date": "2026-12-16T19:30:00",
-    "ticketUrl": "https://barloose.com/live/tappajatomaatit-pakotie-rahinaremmi-2/",
-    "eventUrl": "https://barloose.com/live/tappajatomaatit-pakotie-rahinaremmi-2/",
+    "ticketUrl": "https://barloose.com/live/tappajatomaatit-pakotie-rahinaremmi/",
+    "eventUrl": "https://barloose.com/live/tappajatomaatit-pakotie-rahinaremmi/",
     "venueDefault": "rock",
     "price": "8€",
     "id": 686,
@@ -4523,7 +4560,13 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "36 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29",
+    "schedule": [
+      {
+        "time": "20:30",
+        "name": "Dumari & Spuget & Blosarit"
+      }
+    ]
   },
   {
     "artist": "Marko Haavisto & Poutahaukat",
@@ -4614,7 +4657,32 @@
       "shoegazer"
     ],
     "price": "alk. 30,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "Northwind, Verikotka, Ignis Eternum",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-17T19:30:00",
+    "ticketUrl": "https://barloose.com/live/northwind-verikotka-ignis-eternum/",
+    "eventUrl": "https://barloose.com/live/northwind-verikotka-ignis-eternum/",
+    "venueDefault": "rock",
+    "price": "10€",
+    "id": 703,
+    "artists": [
+      "Northwind",
+      "Verikotka",
+      "Ignis Eternum"
+    ],
+    "genres": [
+      "heavy metal",
+      "progressive rock",
+      "black metal",
+      "atmospheric black metal",
+      "death metal",
+      "melodic death metal",
+      "blackened death metal"
+    ]
   },
   {
     "artist": "Raskasta Joulua",
@@ -4705,8 +4773,8 @@
       "singer-songwriter",
       "pop"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Ina Forsman: Motown Christmas",
@@ -4761,7 +4829,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Combichrist (USA): Old School Electro Set, Sirkuit Preiker",
@@ -4875,6 +4943,23 @@
     ]
   },
   {
+    "artist": "Klub Olkatoppaus – That 80’s Disco w/ DJ Mortti",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-18T23:30:00",
+    "ticketUrl": "https://barloose.com/live/klub-olkatoppaus-that-80s-disco/",
+    "eventUrl": "https://barloose.com/live/klub-olkatoppaus-that-80s-disco/",
+    "venueDefault": "rock",
+    "price": "Vapaa pääsy!",
+    "id": 704,
+    "artists": [
+      "Klub Olkatoppaus"
+    ],
+    "genres": [
+      "dj night"
+    ]
+  },
+  {
     "venue": "Dubrovnik",
     "city": "Helsinki",
     "date": "2026-12-19T00:00:00",
@@ -4918,8 +5003,8 @@
       "indie",
       "singer-songwriter"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Under the Mistle Tease 2026 – Burleskikabaree",
@@ -4947,7 +5032,7 @@
       "stand-up"
     ],
     "price": "alk. 36,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Vesala - Laulumailla",
@@ -4985,7 +5070,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "36 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Lemonator, Ben’s Diapers",
@@ -5106,8 +5191,8 @@
     "genres": [
       "pop"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Vesala - Laulumailla LISÄKEIKKA",
@@ -5164,7 +5249,7 @@
     "room": "Tavastia-klubi",
     "doors": "18:00",
     "price": "10 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 274,
@@ -5185,7 +5270,7 @@
     ],
     "venueDefault": "rock",
     "price": "16 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Aino & Hajonneet – Livee & Lovee",
@@ -5219,7 +5304,24 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "23:30",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "Tapsan tanssit",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-26T23:30:00",
+    "ticketUrl": "https://barloose.com/live/tapsan-tanssit/",
+    "eventUrl": "https://barloose.com/live/tapsan-tanssit/",
+    "venueDefault": "rock",
+    "price": "Vapaa pääsy!",
+    "id": 705,
+    "artists": [
+      "Tapsan tanssit"
+    ],
+    "genres": [
+      "rock"
+    ]
   },
   {
     "artist": "Anssi Kela",
@@ -5286,7 +5388,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "30 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 555,
@@ -5349,7 +5451,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "We Love Helsinki: Uudenvuodentanssit 2027",
@@ -5403,8 +5505,25 @@
     "genres": [
       "dj night"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "UV-AATON BILEET w/ DJ Anaheim",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-31T23:45:00",
+    "ticketUrl": "https://barloose.com/live/uv-aaton-bileet-w-dj-rando-calcutta/",
+    "eventUrl": "https://barloose.com/live/uv-aaton-bileet-w-dj-rando-calcutta/",
+    "venueDefault": "rock",
+    "price": "6,5€",
+    "id": 706,
+    "artists": [
+      "UV-AATON BILEET"
+    ],
+    "genres": [
+      "dj night"
+    ]
   },
   {
     "id": 27,
@@ -5429,7 +5548,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "28 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "BLOODSTAINED METAL BATFEST – FRIDAY",
@@ -5531,7 +5650,7 @@
     ],
     "venueDefault": "rock",
     "price": "16 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 28,
@@ -5553,7 +5672,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "30 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Jonne (levyjulkkarit), Shaman, The Paisleys",
@@ -5581,6 +5700,23 @@
       "psychedelic pop",
       "psychedelic rock"
     ]
+  },
+  {
+    "artist": "Loosen Jytädisko: DJ John Curtain",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2027-01-02T23:30:00",
+    "ticketUrl": "https://barloose.com/live/loosen-jytadisko-dj-john-curtain-5/",
+    "eventUrl": "https://barloose.com/live/loosen-jytadisko-dj-john-curtain-5/",
+    "price": "3,5€",
+    "id": 235,
+    "artists": [
+      "Loosen Jytädisko"
+    ],
+    "genres": [
+      "dj night"
+    ],
+    "venueDefault": "rock"
   },
   {
     "artist": "Bon Scott Boys plays AC/DC",
@@ -5642,7 +5778,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Dan and Phil – The Hard Launch World Tour (Lisäkeikka)",
@@ -5669,8 +5805,8 @@
     "genres": [
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 276,
@@ -5692,7 +5828,7 @@
     ],
     "venueDefault": "rock",
     "price": "14 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 30,
@@ -5711,7 +5847,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Dan and Phil – The Hard Launch World Tour",
@@ -5738,8 +5874,8 @@
     "genres": [
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Jiri Nikkinen The Beatles Tribute Band",
@@ -5786,7 +5922,7 @@
       "blues"
     ],
     "price": "alk. 20,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Peer Günt + Blindboünd",
@@ -5832,7 +5968,7 @@
     ],
     "venueDefault": "rock",
     "price": "18 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 31,
@@ -5851,7 +5987,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Berlin Project III – David Bowie 80th Anniversary Tribute Show",
@@ -5961,8 +6097,8 @@
       "Uudenvuoden Wieniläiskonsertti"
     ],
     "genres": [],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Uudenvuoden Wieniläiskonsertti: Schönbrunnin Linnanorkesteri (klo 19:00 näytös)",
@@ -5985,8 +6121,8 @@
       "Uudenvuoden Wieniläiskonsertti"
     ],
     "genres": [],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Drink Floyd",
@@ -6066,7 +6202,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "32 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Kirkkovene, Kirkkovene & Eero Eksyksissä plays Tyrävyö, Aspesti",
@@ -6126,7 +6262,7 @@
       "Heikki Puska"
     ],
     "genres": [],
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Drink Floyd",
@@ -6214,7 +6350,7 @@
       "new zealand"
     ],
     "price": "alk. 22,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Lämpiöklubi: Hulda Huima",
@@ -6297,7 +6433,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "30 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Remedy (SWE)",
@@ -6421,7 +6557,7 @@
       "acoustic"
     ],
     "price": "alk. 20,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Never Obey Again, Balance Breach, Silence The Echo",
@@ -6498,7 +6634,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "30 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "The Coldest Chapter: Scythe Of Sorrow + Frostbite Terror + Rose Heaven",
@@ -6547,8 +6683,8 @@
     "genres": [
       "viihde"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 35,
@@ -6571,7 +6707,7 @@
     "room": "Tavastia-klubi",
     "doors": "17:30",
     "price": "25 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Kevin Bridges: Here If You Need Me – European Tour 2026/27",
@@ -6598,8 +6734,8 @@
     "genres": [
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Jazz Sabbath (UK)",
@@ -6632,7 +6768,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "32 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Wolfram, Pretty",
@@ -6719,7 +6855,7 @@
       "d-beat"
     ],
     "price": "alk. 25,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Mirkka & Flores",
@@ -6824,7 +6960,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "42 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Nordic Metal Exchange: Prestige + Sgt. Slime + Torp + Bloodblind",
@@ -6894,8 +7030,8 @@
     "genres": [
       "viihde"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Spiritus Mortis + Cardinals Folly + Mount Palatine + Caskets Open",
@@ -6965,7 +7101,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "26 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Sin Cos Tan, Ty Roxy",
@@ -7063,8 +7199,8 @@
     "genres": [
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Lämpiöklubi: Aizhan Sultan",
@@ -7107,8 +7243,8 @@
       "viihde",
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Kauko Röyhkä & Röyhkeät",
@@ -7160,7 +7296,7 @@
       "indie folk"
     ],
     "price": "alk. 25,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Lämpiöklubi: The Moontwins",
@@ -7217,7 +7353,7 @@
     ],
     "venueDefault": "rock",
     "price": "16 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 39,
@@ -7238,7 +7374,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "G Livelab Helsinki 10 vuotta: Modem + Waldemar Blom",
@@ -7285,8 +7421,8 @@
       "viihde",
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Alchemy – Dire Straits 50th Anniversary",
@@ -7392,7 +7528,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "32 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Rats Will Feast + Hauraus + Landscape Suicide",
@@ -7464,8 +7600,8 @@
       "metalcore",
       "post-hardcore"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 41,
@@ -7487,7 +7623,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Night Lovell",
@@ -7511,8 +7647,8 @@
       "rap",
       "trap"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Jussi Hakulisen laulut: Mikko Kangasjärvi, Markus Salo ja Jari Latomaa",
@@ -7545,7 +7681,7 @@
       "rock"
     ],
     "price": "alk. 33,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Opiskelutoverit",
@@ -7616,8 +7752,8 @@
       "acoustic",
       "indie"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 42,
@@ -7639,7 +7775,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "49 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Vimma",
@@ -7739,7 +7875,7 @@
     "age": "Ikärajaton",
     "room": "Tavastia-klubi",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 44,
@@ -7758,7 +7894,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Loboda",
@@ -7822,8 +7958,8 @@
       "rock",
       "pop"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Helsinki Must Be Destroyed",
@@ -7863,7 +7999,7 @@
     ],
     "age": "K-18",
     "price": "alk. 22,00€",
-    "detailsFetched": "2026-11-21",
+    "detailsFetched": "2026-11-29",
     "id": 461,
     "artists": [
       "Us"
@@ -7914,8 +8050,8 @@
       "female fronted metal",
       "better than tarja"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Night of Famous Musicals",
@@ -7943,7 +8079,7 @@
       "viihde"
     ],
     "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Slomosa (NOR)",
@@ -7987,8 +8123,8 @@
       "house",
       "industrial metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 45,
@@ -8005,7 +8141,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Thomas Green (AUS): Brainstorm",
@@ -8134,7 +8270,7 @@
     ],
     "venueDefault": "rock",
     "price": "24 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 46,
@@ -8162,7 +8298,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Dawn Of Solace (levyjulkkarit)",
@@ -8210,8 +8346,8 @@
     "genres": [
       "viihde"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 48,
@@ -8232,7 +8368,7 @@
     "room": "Tavastia-klubi",
     "doors": "18:00",
     "price": "40 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Boycott",
@@ -8280,7 +8416,7 @@
       "rap"
     ],
     "price": "alk. 35,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "TX2 (US)",
@@ -8366,8 +8502,8 @@
       "pop",
       "singer-songwriter"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 49,
@@ -8385,7 +8521,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Emil Karlsen (SÁ/NO)",
@@ -8446,7 +8582,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Freud Marx Engels & Jung Revisited",
@@ -8592,7 +8728,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Andy and the Rockets (SWE)",
@@ -8677,7 +8813,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "36 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Uncle Acid and The Deadbeats (UK) + Conan (UK), Earth Tongue (NZ)",
@@ -8749,8 +8885,8 @@
       "symphonic metal",
       "female fronted metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 54,
@@ -8771,7 +8907,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Lubomyr Melnyk",
@@ -8902,7 +9038,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Whitechapel – Burn Forever Tour",
@@ -8925,8 +9061,8 @@
       "death metal",
       "brutal deathcore"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "MUSAMUSA-klubi: JATAO + Mansion + Pääkallo",
@@ -8960,7 +9096,7 @@
       "finnish prog rock"
     ],
     "price": "alk. 25,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Maria W Horn presents Melting Pillars Of Snow",
@@ -9024,7 +9160,7 @@
     ],
     "venueDefault": "rock",
     "price": "17 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 56,
@@ -9049,7 +9185,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Church of Britney",
@@ -9115,8 +9251,8 @@
       "autotune",
       "edm"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 57,
@@ -9134,7 +9270,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Morgan Jay: La Dolce Vita Tour",
@@ -9160,8 +9296,8 @@
       "autotune",
       "edm"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Mikkey Dee with Friends",
@@ -9199,7 +9335,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "36 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Pussy Riot: Riot Days",
@@ -9357,8 +9493,8 @@
       "tango",
       "electronic"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "The House Is Rockin: Songs of Tina Turner and Elton John",
@@ -9399,7 +9535,7 @@
     "venue": "Bar Loose",
     "city": "Helsinki",
     "date": "2027-03-05T20:30:00",
-    "ticketUrl": "https://barloose.com/live/solemn-golem-featherfoot-swarm/",
+    "ticketUrl": "https://www.tiketti.fi/swarm-featherfoot-solemn-golem-bar-loose-helsinki-lippuja/122732",
     "eventUrl": "https://barloose.com/live/solemn-golem-featherfoot-swarm/",
     "price": "11€",
     "id": 243,
@@ -9485,8 +9621,8 @@
       "hard rock",
       "metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 59,
@@ -9512,7 +9648,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Maustetytöt - MT Unplugged",
@@ -9602,8 +9738,8 @@
     "genres": [
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 60,
@@ -9628,7 +9764,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "18:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 61,
@@ -9649,7 +9785,7 @@
     "room": "Tavastia-klubi",
     "doors": "18:30",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Brujeria (MX) + Criminal (CL) + Terror Shark",
@@ -9681,7 +9817,7 @@
       "hardcore metal"
     ],
     "price": "alk. 33,60€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "MICHAEL STARRING BEN – DIRECT FROM LONDON’S WEST END",
@@ -9710,8 +9846,8 @@
       "viihde",
       "pop"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Juuret-festivaali: Muuttolinnut",
@@ -9744,7 +9880,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Noora Louhimo – Inner Goddess Spring Tour 2027 -S- /",
@@ -9798,8 +9934,8 @@
       "rock",
       "punk rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Emilia Sisco",
@@ -9842,7 +9978,7 @@
       "alternative metal"
     ],
     "price": "alk. 22,60€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Tony O’Connel & Markus Asunta with Eugene Chernov – St. Patrick’s Day Tour",
@@ -9884,7 +10020,8 @@
       "pop",
       "indie"
     ],
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29",
+    "price": "35 € at the door"
   },
   {
     "artist": "TOXIC FEST 2027",
@@ -9931,8 +10068,8 @@
       "rock",
       "punk rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21",
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29",
     "status": "sold out"
   },
   {
@@ -9988,7 +10125,7 @@
     ],
     "venueDefault": "rock",
     "price": "15 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "King Satan (levyjulkkarit), Ghoulstars, Danger Håt",
@@ -10033,7 +10170,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "75 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 64,
@@ -10054,7 +10191,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "75 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Lucas Imbiriba (BR) - Guitar on Fire",
@@ -10097,8 +10234,8 @@
       "melodic death metal",
       "death metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Hallintohimmeli",
@@ -10156,8 +10293,8 @@
       "jazz",
       "big band"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Miljoonasade - Sateentekijät",
@@ -10283,8 +10420,8 @@
       "pop",
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Atomirotta",
@@ -10332,7 +10469,7 @@
       "underground hip-hop"
     ],
     "price": "alk. 25,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Aliisa Syrjä",
@@ -10368,7 +10505,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "40 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "KAJ på Kulturhuset 21.3.2027",
@@ -10397,8 +10534,8 @@
       "pop",
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 66,
@@ -10427,7 +10564,7 @@
     "room": "Tavastia-klubi",
     "doors": "18:00",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Eivør",
@@ -10447,8 +10584,8 @@
       "folk",
       "jazz"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 67,
@@ -10468,7 +10605,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "27 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Ida Elina – Kantele is Pop",
@@ -10515,7 +10652,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "KAFF – The Celebration of 40 Years of Crazy Nights and 50 Years of Love Gun",
@@ -10591,7 +10728,7 @@
     "room": "Tavastia-klubi",
     "doors": "23:30",
     "price": "38 € at the door",
-    "detailsFetched": "2026-11-21",
+    "detailsFetched": "2026-11-29",
     "artists": [
       "Mouhous"
     ],
@@ -10626,7 +10763,7 @@
       "egotrippi"
     ],
     "price": "alk. 33,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 69,
@@ -10647,7 +10784,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Jonna Tervomaa",
@@ -10701,7 +10838,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "The Rock Orchestra by Candlelight – Helsinki",
@@ -10728,8 +10865,8 @@
     "genres": [
       "rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Litku Klemetti",
@@ -10826,7 +10963,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "status": "sold out",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "The Spiritual Bat (ITA) + Fenetzar + Aus Tears",
@@ -10912,8 +11049,8 @@
     "genres": [
       "viihde"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Sir Elwood Duo – Voitto Auringolle 2027",
@@ -10941,7 +11078,7 @@
       "rock"
     ],
     "price": "alk. 33,00€",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "After Work: Nuoruus",
@@ -11019,7 +11156,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "38 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Laura Voutilainen - Kerran Keväällä 2",
@@ -11144,8 +11281,8 @@
       "indie pop",
       "pop"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Haloo Helsinki! - 20-vuotisjuhlakiertue 2027",
@@ -11250,8 +11387,8 @@
       "rock",
       "classic rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Haloo Helsinki! - 20-vuotisjuhlakiertue 2027",
@@ -11294,8 +11431,8 @@
       "singer-songwriter",
       "indie folk"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 282,
@@ -11316,7 +11453,7 @@
     ],
     "venueDefault": "rock",
     "price": "22 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Timo Kotipelto ja Jarkko Ahola – Voices Unleashed",
@@ -11343,8 +11480,8 @@
     "genres": [
       "rock"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "MORCHEEBA",
@@ -11426,8 +11563,8 @@
       "metal",
       "extreme power metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Sir Elwood Duo: Voitto Auringolle",
@@ -11497,7 +11634,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "price": "38 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "AMORPHIS – Borderland Finland",
@@ -11521,8 +11658,8 @@
       "death metal",
       "doom metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Hang Massive",
@@ -11628,8 +11765,8 @@
       "industrial rock",
       "metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21",
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29",
     "status": "sold out"
   },
   {
@@ -11862,8 +11999,8 @@
     "genres": [
       "stand-up"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Windhand",
@@ -11982,14 +12119,14 @@
     ]
   },
   {
-    "artist": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.-22.5. 2027",
+    "artist": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.–22.5. 2027",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-05-21T16:00:00",
+    "date": "2027-05-21T15:30:00",
     "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Helsinki-Lit-2027-2-paivan-liput/166043/401665/details",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-21/helsinki-lit-2027/",
     "venueGenres": [],
-    "doors": "16:00",
+    "doors": "15:30",
     "schedule": [
       {
         "time": "17:00",
@@ -12002,8 +12139,8 @@
       "Helsinki Lit"
     ],
     "genres": [],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Bombus (SWE)",
@@ -12142,7 +12279,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Raswaa koneeseen vol. 2!",
@@ -12204,7 +12341,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "OLGA",
@@ -12302,7 +12439,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "42 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Kansas (US)",
@@ -12670,7 +12807,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "id": 78,
@@ -12690,7 +12827,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "ISAC ELLIOT - THE STADIUM",
@@ -12759,7 +12896,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Tehosekoitin",
@@ -12792,7 +12929,7 @@
     ],
     "genres": [],
     "room": "Tavastia-klubi",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Steve Hackett – Best of Genesis & Solo Gems",
@@ -12843,7 +12980,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "20:00",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Till Lindemann",
@@ -12883,8 +13020,8 @@
       "alternative",
       "electronic"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 53,60€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Britallica (UK) + Spinors (UK)",
@@ -12940,7 +13077,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "price": "45 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Bruce Dickinson",
@@ -12978,7 +13115,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "35 € at the door",
-    "detailsFetched": "2026-11-21"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "KANONENFIEBER (DE)",
@@ -13001,8 +13138,8 @@
       "death metal",
       "blackened death metal"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 26,00€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "The 12 Tenors – Legacy Tour",
@@ -13029,8 +13166,8 @@
     "genres": [
       "viihde"
     ],
-    "price": "alk. 48,00€",
-    "detailsFetched": "2026-11-21"
+    "price": "alk. 65,30€",
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Powerwolf, APOCALYPTICA, MAJESTICA",

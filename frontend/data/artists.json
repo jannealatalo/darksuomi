@@ -783,6 +783,17 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Amania": {
+    "source": "lastfm",
+    "matchedName": "Amania",
+    "tags": [
+      "alternative rock",
+      "alternative metal",
+      "nugaze",
+      "metalcore"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Ambassador21": {
     "source": "lastfm",
     "matchedName": "Ambassador21",
@@ -2730,6 +2741,11 @@
     ],
     "fetched": "2026-11-20"
   },
+  "BÄMÄ -JATKOBILEET": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "BÄMÄ -levynjulkaisu": {
     "source": "notfound",
     "tags": [],
@@ -2916,6 +2932,14 @@
       "melodic metal"
     ],
     "fetched": "2026-11-24"
+  },
+  "Chapter Two": {
+    "source": "musicbrainz",
+    "matchedName": "Chapter Two",
+    "mbid": "90bc1d57-5020-4d41-8b12-f348770b420f",
+    "country": "SE",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Charlie Berens": {
     "source": "lastfm",
@@ -3127,6 +3151,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Claymen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Cledos": {
     "source": "lastfm",
     "matchedName": "Cledos",
@@ -3189,6 +3218,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Club Zero NYE": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Code Black": {
     "source": "lastfm",
@@ -3916,6 +3950,16 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Denominate": {
+    "source": "lastfm",
+    "matchedName": "Denominate",
+    "tags": [
+      "progressive death metal",
+      "technical death metal",
+      "death metal"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Depeche Mode": {
     "source": "lastfm",
     "matchedName": "Depeche Mode",
@@ -4357,6 +4401,17 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Don": {
+    "source": "lastfm",
+    "matchedName": "Don",
+    "tags": [
+      "hardcore",
+      "pop punk",
+      "pop-punk",
+      "rock"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Don Diesle": {
     "source": "notfound",
     "tags": [],
@@ -4647,6 +4702,11 @@
       "heavy metal"
     ],
     "fetched": "2026-11-24"
+  },
+  "Earlybirds Club": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Earth Tongue": {
     "source": "lastfm",
@@ -6743,6 +6803,16 @@
     "tags": [],
     "fetched": "2026-11-23"
   },
+  "Hatebreeder": {
+    "source": "lastfm",
+    "matchedName": "Hatebreed",
+    "tags": [
+      "hardcore",
+      "metalcore",
+      "moshcore"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Haunt me": {
     "source": "lastfm",
     "matchedName": "Haunt Me",
@@ -6884,6 +6954,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Hedex": {
+    "source": "lastfm",
+    "matchedName": "Hedex",
+    "tags": [
+      "drum and bass",
+      "dnb",
+      "jump up"
+    ],
+    "fetched": "2026-11-29"
   },
   "Hedwig and the Angry Inch": {
     "source": "lastfm",
@@ -7447,6 +7527,17 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Ignis Eternum": {
+    "source": "lastfm",
+    "matchedName": "Ignis Eternum",
+    "tags": [
+      "death metal",
+      "black metal",
+      "melodic death metal",
+      "blackened death metal"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Ignite": {
     "source": "lastfm",
     "matchedName": "Ignite",
@@ -7550,6 +7641,16 @@
       "metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "In Flames": {
+    "source": "lastfm",
+    "matchedName": "In Flames",
+    "tags": [
+      "melodic death metal",
+      "death metal",
+      "metal"
+    ],
+    "fetched": "2026-11-29"
   },
   "Ina Forsman": {
     "source": "lastfm",
@@ -9441,6 +9542,11 @@
     "tags": [],
     "fetched": "2026-11-25"
   },
+  "Klub Olkatoppaus": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Kneel Before The Death": {
     "source": "lastfm",
     "matchedName": "Kneel Before The Death",
@@ -9705,6 +9811,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Kuolema-duo": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Kuroneko": {
     "source": "lastfm",
@@ -11495,6 +11606,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Midnight City Club": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "MIDNIGHT GENERATION": {
     "source": "lastfm",
     "matchedName": "Midnight Generation",
@@ -12099,6 +12215,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "MUIJAMARATON LAUANTAI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
+  "MUIJAMARATON PERJANTAI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Muistoissamme Tapani Kansa": {
     "source": "notfound",
@@ -12766,6 +12892,15 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Northwind": {
+    "source": "lastfm",
+    "matchedName": "Northwind",
+    "tags": [
+      "heavy metal",
+      "progressive rock"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Nothing But Thieves": {
     "source": "lastfm",
     "matchedName": "Nothing But Thieves",
@@ -13031,6 +13166,14 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-21"
+  },
+  "Omega Construct": {
+    "source": "musicbrainz",
+    "matchedName": "Omega Construct",
+    "mbid": "12548ecc-3965-4d74-8c21-b1afed59baae",
+    "country": "FI",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "OMJ": {
     "source": "notfound",
@@ -14227,6 +14370,21 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Progeny of Sun": {
+    "source": "lastfm",
+    "matchedName": "Progeny of Sun",
+    "tags": [
+      "death metal",
+      "melodic death metal",
+      "blackened death metal"
+    ],
+    "fetched": "2026-11-29"
+  },
+  "Progeny of Sun & Denominate": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Project One": {
     "source": "lastfm",
     "matchedName": "Project One",
@@ -14438,6 +14596,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "R4VITY-bingo": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Racing Mount Pleasant": {
     "source": "lastfm",
@@ -15197,6 +15360,16 @@
     "tags": [],
     "fetched": "2026-11-20"
   },
+  "RP Boo": {
+    "source": "lastfm",
+    "matchedName": "RP Boo",
+    "tags": [
+      "footwork",
+      "juke",
+      "electronic"
+    ],
+    "fetched": "2026-11-29"
+  },
   "rsvp)": {
     "source": "musicbrainz",
     "matchedName": "RSVP",
@@ -15386,6 +15559,16 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Saara Heikkilä": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
+  "Saara Heikkilä & Saki Yokayama": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Saara Suvanto Muistoissamme": {
     "source": "notfound",
     "tags": [],
@@ -15415,6 +15598,16 @@
       "metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "Sado Mode": {
+    "source": "lastfm",
+    "matchedName": "SADO MODE",
+    "tags": [
+      "harsh ebm",
+      "aggrotech",
+      "ebm"
+    ],
+    "fetched": "2026-11-29"
   },
   "Safeword": {
     "source": "lastfm",
@@ -15477,6 +15670,11 @@
       "arabic"
     ],
     "fetched": "2026-11-24"
+  },
+  "Saki Yokayama": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Sakke Kotilainen": {
     "source": "notfound",
@@ -17058,6 +17256,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "SuomiJytädisko": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Suosikki": {
     "source": "lastfm",
     "matchedName": "Suosikki",
@@ -17408,6 +17611,17 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Takuya Nakamura": {
+    "source": "lastfm",
+    "matchedName": "Takuya Nakamura",
+    "tags": [
+      "jazz",
+      "electronic",
+      "electronica",
+      "dj"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Talvehtijat": {
     "source": "notfound",
     "tags": [],
@@ -17607,6 +17821,16 @@
     "country": null,
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Terromania": {
+    "source": "lastfm",
+    "matchedName": "Terromania",
+    "tags": [
+      "groove metal",
+      "metal",
+      "better than radiohead"
+    ],
+    "fetched": "2026-11-29"
   },
   "Terror Reid": {
     "source": "lastfm",
@@ -17928,6 +18152,16 @@
       "screamo"
     ],
     "fetched": "2026-11-19"
+  },
+  "THE DEVILS OF LOUDUN": {
+    "source": "lastfm",
+    "matchedName": "THE DEVILS OF LOUDUN",
+    "tags": [
+      "melodic death metal",
+      "technical death metal",
+      "symphonic death metal"
+    ],
+    "fetched": "2026-11-29"
   },
   "The Dread Crew of Oddwood": {
     "source": "lastfm",
@@ -19339,6 +19573,16 @@
     ],
     "fetched": "2026-11-21"
   },
+  "Tähdet": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
+  "Tähdet & Don": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Töyssy": {
     "source": "notfound",
     "tags": [],
@@ -19606,6 +19850,11 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "UV-AATON BILEET": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Vaasa Palaa": {
     "source": "musicbrainz",
     "matchedName": "Vaasa palaa",
@@ -19772,6 +20021,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Verikotka": {
+    "source": "lastfm",
+    "matchedName": "Verikotka",
+    "tags": [
+      "black metal",
+      "atmospheric black metal"
+    ],
+    "fetched": "2026-11-29"
   },
   "Veriteras": {
     "source": "lastfm",
@@ -20105,6 +20363,17 @@
       "progressive electronic"
     ],
     "fetched": "2026-11-19"
+  },
+  "Vision": {
+    "source": "lastfm",
+    "matchedName": "Vision",
+    "tags": [
+      "hardcore",
+      "hardcore punk",
+      "punk",
+      "dubstep"
+    ],
+    "fetched": "2026-11-29"
   },
   "Visitor Coach": {
     "source": "lastfm",
@@ -20814,6 +21083,15 @@
       "rock"
     ],
     "fetched": "2026-11-20"
+  },
+  "Zookraught": {
+    "source": "lastfm",
+    "matchedName": "Zookraught",
+    "tags": [
+      "dance-punk",
+      "slench"
+    ],
+    "fetched": "2026-11-29"
   },
   "ZOSO": {
     "source": "musicbrainz",

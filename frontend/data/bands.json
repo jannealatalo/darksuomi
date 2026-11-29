@@ -4169,6 +4169,22 @@
       544
     ]
   },
+  "Ignis Eternum": {
+    "genres": [
+      "death metal",
+      "black metal",
+      "melodic death metal"
+    ],
+    "display": "Ignis Eternum",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/0MZPgnh1yNBG2jSXENLmQD"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      703
+    ]
+  },
   "IKINÄ": {
     "genres": [
       "alternative metal",
@@ -6875,6 +6891,29 @@
       284
     ]
   },
+  "MOON WALKER": {
+    "genres": [
+      "rock",
+      "alternative rock",
+      "my top songs"
+    ],
+    "display": "Moon Walker",
+    "mbid": "5c4c2df9-63ba-4605-a965-5ea11db27cf5",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/13037199",
+      "spotify": "https://open.spotify.com/artist/4Qvflafuw7a0F2E3NonxsA",
+      "deezer": "https://www.deezer.com/artist/795437",
+      "homepage": "https://www.listentomoonwalker.com/meet-moon-walker",
+      "apple": "https://music.apple.com/gb/artist/1562366075",
+      "instagram": "https://www.instagram.com/moonwalkerbandofficial/",
+      "tidal": "https://tidal.com/artist/20742094",
+      "youtube": "https://www.youtube.com/@moonwalkerbandofficial"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      314
+    ]
+  },
   "MORCHEEBA": {
     "genres": [
       "trip-hop",
@@ -7312,6 +7351,21 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/Noora_Louhimo"
     },
     "fetched": "2026-11-20"
+  },
+  "Northwind": {
+    "genres": [
+      "heavy metal",
+      "progressive rock"
+    ],
+    "display": "Northwind",
+    "mbid": "3727f6ce-2e16-4378-b515-f622fcc818fb",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/0TDPcFAidIkDe0FSmyE7EA"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      703
+    ]
   },
   "Nubiyan Twist": {
     "genres": [
@@ -11486,6 +11540,25 @@
     "mbid": null,
     "links": {},
     "fetched": "2026-11-20"
+  },
+  "Verikotka": {
+    "genres": [
+      "black metal",
+      "atmospheric black metal"
+    ],
+    "display": "Verikotka",
+    "mbid": "b2594030-befa-4b0d-90f6-172a3f5ea42a",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7zv6risHHrat0ciqRdwjx3",
+      "metalArchives": "https://www.metal-archives.com/bands/Verikotka/3540569961",
+      "instagram": "https://www.instagram.com/verikotka/",
+      "apple": "https://music.apple.com/us/artist/1840430614",
+      "youtube": "https://www.youtube.com/@verikotka7249"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      703
+    ]
   },
   "Vermilia": {
     "genres": [

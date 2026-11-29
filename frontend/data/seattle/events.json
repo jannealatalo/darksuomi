@@ -628,7 +628,7 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/bodysnatcher-28-nov",
     "doors": "18:00",
     "age": "All ages",
-    "price": "$38.97",
+    "price": "$50.31",
     "id": 149,
     "artists": [
       "Bodysnatcher",
@@ -1482,7 +1482,7 @@
     ]
   },
   {
-    "artist": "Gibby Haynes",
+    "artist": "Gibby Haynes, Zookraught",
     "venue": "El Corazón",
     "city": "Seattle",
     "date": "2026-12-04T19:00:00",
@@ -1493,9 +1493,13 @@
     "price": "$44.90",
     "id": 150,
     "artists": [
-      "Gibby Haynes"
+      "Gibby Haynes",
+      "Zookraught"
     ],
-    "genres": []
+    "genres": [
+      "dance-punk",
+      "slench"
+    ]
   },
   {
     "artist": "Deep Fat Fried Podcast",
@@ -2857,6 +2861,20 @@
     "genres": []
   },
   {
+    "artist": "Earlybirds Club",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2026-12-11T18:00:00",
+    "ticketUrl": "https://www.axs.com/events/1645261/earlybirds-club-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1645261",
+    "doors": "18:00",
+    "id": 587,
+    "artists": [
+      "Earlybirds Club"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Hoe Couture",
     "venue": "Cherry",
     "city": "Seattle",
@@ -2944,6 +2962,24 @@
       "Sorry For Party Rocking"
     ],
     "genres": []
+  },
+  {
+    "artist": "Hedex",
+    "venue": "Showbox SoDo",
+    "city": "Seattle",
+    "date": "2026-12-11T21:00:00",
+    "ticketUrl": "https://www.axs.com/events/1637294/hedex-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1637294",
+    "doors": "21:00",
+    "id": 588,
+    "artists": [
+      "Hedex"
+    ],
+    "genres": [
+      "drum and bass",
+      "dnb",
+      "jump up"
+    ]
   },
   {
     "artist": "Club V",
@@ -3605,6 +3641,29 @@
       "united states of america",
       "seattle",
       "united states"
+    ]
+  },
+  {
+    "artist": "Takuya Nakamura, RP Boo",
+    "venue": "Neumos",
+    "city": "Seattle",
+    "date": "2026-12-17T19:00:00",
+    "ticketUrl": "https://www.axs.com/events/1601822/takuya-nakamura-tickets?skin=neumos",
+    "eventUrl": "https://www.neumos.com/events/detail/takuya-nakamura-tickets-1601822",
+    "doors": "19:00",
+    "age": "21+",
+    "id": 589,
+    "artists": [
+      "Takuya Nakamura",
+      "RP Boo"
+    ],
+    "genres": [
+      "jazz",
+      "electronic",
+      "electronica",
+      "dj",
+      "footwork",
+      "juke"
     ]
   },
   {
@@ -4427,6 +4486,21 @@
       "The Glitch Mob NYE with Sam Binga"
     ],
     "genres": []
+  },
+  {
+    "artist": "DJ Prashant",
+    "venue": "El Corazón",
+    "city": "Seattle",
+    "date": "2026-12-31T21:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/new-year-s-eve-bollywood-dance-party-w-dj-prashant-friends-31-dec",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/new-year-s-eve-bollywood-dance-party-w-dj-prashant-friends-31-dec",
+    "doors": "21:00",
+    "age": "21+",
+    "id": 592,
+    "artists": [],
+    "genres": [
+      "dj night"
+    ]
   },
   {
     "artist": "Fisher",
@@ -6230,7 +6304,7 @@
     ]
   },
   {
-    "artist": "Beyond Creation, Decrepit Birth, Vulvodynia",
+    "artist": "Beyond Creation, Decrepit Birth, Vulvodynia, THE DEVILS OF LOUDUN",
     "venue": "El Corazón",
     "city": "Seattle",
     "date": "2027-02-16T18:30:00",
@@ -6242,7 +6316,8 @@
     "artists": [
       "Beyond Creation",
       "Decrepit Birth",
-      "Vulvodynia"
+      "Vulvodynia",
+      "THE DEVILS OF LOUDUN"
     ],
     "genres": [
       "technical death metal",
@@ -6252,7 +6327,9 @@
       "technical brutal death metal",
       "deathcore",
       "slamming brutal death metal",
-      "brutal deathcore"
+      "brutal deathcore",
+      "melodic death metal",
+      "symphonic death metal"
     ],
     "price": "$33.04"
   },

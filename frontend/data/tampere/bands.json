@@ -993,6 +993,20 @@
       108
     ]
   },
+  "Don": {
+    "genres": [
+      "hardcore",
+      "pop punk",
+      "pop-punk"
+    ],
+    "display": "Don",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-11-29",
+    "eventIds": [
+      252
+    ]
+  },
   "Donna and the Dynamiters": {
     "genres": [
       "female vocal",
@@ -4287,6 +4301,20 @@
       9
     ]
   },
+  "Sado Mode": {
+    "genres": [
+      "harsh ebm",
+      "aggrotech",
+      "ebm"
+    ],
+    "display": "SADO MODE",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-11-29",
+    "eventIds": [
+      252
+    ]
+  },
   "Saga Mast": {
     "genres": [],
     "display": "Saga Mast",
@@ -5616,6 +5644,20 @@
     "fetched": "2026-11-27",
     "eventIds": [
       48
+    ]
+  },
+  "Vision": {
+    "genres": [
+      "hardcore",
+      "hardcore punk",
+      "punk"
+    ],
+    "display": "Vision",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-11-29",
+    "eventIds": [
+      252
     ]
   },
   "Voimaryhmä": {

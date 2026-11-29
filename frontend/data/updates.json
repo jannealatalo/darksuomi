@@ -1,5 +1,91 @@
 [
   {
+    "day": "2026-11-29",
+    "gigs": [
+      {
+        "id": 703,
+        "city": "helsinki",
+        "artist": "Northwind, Verikotka, Ignis Eternum",
+        "venue": "Bar Loose",
+        "place": "Helsinki",
+        "date": "2026-12-17T19:30:00",
+        "genres": [
+          "heavy metal",
+          "progressive rock",
+          "black metal"
+        ]
+      },
+      {
+        "id": 705,
+        "city": "helsinki",
+        "artist": "Tapsan tanssit",
+        "venue": "Bar Loose",
+        "place": "Helsinki",
+        "date": "2026-12-26T23:30:00",
+        "genres": [
+          "rock"
+        ]
+      },
+      {
+        "id": 252,
+        "city": "tampere",
+        "artist": "Hullu!Klubi : Kuolema-duo, Vision 2000, Tähdet & Don, Sado Mode, Saara Heikkilä & Saki Yokayama",
+        "venue": "Vastavirta-klubi",
+        "place": "Tampere",
+        "date": "2026-12-27T17:00:00",
+        "genres": [
+          "hardcore",
+          "hardcore punk",
+          "punk"
+        ]
+      },
+      {
+        "id": 110,
+        "city": "turku",
+        "artist": "Death Agency: Omega Construct, Progeny of Sun & Denominate",
+        "venue": "Fuusio",
+        "place": "Turku",
+        "date": "2027-01-15T00:00:00",
+        "genres": [
+          "death metal",
+          "melodic death metal",
+          "blackened death metal"
+        ]
+      },
+      {
+        "id": 112,
+        "city": "turku",
+        "artist": "Terromania, Chapter Two, Amania",
+        "venue": "Fuusio",
+        "place": "Turku",
+        "date": "2027-01-22T00:00:00",
+        "genres": [
+          "groove metal",
+          "metal",
+          "better than radiohead"
+        ]
+      },
+      {
+        "id": 113,
+        "city": "turku",
+        "artist": "Hatebreeder plays Children Of Bodom, Claymen plays In Flames",
+        "venue": "Fuusio",
+        "place": "Turku",
+        "date": "2027-01-29T00:00:00",
+        "genres": [
+          "melodic death metal",
+          "death metal",
+          "power metal"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 4,
+      "tampere": 1,
+      "turku": 1
+    }
+  },
+  {
     "day": "2026-11-28",
     "gigs": [
       {

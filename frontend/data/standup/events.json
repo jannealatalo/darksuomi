@@ -1,47 +1,5 @@
 [
   {
-    "title": "Mimmien pikkujoulut -stand up show",
-    "venue": "KULT",
-    "city": "Helsinki",
-    "date": "2026-11-28T18:00:00",
-    "ticketUrl": "https://www.lippu.fi/event/mimmien-pikkujoulut-helsingin-kulttuuritalo-21781318/",
-    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2026-11-28/mimmien-pikkujoulut-stand-up/",
-    "source": "darksuomi",
-    "price": "alk. 26,00€",
-    "age": "K-18"
-  },
-  {
-    "title": "Qoomikot kollektiivi: Kväärinpäin X Caisa – Tuoretta verta – Caisa 30 Club",
-    "venue": "Caisa",
-    "city": "Helsinki",
-    "date": "2026-11-28T19:00:00",
-    "ticketUrl": "http://www.caisa.fi/fi/tapahtumat/event/53ED8FE4FA23EFB486B3BB4E80680B18/Qoomikot_kollektiivi_Kvaarinpain_X_Caisa_Tuoretta_verta",
-    "eventUrl": "https://tapahtumat.hel.fi/fi/events/kulke:69681",
-    "source": "helsinki-api",
-    "price": "20€ / 7€"
-  },
-  {
-    "title": "Stand up-ilta",
-    "venue": "Eurohostel",
-    "city": "Helsinki",
-    "date": "2026-11-28T20:00:00",
-    "ticketUrl": "https://www.instagram.com/eurohostelhelsinki/",
-    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agqsfvxrku",
-    "source": "helsinki-api",
-    "age": "K-18",
-    "price": "Vapaa pääsy"
-  },
-  {
-    "title": "Club Act!One",
-    "venue": "Studio Pasila",
-    "city": "Helsinki",
-    "date": "2026-11-28T21:00:00",
-    "ticketUrl": "https://www.lippu.fi/eventseries/club-actone-2039568/?affiliate=ADV&language=fi",
-    "eventUrl": "https://tapahtumat.hel.fi/fi/events/lippupiste:21437904",
-    "source": "helsinki-api",
-    "age": "K-18"
-  },
-  {
     "title": "Joka v*tun keskiviikko: Laura Haimila",
     "venue": "Semifinal",
     "city": "Helsinki",

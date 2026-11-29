@@ -41,6 +41,18 @@
     "hash": "ca00327ed38ac11881b116ab29454599a8feb266",
     "tracks": 12
   },
+  "https://kauppa.krapinpaja.fi/product/nikkinen-beatles-k2027": {
+    "id": "09lhHYViZLLnYxTPpFXH2W",
+    "url": "https://open.spotify.com/playlist/09lhHYViZLLnYxTPpFXH2W",
+    "hash": "14f3a726e8da70608cbbb6d77469a46ae7aa2242",
+    "tracks": 34
+  },
+  "https://kauppa.krapinpaja.fi/product/peer-gunt-k2027": {
+    "id": "69Yruik4t99kwiBWp6Gb3S",
+    "url": "https://open.spotify.com/playlist/69Yruik4t99kwiBWp6Gb3S",
+    "hash": "551b09362cf3815079b5d27b0e44cca6e419dc82",
+    "tracks": 20
+  },
   "https://kauppa.krapinpaja.fi/product/vilkkumaa-s2026": {
     "id": "6GusAjOZpMF5y2huBr2LF4",
     "url": "https://open.spotify.com/playlist/6GusAjOZpMF5y2huBr2LF4",
@@ -58,6 +70,12 @@
     "url": "https://open.spotify.com/playlist/2ZzqGULT4XDN8s4MG20slW",
     "hash": "0cd66a6b2744961418714373966f085773ba3c90",
     "tracks": 19
+  },
+  "https://kulttuuritalo.fi/tapahtuma/2027-01-15/kult-fear-of-domination-despiser/": {
+    "id": "7L4jbSwkOe1qXcgGDqeFMf",
+    "url": "https://open.spotify.com/playlist/7L4jbSwkOe1qXcgGDqeFMf",
+    "hash": "2fb40e0cc6b03b5a17396312aa4215927d635862",
+    "tracks": 16
   },
   "https://kulttuuritalo.lippu.fi/event/Alice-Amazing-Circus-Show/164740/397560/details": {
     "id": "2nBbaR7k3usQ3TRvjs3Sn6",
@@ -191,6 +209,18 @@
     "hash": "3b61965337903bae31830d7924ebe54e6c7c8442",
     "tracks": 7
   },
+  "https://www.lepis.fi/tapahtumat/pop-after-dark-uhrisavu-snowed-out-platronic/": {
+    "id": "6NZiTEale3LWhhiIWYBuIz",
+    "url": "https://open.spotify.com/playlist/6NZiTEale3LWhhiIWYBuIz",
+    "hash": "3a5045db5195c775531fed1abf3300d4840b2a92",
+    "tracks": 6
+  },
+  "https://www.lepis.fi/tapahtumat/tynnyri-levyjulkkarit-angry-adults-primitive-future/": {
+    "id": "4qM0pSvaXQ3LYdCHNDBs2U",
+    "url": "https://open.spotify.com/playlist/4qM0pSvaXQ3LYdCHNDBs2U",
+    "hash": "bd7070c42b59f43aa48a67c67b7ef92b1fb7ca77",
+    "tracks": 13
+  },
   "https://www.lippu.fi/artist/stam1na/stam1na-dirty-years-2026-kiertue-4226888/": {
     "id": "7hHsyyOiQrOhe5EpM38mE9",
     "url": "https://open.spotify.com/playlist/7hHsyyOiQrOhe5EpM38mE9",
@@ -226,6 +256,12 @@
     "url": "https://open.spotify.com/playlist/0BJENUzBa4gDaK81kp26lW",
     "hash": "c03e1d524540cd817a1303864180e39bafe91800",
     "tracks": 14
+  },
+  "https://www.lippu.fi/event/jukka-nousiainen-sini-suvanto-kulttuuritehdas-korjaamo-22301871/?affiliate=ADV&language=fi": {
+    "id": "2MtJIyTaDfhCDa8YmgeKBR",
+    "url": "https://open.spotify.com/playlist/2MtJIyTaDfhCDa8YmgeKBR",
+    "hash": "85278374b27d0d97d4a03b75ffd8dddfd9abbc66",
+    "tracks": 7
   },
   "https://www.lippu.fi/event/m-levyjulkkarit-kulttuuritehdas-korjaamo-21905723/?affiliate=ADV&language=fi": {
     "id": "7rr0GzEQE8NmW7h1Yd2zNF",
@@ -347,11 +383,23 @@
     "hash": "c3584a35226b115c48c97978187b1b655a055e4b",
     "tracks": 11
   },
+  "https://www.tiketti.fi/info/palauttaminen": {
+    "id": "5LM9TdzmjbvHSRUnnHS91V",
+    "url": "https://open.spotify.com/playlist/5LM9TdzmjbvHSRUnnHS91V",
+    "hash": "615dc09b95577b1caadb72f3a7322c99e9c7517b",
+    "tracks": 15
+  },
   "https://www.tiketti.fi/maustetytot-s-dubrovnik-helsinki-lippuja/121225": {
     "id": "5fq8d84FIJihU2BYa6iEOA",
     "url": "https://open.spotify.com/playlist/5fq8d84FIJihU2BYa6iEOA",
     "hash": "df360fed267d21a9b9340719de2674381bca1bd2",
     "tracks": 17
+  },
+  "https://www.tiketti.fi/peer-gunt-blindbound-kuudes-linja-helsinki-lippuja/121948": {
+    "id": "7Csno7G15OTLAQu6cyTIA4",
+    "url": "https://open.spotify.com/playlist/7Csno7G15OTLAQu6cyTIA4",
+    "hash": "c7ec54a4b368181d36f8c580570d000fbb4997cd",
+    "tracks": 20
   },
   "https://www.tiketti.fi/rebekka-holi-hannaeerika-dubrovnik-helsinki-lippuja/121226": {
     "id": "7JGwv3eifAB6mm8to10kel",

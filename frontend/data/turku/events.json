@@ -943,6 +943,27 @@
     ]
   },
   {
+    "artist": "Death Agency: Omega Construct, Progeny of Sun & Denominate",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2027-01-15T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/death-agency-omega-construct-progeny-of-sun-denominate-nirvana/",
+    "eventUrl": "https://fuusioturku.fi/events/death-agency-omega-construct-progeny-of-sun-denominate-nirvana/",
+    "room": "Nirvana",
+    "id": 110,
+    "artists": [
+      "Omega Construct",
+      "Progeny of Sun & Denominate"
+    ],
+    "genres": [
+      "death metal",
+      "melodic death metal",
+      "blackened death metal",
+      "progressive death metal",
+      "technical death metal"
+    ]
+  },
+  {
     "artist": "Sonia",
     "venue": "Dynamo",
     "city": "Turku",
@@ -974,6 +995,24 @@
       "RASWAA KONEESEEN VOL. 2"
     ],
     "genres": []
+  },
+  {
+    "artist": "Remedy (Swe) +supports",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2027-01-16T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/remedy-swe-supports-live/",
+    "eventUrl": "https://fuusioturku.fi/events/remedy-swe-supports-live/",
+    "room": "Livesali",
+    "id": 111,
+    "artists": [
+      "Remedy"
+    ],
+    "genres": [
+      "hip hop",
+      "rap",
+      "wu-fam"
+    ]
   },
   {
     "artist": "The New Tigers, Radio Supernova, Sisar, Pink Chameleons",
@@ -1059,6 +1098,30 @@
     ]
   },
   {
+    "artist": "Terromania, Chapter Two, Amania",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2027-01-22T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/terromania-chapter-two-amania-nirvana/",
+    "eventUrl": "https://fuusioturku.fi/events/terromania-chapter-two-amania-nirvana/",
+    "room": "Nirvana",
+    "id": 112,
+    "artists": [
+      "Terromania",
+      "Chapter Two",
+      "Amania"
+    ],
+    "genres": [
+      "groove metal",
+      "metal",
+      "better than radiohead",
+      "alternative rock",
+      "alternative metal",
+      "nugaze",
+      "metalcore"
+    ]
+  },
+  {
     "artist": "ARTTU WISKARI - SUOMI FINLAND PRKL -KONSERTTISALIKIERTUE 2027",
     "venue": "Logomo",
     "city": "Turku",
@@ -1073,6 +1136,26 @@
     "genres": [
       "pop",
       "singer-songwriter"
+    ]
+  },
+  {
+    "artist": "Hatebreeder plays Children Of Bodom, Claymen plays In Flames",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2027-01-29T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/hatebreeder-plays-children-of-bodom-claymen-plays-in-flames-nirvana/",
+    "eventUrl": "https://fuusioturku.fi/events/hatebreeder-plays-children-of-bodom-claymen-plays-in-flames-nirvana/",
+    "room": "Nirvana",
+    "id": 113,
+    "artists": [
+      "Hatebreeder",
+      "Claymen"
+    ],
+    "genres": [
+      "melodic death metal",
+      "death metal",
+      "power metal",
+      "metal"
     ]
   },
   {

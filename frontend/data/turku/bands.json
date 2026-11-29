@@ -1,4 +1,21 @@
 {
+  "Amania": {
+    "genres": [
+      "alternative rock",
+      "alternative metal",
+      "nugaze"
+    ],
+    "display": "Amania",
+    "mbid": "819d8373-3246-44f3-8368-dce214a96f90",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/6lJEnzUXrxVb3zAqHeqa2x",
+      "youtube": "https://www.youtube.com/@AmaniaBand"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      112
+    ]
+  },
   "AMORPHIS": {
     "genres": [
       "progressive metal",
@@ -310,6 +327,20 @@
       63
     ]
   },
+  "Chapter Two": {
+    "genres": [],
+    "display": "Chapter Two",
+    "mbid": "90bc1d57-5020-4d41-8b12-f348770b420f",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1279844",
+      "wikidata": "https://www.wikidata.org/wiki/Q10448407",
+      "spotify": "https://open.spotify.com/artist/4vZlczVxc885P1n4tuzMJ0"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      112
+    ]
+  },
   "CHRIS KLÄFFORD": {
     "genres": [
       "chris klafford",
@@ -383,6 +414,28 @@
     "fetched": "2026-11-24",
     "eventIds": [
       67
+    ]
+  },
+  "Denominate": {
+    "genres": [
+      "progressive death metal",
+      "technical death metal",
+      "death metal"
+    ],
+    "display": "Denominate",
+    "mbid": "121fdc68-d0d2-4216-9302-55e05380832f",
+    "links": {
+      "bandcamp": "https://denominate.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/6701539",
+      "spotify": "https://open.spotify.com/artist/0QNPjwuMPFU4rj0AsQ5srG",
+      "metalArchives": "https://www.metal-archives.com/bands/Denominate/3540412811",
+      "instagram": "https://www.instagram.com/denominateband/",
+      "soundcloud": "https://soundcloud.com/denominate",
+      "youtube": "https://www.youtube.com/channel/UCBMppvkqWv4bqCSK_O8zSQg"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      110
     ]
   },
   "Der Bürokrat": {
@@ -587,6 +640,20 @@
     "fetched": "2026-11-24",
     "eventIds": [
       34
+    ]
+  },
+  "Hatebreeder": {
+    "genres": [
+      "hardcore",
+      "metalcore",
+      "moshcore"
+    ],
+    "display": "Hatebreeder",
+    "mbid": "5a67d05d-25d1-4221-8b6a-1d7780013b2a",
+    "links": {},
+    "fetched": "2026-11-29",
+    "eventIds": [
+      113
     ]
   },
   "HUORA": {
@@ -1391,6 +1458,25 @@
       56
     ]
   },
+  "Omega Construct": {
+    "genres": [],
+    "display": "Omega Construct",
+    "mbid": "12548ecc-3965-4d74-8c21-b1afed59baae",
+    "links": {
+      "bandcamp": "https://omegaconstruct.bandcamp.com/",
+      "spotify": "https://open.spotify.com/artist/6FIROtKhfkHQZbhSRrgixm",
+      "deezer": "https://www.deezer.com/artist/270311032",
+      "metalArchives": "https://www.metal-archives.com/bands/Omega_Construct/3540589255",
+      "apple": "https://music.apple.com/fi/artist/1752843333",
+      "instagram": "https://www.instagram.com/omegaconstructband/",
+      "tidal": "https://tidal.com/artist/48561761",
+      "youtube": "https://www.youtube.com/channel/UCREVsrEy_SGea1kxE9rWNJg"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      110
+    ]
+  },
   "PAPERI T": {
     "genres": [
       "hip hop",
@@ -1516,6 +1602,28 @@
       44
     ]
   },
+  "Progeny of Sun": {
+    "genres": [
+      "death metal",
+      "melodic death metal",
+      "blackened death metal"
+    ],
+    "display": "Progeny of Sun",
+    "mbid": "56afd622-ed6e-445d-a25f-1beb4f931b26",
+    "links": {
+      "bandcamp": "https://progenyofsun.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/16065942",
+      "spotify": "https://open.spotify.com/artist/2IOwkQMglFyNgyhjnG2Bpl",
+      "deezer": "https://www.deezer.com/artist/59185532",
+      "metalArchives": "https://www.metal-archives.com/bands/Progeny_of_Sun/3540450911",
+      "instagram": "https://www.instagram.com/progenyofsun/",
+      "tidal": "https://tidal.com/artist/10963971"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      110
+    ]
+  },
   "Radio Supernova": {
     "genres": [
       "shoegaze",
@@ -1607,6 +1715,27 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/Rebekka_Holi"
     },
     "fetched": "2026-11-21"
+  },
+  "Remedy": {
+    "genres": [
+      "hip hop",
+      "rap",
+      "wu-fam"
+    ],
+    "display": "Remedy",
+    "eventIds": [
+      111
+    ],
+    "mbid": "5081d42e-29cd-47b3-8406-674435c0482c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/172737",
+      "spotify": "https://open.spotify.com/artist/0Z5hmVxMatrIWgNi989seP",
+      "deezer": "https://www.deezer.com/artist/107543",
+      "tidal": "https://tidal.com/artist/3617887",
+      "wikidata": "https://www.wikidata.org/wiki/Q7311613",
+      "wikipedia": "https://en.wikipedia.org/wiki/Remedy_(rapper)"
+    },
+    "fetched": "2026-11-19"
   },
   "Ropsu": {
     "genres": [],
@@ -1880,6 +2009,23 @@
     "fetched": "2026-11-25",
     "eventIds": [
       99
+    ]
+  },
+  "Terromania": {
+    "genres": [
+      "groove metal",
+      "metal",
+      "better than radiohead"
+    ],
+    "display": "Terromania",
+    "mbid": "7264cefa-1f30-47d1-9795-b09f06c8d1d5",
+    "links": {
+      "metalArchives": "https://www.metal-archives.com/bands/Terromania/3540524791",
+      "spotify": "https://open.spotify.com/artist/6aBXqmsShdw1B24amvd7rA"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      112
     ]
   },
   "The 69 EYES": {
