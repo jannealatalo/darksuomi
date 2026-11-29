@@ -67,6 +67,23 @@
     "*indie*"
   ],
   "artistOverrides": {
+    "nonexx": {
+      "genres": [
+        "rap",
+        "hip hop",
+        "electronic"
+      ],
+      "note": "Finnish rapper; Last.fm's stray 'indie' tag made rap nights show by default"
+    },
+    "Haloo Helsinki!": {
+      "genres": [
+        "pop rock",
+        "rock",
+        "suomirock"
+      ],
+      "mbid": "e80bb0ef-c6bb-4769-8d35-4904617c5704",
+      "note": "Finnish pop rock; Last.fm's 'punk rock' fits only their early records"
+    },
     "F": {
       "genres": [
         "pop rap",

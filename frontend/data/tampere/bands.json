@@ -1086,8 +1086,7 @@
   },
   "Dome Runner": {
     "genres": [
-      "industrial metal",
-      "godflesh"
+      "industrial metal"
     ],
     "display": "Dome Runner",
     "mbid": "fbb5c30e-d5cb-4e83-8498-e72f63c1953b",
@@ -1337,7 +1336,7 @@
   "F": {
     "genres": [
       "pop rap",
-      "finnish hip hop",
+      "hip hop",
       "pop"
     ],
     "display": "F",
@@ -1363,8 +1362,7 @@
   "Fantasia": {
     "genres": [
       "r&b",
-      "soul",
-      "fantasia"
+      "soul"
     ],
     "display": "Fantasia",
     "mbid": "4a5d70ad-89c8-47a1-afb2-4cc26471e113",
@@ -1413,7 +1411,6 @@
   },
   "FER": {
     "genres": [
-      "galiza",
       "pop",
       "alternative pop"
     ],
@@ -2103,7 +2100,6 @@
   },
   "internet soulja": {
     "genres": [
-      "d1vari",
       "rap"
     ],
     "display": "internet soulja",
@@ -2254,8 +2250,7 @@
   },
   "Johanna Iivanainen": {
     "genres": [
-      "jazz",
-      "scandinavian girls"
+      "jazz"
     ],
     "display": "Johanna Iivanainen",
     "mbid": "0c8826a6-a570-470c-864e-5585e4179058",
@@ -2554,7 +2549,6 @@
   "koira": {
     "genres": [
       "rap",
-      "d1vari",
       "electronic"
     ],
     "display": "Koira",
@@ -2677,8 +2671,7 @@
   "Kusti": {
     "genres": [
       "rock",
-      "metal",
-      "drunk"
+      "metal"
     ],
     "display": "Kusti",
     "mbid": null,
@@ -2881,7 +2874,6 @@
   },
   "Lily Löwe": {
     "genres": [
-      "melodi grand prix 2022",
       "hard rock",
       "screamo"
     ],
@@ -3369,8 +3361,7 @@
   "Mikko Innanen": {
     "genres": [
       "jazz",
-      "saxophone",
-      "juma"
+      "saxophone"
     ],
     "display": "Mikko Innanen",
     "mbid": "2a24492f-bbc9-449b-b32b-0889c056e138",
@@ -3723,8 +3714,8 @@
   "nonexx": {
     "genres": [
       "rap",
-      "indie",
-      "d1vari"
+      "hip hop",
+      "electronic"
     ],
     "display": "NonexX",
     "mbid": null,
@@ -4286,8 +4277,7 @@
   },
   "Puuluup": {
     "genres": [
-      "folk",
-      "estonia"
+      "folk"
     ],
     "display": "Puuluup",
     "mbid": "bc3dd86d-3a8e-448b-aad1-fe25af03f385",
@@ -4398,7 +4388,6 @@
   "Raskasta Joulua": {
     "genres": [
       "metal",
-      "christmas",
       "power metal"
     ],
     "display": "Raskasta Joulua",
@@ -4557,7 +4546,6 @@
   "Romantica": {
     "genres": [
       "romantics",
-      "minnesota",
       "romantica"
     ],
     "display": "Romantica",
@@ -4976,7 +4964,6 @@
   "Sofie Birch": {
     "genres": [
       "ambient",
-      "the flourishing zoo",
       "electronic"
     ],
     "display": "Sofie Birch",
@@ -5485,7 +5472,6 @@
   "Tamikrest": {
     "genres": [
       "desert blues",
-      "mali",
       "african"
     ],
     "display": "Tamikrest",
@@ -5974,9 +5960,7 @@
     ]
   },
   "Uuden Musiikin Kilpailu": {
-    "genres": [
-      "esc"
-    ],
+    "genres": [],
     "display": "Uuden Musiikin Kilpailu",
     "mbid": null,
     "links": {},

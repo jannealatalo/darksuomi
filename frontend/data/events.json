@@ -613,8 +613,6 @@
       "rap",
       "electro rap",
       "hyphy",
-      "madrid",
-      "sektor zentral",
       "guitar",
       "instrumental",
       "math rock"
@@ -942,7 +940,6 @@
     "genres": [
       "drone",
       "ambient",
-      "liminal",
       "electronic",
       "glitch",
       "post-industrial",
@@ -1133,8 +1130,7 @@
       "pop",
       "acoustic",
       "madchester",
-      "britpop",
-      "manchester"
+      "britpop"
     ]
   },
   {
@@ -1279,8 +1275,7 @@
     ],
     "genres": [
       "folk",
-      "pop",
-      "want to see live"
+      "pop"
     ],
     "status": "sold out",
     "starts": "19:00"
@@ -1296,9 +1291,7 @@
     "artists": [
       "Knipi"
     ],
-    "genres": [
-      "egotrippi"
-    ],
+    "genres": [],
     "starts": "19:00"
   },
   {
@@ -2326,8 +2319,7 @@
       "indie",
       "synthpop",
       "electronic",
-      "pop",
-      "under 100 listeners"
+      "pop"
     ]
   },
   {
@@ -2603,7 +2595,6 @@
       "death metal",
       "old school death metal",
       "industrial metal",
-      "godflesh",
       "sludge",
       "noise rock",
       "shoegaze",
@@ -4912,7 +4903,6 @@
       "Akseli Hiltunen & Kanssaloisaktivistit"
     ],
     "genres": [
-      "helsinki",
       "trauma rock",
       "traumarock",
       "rock",
@@ -6345,8 +6335,7 @@
       "industrial metal",
       "industrial death metal",
       "death metal",
-      "metal",
-      "new zealand"
+      "metal"
     ],
     "price": "alk. 22,00€",
     "detailsFetched": "2026-11-29"
@@ -6982,8 +6971,7 @@
       "thrash metal",
       "drum and bass",
       "neurofunk",
-      "speed metal",
-      "jamendo"
+      "speed metal"
     ]
   },
   {
@@ -7091,7 +7079,6 @@
     "genres": [
       "grindcore",
       "crust punk",
-      "pikakassa",
       "hardcore",
       "punk",
       "hardcore punk"
@@ -7520,8 +7507,7 @@
     ],
     "genres": [
       "rap",
-      "hip hop",
-      "olari"
+      "hip hop"
     ],
     "age": "K-18",
     "room": "Tavastia-klubi",
@@ -7616,7 +7602,6 @@
     "genres": [
       "soft rock",
       "soul",
-      "west coast",
       "country"
     ],
     "age": "K-18",
@@ -8046,8 +8031,7 @@
     ],
     "genres": [
       "symphonic metal",
-      "female fronted metal",
-      "better than tarja"
+      "female fronted metal"
     ],
     "price": "alk. 53,60€",
     "detailsFetched": "2026-11-29"
@@ -8222,8 +8206,7 @@
       "Mari Kalkun & Viron kansallinen mieskuoro"
     ],
     "genres": [
-      "folk",
-      "estonia"
+      "folk"
     ],
     "starts": "18:00"
   },
@@ -8799,7 +8782,6 @@
       "VIIVI"
     ],
     "genres": [
-      "finnish female vocalists",
       "pop"
     ],
     "schedule": [
@@ -8946,9 +8928,7 @@
     ],
     "genres": [
       "hyperpop",
-      "ass",
-      "odecore",
-      "krushclub"
+      "odecore"
     ]
   },
   {
@@ -9930,8 +9910,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "price": "alk. 26,00€",
     "detailsFetched": "2026-11-29"
@@ -9952,7 +9933,6 @@
     "genres": [
       "reggae",
       "blues",
-      "helsinki",
       "soul"
     ]
   },
@@ -10064,8 +10044,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "price": "alk. 26,00€",
     "detailsFetched": "2026-11-29",
@@ -10759,7 +10740,8 @@
       "Knipi"
     ],
     "genres": [
-      "egotrippi"
+      "pop",
+      "rock"
     ],
     "price": "alk. 33,00€",
     "detailsFetched": "2026-11-29"
@@ -11250,6 +11232,9 @@
       "Orvokki"
     ],
     "genres": [
+      "pop rap",
+      "finnish hip hop",
+      "pop",
       "electropop",
       "art pop"
     ]
@@ -11296,8 +11281,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "starts": "19:00"
   },
@@ -11402,8 +11388,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "starts": "19:00"
   },
@@ -11515,7 +11502,6 @@
     ],
     "genres": [
       "desert blues",
-      "mali",
       "african",
       "world",
       "blues"
@@ -11534,7 +11520,6 @@
       "ZERA"
     ],
     "genres": [
-      "serbia",
       "rap",
       "pop"
     ],
@@ -11803,7 +11788,6 @@
     "genres": [
       "power pop",
       "alternative rock",
-      "switzerland",
       "indie rock"
     ]
   },
@@ -11868,9 +11852,7 @@
     "genres": [
       "indie rock",
       "psychedelic",
-      "thurston moore",
       "experimental",
-      "jams",
       "noise rock"
     ]
   },
@@ -12570,7 +12552,6 @@
       "hardcore punk",
       "metallic hardcore",
       "black metal",
-      "portuguese",
       "nu metal",
       "rapcore",
       "doom metal",
@@ -12749,8 +12730,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ]
   },
   {

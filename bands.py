@@ -33,7 +33,7 @@ from urllib.parse import urlparse
 
 import requests
 
-from genres import (USER_AGENT, _norm, load_json, musicbrainz_lookup,
+from genres import (USER_AGENT, _norm, clean_tags, load_json, musicbrainz_lookup,
                     parse_title, save_json)
 
 ROOT = Path(__file__).resolve().parent
@@ -227,6 +227,23 @@ def band_names_by_event(events: list[dict], genre_cache: dict) -> dict[str, list
     return bands
 
 
+class _CaseInsensitive(dict):
+    """Artist overrides, matched regardless of case ("HALOO HELSINKI!")."""
+
+    def __init__(self, data: dict):
+        super().__init__(data)
+        self._folded = {k.casefold(): v for k, v in data.items()}
+
+    def __contains__(self, name) -> bool:
+        return name.casefold() in self._folded
+
+    def __getitem__(self, name):
+        return self._folded[name.casefold()]
+
+    def get(self, name, default=None):
+        return self._folded.get(name.casefold(), default)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--refresh", action="store_true", help="re-check every band")
@@ -236,17 +253,16 @@ def main() -> int:
 
     from eventstore import events_file
     genre_cache = load_json(ARTISTS_FILE, {})
-    overrides = load_json(CONFIG_FILE, {}).get("artistOverrides", {})
+    overrides = _CaseInsensitive(load_json(CONFIG_FILE, {}).get("artistOverrides", {}))
     # Band -> gig ids, per city (ids are only unique within a city).
     wanted_by_city: dict[str, dict[str, list[int]]] = {}
     old_by_city: dict[str, dict] = {}
     for city in CITY_KEYS:
         events = load_json(events_file(city), [])
         city_wanted = band_names_by_event(events, genre_cache)
-        for name in overrides:  # hand-checked artists count as known
-            for event in events:
-                if (name in (event.get("artists") or [])
-                        and event["id"] not in city_wanted.get(name, [])):
+        for event in events:  # hand-checked artists count as known
+            for name in event.get("artists") or []:
+                if name in overrides and event["id"] not in city_wanted.get(name, []):
                     city_wanted.setdefault(name, []).append(event["id"])
         wanted_by_city[city] = city_wanted
         old_by_city[city] = load_json(bands_file(city), {})
@@ -275,7 +291,9 @@ def main() -> int:
             # Its "mbid" (when given) picks the right MusicBrainz artist too.
             genre_entry = ({"tags": overrides[name]["genres"], "mbid": overrides[name].get("mbid")}
                            if name in overrides else genre_cache.get(name, {}))
-            entry["genres"] = genre_entry.get("tags", [])[:3]
+            # The same junk filter as the gig list ("seen live", joke tags).
+            tags = genre_entry.get("tags", [])
+            entry["genres"] = clean_tags([(t, len(tags) - i) for i, t in enumerate(tags)])[:3]
             # Last.fm / MusicBrainz spelling: "Amorphis", not "AMORPHIS".
             matched = genre_entry.get("matchedName") or name
             entry["display"] = matched if _norm(matched) == _norm(name) else name

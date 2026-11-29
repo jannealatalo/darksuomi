@@ -95,7 +95,7 @@
   },
   "AB": {
     "genres": [
-      "rnb",
+      "r&b",
       "soul",
       "psychobilly"
     ],
@@ -1178,7 +1178,6 @@
   "Baby Lasagna": {
     "genres": [
       "rock",
-      "croatian",
       "pop punk"
     ],
     "display": "Baby Lasagna",
@@ -1202,8 +1201,7 @@
   "Backrooms": {
     "genres": [
       "drone",
-      "ambient",
-      "liminal"
+      "ambient"
     ],
     "display": "Backrooms",
     "eventIds": [
@@ -1415,7 +1413,7 @@
   },
   "Black Devils": {
     "genres": [
-      "rock and roll",
+      "rock & roll",
       "rock"
     ],
     "display": "Black Devils",
@@ -2371,8 +2369,7 @@
   "Dead Poet Society": {
     "genres": [
       "alternative rock",
-      "rock",
-      "my top songs"
+      "rock"
     ],
     "display": "DEAD POET SOCIETY",
     "eventIds": [
@@ -2504,8 +2501,7 @@
   "Despiser": {
     "genres": [
       "death metal",
-      "metal",
-      "new zealand"
+      "metal"
     ],
     "display": "Despiser",
     "eventIds": [
@@ -2582,8 +2578,7 @@
   },
   "Dome Runner": {
     "genres": [
-      "industrial metal",
-      "godflesh"
+      "industrial metal"
     ],
     "display": "Dome Runner",
     "mbid": "fbb5c30e-d5cb-4e83-8498-e72f63c1953b",
@@ -2896,7 +2891,6 @@
   "Eivør": {
     "genres": [
       "folk",
-      "faroese",
       "jazz"
     ],
     "display": "Eivør",
@@ -3014,8 +3008,7 @@
   "Emilia Sisco": {
     "genres": [
       "reggae",
-      "blues",
-      "helsinki"
+      "blues"
     ],
     "display": "Emilia Sisco",
     "mbid": "17ccecff-de7a-465a-aeab-9f7f96a48464",
@@ -3235,7 +3228,7 @@
   "F": {
     "genres": [
       "pop rap",
-      "finnish hip hop",
+      "hip hop",
       "pop"
     ],
     "display": "F",
@@ -3469,8 +3462,7 @@
   "Floor Jansen": {
     "genres": [
       "symphonic metal",
-      "female fronted metal",
-      "better than tarja"
+      "female fronted metal"
     ],
     "display": "Floor Jansen",
     "eventIds": [
@@ -3743,8 +3735,7 @@
   },
   "Gaerea": {
     "genres": [
-      "black metal",
-      "portuguese"
+      "black metal"
     ],
     "display": "Gaerea",
     "eventIds": [
@@ -4057,8 +4048,9 @@
   },
   "Haloo Helsinki!": {
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "display": "Haloo Helsinki!",
     "eventIds": [
@@ -4090,8 +4082,7 @@
   },
   "Hanad Bandz": {
     "genres": [
-      "rnb",
-      "somalia"
+      "r&b"
     ],
     "display": "Hanad Bandz",
     "eventIds": [
@@ -4662,10 +4653,7 @@
     "fetched": "2026-11-20"
   },
   "Ida Elina": {
-    "genres": [
-      "pop jazz kantele intensive rhytm blues gospel",
-      "nordic"
-    ],
+    "genres": [],
     "display": "Ida Elina",
     "eventIds": [
       421
@@ -4896,8 +4884,7 @@
   "Iron Wings": {
     "genres": [
       "thrash metal",
-      "heavy metal",
-      "latvian"
+      "heavy metal"
     ],
     "display": "Iron Wings",
     "eventIds": [
@@ -5082,8 +5069,7 @@
   "JAMES MARRIOTT": {
     "genres": [
       "power pop",
-      "alternative rock",
-      "switzerland"
+      "alternative rock"
     ],
     "display": "James Marriott",
     "mbid": "afe148c6-63ed-43c7-9db1-36fb7c87a44f",
@@ -5582,9 +5568,7 @@
     "fetched": "2026-11-19"
   },
   "KAFF": {
-    "genres": [
-      "brazil"
-    ],
+    "genres": [],
     "display": "Kaff",
     "eventIds": [
       244
@@ -5985,9 +5969,7 @@
     ]
   },
   "Knipi": {
-    "genres": [
-      "egotrippi"
-    ],
+    "genres": [],
     "display": "Knipi",
     "eventIds": [
       149,
@@ -6404,8 +6386,7 @@
   },
   "Leija Lautamaja": {
     "genres": [
-      "folk",
-      "want to see live"
+      "folk"
     ],
     "display": "Leija Lautamaja",
     "eventIds": [
@@ -6982,8 +6963,7 @@
   },
   "Mari Kalkun": {
     "genres": [
-      "folk",
-      "estonia"
+      "folk"
     ],
     "display": "Mari Kalkun",
     "mbid": "607d4bb3-cfb6-4e77-96cc-7de0595a5298",
@@ -7159,7 +7139,7 @@
   "martti servo & Napander": {
     "genres": [
       "pop",
-      "iskelma",
+      "iskelmä",
       "stand-up"
     ],
     "display": "martti servo & Napander",
@@ -7739,8 +7719,7 @@
   "MOON WALKER": {
     "genres": [
       "rock",
-      "alternative rock",
-      "my top songs"
+      "alternative rock"
     ],
     "display": "Moon Walker",
     "mbid": "5c4c2df9-63ba-4605-a965-5ea11db27cf5",
@@ -8319,7 +8298,6 @@
   "Odetari": {
     "genres": [
       "hyperpop",
-      "ass",
       "odecore"
     ],
     "display": "Odetari",
@@ -8395,7 +8373,6 @@
   },
   "ONEVIOLIN": {
     "genres": [
-      "violin",
       "instrumental"
     ],
     "display": "ONEVIOLIN",
@@ -8734,7 +8711,6 @@
   },
   "Pelko": {
     "genres": [
-      "helsinki",
       "trauma rock",
       "traumarock"
     ],
@@ -8880,8 +8856,7 @@
   "Pikakassa": {
     "genres": [
       "grindcore",
-      "crust punk",
-      "pikakassa"
+      "crust punk"
     ],
     "display": "Pikakassa",
     "eventIds": [
@@ -8988,8 +8963,7 @@
   },
   "Poni": {
     "genres": [
-      "pop",
-      "albania"
+      "pop"
     ],
     "display": "Poni",
     "eventIds": [
@@ -9022,7 +8996,6 @@
   "Pothamus": {
     "genres": [
       "post-metal",
-      "belgium",
       "post-rock"
     ],
     "display": "pothamus",
@@ -9356,7 +9329,6 @@
   "Raskasta Joulua": {
     "genres": [
       "metal",
-      "christmas",
       "power metal"
     ],
     "display": "Raskasta Joulua",
@@ -9473,9 +9445,7 @@
     "fetched": "2026-11-21"
   },
   "Rebo": {
-    "genres": [
-      "dr congo"
-    ],
+    "genres": [],
     "display": "Rebo",
     "eventIds": [
       297
@@ -9560,8 +9530,7 @@
   "Reilukerho": {
     "genres": [
       "rap",
-      "hip hop",
-      "olari"
+      "hip hop"
     ],
     "display": "Reilukerho",
     "eventIds": [
@@ -11314,9 +11283,7 @@
   },
   "Taemin": {
     "genres": [
-      "k-pop",
-      "korean",
-      "태민"
+      "k-pop"
     ],
     "display": "TAEMIN",
     "eventIds": [
@@ -11365,7 +11332,6 @@
   "Tamikrest": {
     "genres": [
       "desert blues",
-      "mali",
       "african"
     ],
     "display": "Tamikrest",
@@ -11875,7 +11841,6 @@
   },
   "The Miracle": {
     "genres": [
-      "indonesia",
       "hardcore",
       "progressive rock"
     ],
@@ -12139,8 +12104,7 @@
   "Thurston Moore Group": {
     "genres": [
       "indie rock",
-      "psychedelic",
-      "thurston moore"
+      "psychedelic"
     ],
     "display": "Thurston Moore Group",
     "mbid": "8221912e-6c34-4b6e-9cf6-93e7084efd30",
@@ -12334,9 +12298,7 @@
     ]
   },
   "Torp": {
-    "genres": [
-      "jamendo"
-    ],
+    "genres": [],
     "display": "TORP",
     "eventIds": [
       305
@@ -12372,7 +12334,6 @@
   },
   "Tramhaus": {
     "genres": [
-      "netherlands",
       "post-punk",
       "rock"
     ],
@@ -12460,8 +12421,7 @@
   "Turisti": {
     "genres": [
       "rap",
-      "hip hop",
-      "oon kayny kattomassa"
+      "hip hop"
     ],
     "display": "Turisti",
     "eventIds": [
@@ -12884,8 +12844,7 @@
   },
   "Vera Wall": {
     "genres": [
-      "pop",
-      "under 100 listeners"
+      "pop"
     ],
     "display": "Vera Wall",
     "eventIds": [
@@ -12965,7 +12924,6 @@
   "Verneri Pohjola": {
     "genres": [
       "jazz",
-      "trumpet",
       "free jazz"
     ],
     "display": "Verneri Pohjola",
@@ -13096,7 +13054,6 @@
   },
   "VIIVI": {
     "genres": [
-      "finnish female vocalists",
       "pop"
     ],
     "display": "Viivi",
@@ -13113,7 +13070,6 @@
   },
   "VIKI": {
     "genres": [
-      "serbian",
       "noise",
       "folk"
     ],
@@ -13143,7 +13099,6 @@
   "Vilma Jää": {
     "genres": [
       "folk",
-      "karelian",
       "pop"
     ],
     "display": "Vilma Jää",
@@ -13170,8 +13125,7 @@
   },
   "Vimma": {
     "genres": [
-      "progressive folk",
-      "seen live ohyes"
+      "progressive folk"
     ],
     "display": "Vimma",
     "eventIds": [
@@ -13212,7 +13166,7 @@
   },
   "Virve Rosti": {
     "genres": [
-      "iskelma"
+      "iskelmä"
     ],
     "display": "Virve Rosti",
     "eventIds": [
@@ -13622,8 +13576,7 @@
   "Young Gun Silver Fox": {
     "genres": [
       "soft rock",
-      "soul",
-      "west coast"
+      "soul"
     ],
     "display": "Young Gun Silver Fox",
     "eventIds": [
@@ -13643,7 +13596,6 @@
   },
   "ZERA": {
     "genres": [
-      "serbia",
       "rap",
       "pop"
     ],

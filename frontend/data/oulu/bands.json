@@ -264,7 +264,7 @@
   },
   "Black Devils": {
     "genres": [
-      "rock and roll",
+      "rock & roll",
       "rock"
     ],
     "display": "Black Devils",
@@ -451,7 +451,6 @@
   },
   "Cledos": {
     "genres": [
-      "swag",
       "jonnerap",
       "plugg"
     ],
@@ -841,8 +840,9 @@
   },
   "Haloo Helsinki!": {
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "display": "Haloo Helsinki!",
     "eventIds": [
@@ -1235,9 +1235,7 @@
     ]
   },
   "KNIPI": {
-    "genres": [
-      "egotrippi"
-    ],
+    "genres": [],
     "display": "Knipi",
     "mbid": "a48a3ecb-c6af-4f1d-936b-952b8e1d3cf8",
     "links": {
@@ -1290,8 +1288,7 @@
   "Kriso": {
     "genres": [
       "hip hop",
-      "rap",
-      "skill street entertainment"
+      "rap"
     ],
     "display": "Kriso",
     "mbid": "0fb98664-29af-4e22-ac07-8332823776a6",
@@ -1890,8 +1887,7 @@
   "RIASA": {
     "genres": [
       "metal",
-      "punk",
-      "pohjanmaa"
+      "punk"
     ],
     "display": "RiASA",
     "mbid": "5945057b-ba76-4165-88ed-d4b3fb7abc8f",
@@ -2020,7 +2016,6 @@
   "Sokar": {
     "genres": [
       "electronic",
-      "bolivia",
       "electro"
     ],
     "display": "SoKaR",
@@ -2273,8 +2268,7 @@
   "Turisti": {
     "genres": [
       "rap",
-      "hip hop",
-      "oon kayny kattomassa"
+      "hip hop"
     ],
     "display": "Turisti",
     "eventIds": [
@@ -2392,8 +2386,7 @@
   },
   "Vimma": {
     "genres": [
-      "progressive folk",
-      "seen live ohyes"
+      "progressive folk"
     ],
     "display": "Vimma",
     "eventIds": [

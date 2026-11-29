@@ -161,8 +161,7 @@
       "heavy metal",
       "rock",
       "stoner rock",
-      "classic rock",
-      "great voice"
+      "classic rock"
     ]
   },
   {
@@ -202,9 +201,7 @@
     "artists": [
       "KNIPI"
     ],
-    "genres": [
-      "egotrippi"
-    ]
+    "genres": []
   },
   {
     "artist": "Curse Upon a Prayer & Beleth’s Trumpet",
@@ -242,7 +239,6 @@
       "glitch",
       "idm",
       "electronic",
-      "bolivia",
       "electro",
       "electro rave"
     ]
@@ -707,7 +703,6 @@
       "Cledos"
     ],
     "genres": [
-      "swag",
       "jonnerap",
       "plugg"
     ]
@@ -854,8 +849,7 @@
     ],
     "genres": [
       "hip hop",
-      "rap",
-      "skill street entertainment"
+      "rap"
     ]
   },
   {
@@ -933,7 +927,6 @@
       "industrial metal",
       "metal",
       "punk",
-      "pohjanmaa",
       "death metal"
     ]
   },
@@ -1477,8 +1470,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ]
   },
   {
@@ -1494,8 +1488,9 @@
       "Haloo Helsinki!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ]
   },
   {

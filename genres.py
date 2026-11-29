@@ -63,9 +63,24 @@ JUNK_TAGS = {
     "my top songs", "somalia", "somali",
     "korean", "japanese", "south korea", "태민",
     "karelian", "nordic", "runous", "cmx", "violin", "trumpet",
+    # Joke, opinion and listening-habit tags
+    "ass", "drunk", "swag", "farm", "jams", "liminal", "amazing voice", "great voice",
+    "cover", "esc", "fantasia", "scandinavian girls", "finnish female vocalists",
+    "swedish male vocalists", "jamendo",
+    # Places
+    "helsinki", "olari", "kortepohja", "pohjanmaa", "manchester", "madrid", "minnesota",
+    "bolivia", "eesti", "estonia", "france", "galiza", "indonesia", "mali",
+    "new zealand", "portuguese", "serbia", "switzerland", "united kingdom", "west coast",
+    # Names of other artists, labels and clubs
+    "chris klafford", "thurston moore", "godflesh", "egotrippi", "d1vari", "juma",
+    "pikakassa", "krushclub", "the flourishing zoo", "sektor zentral",
+    "skill street entertainment", "csajbanda",
 }
-# Event / contest tags such as "eurovision 2023 artists" or "umk 2025".
-JUNK_TAG_PATTERN = re.compile(r"eurovision|^umk\b|^\d{4}$|^seen live")
+# Event / contest tags such as "eurovision 2023 artists" or "umk 2025", and
+# opinions such as "better than radiohead" or "want to see live".
+JUNK_TAG_PATTERN = re.compile(r"eurovision|^umk\b|^\d{4}$|^seen live|^better than |want to see|"
+                              r"^under \d+ listeners|wishlist|melodi grand prix|melodifestivalen|"
+                              r"^my top|^favou?rite")
 
 # Map spelling variants onto one name so the genre list stays readable.
 TAG_ALIASES = {

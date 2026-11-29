@@ -384,11 +384,7 @@
     ]
   },
   "CHRIS KLÄFFORD": {
-    "genres": [
-      "chris klafford",
-      "amazing voice",
-      "melodifestivalen 2020 wishlist"
-    ],
+    "genres": [],
     "display": "Chris Kläfford",
     "mbid": "5b92d134-03b6-4d9d-8be9-790fc829de05",
     "links": {
@@ -580,7 +576,7 @@
   "F": {
     "genres": [
       "pop rap",
-      "finnish hip hop",
+      "hip hop",
       "pop"
     ],
     "display": "F",
@@ -676,8 +672,9 @@
   },
   "HALOO HELSINKI!": {
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ],
     "display": "Haloo Helsinki!",
     "mbid": "e80bb0ef-c6bb-4769-8d35-4904617c5704",
@@ -752,8 +749,7 @@
   "Iron Wings": {
     "genres": [
       "thrash metal",
-      "heavy metal",
-      "latvian"
+      "heavy metal"
     ],
     "display": "Iron Wings",
     "eventIds": [
@@ -1041,8 +1037,7 @@
   "Kriso": {
     "genres": [
       "hip hop",
-      "rap",
-      "skill street entertainment"
+      "rap"
     ],
     "display": "Kriso",
     "mbid": "0fb98664-29af-4e22-ac07-8332823776a6",
@@ -1794,7 +1789,6 @@
   "Raskasta Joulua": {
     "genres": [
       "metal",
-      "christmas",
       "power metal"
     ],
     "display": "Raskasta Joulua",
@@ -2172,8 +2166,7 @@
   "Terromania": {
     "genres": [
       "groove metal",
-      "metal",
-      "better than radiohead"
+      "metal"
     ],
     "display": "Terromania",
     "mbid": "7264cefa-1f30-47d1-9795-b09f06c8d1d5",
@@ -2342,8 +2335,7 @@
   "Tohtori Getto": {
     "genres": [
       "rap",
-      "hip hop",
-      "kortepohja"
+      "hip hop"
     ],
     "display": "Tohtori Getto",
     "mbid": "04c10557-b8bc-41e0-ac25-30990470f015",
@@ -2404,8 +2396,7 @@
   "Turisti": {
     "genres": [
       "rap",
-      "hip hop",
-      "oon kayny kattomassa"
+      "hip hop"
     ],
     "display": "Turisti",
     "eventIds": [

@@ -77,8 +77,7 @@
     "genres": [
       "nu metal",
       "hip hop",
-      "rap",
-      "kortepohja"
+      "rap"
     ]
   },
   {
@@ -317,7 +316,6 @@
       "progressive",
       "technical",
       "metalcore",
-      "estonia",
       "progressive metalcore"
     ]
   },
@@ -733,8 +731,7 @@
     ],
     "genres": [
       "hard rock",
-      "rock",
-      "cover"
+      "rock"
     ]
   },
   {
@@ -905,8 +902,7 @@
     ],
     "genres": [
       "hip hop",
-      "rap",
-      "skill street entertainment"
+      "rap"
     ]
   },
   {
@@ -1119,7 +1115,6 @@
     "genres": [
       "groove metal",
       "metal",
-      "better than radiohead",
       "alternative rock",
       "alternative metal",
       "nugaze",
@@ -1263,12 +1258,7 @@
     "artists": [
       "CHRIS KLÄFFORD"
     ],
-    "genres": [
-      "chris klafford",
-      "amazing voice",
-      "melodifestivalen 2020 wishlist",
-      "swedish male vocalists"
-    ]
+    "genres": []
   },
   {
     "artist": "TINA",
@@ -1713,8 +1703,9 @@
       "HALOO HELSINKI!"
     ],
     "genres": [
+      "pop rock",
       "rock",
-      "punk rock"
+      "suomirock"
     ]
   },
   {
@@ -1787,8 +1778,7 @@
     ],
     "genres": [
       "rap",
-      "hip hop",
-      "kortepohja"
+      "hip hop"
     ]
   },
   {
