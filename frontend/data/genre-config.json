@@ -67,6 +67,63 @@
     "*indie*"
   ],
   "artistOverrides": {
+    "F": {
+      "genres": [
+        "pop rap",
+        "finnish hip hop",
+        "pop"
+      ],
+      "note": "Fanni Sjöholm, Finnish pop-rap artist; not the Finnish death metal F. A one-letter name is too ambiguous to look up",
+      "mbid": "38035f62-d28e-4839-b848-f83291910f1e"
+    },
+    "Pihlaja": {
+      "genres": [
+        "pop",
+        "finnish pop"
+      ],
+      "mbid": "257486b6-46a5-4a83-9a66-0f801498d931",
+      "note": "Finnish pop singer; MusicBrainz and Last.fm have no genres for her"
+    },
+    "Rebekka Holi": {
+      "genres": [
+        "indie",
+        "alternative",
+        "folk"
+      ],
+      "note": "Helsinki singer-songwriter, Indie Awards alternative of the year; Last.fm only has 'european'"
+    },
+    "Geoff Tate’s Operation Mindcrime": {
+      "genres": [
+        "progressive metal",
+        "heavy metal"
+      ],
+      "note": "Geoff Tate (ex-Queensrÿche) playing Operation: Mindcrime; not found under this title"
+    },
+    "Pelle Miljoona & Pispala Punks": {
+      "genres": [
+        "punk",
+        "punk rock",
+        "suomipunk"
+      ],
+      "note": "Pelle Miljoona's punk band; not found under this name"
+    },
+    "Nick Cavea suomeksi": {
+      "genres": [
+        "post-punk",
+        "alternative rock",
+        "singer-songwriter"
+      ],
+      "note": "Nick Cave songs in Finnish; not found under this name"
+    },
+    "Remedy": {
+      "genres": [
+        "melodic hard rock",
+        "hard rock",
+        "aor"
+      ],
+      "mbid": "160d0963-355d-4183-a451-b2e56b149a6c",
+      "note": "Swedish melodic hard rock band from Stockholm, not the Wu-Tang affiliated rapper (Last.fm mixes them)"
+    },
     "Akathartos": {
       "genres": [
         "industrial",

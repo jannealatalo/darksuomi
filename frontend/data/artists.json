@@ -72,6 +72,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "1VERSE 2nd World Tour": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "20 000 Hz": {
     "source": "musicbrainz",
     "matchedName": "20 000 Hz",
@@ -450,6 +455,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "AFTERLIGHT MODERN METAL EVENING": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "AFTERNOON OMENS": {
     "source": "notfound",
@@ -1235,6 +1245,16 @@
       "harsh noise"
     ],
     "fetched": "2026-11-20"
+  },
+  "April Art": {
+    "source": "lastfm",
+    "matchedName": "April Art",
+    "tags": [
+      "alternative metal",
+      "rock",
+      "hard rock"
+    ],
+    "fetched": "2026-11-29"
   },
   "Apulanta": {
     "source": "lastfm",
@@ -3303,6 +3323,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Combichrist (USA)": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Come Back To Earth": {
     "source": "notfound",
     "tags": [],
@@ -4787,6 +4812,11 @@
       "rap"
     ],
     "fetched": "2026-11-19"
+  },
+  "EDU 50 vee JUHLAVUOSI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Edu Kehäkettunen": {
     "source": "lastfm",
@@ -6671,6 +6701,15 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Hammer King": {
+    "source": "lastfm",
+    "matchedName": "Hammer King",
+    "tags": [
+      "heavy metal",
+      "power metal"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Hanad Bandz": {
     "source": "lastfm",
     "matchedName": "Hanad Bandz",
@@ -6849,6 +6888,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Hautaustoimisto": {
+    "source": "lastfm",
+    "matchedName": "Hautaustoimisto",
+    "tags": [
+      "hardcore punk",
+      "hc punk"
+    ],
+    "fetched": "2026-11-29"
   },
   "Hautaveri": {
     "source": "lastfm",
@@ -7400,6 +7448,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Hullu!Klubi": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Huoneen Syyllisin Mies": {
     "source": "lastfm",
@@ -8929,6 +8982,11 @@
     "tags": [],
     "fetched": "2026-11-23"
   },
+  "K30 Club": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Kadotetut": {
     "source": "lastfm",
     "matchedName": "Kadotetut",
@@ -10062,6 +10120,11 @@
     "tags": [],
     "fetched": "2026-11-22"
   },
+  "Lauluntekijäyhdistys Kertsi ry": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "LAURA MOISIO": {
     "source": "lastfm",
     "matchedName": "Laura Moisio",
@@ -10078,6 +10141,11 @@
       "iskelmä"
     ],
     "fetched": "2026-11-19"
+  },
+  "Lauri Sukanen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Lautaro Mura Fuentealba": {
     "source": "musicbrainz",
@@ -12239,6 +12307,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "MUSAMUSA-klubi": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Museo": {
     "source": "notfound",
     "tags": [],
@@ -12753,6 +12826,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "NISKAFLIPPI-TORSTAI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "nito": {
     "source": "lastfm",
     "matchedName": "Nito",
@@ -13094,6 +13172,11 @@
       "singer-songwriter"
     ],
     "fetched": "2026-11-19"
+  },
+  "Old Men's Burden": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Old School Electro Set": {
     "source": "notfound",
@@ -13513,6 +13596,17 @@
       "death doom metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "Parasite Inc": {
+    "source": "musicbrainz",
+    "matchedName": "Parasite Inc.",
+    "mbid": "2e0fe7d5-89aa-46a8-9857-aa99d06abb2b",
+    "country": "DE",
+    "tags": [
+      "melodic death metal",
+      "metal"
+    ],
+    "fetched": "2026-11-29"
   },
   "Pardon": {
     "source": "musicbrainz",
@@ -14048,6 +14142,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "PJK Klubi": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "PK Keränen": {
     "source": "musicbrainz",
@@ -15883,6 +15982,11 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "Saturnus Events Presents": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Saul Williams": {
     "source": "lastfm",
     "matchedName": "Saul Williams",
@@ -16467,6 +16571,11 @@
       "alternative"
     ],
     "fetched": "2026-11-24"
+  },
+  "SLUMMIJAZZ": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Smash Into Pieces": {
     "source": "lastfm",
@@ -17269,6 +17378,14 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Suotana": {
+    "source": "lastfm",
+    "matchedName": "Suotana",
+    "tags": [
+      "melodic death metal"
+    ],
+    "fetched": "2026-11-29"
+  },
   "Super Sometimes": {
     "source": "lastfm",
     "matchedName": "Super Sometimes",
@@ -17611,6 +17728,16 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Taistelu itsenäisyydestä 2026": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
+  "TAITEILE MINULLE TAIVAS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Takuya Nakamura": {
     "source": "lastfm",
     "matchedName": "Takuya Nakamura",
@@ -17626,6 +17753,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "TALVIPUUTARHA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Tamara Luonto": {
     "source": "lastfm",
@@ -19159,6 +19291,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "TOXIC CLUB VOL. 100": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "TOXIC FEST": {
     "source": "notfound",
     "tags": [],
@@ -19620,6 +19757,11 @@
     ],
     "fetched": "2026-11-21"
   },
+  "U.K. SUBS (UK) – Final Tour with special guest": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
+  },
   "Uhrisavu": {
     "source": "lastfm",
     "matchedName": "Uhrisavu",
@@ -19981,6 +20123,11 @@
       "rock"
     ],
     "fetched": "2026-11-24"
+  },
+  "Vapaat Kädet -festivaalin pääkonsertit": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-29"
   },
   "Vehje": {
     "source": "lastfm",
@@ -20364,15 +20511,12 @@
     ],
     "fetched": "2026-11-19"
   },
-  "Vision": {
-    "source": "lastfm",
-    "matchedName": "Vision",
-    "tags": [
-      "hardcore",
-      "hardcore punk",
-      "punk",
-      "dubstep"
-    ],
+  "Vision 2000": {
+    "source": "musicbrainz",
+    "matchedName": "Vision 2000",
+    "mbid": "98e6baa4-169a-4ac8-b8bb-cf72196e5277",
+    "country": null,
+    "tags": [],
     "fetched": "2026-11-29"
   },
   "Visitor Coach": {
@@ -20825,6 +20969,15 @@
       "alternative"
     ],
     "fetched": "2026-11-18"
+  },
+  "Wolfheart": {
+    "source": "lastfm",
+    "matchedName": "Wolfheart",
+    "tags": [
+      "doom metal",
+      "melodic death metal"
+    ],
+    "fetched": "2026-11-29"
   },
   "Wolfmen": {
     "source": "musicbrainz",

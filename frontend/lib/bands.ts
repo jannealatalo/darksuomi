@@ -45,7 +45,7 @@ export type Band = {
 
 /** Search pages for the main services, used when no profile link is known. */
 export const SEARCH_LINKS: [LinkKind, string, (q: string) => string][] = [
-  ["spotify", "Spotify", (q) => `https://open.spotify.com/search/${q}/artists`],
+  ["spotify", "Spotify", (q) => `https://open.spotify.com/search/${q}`],
   ["bandcamp", "Bandcamp", (q) => `https://bandcamp.com/search?q=${q}&item_type=b`],
   ["soundcloud", "SoundCloud", (q) => `https://soundcloud.com/search/people?q=${q}`],
   ["tidal", "Tidal", (q) => `https://listen.tidal.com/search/artists?q=${q}`],

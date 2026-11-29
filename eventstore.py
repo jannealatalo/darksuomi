@@ -138,8 +138,10 @@ def merge(scraped: list[dict], events: list[dict]) -> int:
     overrides = lineup_overrides()
     added = 0
     for event in scraped:
-        if event.get("eventUrl") in overrides:
-            event["artist"] = overrides[event["eventUrl"]]
+        # Keyed by the gig's own page, or its ticket link when it has no page (Tavastia).
+        key = next((event.get(k) for k in ("eventUrl", "ticketUrl") if event.get(k) in overrides), None)
+        if key:
+            event["artist"] = overrides[key]
         status_from_title(event)
         same_page = by_url.get(event.get("eventUrl"))
         renamed = None if same_page else (by_slot.get(_slot_key(event) or ())

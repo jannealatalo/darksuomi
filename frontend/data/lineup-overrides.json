@@ -6,5 +6,25 @@
   "https://www.espoo.fi/fi/tapahtumat/espooevents:agqed6qxmu": {
     "artist": "Stam1na + Hyljätyt – Dirty Years 2026",
     "note": "Espoon kulttuurikeskus 5.12.2026; \"Dirty Years 2026\" is Stam1na's tour name, not a band"
+  },
+  "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/": {
+    "artist": "Reaper Fest 2027: Wolfheart, April Art, Parasite Inc, Hammer King, Suotana",
+    "note": "Tavastia 17.9.2027; the title has no bands, the page lists these (\"and many more\")"
+  },
+  "https://www.facebook.com/events/1455435830095940/": {
+    "artist": "Back to Plan A – Solidarity show: Hautaustoimisto, Loppuromahdus, ’áháchí",
+    "note": "Vastavirta 5.12.2026; \"A Solidarity show\" was read as a band and Hautaustoimisto was lost"
+  },
+  "https://glivelab.fi/tampere/events/pussy-riot-riot-days-new-age-doom-6ac393abf64d5bd670d5e5d7/": {
+    "artist": "Pussy Riot, New Age Doom",
+    "note": "G Livelab Tampere; \"Riot Days\" is Pussy Riot's show, not a band"
+  },
+  "https://logomo.fi/tapahtuma/pussy-riot-riot-days-support-new-age-doom": {
+    "artist": "Pussy Riot, New Age Doom",
+    "note": "Logomo 5.3.2027; \"Riot Days\" is Pussy Riot's show, not a band"
+  },
+  "https://45special.gapp.fi/event/6ad76a1300fccdf44ae94c48": {
+    "artist": "Rotosrock: Rebekka Holi, Lauri Sukanen, Old Men's Burden",
+    "note": "45 Special 5.12.2026; the listing names the bands only in its description"
   }
 }

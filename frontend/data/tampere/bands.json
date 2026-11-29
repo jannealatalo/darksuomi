@@ -30,7 +30,15 @@
       "soundcloud": "https://soundcloud.com/200stabwounds",
       "apple": "https://music.apple.com/us/artist/1507819751",
       "tidal": "https://tidal.com/artist/19080108",
-      "youtube": "https://www.youtube.com/channel/UCUgmCnwpfZhWEMOr5G_tdNA"
+      "youtube": "https://www.youtube.com/channel/UCUgmCnwpfZhWEMOr5G_tdNA",
+      "bandsintown": "https://www.bandsintown.com/a/15493596",
+      "lastfm": "https://www.last.fm/music/200+Stab+Wounds",
+      "genius": "https://genius.com/artists/200-stab-wounds",
+      "rateYourMusic": "https://rateyourmusic.com/artist/200-stab-wounds",
+      "x": "https://twitter.com/200stabwounds",
+      "facebook": "https://www.facebook.com/200StabWounds",
+      "tiktok": "https://www.tiktok.com/@200stabwoundsband",
+      "songkick": "https://www.songkick.com/artists/10170260"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -73,7 +81,9 @@
     "mbid": "5407cde1-9bc0-40b2-b771-2ec63ccaa646",
     "links": {
       "spotify": "https://open.spotify.com/artist/68tgBoDueRzHJqVOHYSGVm",
-      "instagram": "https://www.instagram.com/loveuaatu/"
+      "instagram": "https://www.instagram.com/loveuaatu/",
+      "genius": "https://genius.com/artists/Aatulove",
+      "tiktok": "https://www.tiktok.com/@aatulove"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -97,7 +107,9 @@
       "instagram": "https://www.instagram.com/aeoniansorrow/",
       "soundcloud": "https://soundcloud.com/aeoniansorrow",
       "tidal": "https://tidal.com/artist/42030568",
-      "youtube": "https://www.youtube.com/channel/UC89ZTlVgSThRUkSFpafJdLw"
+      "youtube": "https://www.youtube.com/channel/UC89ZTlVgSThRUkSFpafJdLw",
+      "x": "https://twitter.com/AeonianSorrow",
+      "facebook": "https://www.facebook.com/aeoniansorrowofficial"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -119,7 +131,8 @@
       "wikidata": "https://www.wikidata.org/wiki/Q18632733",
       "youtube": "https://www.youtube.com/channel/UC4sI3_y7NFCsiRVPW7TX6sA",
       "spotify": "https://open.spotify.com/artist/3vv6Rt7pE0XjUsWT8tmQsa",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Aili_Ikonen"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Aili_Ikonen",
+      "facebook": "https://www.facebook.com/aili.ikonen"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -143,7 +156,9 @@
       "instagram": "https://www.instagram.com/ainojahajonneet/",
       "wikidata": "https://www.wikidata.org/wiki/Q123175072",
       "youtube": "https://www.youtube.com/channel/UCcmD24_TKusZmfGikoxPBFQ",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Aino_%26_Hajonneet"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Aino_%26_Hajonneet",
+      "lastfm": "https://www.last.fm/music/Aino+&+Hajonneet",
+      "facebook": "https://www.facebook.com/ainojahajonneet"
     },
     "fetched": "2026-11-19"
   },
@@ -175,7 +190,8 @@
       "homepage": "http://akirissanen.com/",
       "wikidata": "https://www.wikidata.org/wiki/Q11282803",
       "spotify": "https://open.spotify.com/artist/1nlJUHlmuvSRMGPMsulgGX",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Aki_Rissanen"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Aki_Rissanen",
+      "songkick": "https://www.songkick.com/artists/1019089"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -205,7 +221,15 @@
       "tidal": "https://tidal.com/artist/9233",
       "wikidata": "https://www.wikidata.org/wiki/Q474169",
       "youtube": "https://www.youtube.com/channel/UC-7JFVd4iyli6EB-ycLUEfA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Amorphis"
+      "wikipedia": "https://en.wikipedia.org/wiki/Amorphis",
+      "bandsintown": "https://www.bandsintown.com/a/3850",
+      "lastfm": "https://www.last.fm/music/Amorphis",
+      "genius": "https://genius.com/artists/Amorphis",
+      "rateYourMusic": "https://rateyourmusic.com/artist/amorphis",
+      "x": "https://twitter.com/amorphis",
+      "facebook": "https://www.facebook.com/amorphis",
+      "tiktok": "https://www.tiktok.com/@amorphisband",
+      "songkick": "https://www.songkick.com/artists/295968"
     },
     "fetched": "2026-11-19"
   },
@@ -229,7 +253,15 @@
       "tidal": "https://tidal.com/artist/9233",
       "wikidata": "https://www.wikidata.org/wiki/Q474169",
       "youtube": "https://www.youtube.com/channel/UC-7JFVd4iyli6EB-ycLUEfA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Amorphis"
+      "wikipedia": "https://en.wikipedia.org/wiki/Amorphis",
+      "bandsintown": "https://www.bandsintown.com/a/3850",
+      "lastfm": "https://www.last.fm/music/Amorphis",
+      "genius": "https://genius.com/artists/Amorphis",
+      "rateYourMusic": "https://rateyourmusic.com/artist/amorphis",
+      "x": "https://twitter.com/amorphis",
+      "facebook": "https://www.facebook.com/amorphis",
+      "tiktok": "https://www.tiktok.com/@amorphisband",
+      "songkick": "https://www.songkick.com/artists/295968"
     },
     "fetched": "2026-11-28",
     "eventIds": [
@@ -245,7 +277,8 @@
       "spotify": "https://open.spotify.com/artist/6CMeouhVoHSVr1tr90P33c",
       "deezer": "https://www.deezer.com/artist/5932177",
       "apple": "https://music.apple.com/fi/artist/302360518",
-      "tidal": "https://tidal.com/artist/11193324"
+      "tidal": "https://tidal.com/artist/11193324",
+      "facebook": "https://www.facebook.com/amuriyhtye"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -280,7 +313,8 @@
       "homepage": "http://www.anttiahopelto.com/",
       "apple": "https://music.apple.com/fi/artist/292517568",
       "wikidata": "https://www.wikidata.org/wiki/Q11852044",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_Ahopelto"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_Ahopelto",
+      "rateYourMusic": "https://rateyourmusic.com/artist/antti_ahopelto"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -301,7 +335,9 @@
       "spotify": "https://open.spotify.com/artist/3KUc1iwMflU36B2qtCnt6n",
       "homepage": "http://www.anttiautio.fi/",
       "wikidata": "https://www.wikidata.org/wiki/Q29418930",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_Autio"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_Autio",
+      "lastfm": "https://www.last.fm/music/Antti+Autio",
+      "facebook": "https://www.facebook.com/anttiautiovirallinen"
     },
     "fetched": "2026-11-19"
   },
@@ -315,7 +351,8 @@
       "discogs": "https://www.discogs.com/artist/298895",
       "wikidata": "https://www.wikidata.org/wiki/Q11852161",
       "spotify": "https://open.spotify.com/artist/6uEOkKRkGPB7Z274RWBiCR",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_L%C3%B6tj%C3%B6nen"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_L%C3%B6tj%C3%B6nen",
+      "songkick": "https://www.songkick.com/artists/3516801"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -335,7 +372,8 @@
       "homepage": "http://www.appendix.fi/",
       "wikidata": "https://www.wikidata.org/wiki/Q11852372",
       "spotify": "https://open.spotify.com/artist/23bERo6k2UxUfORAal2icF",
-      "wikipedia": "https://en.wikipedia.org/wiki/Appendix_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Appendix_(band)",
+      "rateYourMusic": "https://rateyourmusic.com/artist/appendix_f2"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -360,7 +398,12 @@
       "tidal": "https://tidal.com/artist/3516648",
       "wikidata": "https://www.wikidata.org/wiki/Q622312",
       "youtube": "https://www.youtube.com/channel/UC9Csb-hlPklaL7zkJjzEokQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Apulanta"
+      "wikipedia": "https://en.wikipedia.org/wiki/Apulanta",
+      "lastfm": "https://www.last.fm/music/Apulanta",
+      "rateYourMusic": "https://rateyourmusic.com/artist/apulanta",
+      "x": "https://twitter.com/apulanta",
+      "facebook": "https://www.facebook.com/apulanta",
+      "songkick": "https://www.songkick.com/artists/190740"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -399,7 +442,9 @@
       "spotify": "https://open.spotify.com/artist/2taLyeYeGGr5YuXFfldiWa",
       "deezer": "https://www.deezer.com/artist/127085822",
       "apple": "https://music.apple.com/gb/artist/1559132739",
-      "tidal": "https://tidal.com/artist/24012820"
+      "tidal": "https://tidal.com/artist/24012820",
+      "x": "https://twitter.com/arottenbit",
+      "facebook": "https://www.facebook.com/arottenbit666"
     },
     "fetched": "2026-11-19"
   },
@@ -419,7 +464,8 @@
       "instagram": "https://www.instagram.com/asthesunfalls/",
       "apple": "https://music.apple.com/gb/artist/1525773770",
       "tidal": "https://tidal.com/artist/20708294",
-      "youtube": "https://www.youtube.com/channel/UCZXmqZtkTxZ6-2gizaHmtTA"
+      "youtube": "https://www.youtube.com/channel/UCZXmqZtkTxZ6-2gizaHmtTA",
+      "facebook": "https://www.facebook.com/asthesunfalls"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -443,7 +489,8 @@
       "deezer": "https://www.deezer.com/artist/10718011",
       "tidal": "https://tidal.com/artist/9482772",
       "wikidata": "https://www.wikidata.org/wiki/Q8352134",
-      "wikipedia": "https://en.wikipedia.org/wiki/Asa_(rapper)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Asa_(rapper)",
+      "x": "https://twitter.com/AsaMasa80"
     },
     "fetched": "2026-11-19"
   },
@@ -458,7 +505,10 @@
     "links": {
       "bandcamp": "https://assemblethechariots.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/3303035",
-      "spotify": "https://open.spotify.com/artist/6MWE8Xn602R4dRfbmJaNRJ"
+      "spotify": "https://open.spotify.com/artist/6MWE8Xn602R4dRfbmJaNRJ",
+      "lastfm": "https://www.last.fm/music/Assemble+the+Chariots",
+      "rateYourMusic": "https://rateyourmusic.com/artist/assemble_the_chariots",
+      "facebook": "https://www.facebook.com/assemblethechariots"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -480,7 +530,8 @@
       "homepage": "http://astralsleep.net/",
       "metalArchives": "https://www.metal-archives.com/bands/Astral_Sleep/42411",
       "instagram": "https://www.instagram.com/astralsleepdoom/",
-      "youtube": "https://www.youtube.com/channel/UCZNHusm51GMmTIlW4SSpTtQ"
+      "youtube": "https://www.youtube.com/channel/UCZNHusm51GMmTIlW4SSpTtQ",
+      "facebook": "https://www.facebook.com/astralsleepdoom"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -536,7 +587,15 @@
       "tidal": "https://tidal.com/artist/7376011",
       "wikidata": "https://www.wikidata.org/wiki/Q83190849",
       "youtube": "https://www.youtube.com/channel/UCc38yCOMMtxTlmGzxndDnKA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Balance_Breach"
+      "wikipedia": "https://en.wikipedia.org/wiki/Balance_Breach",
+      "bandsintown": "https://www.bandsintown.com/a/12871171",
+      "lastfm": "https://www.last.fm/music/Balance+Breach",
+      "genius": "https://genius.com/artists/Balance-breach",
+      "rateYourMusic": "https://rateyourmusic.com/artist/balance-breach",
+      "x": "https://twitter.com/balancebreach",
+      "facebook": "https://www.facebook.com/balancebreach",
+      "tiktok": "https://www.tiktok.com/@balancebreach",
+      "songkick": "https://www.songkick.com/artists/9842454"
     },
     "fetched": "2026-11-20"
   },
@@ -569,7 +628,12 @@
       "tidal": "https://tidal.com/artist/3510998",
       "wikidata": "https://www.wikidata.org/wiki/Q47542004",
       "youtube": "https://www.youtube.com/channel/UCz3svEvwV-rUSL8Hk-gXPCQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Bess_(singer)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Bess_(singer)",
+      "lastfm": "https://www.last.fm/music/Bess",
+      "genius": "https://genius.com/artists/Bess",
+      "rateYourMusic": "https://rateyourmusic.com/artist/bess-4",
+      "facebook": "https://www.facebook.com/bessvirallinen",
+      "tiktok": "https://www.tiktok.com/@bessyess"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -593,7 +657,8 @@
       "homepage": "https://www.wearebof.com/",
       "wikidata": "https://www.wikidata.org/wiki/Q79415226",
       "youtube": "https://www.youtube.com/channel/UCuUktu4CuYJHwLAzsVvweXA",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Block_of_Flats"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Block_of_Flats",
+      "facebook": "https://www.facebook.com/blockofflats"
     },
     "fetched": "2026-11-19"
   },
@@ -615,7 +680,11 @@
       "soundcloud": "https://soundcloud.com/bloodredhourglass",
       "apple": "https://music.apple.com/fi/artist/550334387",
       "tidal": "https://tidal.com/artist/4688111",
-      "youtube": "https://www.youtube.com/channel/UCguHxnpc6flyCMZIH1tqpww"
+      "youtube": "https://www.youtube.com/channel/UCguHxnpc6flyCMZIH1tqpww",
+      "lastfm": "https://www.last.fm/music/Bloodred+Hourglass",
+      "rateYourMusic": "https://rateyourmusic.com/artist/bloodred_hourglass",
+      "x": "https://twitter.com/BRHG_official",
+      "facebook": "https://www.facebook.com/bloodredhourglass"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -645,7 +714,13 @@
       "tidal": "https://tidal.com/artist/4591027",
       "wikidata": "https://www.wikidata.org/wiki/Q15982430",
       "youtube": "https://www.youtube.com/user/BluesPills",
-      "wikipedia": "https://en.wikipedia.org/wiki/Blues_Pills"
+      "wikipedia": "https://en.wikipedia.org/wiki/Blues_Pills",
+      "bandsintown": "https://www.bandsintown.com/a/2189722",
+      "lastfm": "https://www.last.fm/music/Blues+Pills",
+      "rateYourMusic": "https://rateyourmusic.com/artist/blues_pills",
+      "x": "https://twitter.com/BluesPills",
+      "facebook": "https://www.facebook.com/BluesPills",
+      "songkick": "https://www.songkick.com/artists/4934323"
     },
     "fetched": "2026-11-19"
   },
@@ -686,7 +761,14 @@
       "tidal": "https://tidal.com/artist/3946677",
       "wikidata": "https://www.wikidata.org/wiki/Q11854691",
       "youtube": "https://www.youtube.com/channel/UC2wcZqvzVgiPGA1zhmURHfQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Brymir"
+      "wikipedia": "https://en.wikipedia.org/wiki/Brymir",
+      "bandsintown": "https://www.bandsintown.com/a/701357",
+      "lastfm": "https://www.last.fm/music/Brymir",
+      "genius": "https://genius.com/artists/Brymir",
+      "rateYourMusic": "https://rateyourmusic.com/artist/brymir",
+      "x": "https://twitter.com/brymir",
+      "facebook": "https://www.facebook.com/Brymir",
+      "songkick": "https://www.songkick.com/artists/1966677"
     },
     "fetched": "2026-11-19"
   },
@@ -706,7 +788,10 @@
       "apple": "https://music.apple.com/us/artist/1017692",
       "tidal": "https://tidal.com/artist/3509183",
       "wikidata": "https://www.wikidata.org/wiki/Q1066924",
-      "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Hunter"
+      "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Hunter",
+      "x": "https://twitter.com/charlie_hunter",
+      "facebook": "https://www.facebook.com/charliehuntermusic",
+      "songkick": "https://www.songkick.com/artists/438687"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -730,7 +815,10 @@
       "tidal": "https://tidal.com/artist/3704021",
       "wikidata": "https://www.wikidata.org/wiki/Q1067679",
       "youtube": "https://www.youtube.com/channel/UCOgaw6EQy6PlkKrb42LLx2A",
-      "wikipedia": "https://en.wikipedia.org/wiki/Charon_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Charon_(band)",
+      "lastfm": "https://www.last.fm/music/Charon",
+      "x": "https://twitter.com/CharonOfficial",
+      "facebook": "https://www.facebook.com/pages/Charon/6826877886"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -771,7 +859,10 @@
       "spotify": "https://open.spotify.com/artist/7fRtbrVBXuRjfpdyEiOBRK",
       "metalArchives": "https://www.metal-archives.com/bands/Craneium/3540415331",
       "soundcloud": "https://soundcloud.com/craneium",
-      "youtube": "https://www.youtube.com/channel/UC8obQS-OZV4lddYggOr8Nyw"
+      "youtube": "https://www.youtube.com/channel/UC8obQS-OZV4lddYggOr8Nyw",
+      "x": "https://twitter.com/Craneiumfuzz",
+      "facebook": "https://www.facebook.com/craneiumband",
+      "songkick": "https://www.songkick.com/artists/8848074"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -793,7 +884,9 @@
       "apple": "https://music.apple.com/us/artist/78506563",
       "tidal": "https://tidal.com/artist/3813389",
       "wikidata": "https://www.wikidata.org/wiki/Q1145645",
-      "wikipedia": "https://en.wikipedia.org/wiki/Curtis_Salgado"
+      "wikipedia": "https://en.wikipedia.org/wiki/Curtis_Salgado",
+      "lastfm": "https://www.last.fm/music/Curtis%20Salgado",
+      "rateYourMusic": "https://rateyourmusic.com/artist/curtis_salgado"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -817,7 +910,13 @@
       "soundcloud": "https://soundcloud.com/cyrilleaimee",
       "wikidata": "https://www.wikidata.org/wiki/Q1148781",
       "youtube": "https://www.youtube.com/user/CyrilleAimee",
-      "wikipedia": "https://en.wikipedia.org/wiki/Cyrille_Aim%C3%A9e"
+      "wikipedia": "https://en.wikipedia.org/wiki/Cyrille_Aim%C3%A9e",
+      "lastfm": "https://www.last.fm/music/Cyrille%20Aim%C3%A9e",
+      "genius": "https://genius.com/artists/Cyrille-aimee",
+      "rateYourMusic": "https://rateyourmusic.com/artist/cyrille-aimee",
+      "x": "https://twitter.com/CyrilleAimee",
+      "facebook": "https://www.facebook.com/cyrilleaimee",
+      "songkick": "https://www.songkick.com/artists/3179816"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -841,7 +940,11 @@
       "tidal": "https://tidal.com/artist/13540",
       "wikidata": "https://www.wikidata.org/wiki/Q1151246",
       "youtube": "https://www.youtube.com/user/dadmusicvideos",
-      "wikipedia": "https://en.wikipedia.org/wiki/D-A-D_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/D-A-D_(band)",
+      "rateYourMusic": "https://rateyourmusic.com/artist/d_a_d__f1",
+      "x": "https://twitter.com/d_landafterdark",
+      "facebook": "https://www.facebook.com/d.landafterdark",
+      "songkick": "https://www.songkick.com/artists/276362"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -883,7 +986,8 @@
     "mbid": "301c47c8-5f79-40a0-99cb-dfd04399e98d",
     "links": {
       "spotify": "https://open.spotify.com/artist/1VE0mtJfuhaipbhSp71OVt",
-      "instagram": "https://www.instagram.com/demonessaofficial/"
+      "instagram": "https://www.instagram.com/demonessaofficial/",
+      "tiktok": "https://www.tiktok.com/@demonessaofficial"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -897,7 +1001,9 @@
     "links": {
       "instagram": "https://www.instagram.com/dharmaguns_official/",
       "youtube": "https://www.youtube.com/@DharmaGuns",
-      "spotify": "https://open.spotify.com/artist/2ggPKaANTseEylIKl1UdBO"
+      "spotify": "https://open.spotify.com/artist/2ggPKaANTseEylIKl1UdBO",
+      "facebook": "https://www.facebook.com/dharmaguns.official",
+      "tiktok": "https://www.tiktok.com/@dharma.guns"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -937,7 +1043,9 @@
       "apple": "https://music.apple.com/fi/artist/83054227",
       "tidal": "https://tidal.com/artist/17861",
       "wikidata": "https://www.wikidata.org/wiki/Q2569194",
-      "wikipedia": "https://en.wikipedia.org/wiki/Dingo_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Dingo_(band)",
+      "lastfm": "https://www.last.fm/music/Dingo",
+      "songkick": "https://www.songkick.com/artists/114960"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -986,25 +1094,12 @@
     "links": {
       "bandcamp": "https://domerunner.bandcamp.com/",
       "instagram": "https://www.instagram.com/iamdomerunner/",
-      "spotify": "https://open.spotify.com/artist/6NWQN4KSsEMBcuI3a333Qw"
+      "spotify": "https://open.spotify.com/artist/6NWQN4KSsEMBcuI3a333Qw",
+      "facebook": "https://www.facebook.com/iamdomerunner"
     },
     "fetched": "2026-11-21",
     "eventIds": [
       108
-    ]
-  },
-  "Don": {
-    "genres": [
-      "hardcore",
-      "pop punk",
-      "pop-punk"
-    ],
-    "display": "Don",
-    "mbid": null,
-    "links": {},
-    "fetched": "2026-11-29",
-    "eventIds": [
-      252
     ]
   },
   "Donna and the Dynamiters": {
@@ -1063,7 +1158,12 @@
       "tidal": "https://tidal.com/artist/3933954",
       "wikidata": "https://www.wikidata.org/wiki/Q5319192",
       "youtube": "https://www.youtube.com/channel/UCkEFeF8xAyxy5gYbSbyYhGA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Dynazty"
+      "wikipedia": "https://en.wikipedia.org/wiki/Dynazty",
+      "lastfm": "https://www.last.fm/music/Dynazty",
+      "rateYourMusic": "https://rateyourmusic.com/artist/dynazty",
+      "x": "https://twitter.com/dynaztyband",
+      "facebook": "https://www.facebook.com/dynaztyband",
+      "songkick": "https://www.songkick.com/artists/3891671"
     },
     "fetched": "2026-11-19"
   },
@@ -1077,7 +1177,8 @@
     "mbid": "e65e2af6-b73d-4f87-be72-6a51f036361e",
     "links": {
       "spotify": "https://open.spotify.com/artist/2GYqRFibbCXFZdqNMoulxX",
-      "instagram": "https://www.instagram.com/dankkibriha/"
+      "instagram": "https://www.instagram.com/dankkibriha/",
+      "facebook": "https://www.facebook.com/dankkibriha"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1096,7 +1197,8 @@
       "bandcamp": "https://echolove.bandcamp.com/",
       "spotify": "https://open.spotify.com/artist/5MS40yK7pxUtADlj82g4ag",
       "instagram": "https://www.instagram.com/echolove.band/",
-      "youtube": "https://www.youtube.com/@echolove2206"
+      "youtube": "https://www.youtube.com/@echolove2206",
+      "facebook": "https://www.facebook.com/echoloveband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1117,7 +1219,8 @@
     "links": {
       "bandcamp": "https://ecotagehc.bandcamp.com/",
       "instagram": "https://www.instagram.com/ecotagehc/",
-      "spotify": "https://open.spotify.com/artist/4Nd03QRzc520p0TNnialwa"
+      "spotify": "https://open.spotify.com/artist/4Nd03QRzc520p0TNnialwa",
+      "rateYourMusic": "https://rateyourmusic.com/artist/ecotage"
     },
     "fetched": "2026-11-21"
   },
@@ -1177,7 +1280,10 @@
       "homepage": "http://www.fireinsidemusic.com/endstand/",
       "wikidata": "https://www.wikidata.org/wiki/Q1340973",
       "wikipedia": "https://en.wikipedia.org/wiki/Endstand",
-      "spotify": "https://open.spotify.com/artist/02kkQjaTfJvwZTBDMscFvd"
+      "spotify": "https://open.spotify.com/artist/02kkQjaTfJvwZTBDMscFvd",
+      "lastfm": "https://www.last.fm/music/Endstand",
+      "rateYourMusic": "https://rateyourmusic.com/artist/endstand",
+      "facebook": "https://www.facebook.com/pages/Endstand/323731701401"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1203,7 +1309,13 @@
       "tidal": "https://tidal.com/artist/5212194",
       "wikidata": "https://www.wikidata.org/wiki/Q26211796",
       "youtube": "https://www.youtube.com/channel/UCR9bJfxXiI1JQHTf2tEWCdg",
-      "wikipedia": "https://en.wikipedia.org/wiki/Erika_Vikman"
+      "wikipedia": "https://en.wikipedia.org/wiki/Erika_Vikman",
+      "lastfm": "https://www.last.fm/music/Erika+Vikman",
+      "genius": "https://genius.com/artists/Erika-vikman",
+      "rateYourMusic": "https://rateyourmusic.com/artist/erika-vikman",
+      "x": "https://twitter.com/erikavikman",
+      "facebook": "https://www.facebook.com/100058083068487",
+      "tiktok": "https://www.tiktok.com/@Erikavikmanofficial"
     },
     "fetched": "2026-11-19"
   },
@@ -1224,20 +1336,16 @@
   },
   "F": {
     "genres": [
-      "dubstep",
-      "electronic",
-      "dub"
+      "pop rap",
+      "finnish hip hop",
+      "pop"
     ],
     "display": "F",
     "eventIds": [
       150
     ],
-    "mbid": "84e68571-ce11-4825-82f5-9fbc6258f8b1",
-    "links": {
-      "bandcamp": "https://lovecorp.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/3932369"
-    },
-    "fetched": "2026-11-20"
+    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
+    "links": {}
   },
   "Faarao)": {
     "genres": [],
@@ -1269,7 +1377,8 @@
       "tidal": "https://tidal.com/artist/5390",
       "wikidata": "https://www.wikidata.org/wiki/Q232288",
       "youtube": "https://www.youtube.com/channel/UCp5glEnt5NjHld-3-uF-owQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Fantasia_(singer)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Fantasia_(singer)",
+      "x": "https://twitter.com/TasiasWord"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1294,7 +1403,8 @@
       "tidal": "https://tidal.com/artist/3934234",
       "wikidata": "https://www.wikidata.org/wiki/Q18689794",
       "youtube": "https://www.youtube.com/channel/UC9Xkz1t5jPZ9FD5ga5pbxAg",
-      "wikipedia": "https://en.wikipedia.org/wiki/Fear_of_Domination"
+      "wikipedia": "https://en.wikipedia.org/wiki/Fear_of_Domination",
+      "facebook": "https://www.facebook.com/FearOfDomination"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1335,7 +1445,9 @@
       "apple": "https://music.apple.com/fi/artist/209388171",
       "tidal": "https://tidal.com/artist/18234",
       "wikidata": "https://www.wikidata.org/wiki/Q5450496",
-      "wikipedia": "https://en.wikipedia.org/wiki/Finlanders"
+      "wikipedia": "https://en.wikipedia.org/wiki/Finlanders",
+      "rateYourMusic": "https://rateyourmusic.com/artist/finlanders",
+      "facebook": "https://www.facebook.com/finlanders.fi"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1363,7 +1475,15 @@
       "tidal": "https://tidal.com/artist/3610003",
       "wikidata": "https://www.wikidata.org/wiki/Q1428116",
       "youtube": "https://www.youtube.com/user/FleshgodApocalypse",
-      "wikipedia": "https://en.wikipedia.org/wiki/Fleshgod_Apocalypse"
+      "wikipedia": "https://en.wikipedia.org/wiki/Fleshgod_Apocalypse",
+      "bandsintown": "https://www.bandsintown.com/a/179150",
+      "lastfm": "https://www.last.fm/music/Fleshgod+Apocalypse",
+      "genius": "https://genius.com/artists/Fleshgod-apocalypse",
+      "rateYourMusic": "https://rateyourmusic.com/artist/fleshgod_apocalypse",
+      "x": "https://twitter.com/FApocalypse",
+      "facebook": "https://www.facebook.com/fleshgodapocalypse",
+      "tiktok": "https://www.tiktok.com/@fleshgodofficial",
+      "songkick": "https://www.songkick.com/artists/2473151"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1403,7 +1523,13 @@
       "tidal": "https://tidal.com/artist/3639392",
       "wikidata": "https://www.wikidata.org/wiki/Q288918",
       "youtube": "https://www.youtube.com/channel/UCoOditDKABB0Gm34s5qgC5Q",
-      "wikipedia": "https://en.wikipedia.org/wiki/Focus_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Focus_(band)",
+      "lastfm": "https://www.last.fm/music/Focus",
+      "genius": "https://genius.com/artists/Focus-band",
+      "rateYourMusic": "https://rateyourmusic.com/artist/focus",
+      "x": "https://twitter.com/Focustheband",
+      "facebook": "https://www.facebook.com/pages/Focus/104061072962860?rf=107871439236118",
+      "songkick": "https://www.songkick.com/artists/59719"
     },
     "fetched": "2026-11-23",
     "eventIds": [
@@ -1437,7 +1563,8 @@
       "bandcamp": "https://foreseen.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/2117096",
       "metalArchives": "https://www.metal-archives.com/bands/Foreseen/3540347882",
-      "spotify": "https://open.spotify.com/artist/1BZL0ULUX3PAuc3Z8c66sF"
+      "spotify": "https://open.spotify.com/artist/1BZL0ULUX3PAuc3Z8c66sF",
+      "facebook": "https://www.facebook.com/Foreseen"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1451,7 +1578,9 @@
       133
     ],
     "mbid": "7c17d6ff-d157-417e-ab23-7bda514ffbfb",
-    "links": {},
+    "links": {
+      "facebook": "https://www.facebook.com/FrankZappaMemorialPancakeBreakfast"
+    },
     "fetched": "2026-11-19"
   },
   "Fredrik Ljungkvist": {
@@ -1465,7 +1594,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/326390",
       "wikidata": "https://www.wikidata.org/wiki/Q1453276",
-      "wikipedia": "https://en.wikipedia.org/wiki/Fredrik_Ljungkvist"
+      "wikipedia": "https://en.wikipedia.org/wiki/Fredrik_Ljungkvist",
+      "songkick": "https://www.songkick.com/artists/244366"
     },
     "fetched": "2026-11-25",
     "eventIds": [
@@ -1480,7 +1610,10 @@
       "spotify": "https://open.spotify.com/artist/6P4zkYj5jjhOHdlob4OUYx",
       "instagram": "https://www.instagram.com/freecarmenband/",
       "apple": "https://music.apple.com/fi/artist/1798325454",
-      "youtube": "https://www.youtube.com/@freecarmen"
+      "youtube": "https://www.youtube.com/@freecarmen",
+      "x": "https://twitter.com/freecarmenband",
+      "facebook": "https://www.facebook.com/freecarmenband",
+      "tiktok": "https://www.tiktok.com/@freecarmenband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1524,7 +1657,14 @@
       "instagram": "https://www.instagram.com/fulcicult/",
       "soundcloud": "https://soundcloud.com/fulci-music",
       "apple": "https://music.apple.com/it/artist/1466782750",
-      "tidal": "https://tidal.com/artist/6683687"
+      "tidal": "https://tidal.com/artist/6683687",
+      "bandsintown": "https://www.bandsintown.com/a/776879",
+      "lastfm": "https://www.last.fm/music/Fulci",
+      "genius": "https://genius.com/artists/Fulci-death-metal",
+      "x": "https://twitter.com/Fulcicult",
+      "facebook": "https://www.facebook.com/fulciband",
+      "tiktok": "https://www.tiktok.com/@fulcicult",
+      "songkick": "https://www.songkick.com/artists/10141347"
     },
     "fetched": "2026-11-19"
   },
@@ -1579,7 +1719,13 @@
       "tidal": "https://tidal.com/artist/3612745",
       "wikidata": "https://www.wikidata.org/wiki/Q41256",
       "youtube": "https://www.youtube.com/channel/UC3kS-yPoBIZ84O6uZMZrtYA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Graveyard_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Graveyard_(band)",
+      "lastfm": "https://www.last.fm/music/Graveyard",
+      "genius": "https://genius.com/artists/Graveyard",
+      "rateYourMusic": "https://rateyourmusic.com/artist/graveyard",
+      "x": "https://twitter.com/graveyard",
+      "facebook": "https://www.facebook.com/graveyardofficial",
+      "songkick": "https://www.songkick.com/artists/468973"
     },
     "fetched": "2026-11-19"
   },
@@ -1597,7 +1743,11 @@
       "homepage": "http://www.graveyardjohnnys.com/",
       "apple": "https://music.apple.com/gb/artist/291005581",
       "tidal": "https://tidal.com/artist/4080008",
-      "youtube": "https://www.youtube.com/user/GYJarmy"
+      "youtube": "https://www.youtube.com/user/GYJarmy",
+      "lastfm": "https://www.last.fm/music/Graveyard+Johnnys",
+      "rateYourMusic": "https://rateyourmusic.com/artist/graveyard_johnnys",
+      "x": "https://twitter.com/GYJarmy",
+      "facebook": "https://www.facebook.com/graveyardjohnnysUK"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1615,7 +1765,9 @@
     "links": {
       "bandcamp": "https://graystatehc.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/5284756",
-      "spotify": "https://open.spotify.com/artist/5TyGuNQ9ibfEiRE3Oyn3kk"
+      "spotify": "https://open.spotify.com/artist/5TyGuNQ9ibfEiRE3Oyn3kk",
+      "rateYourMusic": "https://rateyourmusic.com/artist/gray-state",
+      "facebook": "https://www.facebook.com/GRAYSTATEHC"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1632,7 +1784,8 @@
       "bandcamp": "https://greenking.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/12391693",
       "metalArchives": "https://www.metal-archives.com/bands/Green_King/3540454337",
-      "spotify": "https://open.spotify.com/artist/0vmy1xmiHus6DOw1Yl1zYh"
+      "spotify": "https://open.spotify.com/artist/0vmy1xmiHus6DOw1Yl1zYh",
+      "facebook": "https://www.facebook.com/greenkingband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1654,7 +1807,9 @@
       "homepage": "http://gregfoat.co.uk/",
       "instagram": "https://www.instagram.com/gregfoat/",
       "apple": "https://music.apple.com/us/artist/570355087",
-      "tidal": "https://tidal.com/artist/10559029"
+      "tidal": "https://tidal.com/artist/10559029",
+      "rateYourMusic": "https://rateyourmusic.com/artist/greg-foat",
+      "facebook": "https://www.facebook.com/thegregfoatgroup"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1672,7 +1827,8 @@
       "spotify": "https://open.spotify.com/artist/08QXOSGFgaJw93nk0a2Dk5",
       "deezer": "https://www.deezer.com/artist/9645900",
       "apple": "https://music.apple.com/gb/artist/1072791450",
-      "tidal": "https://tidal.com/artist/7519336"
+      "tidal": "https://tidal.com/artist/7519336",
+      "facebook": "https://www.facebook.com/grillijonoko"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1693,7 +1849,8 @@
       "spotify": "https://open.spotify.com/artist/61wRlyRGBE3VkP16Fow44B",
       "deezer": "https://www.deezer.com/artist/186999617",
       "apple": "https://music.apple.com/gb/artist/1652494676",
-      "tidal": "https://tidal.com/artist/35035367"
+      "tidal": "https://tidal.com/artist/35035367",
+      "facebook": "https://www.facebook.com/haexler"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1732,7 +1889,8 @@
       "homepage": "https://www.hallsofoblivion.de/",
       "metalArchives": "https://www.metal-archives.com/bands/Halls_of_Oblivion/3540397255",
       "instagram": "https://www.instagram.com/hallsofoblivion/",
-      "wikidata": "https://www.wikidata.org/wiki/Q124409207"
+      "wikidata": "https://www.wikidata.org/wiki/Q124409207",
+      "facebook": "https://www.facebook.com/hallsofoblivion"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1778,7 +1936,13 @@
       "apple": "https://music.apple.com/fi/artist/309359377",
       "tidal": "https://tidal.com/artist/3642751",
       "wikidata": "https://www.wikidata.org/wiki/Q1628323",
-      "wikipedia": "https://en.wikipedia.org/wiki/Horna"
+      "wikipedia": "https://en.wikipedia.org/wiki/Horna",
+      "bandsintown": "https://www.bandsintown.com/a/82509",
+      "lastfm": "https://www.last.fm/music/Horna",
+      "genius": "https://genius.com/artists/Horna",
+      "rateYourMusic": "https://rateyourmusic.com/artist/horna",
+      "facebook": "https://www.facebook.com/pages/Horna-Official/194755433889352",
+      "songkick": "https://www.songkick.com/artists/390350"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1796,7 +1960,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/309344",
       "homepage": "http://www.horsepowerband.fi/",
-      "spotify": "https://open.spotify.com/artist/6XmTEOO92VwBhjXnRPBZo4"
+      "spotify": "https://open.spotify.com/artist/6XmTEOO92VwBhjXnRPBZo4",
+      "rateYourMusic": "https://rateyourmusic.com/artist/horsepower"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1817,7 +1982,9 @@
       "instagram": "https://www.instagram.com/hotheros_tampere/",
       "soundcloud": "https://soundcloud.com/hotheros",
       "tidal": "https://tidal.com/artist/10248538",
-      "youtube": "https://www.youtube.com/channel/UCbxPA0UZIpMbP1L3XzLE8kQ"
+      "youtube": "https://www.youtube.com/channel/UCbxPA0UZIpMbP1L3XzLE8kQ",
+      "rateYourMusic": "https://rateyourmusic.com/artist/hot-heros",
+      "facebook": "https://www.facebook.com/HotHerosMusic"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1840,7 +2007,9 @@
       "discogs": "https://www.discogs.com/artist/5646283",
       "instagram": "https://www.instagram.com/huoraofficial/",
       "wikipedia": "https://fi.wikipedia.org/wiki/Huora_(yhtye)",
-      "spotify": "https://open.spotify.com/artist/2FK0OPnng20MwV4TCnm0Ei"
+      "spotify": "https://open.spotify.com/artist/2FK0OPnng20MwV4TCnm0Ei",
+      "x": "https://twitter.com/huora_official",
+      "facebook": "https://www.facebook.com/Huoraofficial"
     },
     "fetched": "2026-11-19"
   },
@@ -1860,7 +2029,8 @@
       "spotify": "https://open.spotify.com/artist/5WL3ZO6NGkuCRSG3DTmCNz",
       "deezer": "https://www.deezer.com/artist/9925562",
       "wikidata": "https://www.wikidata.org/wiki/Q11864010",
-      "wikipedia": "https://fi.wikipedia.org/wiki/H%C3%A4irik%C3%B6t"
+      "wikipedia": "https://fi.wikipedia.org/wiki/H%C3%A4irik%C3%B6t",
+      "rateYourMusic": "https://rateyourmusic.com/artist/hairikot"
     },
     "fetched": "2026-11-19"
   },
@@ -1876,7 +2046,8 @@
     "mbid": "1796ec53-c4db-4cd1-be82-94ac70d26597",
     "links": {
       "instagram": "https://www.instagram.com/idanvoima/",
-      "spotify": "https://open.spotify.com/artist/4jSuniwjdnDiusdDsO6WwA"
+      "spotify": "https://open.spotify.com/artist/4jSuniwjdnDiusdDsO6WwA",
+      "facebook": "https://www.facebook.com/idanvoima"
     },
     "fetched": "2026-11-19"
   },
@@ -1901,7 +2072,14 @@
       "tidal": "https://tidal.com/artist/24053",
       "wikidata": "https://www.wikidata.org/wiki/Q258546",
       "youtube": "https://www.youtube.com/channel/UC0QwlMMfgBEq4q2czxJD5uw",
-      "wikipedia": "https://en.wikipedia.org/wiki/In_Flames"
+      "wikipedia": "https://en.wikipedia.org/wiki/In_Flames",
+      "bandsintown": "https://www.bandsintown.com/a/26695",
+      "lastfm": "https://www.last.fm/music/In+Flames",
+      "genius": "https://genius.com/artists/In-flames",
+      "rateYourMusic": "https://rateyourmusic.com/artist/in_flames",
+      "x": "https://twitter.com/InFlames_SWE",
+      "facebook": "https://www.facebook.com/inflames",
+      "songkick": "https://www.songkick.com/artists/494866"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -1948,7 +2126,9 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/1607941",
       "homepage": "http://www.peaceism.net/",
-      "spotify": "https://open.spotify.com/artist/3yqMLNqfvqaDb3uGONeuev"
+      "spotify": "https://open.spotify.com/artist/3yqMLNqfvqaDb3uGONeuev",
+      "rateYourMusic": "https://rateyourmusic.com/artist/jaakko_and_jay",
+      "facebook": "https://www.facebook.com/jaakkonjay"
     },
     "fetched": "2026-11-25",
     "eventIds": [
@@ -1967,7 +2147,8 @@
     "links": {
       "spotify": "https://open.spotify.com/artist/3yKaJcys5vfZv2nE2IURyO",
       "deezer": "https://www.deezer.com/artist/14966401",
-      "instagram": "https://www.instagram.com/jaakkokulta/"
+      "instagram": "https://www.instagram.com/jaakkokulta/",
+      "tiktok": "https://www.tiktok.com/@jaakkokultah"
     },
     "fetched": "2026-11-20"
   },
@@ -2013,7 +2194,9 @@
       "homepage": "http://www.jarkkomartikainen.fi/",
       "wikidata": "https://www.wikidata.org/wiki/Q13569900",
       "wikipedia": "https://en.wikipedia.org/wiki/Jarkko_Martikainen",
-      "youtube": "https://www.youtube.com/channel/UCvjEMEC-MonzsMZEte6IPGw"
+      "youtube": "https://www.youtube.com/channel/UCvjEMEC-MonzsMZEte6IPGw",
+      "rateYourMusic": "https://rateyourmusic.com/artist/jarkko_martikainen",
+      "facebook": "https://www.facebook.com/jarkkomartikainen"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2036,7 +2219,12 @@
       "apple": "https://music.apple.com/fi/artist/166504264",
       "tidal": "https://tidal.com/artist/29061",
       "wikidata": "https://www.wikidata.org/wiki/Q5488397",
-      "wikipedia": "https://en.wikipedia.org/wiki/Jippu"
+      "wikipedia": "https://en.wikipedia.org/wiki/Jippu",
+      "lastfm": "https://www.last.fm/music/Jippu",
+      "genius": "https://genius.com/artists/Jippu",
+      "rateYourMusic": "https://rateyourmusic.com/artist/jippu",
+      "facebook": "https://www.facebook.com/jippuvirallinen",
+      "songkick": "https://www.songkick.com/artists/409378"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2056,7 +2244,8 @@
       "homepage": "http://www.johannad.fi/",
       "wikidata": "https://www.wikidata.org/wiki/Q1101168",
       "spotify": "https://open.spotify.com/artist/1Z1ERmjIqgP02QFwlpA0eW",
-      "wikipedia": "https://en.wikipedia.org/wiki/Johanna_Debreczeni"
+      "wikipedia": "https://en.wikipedia.org/wiki/Johanna_Debreczeni",
+      "rateYourMusic": "https://rateyourmusic.com/artist/johanna_debreczeni"
     },
     "fetched": "2026-11-23",
     "eventIds": [
@@ -2077,7 +2266,9 @@
       "homepage": "https://www.johannaiivanainen.com/",
       "tidal": "https://tidal.com/artist/3556597",
       "wikidata": "https://www.wikidata.org/wiki/Q11866662",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Johanna_Iivanainen"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Johanna_Iivanainen",
+      "rateYourMusic": "https://rateyourmusic.com/artist/johanna_iivanainen",
+      "facebook": "https://www.facebook.com/johannaiivanainen"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2120,7 +2311,9 @@
       "deezer": "https://www.deezer.com/artist/470079",
       "apple": "https://music.apple.com/fi/artist/264465469",
       "wikidata": "https://www.wikidata.org/wiki/Q11866928",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Joose_Keskitalo"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Joose_Keskitalo",
+      "genius": "https://genius.com/artists/Joose-keskitalo",
+      "songkick": "https://www.songkick.com/artists/295948"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2212,7 +2405,15 @@
       "tidal": "https://tidal.com/artist/23995178",
       "wikidata": "https://www.wikidata.org/wiki/Q109279516",
       "youtube": "https://www.youtube.com/channel/UCbrwaeSgw80p_VTFW396Zbg",
-      "wikipedia": "https://en.wikipedia.org/wiki/Kanonenfieber"
+      "wikipedia": "https://en.wikipedia.org/wiki/Kanonenfieber",
+      "bandsintown": "https://www.bandsintown.com/a/15511998",
+      "lastfm": "https://www.last.fm/music/Kanonenfieber",
+      "genius": "https://genius.com/artists/Kanonenfieber",
+      "rateYourMusic": "https://rateyourmusic.com/artist/kanonenfieber",
+      "x": "https://twitter.com/KanonenfieberO",
+      "facebook": "https://www.facebook.com/Kanonenfieber",
+      "tiktok": "https://www.tiktok.com/@kanonenfieber",
+      "songkick": "https://www.songkick.com/artists/10203988"
     },
     "fetched": "2026-11-20"
   },
@@ -2241,7 +2442,8 @@
     "mbid": "a1106d59-9742-4854-a6f9-022eb1ff62d0",
     "links": {
       "spotify": "https://open.spotify.com/artist/6PysTj6KUdoesY60Txurxa",
-      "instagram": "https://www.instagram.com/kastehelemi/"
+      "instagram": "https://www.instagram.com/kastehelemi/",
+      "genius": "https://genius.com/artists/Kastehelmi"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2252,7 +2454,9 @@
     "genres": [],
     "display": "Keiski & ENO",
     "mbid": "c9502bd4-1ff3-4f26-9147-67e1fa3fbf44",
-    "links": {},
+    "links": {
+      "facebook": "https://www.facebook.com/p/Keiski-ENO-61571934222012?locale=fi_FI"
+    },
     "fetched": "2026-11-21",
     "eventIds": [
       80
@@ -2284,7 +2488,8 @@
       "apple": "https://music.apple.com/fi/artist/1149054974",
       "tidal": "https://tidal.com/artist/7998358",
       "wikidata": "https://www.wikidata.org/wiki/Q134506357",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Kissa_(yhtye)"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Kissa_(yhtye)",
+      "facebook": "https://www.facebook.com/kissarocknroll"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2317,7 +2522,9 @@
       "apple": "https://music.apple.com/us/artist/1051159158",
       "instagram": "https://www.instagram.com/kbtdband/",
       "tidal": "https://tidal.com/artist/7318552",
-      "youtube": "https://www.youtube.com/@KneelBeforeTheDeath"
+      "youtube": "https://www.youtube.com/@KneelBeforeTheDeath",
+      "facebook": "https://www.facebook.com/KBTDBand",
+      "tiktok": "https://www.tiktok.com/@kbtdband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2383,7 +2590,15 @@
       "tidal": "https://tidal.com/artist/3565384",
       "wikidata": "https://www.wikidata.org/wiki/Q111337",
       "youtube": "https://www.youtube.com/user/korpiklaani",
-      "wikipedia": "https://en.wikipedia.org/wiki/Korpiklaani"
+      "wikipedia": "https://en.wikipedia.org/wiki/Korpiklaani",
+      "bandsintown": "https://www.bandsintown.com/a/36639",
+      "lastfm": "https://www.last.fm/music/Korpiklaani",
+      "genius": "https://genius.com/artists/Korpiklaani",
+      "rateYourMusic": "https://rateyourmusic.com/artist/korpiklaani",
+      "x": "https://twitter.com/_korpiklaani",
+      "facebook": "https://www.facebook.com/korpiklaani",
+      "tiktok": "https://www.tiktok.com/@_korpiklaani",
+      "songkick": "https://www.songkick.com/artists/113496"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2404,7 +2619,8 @@
     "links": {
       "bandcamp": "https://kovaarasvaa.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/2790647",
-      "spotify": "https://open.spotify.com/artist/7BcgBWAVeWM6uAqLvKu1yF"
+      "spotify": "https://open.spotify.com/artist/7BcgBWAVeWM6uAqLvKu1yF",
+      "facebook": "https://www.facebook.com/KovaaRasvaa"
     },
     "fetched": "2026-11-19"
   },
@@ -2440,7 +2656,9 @@
       "homepage": "https://kryptayhtye.net/",
       "metalArchives": "https://www.metal-archives.com/bands/Krypta/41792",
       "instagram": "https://www.instagram.com/krypta.yhtye/",
-      "spotify": "https://open.spotify.com/artist/4zRDU0LpP6xtY3Owx6ttMl"
+      "spotify": "https://open.spotify.com/artist/4zRDU0LpP6xtY3Owx6ttMl",
+      "facebook": "https://www.facebook.com/krypta.yhtye",
+      "tiktok": "https://www.tiktok.com/@krypta.yhtye"
     },
     "fetched": "2026-11-19"
   },
@@ -2482,7 +2700,8 @@
       "homepage": "https://www.kyostimakimattila.fi/",
       "instagram": "https://www.instagram.com/kyostijohannes/",
       "wikidata": "https://www.wikidata.org/wiki/Q16989253",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Ky%C3%B6sti_M%C3%A4kimattila"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Ky%C3%B6sti_M%C3%A4kimattila",
+      "facebook": "https://www.facebook.com/makimattilakyosti"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2509,7 +2728,15 @@
       "tidal": "https://tidal.com/artist/3559347",
       "wikidata": "https://www.wikidata.org/wiki/Q46573",
       "youtube": "https://www.youtube.com/channel/UC2yGvqVB_kK0FC1eUifENGQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Lacuna_Coil"
+      "wikipedia": "https://en.wikipedia.org/wiki/Lacuna_Coil",
+      "bandsintown": "https://www.bandsintown.com/a/314",
+      "lastfm": "https://www.last.fm/music/Lacuna+Coil",
+      "genius": "https://genius.com/artists/Lacuna-coil",
+      "rateYourMusic": "https://rateyourmusic.com/artist/lacuna-coil",
+      "x": "https://twitter.com/lacuna_coil",
+      "facebook": "https://www.facebook.com/lacunacoil",
+      "tiktok": "https://www.tiktok.com/@lacunacoilofficial",
+      "songkick": "https://www.songkick.com/artists/183125"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2525,7 +2752,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/12171982",
       "spotify": "https://open.spotify.com/artist/1cfCkkOJXJRyw1Xt3BNCMV",
-      "soundcloud": "https://soundcloud.com/lalasalama"
+      "soundcloud": "https://soundcloud.com/lalasalama",
+      "facebook": "https://www.facebook.com/lalasalamaband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2547,7 +2775,9 @@
       "deezer": "https://www.deezer.com/artist/7112421",
       "soundcloud": "https://soundcloud.com/lasten-hautausmaa",
       "wikidata": "https://www.wikidata.org/wiki/Q20254029",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Lasten_hautausmaa"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Lasten_hautausmaa",
+      "lastfm": "https://www.last.fm/music/Lasten+Hautausmaa",
+      "facebook": "https://www.facebook.com/lastenhautausmaa"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2574,7 +2804,9 @@
       "tidal": "https://tidal.com/artist/17659",
       "wikidata": "https://www.wikidata.org/wiki/Q271545",
       "youtube": "https://www.youtube.com/channel/UCjZlUQd2RVHUwucfC0tM7Nw",
-      "wikipedia": "https://en.wikipedia.org/wiki/Laura_Voutilainen"
+      "wikipedia": "https://en.wikipedia.org/wiki/Laura_Voutilainen",
+      "rateYourMusic": "https://rateyourmusic.com/artist/laura_voutilainen",
+      "facebook": "https://www.facebook.com/LauraVoutilainenOfficial"
     },
     "fetched": "2026-11-20"
   },
@@ -2593,7 +2825,9 @@
       "homepage": "http://www.leerocker.com/",
       "apple": "https://music.apple.com/gb/artist/75471440",
       "wikidata": "https://www.wikidata.org/wiki/Q2574351",
-      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Rocker"
+      "wikipedia": "https://en.wikipedia.org/wiki/Lee_Rocker",
+      "rateYourMusic": "https://rateyourmusic.com/artist/lee_rocker",
+      "songkick": "https://www.songkick.com/artists/52545"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2612,7 +2846,11 @@
       "discogs": "https://www.discogs.com/artist/323101",
       "spotify": "https://open.spotify.com/artist/2wqpXHT8V0bE05VCjy8k3H",
       "wikidata": "https://www.wikidata.org/wiki/Q941264",
-      "wikipedia": "https://en.wikipedia.org/wiki/Leningrad_Cowboys"
+      "wikipedia": "https://en.wikipedia.org/wiki/Leningrad_Cowboys",
+      "rateYourMusic": "https://rateyourmusic.com/artist/leningrad_cowboys",
+      "x": "https://twitter.com/cowboysofficial",
+      "facebook": "https://www.facebook.com/leningradcowboys",
+      "songkick": "https://www.songkick.com/artists/306264"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2633,7 +2871,8 @@
       "tidal": "https://tidal.com/artist/55380",
       "wikidata": "https://www.wikidata.org/wiki/Q11875833",
       "youtube": "https://www.youtube.com/@LiisaAkimofVEVO",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Liisa_Akimof"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Liisa_Akimof",
+      "facebook": "https://www.facebook.com/liisaakimofartist"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2655,7 +2894,10 @@
       "homepage": "https://www.lilylowe.com/",
       "instagram": "https://www.instagram.com/IAM_LILYLOWE/",
       "apple": "https://music.apple.com/gb/artist/1604277786",
-      "tidal": "https://tidal.com/artist/30009694"
+      "tidal": "https://tidal.com/artist/30009694",
+      "lastfm": "https://www.last.fm/music/Lily+Lowe",
+      "facebook": "https://www.facebook.com/iam.lilylowe",
+      "tiktok": "https://www.tiktok.com/@lilylowe_"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2679,7 +2921,12 @@
       "tidal": "https://tidal.com/artist/31952",
       "wikidata": "https://www.wikidata.org/wiki/Q263117",
       "youtube": "https://www.youtube.com/channel/UCcvZeUysR2L8t1WpV5rIAMQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Lizz_Wright"
+      "wikipedia": "https://en.wikipedia.org/wiki/Lizz_Wright",
+      "genius": "https://genius.com/artists/Lizz-wright",
+      "rateYourMusic": "https://rateyourmusic.com/artist/lizz_wright",
+      "x": "https://twitter.com/lizzwrightmusic",
+      "facebook": "https://www.facebook.com/lizzwrightmusic",
+      "songkick": "https://www.songkick.com/artists/74212"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2754,7 +3001,11 @@
       "homepage": "http://www.lubomyr.com/",
       "instagram": "https://www.instagram.com/lubomyrmelnyk/",
       "wikidata": "https://www.wikidata.org/wiki/Q6695520",
-      "wikipedia": "https://en.wikipedia.org/wiki/Lubomyr_Melnyk"
+      "wikipedia": "https://en.wikipedia.org/wiki/Lubomyr_Melnyk",
+      "rateYourMusic": "https://rateyourmusic.com/artist/lubomyr_melnyk",
+      "x": "https://twitter.com/lubomyr_melnyk",
+      "facebook": "https://www.facebook.com/lubomyr.melnyk",
+      "songkick": "https://www.songkick.com/artists/2114773"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2781,7 +3032,9 @@
       "spotify": "https://open.spotify.com/artist/0ZJ3IO7uby8sijyT0uGw3Y",
       "instagram": "https://www.instagram.com/lustforlilyband/",
       "apple": "https://music.apple.com/fi/artist/1722556584",
-      "youtube": "https://www.youtube.com/channel/UC5mC18xa7rQff8qviwLntQA"
+      "youtube": "https://www.youtube.com/channel/UC5mC18xa7rQff8qviwLntQA",
+      "facebook": "https://www.facebook.com/LustForLily",
+      "tiktok": "https://www.tiktok.com/@lustforlilyband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2815,7 +3068,11 @@
       "soundcloud": "https://soundcloud.com/lytt-2",
       "wikidata": "https://www.wikidata.org/wiki/Q85984069",
       "youtube": "https://www.youtube.com/channel/UCZX6YsEY_LAX7En58DWQKWg",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Lytt%C3%A4"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Lytt%C3%A4",
+      "lastfm": "https://www.last.fm/music/Lytt%C3%A4",
+      "genius": "https://genius.com/artists/Lytta",
+      "rateYourMusic": "https://rateyourmusic.com/artist/lytta-1",
+      "facebook": "https://www.facebook.com/lyttamies"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2840,7 +3097,8 @@
       "apple": "https://music.apple.com/fi/artist/1433626437",
       "tidal": "https://tidal.com/artist/10249254",
       "wikidata": "https://www.wikidata.org/wiki/Q57944716",
-      "wikipedia": "https://fi.wikipedia.org/wiki/L%C3%A4hi%C3%B6botox"
+      "wikipedia": "https://fi.wikipedia.org/wiki/L%C3%A4hi%C3%B6botox",
+      "facebook": "https://www.facebook.com/lahiobotox"
     },
     "fetched": "2026-11-19"
   },
@@ -2870,7 +3128,9 @@
     "links": {
       "bandcamp": "https://malamutepop.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/1992355",
-      "instagram": "https://www.instagram.com/malamutepop/"
+      "instagram": "https://www.instagram.com/malamutepop/",
+      "x": "https://twitter.com/malamutepop",
+      "facebook": "https://www.facebook.com/malamutepop"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -2897,7 +3157,8 @@
       "apple": "https://music.apple.com/fi/artist/18203109",
       "tidal": "https://tidal.com/artist/12058",
       "wikidata": "https://www.wikidata.org/wiki/Q3267303",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mariska_(rapper)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Mariska_(rapper)",
+      "facebook": "https://www.facebook.com/mariskaofficial"
     },
     "fetched": "2026-11-19"
   },
@@ -2946,7 +3207,13 @@
       "tidal": "https://tidal.com/artist/8637920",
       "wikidata": "https://www.wikidata.org/wiki/Q63193192",
       "youtube": "https://www.youtube.com/channel/UCEVndLRqBDNcZhBdWo5oepg",
-      "wikipedia": "https://en.wikipedia.org/wiki/Master_Boot_Record_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Master_Boot_Record_(band)",
+      "lastfm": "https://www.last.fm/music/master+boot+record",
+      "rateYourMusic": "https://rateyourmusic.com/artist/master-boot-record",
+      "x": "https://twitter.com/masterbootrec",
+      "facebook": "https://www.facebook.com/100045103091016",
+      "tiktok": "https://www.tiktok.com/@master_boot_record",
+      "songkick": "https://www.songkick.com/artists/9707659"
     },
     "fetched": "2026-11-19"
   },
@@ -2966,7 +3233,9 @@
       "apple": "https://music.apple.com/us/artist/1622150840",
       "tidal": "https://tidal.com/artist/31961848",
       "wikidata": "https://www.wikidata.org/wiki/Q124635062",
-      "youtube": "https://www.youtube.com/channel/UCYcZpABcreWT7a93qj_ScwA"
+      "youtube": "https://www.youtube.com/channel/UCYcZpABcreWT7a93qj_ScwA",
+      "facebook": "https://www.facebook.com/melroseavenueband",
+      "tiktok": "https://www.tiktok.com/@melroseavenue_"
     },
     "fetched": "2026-11-19"
   },
@@ -2987,7 +3256,8 @@
       "metalArchives": "https://www.metal-archives.com/bands/Meret/3540583185",
       "instagram": "https://www.instagram.com/meretdclxvi/",
       "apple": "https://music.apple.com/us/artist/534885361",
-      "tidal": "https://tidal.com/artist/5052951"
+      "tidal": "https://tidal.com/artist/5052951",
+      "facebook": "https://www.facebook.com/meretofficial"
     },
     "fetched": "2026-11-19"
   },
@@ -3001,7 +3271,8 @@
     "mbid": "77afefe5-4199-44d9-949d-4d5c03f76290",
     "links": {
       "bandcamp": "https://meteorvortex.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/6812947"
+      "discogs": "https://www.discogs.com/artist/6812947",
+      "facebook": "https://www.facebook.com/MeteorVortex"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3065,7 +3336,8 @@
       "metalArchives": "https://www.metal-archives.com/artists/Mikkey_Dee/295",
       "tidal": "https://tidal.com/artist/8004945",
       "wikidata": "https://www.wikidata.org/wiki/Q282094",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mikkey_Dee"
+      "wikipedia": "https://en.wikipedia.org/wiki/Mikkey_Dee",
+      "facebook": "https://www.facebook.com/mikkeydeeofficial"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3086,7 +3358,8 @@
       "apple": "https://music.apple.com/fi/artist/27420764",
       "tidal": "https://tidal.com/artist/5356",
       "wikidata": "https://www.wikidata.org/wiki/Q4826119",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mikko_Alatalo"
+      "wikipedia": "https://en.wikipedia.org/wiki/Mikko_Alatalo",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mikko_alatalo"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3105,7 +3378,9 @@
       "discogs": "https://www.discogs.com/artist/337067",
       "homepage": "http://www.mikkoinnanen.com/",
       "wikidata": "https://www.wikidata.org/wiki/Q1933713",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mikko_Innanen_(musician)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Mikko_Innanen_(musician)",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mikko_innanen",
+      "songkick": "https://www.songkick.com/artists/2919306"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3126,7 +3401,12 @@
       "apple": "https://music.apple.com/fi/artist/26579557",
       "tidal": "https://tidal.com/artist/28332",
       "wikidata": "https://www.wikidata.org/wiki/Q5485816",
-      "wikipedia": "https://en.wikipedia.org/wiki/Mikko_Kuustonen"
+      "wikipedia": "https://en.wikipedia.org/wiki/Mikko_Kuustonen",
+      "lastfm": "https://www.last.fm/music/Mikko+Kuustonen",
+      "genius": "https://genius.com/artists/Mikko-kuustonen",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mikko_kuustonen",
+      "facebook": "https://www.facebook.com/Mikko-Kuustonen-Official-1627775427483415",
+      "songkick": "https://www.songkick.com/artists/205742"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3149,7 +3429,8 @@
       "apple": "https://music.apple.com/fi/artist/193397396",
       "tidal": "https://tidal.com/artist/17974",
       "wikidata": "https://www.wikidata.org/wiki/Q18032058",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Miljoonasade"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Miljoonasade",
+      "facebook": "https://www.facebook.com/Miljoonasadeofficial"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -3171,7 +3452,10 @@
       "soundcloud": "https://soundcloud.com/tigranmimosa",
       "tidal": "https://tidal.com/artist/3545560",
       "youtube": "https://www.youtube.com/user/tigranmimosa",
-      "spotify": "https://open.spotify.com/artist/0EOfQYklYwADbPWTaKC95y"
+      "spotify": "https://open.spotify.com/artist/0EOfQYklYwADbPWTaKC95y",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mimosa_f1",
+      "x": "https://twitter.com/tigranmimosa",
+      "facebook": "https://www.facebook.com/mimosamusic"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -3191,7 +3475,8 @@
       "homepage": "http://miseriaultima.com/",
       "instagram": "https://www.instagram.com/miseriaultima/",
       "youtube": "https://www.youtube.com/user/miseriaultima",
-      "spotify": "https://open.spotify.com/artist/5dreICjobUXpX6DT6J8fHi"
+      "spotify": "https://open.spotify.com/artist/5dreICjobUXpX6DT6J8fHi",
+      "facebook": "https://www.facebook.com/miseriaultima"
     },
     "fetched": "2026-11-23",
     "eventIds": [
@@ -3214,7 +3499,8 @@
       "instagram": "https://www.instagram.com/mishabeats/",
       "soundcloud": "https://soundcloud.com/mishabeatsyou/",
       "tidal": "https://tidal.com/artist/46649392",
-      "youtube": "https://www.youtube.com/channel/UCzrHWsigP-cV0KqtBMzSU_Q"
+      "youtube": "https://www.youtube.com/channel/UCzrHWsigP-cV0KqtBMzSU_Q",
+      "bandsintown": "https://www.bandsintown.com/a/15536519"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3231,7 +3517,8 @@
     "links": {
       "bandcamp": "https://monsternaut.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/4340316",
-      "instagram": "https://www.instagram.com/monsternautband/"
+      "instagram": "https://www.instagram.com/monsternautband/",
+      "facebook": "https://www.facebook.com/Monsternaut"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3249,7 +3536,10 @@
       "discogs": "https://www.discogs.com/artist/10211710",
       "homepage": "https://www.moonshotofficial.com/",
       "instagram": "https://www.instagram.com/moonshotmusic/",
-      "youtube": "https://www.youtube.com/channel/UCUfsWPCG-r3IHJvD93QiCdw"
+      "youtube": "https://www.youtube.com/channel/UCUfsWPCG-r3IHJvD93QiCdw",
+      "x": "https://twitter.com/moonshotmusic_",
+      "facebook": "https://www.facebook.com/moonshotofficial",
+      "songkick": "https://www.songkick.com/artists/10145816"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3261,7 +3551,8 @@
     "display": "Moppi",
     "mbid": "ee3cd44b-3121-418b-872a-879fcab10f28",
     "links": {
-      "homepage": "http://www.moppi.ca/"
+      "homepage": "http://www.moppi.ca/",
+      "facebook": "https://www.facebook.com/moppiofficiel"
     },
     "fetched": "2026-11-25",
     "eventIds": [
@@ -3281,7 +3572,8 @@
       "discogs": "https://www.discogs.com/artist/5859733",
       "spotify": "https://open.spotify.com/artist/4uXWoMQ5N4kmQdBW3nFW4i",
       "wikidata": "https://www.wikidata.org/wiki/Q54140807",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Mouhous_(yhtye)"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Mouhous_(yhtye)",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mouhous"
     },
     "fetched": "2026-11-19"
   },
@@ -3296,7 +3588,8 @@
     "links": {
       "bandcamp": "https://moyhy-veikot.bandcamp.com/",
       "discogs": "https://www.discogs.com/artist/6260797",
-      "youtube": "https://www.youtube.com/channel/UCJy7VaB1qiv9YnN_WXa7YGw"
+      "youtube": "https://www.youtube.com/channel/UCJy7VaB1qiv9YnN_WXa7YGw",
+      "facebook": "https://www.facebook.com/moyhyveikot"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3332,7 +3625,8 @@
       "tidal": "https://tidal.com/artist/8007297",
       "wikidata": "https://www.wikidata.org/wiki/Q29001032",
       "youtube": "https://www.youtube.com/channel/UC6n2qF9Cq8Dw7Wd_CBm3o7Q",
-      "wikipedia": "https://en.wikipedia.org/wiki/Nelli_Matula"
+      "wikipedia": "https://en.wikipedia.org/wiki/Nelli_Matula",
+      "facebook": "https://www.facebook.com/nellimatulamusic"
     },
     "fetched": "2026-11-19"
   },
@@ -3350,7 +3644,8 @@
       "apple": "https://music.apple.com/fi/artist/1680305782",
       "instagram": "https://www.instagram.com/nenerchy/",
       "soundcloud": "https://soundcloud.com/anette-selkee",
-      "tidal": "https://tidal.com/artist/38524145"
+      "tidal": "https://tidal.com/artist/38524145",
+      "tiktok": "https://www.tiktok.com/@nenerchy17"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3373,7 +3668,9 @@
       "apple": "https://music.apple.com/gb/artist/1667612912",
       "instagram": "https://www.instagram.com/neverobeyagainmusic/",
       "tidal": "https://tidal.com/artist/36927482",
-      "youtube": "https://www.youtube.com/channel/UCEJBYu3DLkmyeN6cb9auVFw"
+      "youtube": "https://www.youtube.com/channel/UCEJBYu3DLkmyeN6cb9auVFw",
+      "x": "https://twitter.com/NeverObeyAgain",
+      "facebook": "https://www.facebook.com/neverobeyagain"
     },
     "fetched": "2026-11-20"
   },
@@ -3400,7 +3697,8 @@
     "mbid": "e473be80-fe6e-42cf-b8bd-801f54e945cd",
     "links": {
       "homepage": "http://www.ninakaitaranta.com/",
-      "instagram": "https://www.instagram.com/ninakaitaranta/"
+      "instagram": "https://www.instagram.com/ninakaitaranta/",
+      "facebook": "https://www.facebook.com/ninakaitarantamusiikki"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3468,7 +3766,9 @@
       "instagram": "https://www.instagram.com/nooralouhimoofficial/",
       "tidal": "https://tidal.com/artist/8961678",
       "wikidata": "https://www.wikidata.org/wiki/Q17382348",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Noora_Louhimo"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Noora_Louhimo",
+      "x": "https://twitter.com/nooralouhimo",
+      "facebook": "https://www.facebook.com/nooralouhimoofficial"
     },
     "fetched": "2026-11-20"
   },
@@ -3486,7 +3786,10 @@
       "soundcloud": "https://soundcloud.com/nyrkkitappelu",
       "wikidata": "https://www.wikidata.org/wiki/Q23039659",
       "youtube": "https://www.youtube.com/channel/UCSEaltvAqZ0Vv18JK32dVPg",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Nyrkkitappelu"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Nyrkkitappelu",
+      "lastfm": "https://www.last.fm/music/Nyrkkitappelu",
+      "rateYourMusic": "https://rateyourmusic.com/artist/nyrkkitappelu",
+      "facebook": "https://www.facebook.com/nyrkkitappelu"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -3524,7 +3827,13 @@
       "tidal": "https://tidal.com/artist/56935",
       "wikidata": "https://www.wikidata.org/wiki/Q2018222",
       "youtube": "https://www.youtube.com/channel/UCutafXlSYLrJId6TwQ5Ji-A",
-      "wikipedia": "https://en.wikipedia.org/wiki/Olavi_Uusivirta"
+      "wikipedia": "https://en.wikipedia.org/wiki/Olavi_Uusivirta",
+      "lastfm": "https://www.last.fm/music/Olavi%20Uusivirta",
+      "genius": "https://genius.com/artists/Olavi-uusivirta",
+      "rateYourMusic": "https://rateyourmusic.com/artist/olavi_uusivirta",
+      "x": "https://twitter.com/olaviuusivirta",
+      "facebook": "https://www.facebook.com/334334246593880",
+      "songkick": "https://www.songkick.com/artists/127184"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -3564,7 +3873,15 @@
       "tidal": "https://tidal.com/artist/3554821",
       "wikidata": "https://www.wikidata.org/wiki/Q2004632",
       "youtube": "https://www.youtube.com/channel/UCLzWGNTzQ_RBuwg8f0pJqPQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Omnium_Gatherum"
+      "wikipedia": "https://en.wikipedia.org/wiki/Omnium_Gatherum",
+      "bandsintown": "https://www.bandsintown.com/a/23096",
+      "lastfm": "https://www.last.fm/music/Omnium+Gatherum",
+      "genius": "https://genius.com/artists/Omnium-gatherum",
+      "rateYourMusic": "https://rateyourmusic.com/artist/omnium-gatherum",
+      "x": "https://twitter.com/OGBand",
+      "facebook": "https://www.facebook.com/omniumgatherumband",
+      "tiktok": "https://www.tiktok.com/@omniumgatherumofficial",
+      "songkick": "https://www.songkick.com/artists/284294"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3586,7 +3903,8 @@
       "instagram": "https://www.instagram.com/orbiterband/",
       "soundcloud": "https://soundcloud.com/orbiterconnection",
       "apple": "https://music.apple.com/gb/artist/1441208190",
-      "youtube": "https://www.youtube.com/channel/UC5bbe_KbC3_w185AtQMmRZA"
+      "youtube": "https://www.youtube.com/channel/UC5bbe_KbC3_w185AtQMmRZA",
+      "facebook": "https://www.facebook.com/orbiterconnection"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3625,7 +3943,9 @@
       "apple": "https://music.apple.com/fi/artist/4232027",
       "tidal": "https://tidal.com/artist/15397877",
       "wikidata": "https://www.wikidata.org/wiki/Q3891705",
-      "wikipedia": "https://en.wikipedia.org/wiki/Paleface_(rapper)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Paleface_(rapper)",
+      "genius": "https://genius.com/artists/Paleface",
+      "rateYourMusic": "https://rateyourmusic.com/artist/paleface"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3689,7 +4009,9 @@
       "spotify": "https://open.spotify.com/artist/7Hi2YhLjJOk6XBTqW2dei0",
       "deezer": "https://www.deezer.com/artist/156109",
       "wikidata": "https://www.wikidata.org/wiki/Q2607660",
-      "wikipedia": "https://en.wikipedia.org/wiki/Peer_G%C3%BCnt"
+      "wikipedia": "https://en.wikipedia.org/wiki/Peer_G%C3%BCnt",
+      "rateYourMusic": "https://rateyourmusic.com/artist/peer_gunt",
+      "facebook": "https://www.facebook.com/peergunt"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3704,7 +4026,9 @@
       55
     ],
     "mbid": "bf538ce0-cd7a-44c5-ad60-7a88c9a06e99",
-    "links": {},
+    "links": {
+      "facebook": "https://www.facebook.com/pekkalainemusic"
+    },
     "fetched": "2026-11-20"
   },
   "Pekka Tapani": {
@@ -3715,7 +4039,8 @@
       "spotify": "https://open.spotify.com/artist/2S793yJciLKt7JWMCiINpy",
       "deezer": "https://www.deezer.com/artist/89223992",
       "instagram": "https://www.instagram.com/pekkatapanimusic/",
-      "apple": "https://music.apple.com/fi/artist/1504322677"
+      "apple": "https://music.apple.com/fi/artist/1504322677",
+      "facebook": "https://www.facebook.com/pekkatapanimusic"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3723,7 +4048,11 @@
     ]
   },
   "Pelle Miljoona & Pispala Punks": {
-    "genres": [],
+    "genres": [
+      "punk",
+      "punk rock",
+      "suomipunk"
+    ],
     "display": "Pelle Miljoona & Pispala Punks",
     "mbid": "6ee82c67-c773-43b8-862b-8a95866df2b8",
     "links": {},
@@ -3749,7 +4078,8 @@
       "wikidata": "https://www.wikidata.org/wiki/Q11887313",
       "youtube": "https://www.youtube.com/user/PennilessPOB",
       "spotify": "https://open.spotify.com/artist/3AT5WNtb4yzdzjjgL4rpNw",
-      "wikipedia": "https://en.wikipedia.org/wiki/Penniless_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Penniless_(band)",
+      "facebook": "https://www.facebook.com/pages/Penniless/334843230808"
     },
     "fetched": "2026-11-20"
   },
@@ -3766,7 +4096,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/372198",
       "spotify": "https://open.spotify.com/artist/4YfzUV6h9GosDhtdLkwGwN",
-      "instagram": "https://www.instagram.com/mcpesso/"
+      "instagram": "https://www.instagram.com/mcpesso/",
+      "facebook": "https://www.facebook.com/mcpesso"
     },
     "fetched": "2026-11-19"
   },
@@ -3784,7 +4115,10 @@
     "fetched": "2026-11-20"
   },
   "Pihlaja": {
-    "genres": [],
+    "genres": [
+      "pop",
+      "finnish pop"
+    ],
     "display": "Pihlaja",
     "mbid": "257486b6-46a5-4a83-9a66-0f801498d931",
     "links": {
@@ -3796,7 +4130,11 @@
       "soundcloud": "https://soundcloud.com/pihlajamusic",
       "tidal": "https://tidal.com/artist/7734390",
       "wikidata": "https://www.wikidata.org/wiki/Q56402190",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Pihlaja_(laulaja)"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Pihlaja_(laulaja)",
+      "lastfm": "https://www.last.fm/music/Pihlaja",
+      "genius": "https://genius.com/artists/Pihlaja",
+      "facebook": "https://www.facebook.com/pihlajaofficial",
+      "tiktok": "https://www.tiktok.com/@pihlajapihlaja"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3843,7 +4181,8 @@
     "display": "Pohjasakka",
     "mbid": "b35aadc6-a545-4561-8d6a-003657ffecee",
     "links": {
-      "discogs": "https://www.discogs.com/artist/763274"
+      "discogs": "https://www.discogs.com/artist/763274",
+      "lastfm": "https://www.last.fm/music/Pohjasakka"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -3871,7 +4210,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/607889",
       "wikidata": "https://www.wikidata.org/wiki/Q5391751",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Pojat_(yhtye)"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Pojat_(yhtye)",
+      "songkick": "https://www.songkick.com/artists/210701"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3894,7 +4234,10 @@
       "apple": "https://music.apple.com/gb/artist/74611549",
       "tidal": "https://tidal.com/artist/56811",
       "wikidata": "https://www.wikidata.org/wiki/Q3735355",
-      "wikipedia": "https://en.wikipedia.org/wiki/Popeda"
+      "wikipedia": "https://en.wikipedia.org/wiki/Popeda",
+      "rateYourMusic": "https://rateyourmusic.com/artist/popeda",
+      "facebook": "https://www.facebook.com/popedaofficial",
+      "songkick": "https://www.songkick.com/artists/328619"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3917,7 +4260,8 @@
       "tidal": "https://tidal.com/artist/5848778",
       "wikidata": "https://www.wikidata.org/wiki/Q44794377",
       "youtube": "https://www.youtube.com/channel/UC_XFRH7Der1T_vwpEk-wy5w",
-      "wikipedia": "https://en.wikipedia.org/wiki/Portion_Boys"
+      "wikipedia": "https://en.wikipedia.org/wiki/Portion_Boys",
+      "facebook": "https://www.facebook.com/portionboys"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3957,7 +4301,8 @@
       "tidal": "https://tidal.com/artist/9729710",
       "wikidata": "https://www.wikidata.org/wiki/Q61400533",
       "youtube": "https://www.youtube.com/channel/UCpiJwjVtsG6NllwUWHIR6RA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Puuluup"
+      "wikipedia": "https://en.wikipedia.org/wiki/Puuluup",
+      "facebook": "https://www.facebook.com/puuluup"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -3984,7 +4329,8 @@
     "mbid": "09ea3400-d647-484c-88f8-f2f8f30e9356",
     "links": {
       "instagram": "https://www.instagram.com/pystyynkuolleethipit/",
-      "youtube": "https://www.youtube.com/channel/UCdMvHyfP5aA-N1RbQpZL6Ug"
+      "youtube": "https://www.youtube.com/channel/UCdMvHyfP5aA-N1RbQpZL6Ug",
+      "facebook": "https://www.facebook.com/PystyynKuolleetHipit"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4007,7 +4353,8 @@
       "discogs": "https://www.discogs.com/artist/5707404",
       "metalArchives": "https://www.metal-archives.com/bands/Radien/3540416541",
       "instagram": "https://www.instagram.com/radien_band/",
-      "spotify": "https://open.spotify.com/artist/5DLktzlhXK4yTPSA7CD862"
+      "spotify": "https://open.spotify.com/artist/5DLktzlhXK4yTPSA7CD862",
+      "facebook": "https://www.facebook.com/radienband"
     },
     "fetched": "2026-11-19"
   },
@@ -4024,7 +4371,8 @@
     "mbid": "78328af3-4af9-435f-90be-a8b24610e445",
     "links": {
       "bandcamp": "https://radiosupernova.bandcamp.com/",
-      "spotify": "https://open.spotify.com/artist/7qQvJxz9c9UhruJdxMSdtx"
+      "spotify": "https://open.spotify.com/artist/7qQvJxz9c9UhruJdxMSdtx",
+      "facebook": "https://www.facebook.com/mansegaze"
     },
     "fetched": "2026-11-20"
   },
@@ -4068,7 +4416,8 @@
       "tidal": "https://tidal.com/artist/22806954",
       "wikidata": "https://www.wikidata.org/wiki/Q18690153",
       "youtube": "https://www.youtube.com/@raskastajouluaofficial1323",
-      "wikipedia": "https://en.wikipedia.org/wiki/Raskasta_Joulua"
+      "wikipedia": "https://en.wikipedia.org/wiki/Raskasta_Joulua",
+      "facebook": "https://www.facebook.com/raskastajoulua"
     },
     "fetched": "2026-11-19"
   },
@@ -4080,7 +4429,9 @@
       131
     ],
     "mbid": "189650bb-79b4-410e-ae64-dfeb361d952c",
-    "links": {},
+    "links": {
+      "facebook": "https://www.facebook.com/raswaakoneeseen"
+    },
     "fetched": "2026-11-19"
   },
   "Riistetyt": {
@@ -4095,7 +4446,8 @@
       "discogs": "https://www.discogs.com/artist/278014",
       "homepage": "http://www.riistetyt.com/",
       "wikidata": "https://www.wikidata.org/wiki/Q10361341",
-      "wikipedia": "https://en.wikipedia.org/wiki/Riistetyt"
+      "wikipedia": "https://en.wikipedia.org/wiki/Riistetyt",
+      "rateYourMusic": "https://rateyourmusic.com/artist/riistetyt"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4123,7 +4475,9 @@
       "instagram": "https://www.instagram.com/risetofallofficial/",
       "apple": "https://music.apple.com/es/artist/341290558",
       "tidal": "https://tidal.com/artist/4827817",
-      "youtube": "https://www.youtube.com/channel/UCW0Qi2mQf97hNMdFj3LcD3A"
+      "youtube": "https://www.youtube.com/channel/UCW0Qi2mQf97hNMdFj3LcD3A",
+      "x": "https://twitter.com/_rise_to_fall_",
+      "facebook": "https://www.facebook.com/pages/Rise-to-Fall/52692111603"
     },
     "fetched": "2026-11-19"
   },
@@ -4136,7 +4490,8 @@
     "display": "Rob Coffinshaker",
     "mbid": "821c7871-d117-4308-9127-b2f4d2643e52",
     "links": {
-      "discogs": "https://www.discogs.com/artist/1427773"
+      "discogs": "https://www.discogs.com/artist/1427773",
+      "facebook": "https://www.facebook.com/robcoffinshaker"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4161,7 +4516,9 @@
       "homepage": "http://www.robertfinleyofficial.com/",
       "tidal": "https://tidal.com/artist/8082961",
       "wikidata": "https://www.wikidata.org/wiki/Q59388364",
-      "wikipedia": "https://en.wikipedia.org/wiki/Robert_Finley_(musician)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Robert_Finley_(musician)",
+      "x": "https://twitter.com/therobertfinley",
+      "songkick": "https://www.songkick.com/artists/9528754"
     },
     "fetched": "2026-11-20"
   },
@@ -4212,7 +4569,9 @@
       "deezer": "https://www.deezer.com/artist/63479",
       "homepage": "http://www.romanticamusic.com/",
       "wikidata": "https://www.wikidata.org/wiki/Q17148780",
-      "wikipedia": "https://en.wikipedia.org/wiki/Romantica_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Romantica_(band)",
+      "genius": "https://genius.com/artists/Romantica",
+      "rateYourMusic": "https://rateyourmusic.com/artist/romantica"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4230,7 +4589,8 @@
     "links": {
       "spotify": "https://open.spotify.com/artist/1sbXkDP4cbaek1FKJhAHRN",
       "deezer": "https://www.deezer.com/artist/181272947",
-      "tidal": "https://tidal.com/artist/34062729"
+      "tidal": "https://tidal.com/artist/34062729",
+      "genius": "https://genius.com/artists/Rosluv"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4255,7 +4615,11 @@
       "instagram": "https://www.instagram.com/ruusut555/",
       "tidal": "https://tidal.com/artist/9506133",
       "wikidata": "https://www.wikidata.org/wiki/Q55105537",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Ruusut_(yhtye)"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Ruusut_(yhtye)",
+      "lastfm": "https://www.last.fm/music/Ruusut",
+      "genius": "https://genius.com/artists/Ruusut",
+      "x": "https://twitter.com/ruusut555",
+      "facebook": "https://www.facebook.com/ruusut555"
     },
     "fetched": "2026-11-19"
   },
@@ -4272,7 +4636,9 @@
       "spotify": "https://open.spotify.com/artist/3RTaDnHRTqTHMyAlQQZfQy",
       "homepage": "http://www.rajayttajat.net/",
       "wikidata": "https://www.wikidata.org/wiki/Q25453866",
-      "wikipedia": "https://fi.wikipedia.org/wiki/R%C3%A4j%C3%A4ytt%C3%A4j%C3%A4t"
+      "wikipedia": "https://fi.wikipedia.org/wiki/R%C3%A4j%C3%A4ytt%C3%A4j%C3%A4t",
+      "rateYourMusic": "https://rateyourmusic.com/artist/rajayttajat",
+      "facebook": "https://www.facebook.com/pages/R%C3%84J%C3%84YTT%C3%84J%C3%84T/315893961770805"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4294,7 +4660,9 @@
       "instagram": "https://www.instagram.com/saakiljua/",
       "apple": "https://music.apple.com/gb/artist/1481884390",
       "tidal": "https://tidal.com/artist/16983117",
-      "youtube": "https://www.youtube.com/channel/UCOisKVkkEUXTwKoKiiRKn2A"
+      "youtube": "https://www.youtube.com/channel/UCOisKVkkEUXTwKoKiiRKn2A",
+      "facebook": "https://www.facebook.com/saakiljua",
+      "tiktok": "https://www.tiktok.com/@saakiljua"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4328,7 +4696,9 @@
       "tidal": "https://tidal.com/artist/15488343",
       "wikidata": "https://www.wikidata.org/wiki/Q133138561",
       "youtube": "https://www.youtube.com/channel/UCms4kG_FGJFl-V8sXTZheFQ",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Saga_Mast"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Saga_Mast",
+      "facebook": "https://www.facebook.com/sagamast",
+      "tiktok": "https://www.tiktok.com/@sagamast"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4347,7 +4717,9 @@
       "spotify": "https://open.spotify.com/artist/1gbU5UJMacGeGn1l8EOa4z",
       "deezer": "https://www.deezer.com/artist/12547356",
       "metalArchives": "https://www.metal-archives.com/bands/Sapata/3540427659",
-      "instagram": "https://www.instagram.com/sapatadoom/"
+      "instagram": "https://www.instagram.com/sapatadoom/",
+      "x": "https://twitter.com/sapataband",
+      "facebook": "https://www.facebook.com/SAPATABAND"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4388,7 +4760,14 @@
       "tidal": "https://tidal.com/artist/3624151",
       "wikidata": "https://www.wikidata.org/wiki/Q187681",
       "youtube": "https://www.youtube.com/channel/UCaQFg8vdOdD7lELv1EhoMGA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Saturnus_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Saturnus_(band)",
+      "bandsintown": "https://www.bandsintown.com/a/20070",
+      "lastfm": "https://www.last.fm/music/Saturnus",
+      "genius": "https://genius.com/artists/Saturnus",
+      "rateYourMusic": "https://rateyourmusic.com/artist/saturnus",
+      "x": "https://twitter.com/saturnusdk",
+      "facebook": "https://www.facebook.com/saturnusofficial",
+      "songkick": "https://www.songkick.com/artists/370886"
     },
     "fetched": "2026-11-23",
     "eventIds": [
@@ -4401,7 +4780,8 @@
     "mbid": "a023eddd-f7bb-4b0d-b446-063707f77cdf",
     "links": {
       "discogs": "https://www.discogs.com/artist/2051921",
-      "spotify": "https://open.spotify.com/artist/3XxUXmYC7pSp6QoV2yWX4b"
+      "spotify": "https://open.spotify.com/artist/3XxUXmYC7pSp6QoV2yWX4b",
+      "facebook": "https://www.facebook.com/screamingthunders"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4418,7 +4798,8 @@
     "mbid": "c57e29ba-8fec-4a5a-be04-3215275b7a3b",
     "links": {
       "bandcamp": "https://seweraltar.bandcamp.com/",
-      "instagram": "https://www.instagram.com/sewer_altar/"
+      "instagram": "https://www.instagram.com/sewer_altar/",
+      "facebook": "https://www.facebook.com/profile.php?id=61559579033698"
     },
     "fetched": "2026-11-25",
     "eventIds": [
@@ -4448,7 +4829,13 @@
       "tidal": "https://tidal.com/artist/6260421",
       "wikidata": "https://www.wikidata.org/wiki/Q7506742",
       "youtube": "https://www.youtube.com/channel/UCxCuX_McqR7UpZ1Px2dz9TQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/Siamese_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Siamese_(band)",
+      "lastfm": "https://www.last.fm/music/Siamese+Fighting+Fish",
+      "rateYourMusic": "https://rateyourmusic.com/artist/siamese-1",
+      "x": "https://twitter.com/siamesedk",
+      "facebook": "https://www.facebook.com/siamesedk",
+      "tiktok": "https://www.tiktok.com/@siamese_band",
+      "songkick": "https://www.songkick.com/artists/3961361"
     },
     "fetched": "2026-11-19"
   },
@@ -4461,7 +4848,8 @@
     "mbid": "ec064ea1-8c16-4514-8265-67f9e400357e",
     "links": {
       "discogs": "https://www.discogs.com/artist/1457012",
-      "wikidata": "https://www.wikidata.org/wiki/Q50390075"
+      "wikidata": "https://www.wikidata.org/wiki/Q50390075",
+      "rateYourMusic": "https://rateyourmusic.com/artist/sibyl_vane"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4505,7 +4893,15 @@
       "tidal": "https://tidal.com/artist/7791466",
       "wikidata": "https://www.wikidata.org/wiki/Q51029137",
       "youtube": "https://www.youtube.com/channel/UClVqgQ87G6YgpiNlB9WoM1Q/about",
-      "wikipedia": "https://en.wikipedia.org/wiki/Signs_of_the_Swarm"
+      "wikipedia": "https://en.wikipedia.org/wiki/Signs_of_the_Swarm",
+      "bandsintown": "https://www.bandsintown.com/a/9957141",
+      "lastfm": "https://www.last.fm/music/Signs+of+the+Swarm",
+      "genius": "https://genius.com/artists/Signs-of-the-swarm",
+      "rateYourMusic": "https://rateyourmusic.com/artist/signs-of-the-swarm",
+      "x": "https://twitter.com/signsoftheswarm",
+      "facebook": "https://www.facebook.com/signsoftheswarm",
+      "tiktok": "https://www.tiktok.com/@signsoftheswarmofficial",
+      "songkick": "https://www.songkick.com/artists/8769199"
     },
     "fetched": "2026-11-19"
   },
@@ -4568,7 +4964,9 @@
       "discogs": "https://www.discogs.com/artist/7667170",
       "spotify": "https://open.spotify.com/artist/6VNCBlle83ORULGhVCHE4Y",
       "instagram": "https://www.instagram.com/skyjoggers/",
-      "youtube": "https://www.youtube.com/channel/UCSOM9fbNr6strnsR4c9A53g"
+      "youtube": "https://www.youtube.com/channel/UCSOM9fbNr6strnsR4c9A53g",
+      "facebook": "https://www.facebook.com/Skyjoggers",
+      "songkick": "https://www.songkick.com/artists/9656219"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4591,7 +4989,10 @@
       "homepage": "https://www.sofiebirch.dk/",
       "instagram": "https://www.instagram.com/sofiebirchxix/",
       "soundcloud": "https://soundcloud.com/sofiebirch",
-      "tidal": "https://tidal.com/artist/15865925"
+      "tidal": "https://tidal.com/artist/15865925",
+      "lastfm": "https://www.last.fm/music/Sofie+Birch",
+      "facebook": "https://www.facebook.com/sofiebirchxix",
+      "songkick": "https://www.songkick.com/artists/10109783"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4618,7 +5019,14 @@
       "tidal": "https://tidal.com/artist/25023",
       "wikidata": "https://www.wikidata.org/wiki/Q191660",
       "youtube": "https://www.youtube.com/channel/UC56F8c8khYkaA42xQhoS_gw",
-      "wikipedia": "https://en.wikipedia.org/wiki/Sonata_Arctica"
+      "wikipedia": "https://en.wikipedia.org/wiki/Sonata_Arctica",
+      "bandsintown": "https://www.bandsintown.com/a/2463",
+      "lastfm": "https://www.last.fm/music/Sonata+Arctica",
+      "genius": "https://genius.com/artists/Sonata-arctica",
+      "rateYourMusic": "https://rateyourmusic.com/artist/sonata_arctica",
+      "x": "https://twitter.com/SonataArctica",
+      "facebook": "https://www.facebook.com/sonataarctica",
+      "songkick": "https://www.songkick.com/artists/419723"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4634,7 +5042,8 @@
     "display": "Sortaja",
     "mbid": "0b3644a7-9e7d-4ea6-b550-9c81fdac4580",
     "links": {
-      "bandcamp": "https://sortaja.bandcamp.com/"
+      "bandcamp": "https://sortaja.bandcamp.com/",
+      "facebook": "https://www.facebook.com/Sortaja"
     },
     "fetched": "2026-11-23",
     "eventIds": [
@@ -4658,7 +5067,8 @@
       "homepage": "https://www.saintaurora.net/",
       "apple": "https://music.apple.com/gb/artist/1548000933",
       "tidal": "https://tidal.com/artist/22962721",
-      "youtube": "https://www.youtube.com/channel/UCP5IclHbdob5T7w0bHLKoFQ"
+      "youtube": "https://www.youtube.com/channel/UCP5IclHbdob5T7w0bHLKoFQ",
+      "facebook": "https://www.facebook.com/saintauroraband"
     },
     "fetched": "2026-11-19"
   },
@@ -4681,7 +5091,13 @@
       "tidal": "https://tidal.com/artist/3578526",
       "wikidata": "https://www.wikidata.org/wiki/Q922037",
       "youtube": "https://www.youtube.com/user/LeminStam1na",
-      "wikipedia": "https://en.wikipedia.org/wiki/Stam1na"
+      "wikipedia": "https://en.wikipedia.org/wiki/Stam1na",
+      "lastfm": "https://www.last.fm/music/Stam1na",
+      "genius": "https://genius.com/artists/Stam1na",
+      "rateYourMusic": "https://rateyourmusic.com/artist/stam1na",
+      "x": "https://twitter.com/Lemin_Stam1na",
+      "facebook": "https://www.facebook.com/Stam1naOfficial",
+      "songkick": "https://www.songkick.com/artists/517339"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4701,7 +5117,8 @@
       "spotify": "https://open.spotify.com/artist/7avn3rbFjFMyHqYYkdZBC9",
       "homepage": "http://www.steen1.com/",
       "wikidata": "https://www.wikidata.org/wiki/Q5404119",
-      "wikipedia": "https://en.wikipedia.org/wiki/Steen1"
+      "wikipedia": "https://en.wikipedia.org/wiki/Steen1",
+      "rateYourMusic": "https://rateyourmusic.com/artist/steen1"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4725,7 +5142,8 @@
       "deezer": "https://www.deezer.com/artist/470150",
       "tidal": "https://tidal.com/artist/3504379",
       "wikidata": "https://www.wikidata.org/wiki/Q11894427",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Stepa"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Stepa",
+      "rateYourMusic": "https://rateyourmusic.com/artist/stepa_f1"
     },
     "fetched": "2026-11-19"
   },
@@ -4744,7 +5162,12 @@
       "instagram": "https://www.instagram.com/stigvirallinen/",
       "tidal": "https://tidal.com/artist/3714656",
       "wikidata": "https://www.wikidata.org/wiki/Q5408840",
-      "wikipedia": "https://en.wikipedia.org/wiki/Stig_(singer)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Stig_(singer)",
+      "genius": "https://genius.com/artists/Stig",
+      "rateYourMusic": "https://rateyourmusic.com/artist/stig-2",
+      "x": "https://twitter.com/stigvirallinen",
+      "facebook": "https://www.facebook.com/StigOfficial",
+      "songkick": "https://www.songkick.com/artists/13319"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4766,7 +5189,9 @@
       "instagram": "https://www.instagram.com/stonedstatuesofficial/",
       "wikidata": "https://www.wikidata.org/wiki/Q109588379",
       "youtube": "https://www.youtube.com/channel/UCwYvPqSJ_1YT3sNvh-Iu4HQ",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Stoned_Statues"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Stoned_Statues",
+      "lastfm": "https://www.last.fm/music/Stoned+Statues",
+      "facebook": "https://www.facebook.com/stonedstatuesofficial"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4796,7 +5221,14 @@
       "tidal": "https://tidal.com/artist/3539457",
       "wikidata": "https://www.wikidata.org/wiki/Q201207",
       "youtube": "https://www.youtube.com/channel/UCuGOvuS-t2Z8lgUj5FFfWHA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Stratovarius"
+      "wikipedia": "https://en.wikipedia.org/wiki/Stratovarius",
+      "bandsintown": "https://www.bandsintown.com/a/32202",
+      "lastfm": "https://www.last.fm/music/Stratovarius",
+      "genius": "https://genius.com/artists/Stratovarius",
+      "rateYourMusic": "https://rateyourmusic.com/artist/stratovarius",
+      "x": "https://twitter.com/strato_official",
+      "facebook": "https://www.facebook.com/stratovarius",
+      "songkick": "https://www.songkick.com/artists/15275"
     },
     "fetched": "2026-11-20"
   },
@@ -4819,7 +5251,11 @@
       "apple": "https://music.apple.com/ca/artist/striker/118405724",
       "wikidata": "https://www.wikidata.org/wiki/Q2356281",
       "youtube": "https://www.youtube.com/user/StrikerCanada",
-      "wikipedia": "https://en.wikipedia.org/wiki/Striker_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Striker_(band)",
+      "bandsintown": "https://www.bandsintown.com/a/1210909",
+      "x": "https://twitter.com/strikermetal",
+      "facebook": "https://www.facebook.com/strikermetal",
+      "songkick": "https://www.songkick.com/artists/329510"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4893,7 +5329,15 @@
       "tidal": "https://tidal.com/artist/3565337",
       "wikidata": "https://www.wikidata.org/wiki/Q1631741",
       "youtube": "https://www.youtube.com/channel/UChmRfFrxabJc55fFrfVSltA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Sylosis"
+      "wikipedia": "https://en.wikipedia.org/wiki/Sylosis",
+      "bandsintown": "https://www.bandsintown.com/a/6971",
+      "lastfm": "https://www.last.fm/music/Sylosis",
+      "genius": "https://genius.com/artists/Sylosis",
+      "rateYourMusic": "https://rateyourmusic.com/artist/sylosis",
+      "x": "https://twitter.com/sylosis",
+      "facebook": "https://www.facebook.com/Sylosis",
+      "tiktok": "https://www.tiktok.com/@sylosisofficial",
+      "songkick": "https://www.songkick.com/artists/217497"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4916,7 +5360,8 @@
       "metalArchives": "https://www.metal-archives.com/bands/Symphonity/3540260700",
       "apple": "https://music.apple.com/gb/artist/322424774",
       "tidal": "https://tidal.com/artist/3693962",
-      "youtube": "https://www.youtube.com/SymphonityOfficial"
+      "youtube": "https://www.youtube.com/SymphonityOfficial",
+      "facebook": "https://www.facebook.com/SYMPHONITY"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4955,7 +5400,9 @@
     "links": {
       "spotify": "https://open.spotify.com/artist/7gs2lkVVM12MZuU1xFT4vb",
       "instagram": "https://www.instagram.com/saadotyhtye/",
-      "youtube": "https://www.youtube.com/@saadotyhtye"
+      "youtube": "https://www.youtube.com/@saadotyhtye",
+      "facebook": "https://www.facebook.com/saadotyhtye",
+      "tiktok": "https://www.tiktok.com/@saadotyhtye"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -4991,7 +5438,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/532200",
       "wikidata": "https://www.wikidata.org/wiki/Q11895940",
-      "wikipedia": "https://en.wikipedia.org/wiki/Tabula_Rasa_(Finnish_band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/Tabula_Rasa_(Finnish_band)",
+      "rateYourMusic": "https://rateyourmusic.com/artist/tabula_rasa"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5004,7 +5452,8 @@
     "mbid": "27acca2b-7fd1-4c23-92cb-432251cdf818",
     "links": {
       "instagram": "https://www.instagram.com/taikakaulin/",
-      "youtube": "https://www.youtube.com/channel/UCXe3Mr2o1moLA-xhKyMWdFg"
+      "youtube": "https://www.youtube.com/channel/UCXe3Mr2o1moLA-xhKyMWdFg",
+      "facebook": "https://www.facebook.com/taikakaulinofficial"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5025,7 +5474,8 @@
       "spotify": "https://open.spotify.com/artist/3IWv5Qx22vgGQF7SvoSfje",
       "wikidata": "https://www.wikidata.org/wiki/Q134506352",
       "youtube": "https://www.youtube.com/channel/UC4sdtr0N3FPFuf-ZEBUA20g",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Tamara_Luonto"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Tamara_Luonto",
+      "facebook": "https://www.facebook.com/tamaraluonto"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5051,7 +5501,11 @@
       "tidal": "https://tidal.com/artist/3599717",
       "wikidata": "https://www.wikidata.org/wiki/Q1515351",
       "youtube": "https://www.youtube.com/channel/UCgMiy1tOfcsBLNjDg766qjA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Tamikrest"
+      "wikipedia": "https://en.wikipedia.org/wiki/Tamikrest",
+      "lastfm": "https://www.last.fm/music/Tamikrest",
+      "x": "https://twitter.com/tamikrest",
+      "facebook": "https://www.facebook.com/tamikrest",
+      "songkick": "https://www.songkick.com/artists/1950330"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5065,7 +5519,8 @@
     "links": {
       "bandcamp": "https://taneliharma.bandcamp.com/",
       "homepage": "https://www.taneliharma.fi/",
-      "instagram": "https://www.instagram.com/taneliharma/"
+      "instagram": "https://www.instagram.com/taneliharma/",
+      "facebook": "https://www.facebook.com/taneliharmaface"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5105,7 +5560,12 @@
       "tidal": "https://tidal.com/artist/36534",
       "wikidata": "https://www.wikidata.org/wiki/Q750286",
       "youtube": "https://www.youtube.com/channel/UCG9dVVJn8GLRxuGVWh1TQLg",
-      "wikipedia": "https://en.wikipedia.org/wiki/The_69_Eyes"
+      "wikipedia": "https://en.wikipedia.org/wiki/The_69_Eyes",
+      "lastfm": "https://www.last.fm/music/The+69+Eyes",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the_69_eyes",
+      "x": "https://twitter.com/69eyesofficial",
+      "facebook": "https://www.facebook.com/the69eyes",
+      "songkick": "https://www.songkick.com/artists/200745"
     },
     "fetched": "2026-11-20"
   },
@@ -5130,7 +5590,8 @@
     "display": "The Ghost of Bruce Springsteen & the E Street Band",
     "mbid": "7abe8819-0146-4003-a87b-4bf44243f0a0",
     "links": {
-      "homepage": "https://ghostofbruce.fi/"
+      "homepage": "https://ghostofbruce.fi/",
+      "facebook": "https://www.facebook.com/ghostofbruce"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5160,7 +5621,14 @@
       "tidal": "https://tidal.com/artist/29071140",
       "wikidata": "https://www.wikidata.org/wiki/Q109555660",
       "youtube": "https://www.youtube.com/channel/UCR2pGOaIIf5W5FY8uwIkEiA",
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Halo_Effect_(band)"
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Halo_Effect_(band)",
+      "bandsintown": "https://www.bandsintown.com/a/1863185",
+      "lastfm": "https://www.last.fm/music/The+Halo+Effect",
+      "genius": "https://genius.com/artists/The-halo-effect",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the-halo-effect",
+      "x": "https://twitter.com/thehaloeffectse",
+      "facebook": "https://www.facebook.com/thehaloeffectse",
+      "songkick": "https://www.songkick.com/artists/227670"
     },
     "fetched": "2026-11-19"
   },
@@ -5173,7 +5641,8 @@
     "display": "The Mystic Revelation of Teppo Repo",
     "mbid": "875bacae-bb3f-4542-b00d-ca6e1698cddd",
     "links": {
-      "discogs": "https://www.discogs.com/artist/5662162"
+      "discogs": "https://www.discogs.com/artist/5662162",
+      "facebook": "https://www.facebook.com/themysticrevelationoftepporepo"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5201,7 +5670,14 @@
       "tidal": "https://tidal.com/artist/3604669",
       "wikidata": "https://www.wikidata.org/wiki/Q38502",
       "youtube": "https://www.youtube.com/channel/UCiM2ZsguGDiGfsL2sUNatXQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/The_Pineapple_Thief"
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Pineapple_Thief",
+      "bandsintown": "https://www.bandsintown.com/a/54866",
+      "lastfm": "https://www.last.fm/music/The+Pineapple+Thief",
+      "genius": "https://genius.com/artists/The-pineapple-thief",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the-pineapple-thief",
+      "x": "https://twitter.com/pineapplethief",
+      "facebook": "https://www.facebook.com/thepineapplethief",
+      "songkick": "https://www.songkick.com/artists/335046"
     },
     "fetched": "2026-11-19"
   },
@@ -5233,7 +5709,9 @@
       "spotify": "https://open.spotify.com/artist/1l8y9qzC9AzEtGRSxlKN9O",
       "homepage": "http://www.ihatethroat.com/",
       "metalArchives": "https://www.metal-archives.com/bands/Throat/3540292679",
-      "youtube": "https://www.youtube.com/user/ihatethroat"
+      "youtube": "https://www.youtube.com/user/ihatethroat",
+      "rateYourMusic": "https://rateyourmusic.com/artist/throat_f1",
+      "facebook": "https://www.facebook.com/ihatethroat"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5260,7 +5738,8 @@
       "apple": "https://music.apple.com/fi/artist/74469890",
       "tidal": "https://tidal.com/artist/3556382",
       "wikidata": "https://www.wikidata.org/wiki/Q241965",
-      "wikipedia": "https://en.wikipedia.org/wiki/Timo_Kotipelto"
+      "wikipedia": "https://en.wikipedia.org/wiki/Timo_Kotipelto",
+      "facebook": "https://www.facebook.com/officialkotipelto"
     },
     "fetched": "2026-11-20"
   },
@@ -5305,7 +5784,9 @@
     "genres": [],
     "display": "Tomi Nordlund",
     "mbid": "3f6b6d11-6094-4d39-a1ec-b6fbe566001c",
-    "links": {},
+    "links": {
+      "facebook": "https://www.facebook.com/syvajoki"
+    },
     "fetched": "2026-11-21",
     "eventIds": [
       135
@@ -5325,7 +5806,9 @@
       "instagram": "https://www.instagram.com/ehtatopisaha/",
       "tidal": "https://tidal.com/artist/4649705",
       "wikidata": "https://www.wikidata.org/wiki/Q11898152",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Topi_Saha"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Topi_Saha",
+      "genius": "https://genius.com/artists/Topi-saha",
+      "facebook": "https://www.facebook.com/topisaha"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5342,7 +5825,8 @@
     "mbid": "50140db0-2a00-4f78-8a8c-0b72fb734985",
     "links": {
       "spotify": "https://open.spotify.com/artist/3ADzrCk20EoqCrMMDhC5ES",
-      "instagram": "https://www.instagram.com/traitorsamongus_official/"
+      "instagram": "https://www.instagram.com/traitorsamongus_official/",
+      "tiktok": "https://www.tiktok.com/@traitorsamongus"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5364,7 +5848,15 @@
       "instagram": "https://www.instagram.com/tribalgazetx/",
       "soundcloud": "https://soundcloud.com/tribalgaze",
       "apple": "https://music.apple.com/us/artist/1552334925",
-      "tidal": "https://tidal.com/artist/31052646"
+      "tidal": "https://tidal.com/artist/31052646",
+      "bandsintown": "https://www.bandsintown.com/a/15557097",
+      "lastfm": "https://www.last.fm/music/Tribal+Gaze",
+      "genius": "https://genius.com/artists/Tribal-gaze",
+      "rateYourMusic": "https://rateyourmusic.com/artist/tribal-gaze",
+      "x": "https://twitter.com/tribalgaze",
+      "facebook": "https://www.facebook.com/TribalGazeTX",
+      "tiktok": "https://www.tiktok.com/@tribalgazetx",
+      "songkick": "https://www.songkick.com/artists/10213582"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5377,7 +5869,9 @@
     ],
     "display": "Trickbag",
     "mbid": "df55c2f4-5025-4a7f-85df-f6882e931dbc",
-    "links": {},
+    "links": {
+      "facebook": "https://www.facebook.com/pages/Trickbag/149503681756376"
+    },
     "fetched": "2026-11-21",
     "eventIds": [
       203
@@ -5413,7 +5907,9 @@
       "apple": "https://music.apple.com/fi/artist/1093147013",
       "tidal": "https://tidal.com/artist/48853510",
       "wikidata": "https://www.wikidata.org/wiki/Q107038447",
-      "wikipedia": "https://en.wikipedia.org/wiki/Turisti"
+      "wikipedia": "https://en.wikipedia.org/wiki/Turisti",
+      "genius": "https://genius.com/artists/Turisti",
+      "x": "https://twitter.com/turistiii"
     },
     "fetched": "2026-11-24",
     "eventIds": [
@@ -5440,7 +5936,12 @@
       "tidal": "https://tidal.com/artist/3673044",
       "wikidata": "https://www.wikidata.org/wiki/Q743614",
       "youtube": "https://www.youtube.com/channel/UCQtMLgHI32rJZO4ph6YMpbw",
-      "wikipedia": "https://en.wikipedia.org/wiki/Turmion_K%C3%A4til%C3%B6t"
+      "wikipedia": "https://en.wikipedia.org/wiki/Turmion_K%C3%A4til%C3%B6t",
+      "lastfm": "https://www.last.fm/music/Turmion+K%C3%A4til%C3%B6t",
+      "rateYourMusic": "https://rateyourmusic.com/artist/turmion_katilot",
+      "x": "https://twitter.com/turmion_katilot",
+      "facebook": "https://www.facebook.com/turmionkatilot",
+      "songkick": "https://www.songkick.com/artists/944060"
     },
     "fetched": "2026-11-20"
   },
@@ -5516,7 +6017,13 @@
       "apple": "https://music.apple.com/gb/artist/1535001588",
       "instagram": "https://www.instagram.com/vacuousdeath/",
       "soundcloud": "https://soundcloud.com/vacuous-music",
-      "tidal": "https://tidal.com/artist/21662652"
+      "tidal": "https://tidal.com/artist/21662652",
+      "bandsintown": "https://www.bandsintown.com/a/5548242",
+      "lastfm": "https://www.last.fm/music/Vacuous",
+      "genius": "https://genius.com/artists/Vacuous",
+      "rateYourMusic": "https://rateyourmusic.com/artist/vacuous-1",
+      "facebook": "https://www.facebook.com/vacuousdeath",
+      "songkick": "https://www.songkick.com/artists/10167234"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5534,7 +6041,8 @@
     "links": {
       "discogs": "https://www.discogs.com/artist/1707781",
       "wikidata": "https://www.wikidata.org/wiki/Q5494508",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Vandaalit_(yhtye)"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Vandaalit_(yhtye)",
+      "rateYourMusic": "https://rateyourmusic.com/artist/vandaalit"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5576,7 +6084,8 @@
     "mbid": "7a42ae3e-bcb1-4cc6-a911-7435ac2c17f0",
     "links": {
       "bandcamp": "https://4vesta.bandcamp.com/",
-      "soundcloud": "https://soundcloud.com/vesta-342089413"
+      "soundcloud": "https://soundcloud.com/vesta-342089413",
+      "facebook": "https://www.facebook.com/vesta2017"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5600,7 +6109,10 @@
       "instagram": "https://www.instagram.com/vesterinenyhtyeineen/",
       "wikidata": "https://www.wikidata.org/wiki/Q5217076",
       "youtube": "https://www.youtube.com/@VesterinenYhtyeineen",
-      "wikipedia": "https://en.wikipedia.org/wiki/Vesterinen_Yhtyeineen"
+      "wikipedia": "https://en.wikipedia.org/wiki/Vesterinen_Yhtyeineen",
+      "lastfm": "https://www.last.fm/music/Vesterinen%2Byhtyeineen",
+      "facebook": "https://www.facebook.com/VesterinenYhtyeineen",
+      "songkick": "https://www.songkick.com/artists/2593716"
     },
     "fetched": "2026-11-19"
   },
@@ -5646,16 +6158,11 @@
       48
     ]
   },
-  "Vision": {
-    "genres": [
-      "hardcore",
-      "hardcore punk",
-      "punk"
-    ],
-    "display": "Vision",
-    "mbid": null,
+  "Vision 2000": {
+    "genres": [],
+    "display": "Vision 2000",
+    "mbid": "98e6baa4-169a-4ac8-b8bb-cf72196e5277",
     "links": {},
-    "fetched": "2026-11-29",
     "eventIds": [
       252
     ]
@@ -5667,7 +6174,8 @@
     "display": "Voimaryhmä",
     "mbid": "1294860b-51ec-4b34-8b77-132195239ba0",
     "links": {
-      "discogs": "https://www.discogs.com/artist/1877612"
+      "discogs": "https://www.discogs.com/artist/1877612",
+      "facebook": "https://www.facebook.com/pages/Voimaryhm%C3%A4-official/171797786183336"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5695,7 +6203,14 @@
       "tidal": "https://tidal.com/artist/1627",
       "wikidata": "https://www.wikidata.org/wiki/Q4412530",
       "youtube": "https://www.youtube.com/channel/UCJDXxj-e-yCBUDd6sziE-lA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Von_Hertzen_Brothers"
+      "wikipedia": "https://en.wikipedia.org/wiki/Von_Hertzen_Brothers",
+      "bandsintown": "https://www.bandsintown.com/a/9309",
+      "lastfm": "https://www.last.fm/music/Von+Hertzen+Brothers",
+      "genius": "https://genius.com/artists/Von-hertzen-brothers",
+      "rateYourMusic": "https://rateyourmusic.com/artist/von-hertzen-brothers",
+      "x": "https://twitter.com/VHBROZ",
+      "facebook": "https://www.facebook.com/vonhertzenbrothersofficial",
+      "songkick": "https://www.songkick.com/artists/489396"
     },
     "fetched": "2026-11-19"
   },
@@ -5734,7 +6249,11 @@
       "tidal": "https://tidal.com/artist/4330506",
       "wikidata": "https://www.wikidata.org/wiki/Q4053098",
       "youtube": "https://www.youtube.com/channel/UC7daCsikke2DDjSG27xcOWw",
-      "wikipedia": "https://fi.wikipedia.org/wiki/Whispered"
+      "wikipedia": "https://fi.wikipedia.org/wiki/Whispered",
+      "lastfm": "https://www.last.fm/music/Whispered",
+      "rateYourMusic": "https://rateyourmusic.com/artist/whispered",
+      "x": "https://twitter.com/whisperedmetal",
+      "facebook": "https://www.facebook.com/whisperedband"
     },
     "fetched": "2026-11-21",
     "eventIds": [
@@ -5805,7 +6324,12 @@
       "metalArchives": "https://www.metal-archives.com/bands/Wyatt_E./3540399604",
       "instagram": "https://www.instagram.com/wyattdoom/",
       "soundcloud": "https://soundcloud.com/wyattdoom",
-      "youtube": "https://www.youtube.com/channel/UCRMabY61yi7Ay66Fg4AWduw"
+      "youtube": "https://www.youtube.com/channel/UCRMabY61yi7Ay66Fg4AWduw",
+      "bandsintown": "https://www.bandsintown.com/a/2971604",
+      "lastfm": "https://www.last.fm/music/Wyatt+E.",
+      "rateYourMusic": "https://rateyourmusic.com/artist/wyatt-e",
+      "facebook": "https://www.facebook.com/Wyattdoom",
+      "songkick": "https://www.songkick.com/artists/8814644"
     },
     "fetched": "2026-11-19"
   }

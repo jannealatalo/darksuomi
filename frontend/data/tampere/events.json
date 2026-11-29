@@ -603,7 +603,9 @@
       "Kinnuset"
     ],
     "genres": [
-      "rock"
+      "punk",
+      "punk rock",
+      "suomipunk"
     ]
   },
   {
@@ -763,7 +765,10 @@
     "artists": [
       "Pihlaja"
     ],
-    "genres": []
+    "genres": [
+      "pop",
+      "finnish pop"
+    ]
   },
   {
     "artist": "AEONIAN SORROW (FI/GR), AS THE SUN FALLS (FI), HALLS OF OBLIVION (DE)",
@@ -827,7 +832,7 @@
     "status": "sold out"
   },
   {
-    "artist": "BACK TO PLAN A : A Solidarity show : Hautaustoimisto, Loppuromahdus, ’áháchí",
+    "artist": "Back to Plan A – Solidarity show: Hautaustoimisto, Loppuromahdus, ’áháchí",
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
     "date": "2026-12-05T17:30:00",
@@ -837,11 +842,14 @@
     "room": "Terassi Pub Yläkerta",
     "id": 107,
     "artists": [
-      "A Solidarity show",
+      "Hautaustoimisto",
       "Loppuromahdus",
       "’áháchí"
     ],
-    "genres": []
+    "genres": [
+      "hardcore punk",
+      "hc punk"
+    ]
   },
   {
     "artist": "BÄMÄ -levynjulkaisu + Jumiset muijat ry",
@@ -901,12 +909,13 @@
     "eventUrl": "https://glivelab.fi/tampere/events/julma-henri-p-o-l-a-r-i-s-live-2026-steen1-6a97b41ccbce2b529c44411d/",
     "id": 120,
     "artists": [
-      "P O L A R I S LIVE",
+      "Julma Henri",
       "Steen1"
     ],
     "genres": [
-      "rap",
       "hip hop",
+      "rap",
+      "underground hip-hop",
       "political"
     ]
   },
@@ -1655,19 +1664,12 @@
     "id": 252,
     "artists": [
       "Kuolema-duo",
-      "Vision",
+      "Vision 2000",
       "Tähdet & Don",
       "Sado Mode",
       "Saara Heikkilä & Saki Yokayama"
     ],
     "genres": [
-      "hardcore",
-      "hardcore punk",
-      "punk",
-      "dubstep",
-      "pop punk",
-      "pop-punk",
-      "rock",
       "harsh ebm",
       "aggrotech",
       "ebm"
@@ -2299,10 +2301,7 @@
     "artists": [
       "Anu Keronen & Saturnus"
     ],
-    "genres": [
-      "doom metal",
-      "death doom metal"
-    ]
+    "genres": []
   },
   {
     "artist": "Micke Björklöf & Blue Strip - 35-vuotisjuhlakonsertti",
@@ -2464,7 +2463,10 @@
     "artists": [
       "Geoff Tate’s Operation Mindcrime"
     ],
-    "genres": []
+    "genres": [
+      "progressive metal",
+      "heavy metal"
+    ]
   },
   {
     "artist": "Aili Ikonen",
@@ -2524,10 +2526,13 @@
     "eventUrl": "https://glivelab.fi/tampere/events/ylva-haru-10-vuotisjuhlakiertue-nicholas-francett-6ac7a456fdabdd84b296063c/",
     "id": 146,
     "artists": [
-      "10-vuotisjuhlakiertue",
+      "Ylva Haru",
       "Nicholas Francett"
     ],
-    "genres": []
+    "genres": [
+      "singer-songwriter",
+      "folk pop"
+    ]
   },
   {
     "artist": "Tampere Filharmonia esittää: Filharmonikot jazzklubitunnelmissa",
@@ -2796,9 +2801,7 @@
     "genres": [
       "rockabilly",
       "rock & roll",
-      "rock n roll",
-      "rock",
-      "punk"
+      "rock n roll"
     ]
   },
   {
@@ -2989,7 +2992,7 @@
     ]
   },
   {
-    "artist": "Pussy Riot: Riot Days + New Age Doom",
+    "artist": "Pussy Riot, New Age Doom",
     "venue": "G Livelab Tampere",
     "city": "Tampere",
     "date": "2027-03-04T19:00:00",
@@ -2997,10 +3000,12 @@
     "eventUrl": "https://glivelab.fi/tampere/events/pussy-riot-riot-days-new-age-doom-6ac393abf64d5bd670d5e5d7/",
     "id": 153,
     "artists": [
-      "Riot Days",
+      "Pussy Riot",
       "New Age Doom"
     ],
     "genres": [
+      "punk",
+      "riot grrrl",
       "experimental"
     ]
   },
@@ -3055,10 +3060,13 @@
     "eventUrl": "https://glivelab.fi/tampere/events/jonna-tervomaa-talvehtijat-kanerva-6ae9fcf30472b55b86839138/",
     "id": 155,
     "artists": [
-      "Talvehtijat",
+      "Jonna Tervomaa",
       "Kanerva"
     ],
-    "genres": []
+    "genres": [
+      "pop",
+      "rock"
+    ]
   },
   {
     "artist": "Sakke Kotilainen & Focus",
@@ -3075,11 +3083,7 @@
     "artists": [
       "Sakke Kotilainen & Focus"
     ],
-    "genres": [
-      "progressive rock",
-      "classic rock",
-      "rock"
-    ]
+    "genres": []
   },
   {
     "artist": "Laura Voutilainen – Kerran Keväällä 2",
@@ -3876,7 +3880,11 @@
     "artists": [
       "Pelle Miljoona & Pispala Punks"
     ],
-    "genres": []
+    "genres": [
+      "punk",
+      "punk rock",
+      "suomipunk"
+    ]
   },
   {
     "artist": "IN FLAMES – EUROPEAN TOUR 2027",

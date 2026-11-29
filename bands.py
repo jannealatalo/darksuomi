@@ -2,7 +2,8 @@
 """
 Band directory for Dark Suomi: every band with a gig, upcoming or past, with links to
 their music on Spotify, Bandcamp, SoundCloud, Tidal, Apple Music, Deezer,
-YouTube, Discogs, Metal Archives, homepage and Instagram.
+YouTube, Discogs, Metal Archives, homepage, Instagram, Facebook, X,
+TikTok, Last.fm, Songkick, Bandsintown, Rate Your Music and Genius.
 
 Links come from MusicBrainz ("url-rels": the official links the MusicBrainz
 community has attached to an artist). If MusicBrainz has no Spotify link, an
@@ -106,6 +107,22 @@ def classify(url: str, rel_type: str) -> str | None:
         return "metalArchives"
     if host == "instagram.com":
         return "instagram"
+    if host in ("facebook.com", "m.facebook.com"):
+        return "facebook"
+    if host in ("twitter.com", "x.com", "mobile.twitter.com"):
+        return "x"
+    if host == "tiktok.com":
+        return "tiktok"
+    if host == "last.fm" or host.startswith("lastfm."):
+        return "lastfm"
+    if host == "songkick.com":
+        return "songkick"
+    if host == "bandsintown.com":
+        return "bandsintown"
+    if host == "rateyourmusic.com":
+        return "rateYourMusic"
+    if host == "genius.com":
+        return "genius"
     if host.endswith("wikipedia.org"):
         return "wikipedia"
     if host == "wikidata.org":
@@ -197,8 +214,13 @@ def band_names_by_event(events: list[dict], genre_cache: dict) -> dict[str, list
         for name in event.get("artists") or []:
             # "Blues Pills & Graveyard" was looked up as two bands.
             entry = genre_cache.get(name, {})
-            names = ([n.strip() for n in name.split(" & ")]
-                     if entry.get("source") == "notfound" and " & " in name else [name])
+            names = [name]
+            if entry.get("source") == "notfound" and " & " in name:
+                parts = [n.strip() for n in name.split(" & ")]
+                # Only when the first part is known ("Kauko Röyhkä & Voimaeläin");
+                # "Tähdet & Don" is one act, not some other "Don".
+                if genre_cache.get(parts[0], {}).get("source") in ("lastfm", "musicbrainz"):
+                    names = parts
             for n in names:
                 if genre_cache.get(n, {}).get("source") in ("lastfm", "musicbrainz"):
                     bands.setdefault(n, []).append(event["id"])

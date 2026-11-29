@@ -222,7 +222,8 @@ def parse_title(title: str) -> list[dict]:
         part = re.sub(r"\s+(tour|x-mas special|special)\b.*$", "", part, flags=re.I)
         part = re.sub(r"\s+\S*-?kiertue\b.*$", "", part, flags=re.I)  # Finnish "tour"
         part = re.sub(r"\s+\d{1,2}\.\d{1,2}\.(?:\d{2,4})?$", "", part)  # "… 18.3.2027"
-        part = re.sub(r"\s+\d{4}$", "", part)
+        # This year or near it ("… 2026"), not a name like "Vision 2000".
+        part = re.sub(r"\s+20[2-3]\d$", "", part)
         # "levyjulkkarit", "-konsertti", "-hyväntekeväisyyskonsertti", "joulukonsertti"
         # (not "Wieniläiskonsertti" alone, which is the whole show name)
         part = re.sub(r"\s+(?:-?levyjulkkarit|-?konsertti|-\S+konsertti|joulukonsertti)$",
@@ -371,8 +372,10 @@ def resolve_artist(act: dict, cache: dict, overrides: dict, refresh: bool) -> tu
     """Return (display name, tags) for one act, splitting on '&' if needed."""
     name = act["name"]
 
-    if name in overrides:
-        return name, overrides[name].get("genres", [])
+    # Overrides match regardless of case ("NICK CAVEA SUOMEKSI").
+    key = next((k for k in overrides if k.casefold() == name.casefold()), None)
+    if key:
+        return name, overrides[key].get("genres", [])
     if len(_norm(name)) <= 2:
         # "F", "M": far too ambiguous to look up; the venue's genre is used.
         return name, []
@@ -391,10 +394,15 @@ def resolve_artist(act: dict, cache: dict, overrides: dict, refresh: bool) -> tu
     if entry["source"] != "notfound" or "&" not in name:
         return name, tidy(entry["tags"])
 
-    # "Blues Pills & Graveyard" -> two artists.
+    # "Blues Pills & Graveyard" -> two artists; "Kauko Röyhkä & Voimaeläin"
+    # -> the known first one. Only when the first part is known: in
+    # "Tähdet & Don" (one act) an unrelated "Don" would be found.
+    subs = [get(sub) for sub in re.split(r"\s+&\s+", name)]
+    if subs[0]["source"] == "notfound":
+        return name, []
     tags = []
-    for sub in re.split(r"\s+&\s+", name):
-        tags += [t for t in tidy(get(sub)["tags"]) if t not in tags]
+    for sub in subs:
+        tags += [t for t in tidy(sub["tags"]) if t not in tags]
     return name, tags
 
 
@@ -466,6 +474,15 @@ def _covered_tags(name: str, loose: bool, cache: dict, overrides: dict, refresh:
     return []
 
 
+def _known(name: str, cache: dict, overrides: dict, refresh: bool = False) -> bool:
+    """Is this a known artist (a hand-checked override, or found by a lookup)?"""
+    if any(k.casefold() == name.casefold() for k in overrides):
+        return True
+    if name not in cache:
+        resolve_artist({"name": name, "country": None}, cache, overrides, refresh)
+    return cache.get(name, {}).get("source", "notfound") != "notfound"
+
+
 def gig_tags(title: str, cache: dict, overrides: dict,
              refresh: bool = False) -> tuple[list[str], list[str]]:
     """
@@ -473,9 +490,18 @@ def gig_tags(title: str, cache: dict, overrides: dict,
     Y", "Y Tribute") gets the covered bands' tags: the tribute act itself is
     rarely known to Last.fm, or is a namesake. Its own tags are the fallback.
     """
+    resolved = [(act, resolve_artist(act, cache, overrides, refresh))
+                for act in parse_title(title)]
+    # "Jonna Tervomaa: Talvehtijat + Kanerva": the colon rule took the part
+    # after the colon, but a known artist before it is the headliner and an
+    # unknown first name after it is the show's name.
+    m = re.match(r"^([^:,]+?)\s*:\s*\S", title)
+    if m and resolved and _known(resolved[0][0]["name"], cache, overrides) is False:
+        head = {"name": m.group(1).strip(), "country": None}
+        if head["name"] != resolved[0][1][0] and _known(head["name"], cache, overrides, refresh):
+            resolved[0] = (head, resolve_artist(head, cache, overrides, refresh))
     artists, tags = [], []
-    for act in parse_title(title):
-        name, act_tags = resolve_artist(act, cache, overrides, refresh)
+    for _act, (name, act_tags) in resolved:
         artists.append(name)
         tags += [t for t in act_tags if t not in tags]
     covered = []

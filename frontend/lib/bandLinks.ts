@@ -6,7 +6,8 @@
 export type LinkKind =
   | "spotify" | "bandcamp" | "soundcloud" | "tidal" | "apple" | "deezer"
   | "youtube" | "discogs" | "metalArchives" | "wikipedia" | "homepage"
-  | "instagram";
+  | "instagram" | "facebook" | "x" | "tiktok" | "lastfm" | "songkick"
+  | "bandsintown" | "rateYourMusic" | "genius";
 
 /** Labels in display order. */
 export const LINK_LABELS: [LinkKind, string][] = [
@@ -22,6 +23,14 @@ export const LINK_LABELS: [LinkKind, string][] = [
   ["wikipedia", "Wikipedia"],
   ["homepage", "Homepage"],
   ["instagram", "Instagram"],
+  ["facebook", "Facebook"],
+  ["x", "X"],
+  ["tiktok", "TikTok"],
+  ["lastfm", "Last.fm"],
+  ["songkick", "Songkick"],
+  ["bandsintown", "Bandsintown"],
+  ["rateYourMusic", "Rate Your Music"],
+  ["genius", "Genius"],
 ];
 
 /** "Ghosts on TV" -> "ghosts-on-tv": the band's anchor in /bands (#band-…). */

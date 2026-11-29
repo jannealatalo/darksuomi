@@ -1103,7 +1103,9 @@
       "Nick Cavea suomeksi"
     ],
     "genres": [
-      "pop"
+      "post-punk",
+      "alternative rock",
+      "singer-songwriter"
     ]
   },
   {
@@ -3977,11 +3979,7 @@
     "artists": [
       "Anna Airola & UMO Jazz Orchestra"
     ],
-    "genres": [
-      "jazz",
-      "big band",
-      "contemporary jazz"
-    ],
+    "genres": [],
     "starts": "17:00"
   },
   {
@@ -4972,9 +4970,10 @@
       "Hannaeerika"
     ],
     "genres": [
-      "european",
-      "singer songwriter",
-      "indie"
+      "indie",
+      "alternative",
+      "folk",
+      "singer songwriter"
     ]
   },
   {
@@ -6450,9 +6449,9 @@
       "Remedy"
     ],
     "genres": [
-      "hip hop",
-      "rap",
-      "wu-fam"
+      "melodic hard rock",
+      "hard rock",
+      "aor"
     ]
   },
   {
@@ -12919,15 +12918,28 @@
   },
   {
     "id": 80,
-    "artist": "REAPER FEST 2027",
+    "artist": "Reaper Fest 2027: Wolfheart, April Art, Parasite Inc, Hammer King, Suotana",
     "venue": "Tavastia Klubi",
     "city": "Helsinki",
     "date": "2027-09-17T00:00:00",
     "ticketUrl": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
     "artists": [
-      "REAPER FEST"
+      "Wolfheart",
+      "April Art",
+      "Parasite Inc",
+      "Hammer King",
+      "Suotana"
     ],
-    "genres": [],
+    "genres": [
+      "doom metal",
+      "melodic death metal",
+      "alternative metal",
+      "rock",
+      "hard rock",
+      "metal",
+      "heavy metal",
+      "power metal"
+    ],
     "room": "Tavastia-klubi",
     "detailsFetched": "2026-11-29"
   },

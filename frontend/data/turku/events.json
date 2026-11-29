@@ -657,9 +657,8 @@
       "VESALA"
     ],
     "genres": [
-      "jazz",
-      "free jazz",
-      "drums"
+      "finnish pop",
+      "pop"
     ]
   },
   {
@@ -771,7 +770,9 @@
     "genres": [
       "psychedelic rock",
       "funk rock",
-      "european"
+      "indie",
+      "alternative",
+      "folk"
     ]
   },
   {
@@ -922,7 +923,11 @@
       "SATU LII",
       "KARRI LEHTONEN & HAUTAJAISMUUSIKOT"
     ],
-    "genres": []
+    "genres": [
+      "post-punk",
+      "alternative rock",
+      "singer-songwriter"
+    ]
   },
   {
     "artist": "JULIET JONESIN SYDÄN",
@@ -1009,9 +1014,9 @@
       "Remedy"
     ],
     "genres": [
-      "hip hop",
-      "rap",
-      "wu-fam"
+      "melodic hard rock",
+      "hard rock",
+      "aor"
     ]
   },
   {
@@ -1445,7 +1450,7 @@
     ]
   },
   {
-    "artist": "PUSSY RIOT: RIOT DAYS + SUPPORT: NEW AGE DOOM",
+    "artist": "Pussy Riot, New Age Doom",
     "venue": "Logomo",
     "city": "Turku",
     "date": "2027-03-05T00:00:00",
@@ -1454,9 +1459,14 @@
     "room": "Teatro",
     "id": 27,
     "artists": [
-      "RIOT DAYS"
+      "Pussy Riot",
+      "New Age Doom"
     ],
-    "genres": []
+    "genres": [
+      "punk",
+      "riot grrrl",
+      "experimental"
+    ]
   },
   {
     "artist": "Apollon tribuutti-ilta: Leimavero: Topi Sorsakoski & Agents",
@@ -1535,7 +1545,11 @@
     "artists": [
       "F"
     ],
-    "genres": []
+    "genres": [
+      "pop rap",
+      "finnish hip hop",
+      "pop"
+    ]
   },
   {
     "artist": "Miljoonasade",

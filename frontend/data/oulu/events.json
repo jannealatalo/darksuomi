@@ -473,7 +473,7 @@
     ]
   },
   {
-    "artist": "Rotosrock",
+    "artist": "Rotosrock: Rebekka Holi, Lauri Sukanen, Old Men's Burden",
     "venue": "45 Special",
     "city": "Oulu",
     "date": "2026-12-05T20:00:00",
@@ -482,9 +482,15 @@
     "eventUrl": "https://45special.gapp.fi/event/6ad76a1300fccdf44ae94c48",
     "id": 5,
     "artists": [
-      "Rotosrock"
+      "Rebekka Holi",
+      "Lauri Sukanen",
+      "Old Men's Burden"
     ],
-    "genres": []
+    "genres": [
+      "indie",
+      "alternative",
+      "folk"
+    ]
   },
   {
     "artist": "GRAVEMARCH - Metal Night",
