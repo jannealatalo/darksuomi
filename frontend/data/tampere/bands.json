@@ -1340,11 +1340,23 @@
       "pop"
     ],
     "display": "F",
+    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7214455",
+      "spotify": "https://open.spotify.com/artist/38wI9qgPMb7FoMu2IrzXht",
+      "deezer": "https://www.deezer.com/artist/85769482",
+      "lastfm": "https://www.last.fm/music/F",
+      "genius": "https://genius.com/artists/F-fi",
+      "apple": "https://music.apple.com/us/artist/1523855831",
+      "facebook": "https://www.facebook.com/fvirallinen",
+      "instagram": "https://www.instagram.com/f_virallinen/",
+      "tidal": "https://tidal.com/artist/37049360",
+      "wikidata": "https://www.wikidata.org/wiki/Q47502692"
+    },
+    "fetched": "2026-11-29",
     "eventIds": [
       150
-    ],
-    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
-    "links": {}
+    ]
   },
   "Faarao)": {
     "genres": [],
@@ -1412,7 +1424,8 @@
   "FER": {
     "genres": [
       "pop",
-      "alternative pop"
+      "alternative pop",
+      "electropop"
     ],
     "display": "Fer",
     "mbid": "dda19e5f-d4e5-4a82-96a8-a902525e124f",
@@ -1501,36 +1514,6 @@
     "fetched": "2026-11-21",
     "eventIds": [
       52
-    ]
-  },
-  "Focus": {
-    "genres": [
-      "progressive rock",
-      "classic rock",
-      "rock"
-    ],
-    "display": "Focus",
-    "mbid": "821e11d6-cfec-44a7-9615-06a4e631c975",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/31208",
-      "spotify": "https://open.spotify.com/artist/0ifzzRKdmtgaHy9cfnnyCR",
-      "deezer": "https://www.deezer.com/artist/3344",
-      "apple": "https://music.apple.com/nl/artist/27054064",
-      "instagram": "https://www.instagram.com/focustheband50/",
-      "tidal": "https://tidal.com/artist/3639392",
-      "wikidata": "https://www.wikidata.org/wiki/Q288918",
-      "youtube": "https://www.youtube.com/channel/UCoOditDKABB0Gm34s5qgC5Q",
-      "wikipedia": "https://en.wikipedia.org/wiki/Focus_(band)",
-      "lastfm": "https://www.last.fm/music/Focus",
-      "genius": "https://genius.com/artists/Focus-band",
-      "rateYourMusic": "https://rateyourmusic.com/artist/focus",
-      "x": "https://twitter.com/Focustheband",
-      "facebook": "https://www.facebook.com/pages/Focus/104061072962860?rf=107871439236118",
-      "songkick": "https://www.songkick.com/artists/59719"
-    },
-    "fetched": "2026-11-23",
-    "eventIds": [
-      210
     ]
   },
   "Forced Humility": {
@@ -1679,6 +1662,19 @@
     "fetched": "2026-11-21",
     "eventIds": [
       100
+    ]
+  },
+  "Geoff Tate’s Operation Mindcrime": {
+    "genres": [
+      "progressive metal",
+      "heavy metal"
+    ],
+    "display": "Geoff Tate’s Operation Mindcrime",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-11-29",
+    "eventIds": [
+      10
     ]
   },
   "God’s Lonely Men": {
@@ -1912,6 +1908,22 @@
     "fetched": "2026-11-21",
     "eventIds": [
       167
+    ]
+  },
+  "Hautaustoimisto": {
+    "genres": [
+      "hardcore punk",
+      "hc punk"
+    ],
+    "display": "Hautaustoimisto",
+    "mbid": "fcc34f9a-0285-40cb-9e19-67fe68a0bfbc",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/072BSHYosPlgrThdHb1ZZZ",
+      "facebook": "https://www.facebook.com/profile.php?id=100075934121066"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      107
     ]
   },
   "HORNA": {
@@ -2280,6 +2292,30 @@
       239
     ]
   },
+  "Jonna Tervomaa": {
+    "genres": [
+      "pop",
+      "rock"
+    ],
+    "display": "Jonna Tervomaa",
+    "eventIds": [
+      155
+    ],
+    "mbid": "f9da4391-d307-4a49-8fe0-5859a20735a0",
+    "links": {
+      "bandcamp": "https://jonnat.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/199251",
+      "spotify": "https://open.spotify.com/artist/2oyp9901wXE4E3MLXlwznV",
+      "deezer": "https://www.deezer.com/artist/272597",
+      "apple": "https://music.apple.com/fi/artist/28452847",
+      "tidal": "https://tidal.com/artist/36535",
+      "wikidata": "https://www.wikidata.org/wiki/Q149578",
+      "youtube": "https://www.youtube.com/channel/UC9evAk51qNgoEAjQZRJprNw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Jonna_Tervomaa",
+      "facebook": "https://www.facebook.com/JonnaTervomaa"
+    },
+    "fetched": "2026-11-20"
+  },
   "Joonas Leppänen": {
     "genres": [],
     "display": "Joonas Leppänen",
@@ -2348,6 +2384,22 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/Jukka_Nousiainen"
     },
     "fetched": "2026-11-20"
+  },
+  "Julma Henri": {
+    "genres": [
+      "hip hop",
+      "rap",
+      "underground hip-hop"
+    ],
+    "display": "Julma-Henri",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/3Ua7hkwc1gdzoUBx0fdt8o"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      120
+    ]
   },
   "KAIDE LUUKKONEN": {
     "genres": [
@@ -2671,7 +2723,8 @@
   "Kusti": {
     "genres": [
       "rock",
-      "metal"
+      "metal",
+      "supergroup"
     ],
     "display": "Kusti",
     "mbid": null,
@@ -2875,7 +2928,8 @@
   "Lily Löwe": {
     "genres": [
       "hard rock",
-      "screamo"
+      "screamo",
+      "female vocal"
     ],
     "display": "Lily Löwe",
     "mbid": "c2b81e84-26b2-460a-91f7-b139e65bb550",
@@ -3717,7 +3771,7 @@
       "hip hop",
       "electronic"
     ],
-    "display": "NonexX",
+    "display": "nonexx",
     "mbid": null,
     "links": {},
     "fetched": "2026-11-21",
@@ -4275,6 +4329,36 @@
     },
     "fetched": "2026-11-19"
   },
+  "Pussy Riot": {
+    "genres": [
+      "punk",
+      "riot grrrl"
+    ],
+    "display": "Pussy Riot",
+    "eventIds": [
+      153
+    ],
+    "mbid": "631e3bc5-428a-432b-87f7-5d357a007fc0",
+    "links": {
+      "bandcamp": "https://pussyriot.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/2823210",
+      "spotify": "https://open.spotify.com/artist/2hThsqaVEAWhWPBXnaOfB9",
+      "deezer": "https://www.deezer.com/artist/4398019",
+      "homepage": "https://pussyriot.love/",
+      "apple": "https://music.apple.com/gb/artist/515935989",
+      "instagram": "https://www.instagram.com/pussyriot/",
+      "soundcloud": "https://soundcloud.com/pussy-riot",
+      "tidal": "https://tidal.com/artist/6099057",
+      "wikidata": "https://www.wikidata.org/wiki/Q7551",
+      "youtube": "https://www.youtube.com/channel/UCQYcCfKYfYMcuCsem8z5CyQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pussy_Riot",
+      "genius": "https://genius.com/artists/Pussy-riot",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pussy_riot_f1",
+      "x": "https://twitter.com/pussyrrriot",
+      "facebook": "https://www.facebook.com/wearepussyriot"
+    },
+    "fetched": "2026-11-20"
+  },
   "Puuluup": {
     "genres": [
       "folk"
@@ -4388,7 +4472,8 @@
   "Raskasta Joulua": {
     "genres": [
       "metal",
-      "power metal"
+      "power metal",
+      "heavy metal"
     ],
     "display": "Raskasta Joulua",
     "eventIds": [
@@ -4546,7 +4631,8 @@
   "Romantica": {
     "genres": [
       "romantics",
-      "romantica"
+      "romantica",
+      "folk"
     ],
     "display": "Romantica",
     "mbid": "477d267c-720b-45bd-8a4b-9c1d029c132e",
@@ -4726,40 +4812,6 @@
     "fetched": "2026-11-21",
     "eventIds": [
       57
-    ]
-  },
-  "Saturnus": {
-    "genres": [
-      "doom metal",
-      "death doom metal"
-    ],
-    "display": "Saturnus",
-    "mbid": "b1453649-6ff6-44bf-a71c-9e6062298c7e",
-    "links": {
-      "bandcamp": "https://saturnus-official.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/468181",
-      "spotify": "https://open.spotify.com/artist/7HY8HFHBM9zrY5R9rlY3Id",
-      "deezer": "https://www.deezer.com/artist/194121",
-      "homepage": "https://saturnus.dk/",
-      "metalArchives": "https://www.metal-archives.com/bands/Saturnus/3540",
-      "apple": "https://music.apple.com/dk/artist/141939727",
-      "instagram": "https://www.instagram.com/saturnusbandofficial/",
-      "soundcloud": "https://soundcloud.com/saturnusmusic",
-      "tidal": "https://tidal.com/artist/3624151",
-      "wikidata": "https://www.wikidata.org/wiki/Q187681",
-      "youtube": "https://www.youtube.com/channel/UCaQFg8vdOdD7lELv1EhoMGA",
-      "wikipedia": "https://en.wikipedia.org/wiki/Saturnus_(band)",
-      "bandsintown": "https://www.bandsintown.com/a/20070",
-      "lastfm": "https://www.last.fm/music/Saturnus",
-      "genius": "https://genius.com/artists/Saturnus",
-      "rateYourMusic": "https://rateyourmusic.com/artist/saturnus",
-      "x": "https://twitter.com/saturnusdk",
-      "facebook": "https://www.facebook.com/saturnusofficial",
-      "songkick": "https://www.songkick.com/artists/370886"
-    },
-    "fetched": "2026-11-23",
-    "eventIds": [
-      207
     ]
   },
   "Screaming Thunders": {
@@ -5472,7 +5524,8 @@
   "Tamikrest": {
     "genres": [
       "desert blues",
-      "african"
+      "african",
+      "world"
     ],
     "display": "Tamikrest",
     "mbid": "57b481d3-b44a-4573-9fce-2c2e21710912",
@@ -5666,21 +5719,6 @@
       "songkick": "https://www.songkick.com/artists/335046"
     },
     "fetched": "2026-11-19"
-  },
-  "The Rockers": {
-    "genres": [
-      "rock",
-      "punk"
-    ],
-    "display": "The Rockers",
-    "mbid": "a11e897a-3dec-4309-a6a6-0bb86356f962",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/4505867"
-    },
-    "fetched": "2026-11-21",
-    "eventIds": [
-      12
-    ]
   },
   "Throat": {
     "genres": [
@@ -6147,6 +6185,7 @@
     "display": "Vision 2000",
     "mbid": "98e6baa4-169a-4ac8-b8bb-cf72196e5277",
     "links": {},
+    "fetched": "2026-11-29",
     "eventIds": [
       252
     ]
@@ -6316,5 +6355,26 @@
       "songkick": "https://www.songkick.com/artists/8814644"
     },
     "fetched": "2026-11-19"
+  },
+  "Ylva Haru": {
+    "genres": [
+      "singer-songwriter",
+      "folk pop"
+    ],
+    "display": "Ylva Haru",
+    "mbid": "f001ed15-1b3b-48f8-b658-a3de86109606",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/5807827",
+      "spotify": "https://open.spotify.com/artist/5kPC48lvYkLbKkXbbVWees",
+      "lastfm": "https://www.last.fm/music/Ylva+Haru",
+      "homepage": "https://www.ylvaharu.fi/",
+      "facebook": "https://www.facebook.com/ylvaharu",
+      "instagram": "https://www.instagram.com/ylvaharu/",
+      "youtube": "https://www.youtube.com/channel/UCT_r-pF4Yay4pMqvy62g4aw"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      146
+    ]
   }
 }

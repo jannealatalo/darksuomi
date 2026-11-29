@@ -1884,6 +1884,33 @@
       8
     ]
   },
+  "Rebekka Holi": {
+    "genres": [
+      "indie",
+      "alternative",
+      "folk"
+    ],
+    "display": "Rebekka Holi",
+    "eventIds": [
+      5
+    ],
+    "mbid": "f17c5859-eff3-4971-b0c3-72393742079b",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7741853",
+      "spotify": "https://open.spotify.com/artist/0uACwCp0rmoGj8uQUkP8o1",
+      "deezer": "https://www.deezer.com/artist/14718861",
+      "apple": "https://music.apple.com/gb/artist/1497870453",
+      "instagram": "https://www.instagram.com/rebekkaholi/",
+      "soundcloud": "https://soundcloud.com/rebekkaholi",
+      "tidal": "https://tidal.com/artist/9793985",
+      "wikidata": "https://www.wikidata.org/wiki/Q124610933",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Rebekka_Holi",
+      "genius": "https://genius.com/artists/Rebekka-holi",
+      "facebook": "https://www.facebook.com/rebekkaholiartisti",
+      "tiktok": "https://www.tiktok.com/@rebekkaholi"
+    },
+    "fetched": "2026-11-21"
+  },
   "RIASA": {
     "genres": [
       "metal",
@@ -2016,7 +2043,8 @@
   "Sokar": {
     "genres": [
       "electronic",
-      "electro"
+      "electro",
+      "electro rave"
     ],
     "display": "SoKaR",
     "mbid": "1027b457-726a-4446-85d1-6fa2c0e4dc4c",

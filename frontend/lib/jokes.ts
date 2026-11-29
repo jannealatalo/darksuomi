@@ -98,7 +98,6 @@ export const NO_COOKIE_JOKES = [
   "Cookies: none. Salmiakki: bring your own.",
   "No newsletter pop-up either. Darkness doesn't nag.",
   "The only thing following you here is the bassline.",
-  "No cookies were harmed in the making of this website.",
   "Ad-free, like a forest at 3 am in January.",
   "No algorithm, just a list. Revolutionary.",
 ];

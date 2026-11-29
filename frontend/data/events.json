@@ -2915,7 +2915,7 @@
     ]
   },
   {
-    "artist": "Helsinki Ilman Natseja 10 V: Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-PÃ¤Ã¤, Orvokki",
+    "artist": "Helsinki Ilman Natseja 10 V: Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2026-12-05T18:30:00",
@@ -2928,7 +2928,7 @@
       "Kukkatalo",
       "Asla Jo",
       "Mary Ann Hawkins",
-      "Teini-PÃ¤Ã¤",
+      "Teini-Pää",
       "Orvokki"
     ],
     "genres": [
@@ -2937,6 +2937,8 @@
       "surf rock",
       "surf",
       "instrumental",
+      "pop punk",
+      "wuss punk",
       "electropop",
       "art pop"
     ]
@@ -6133,7 +6135,7 @@
     ]
   },
   {
-    "artist": "Bad Apples plays Guns Nâ Roses + Museo plays Muse",
+    "artist": "Bad Apples plays Guns N’ Roses + Museo plays Muse",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2027-01-09T19:00:00",

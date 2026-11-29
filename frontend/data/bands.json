@@ -830,6 +830,40 @@
     },
     "fetched": "2026-11-20"
   },
+  "April Art": {
+    "genres": [
+      "alternative metal",
+      "rock",
+      "hard rock"
+    ],
+    "display": "April Art",
+    "mbid": "5f45af19-a744-4495-82b6-744c5a41f2ca",
+    "links": {
+      "bandcamp": "https://aprilart.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/11442497",
+      "discogs": "https://www.discogs.com/artist/7169460",
+      "spotify": "https://open.spotify.com/artist/5SIU6vqESwt2muetzRSX7f",
+      "deezer": "https://www.deezer.com/artist/7426884",
+      "lastfm": "https://www.last.fm/music/April+Art",
+      "genius": "https://genius.com/artists/April-art",
+      "homepage": "https://www.aprilart.de/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/april-art",
+      "apple": "https://music.apple.com/de/artist/960840600",
+      "x": "https://twitter.com/AprilArtBand",
+      "facebook": "https://www.facebook.com/aprilartband",
+      "instagram": "https://www.instagram.com/AprilArtBand/",
+      "tiktok": "https://www.tiktok.com/@aprilart.official",
+      "songkick": "https://www.songkick.com/artists/9061394",
+      "soundcloud": "https://soundcloud.com/aprilart",
+      "tidal": "https://tidal.com/artist/6466153",
+      "wikidata": "https://www.wikidata.org/wiki/Q108085736",
+      "youtube": "https://www.youtube.com/user/AprilArtBand"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      80
+    ]
+  },
   "Armoton": {
     "genres": [],
     "display": "Armoton",
@@ -1178,7 +1212,8 @@
   "Baby Lasagna": {
     "genres": [
       "rock",
-      "pop punk"
+      "pop punk",
+      "techno"
     ],
     "display": "Baby Lasagna",
     "eventIds": [
@@ -2369,7 +2404,8 @@
   "Dead Poet Society": {
     "genres": [
       "alternative rock",
-      "rock"
+      "rock",
+      "blues rock"
     ],
     "display": "DEAD POET SOCIETY",
     "eventIds": [
@@ -2501,7 +2537,8 @@
   "Despiser": {
     "genres": [
       "death metal",
-      "metal"
+      "metal",
+      "melodic death metal"
     ],
     "display": "Despiser",
     "eventIds": [
@@ -3008,7 +3045,8 @@
   "Emilia Sisco": {
     "genres": [
       "reggae",
-      "blues"
+      "blues",
+      "soul"
     ],
     "display": "Emilia Sisco",
     "mbid": "17ccecff-de7a-465a-aeab-9f7f96a48464",
@@ -3232,11 +3270,23 @@
       "pop"
     ],
     "display": "F",
+    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7214455",
+      "spotify": "https://open.spotify.com/artist/38wI9qgPMb7FoMu2IrzXht",
+      "deezer": "https://www.deezer.com/artist/85769482",
+      "lastfm": "https://www.last.fm/music/F",
+      "genius": "https://genius.com/artists/F-fi",
+      "apple": "https://music.apple.com/us/artist/1523855831",
+      "facebook": "https://www.facebook.com/fvirallinen",
+      "instagram": "https://www.instagram.com/f_virallinen/",
+      "tidal": "https://tidal.com/artist/37049360",
+      "wikidata": "https://www.wikidata.org/wiki/Q47502692"
+    },
+    "fetched": "2026-11-29",
     "eventIds": [
       393
-    ],
-    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
-    "links": {}
+    ]
   },
   "Face Yourself": {
     "genres": [
@@ -4079,6 +4129,25 @@
       "songkick": "https://www.songkick.com/artists/1409695"
     },
     "fetched": "2026-11-19"
+  },
+  "Hammer King": {
+    "genres": [
+      "heavy metal",
+      "power metal"
+    ],
+    "display": "Hammer King",
+    "mbid": "03ecca06-9c73-41b5-a068-cc6c47aacffa",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4403328",
+      "homepage": "http://www.hammer-king.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Hammer_King/3540395840",
+      "facebook": "https://www.facebook.com/thehammerking",
+      "spotify": "https://open.spotify.com/artist/2tcBSFExl1h7oADhE85NXT"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      80
+    ]
   },
   "Hanad Bandz": {
     "genres": [
@@ -5069,7 +5138,8 @@
   "JAMES MARRIOTT": {
     "genres": [
       "power pop",
-      "alternative rock"
+      "alternative rock",
+      "indie rock"
     ],
     "display": "James Marriott",
     "mbid": "afe148c6-63ed-43c7-9db1-36fb7c87a44f",
@@ -7719,7 +7789,8 @@
   "MOON WALKER": {
     "genres": [
       "rock",
-      "alternative rock"
+      "alternative rock",
+      "garage rock"
     ],
     "display": "Moon Walker",
     "mbid": "5c4c2df9-63ba-4605-a965-5ea11db27cf5",
@@ -8057,6 +8128,22 @@
     "fetched": "2026-11-23",
     "eventIds": [
       538
+    ]
+  },
+  "Nick Cavea suomeksi": {
+    "genres": [
+      "post-punk",
+      "alternative rock",
+      "singer-songwriter"
+    ],
+    "display": "Nick Cavea suomeksi",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/0lAainP039EhZAMn4SgaOc"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      289
     ]
   },
   "Nickelback": {
@@ -8602,6 +8689,32 @@
     },
     "fetched": "2026-11-20"
   },
+  "Parasite Inc": {
+    "genres": [
+      "melodic death metal",
+      "metal"
+    ],
+    "display": "Parasite Inc.",
+    "mbid": "2e0fe7d5-89aa-46a8-9857-aa99d06abb2b",
+    "links": {
+      "bandcamp": "https://parasiteinc.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3585017",
+      "spotify": "https://open.spotify.com/artist/54T3fmk25giTpL4mBmqIHy",
+      "deezer": "https://www.deezer.com/artist/3078761",
+      "homepage": "http://www.parasiteinc.de/",
+      "metalArchives": "https://www.metal-archives.com/bands/Parasite_Inc./3540297223",
+      "x": "https://twitter.com/parasiteinc",
+      "soundcloud": "https://soundcloud.com/parasite-inc",
+      "apple": "https://music.apple.com/de/artist/349342482",
+      "tidal": "https://tidal.com/artist/4719754",
+      "wikidata": "https://www.wikidata.org/wiki/Q17144622",
+      "youtube": "https://www.youtube.com/channel/UCEafZFdFUbWhEPCaLhe93qA"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      80
+    ]
+  },
   "Pardon": {
     "genres": [],
     "display": "Pardon",
@@ -8996,7 +9109,8 @@
   "Pothamus": {
     "genres": [
       "post-metal",
-      "post-rock"
+      "post-rock",
+      "sludge"
     ],
     "display": "pothamus",
     "eventIds": [
@@ -9329,7 +9443,8 @@
   "Raskasta Joulua": {
     "genres": [
       "metal",
-      "power metal"
+      "power metal",
+      "heavy metal"
     ],
     "display": "Raskasta Joulua",
     "eventIds": [
@@ -9553,11 +9668,18 @@
       "aor"
     ],
     "display": "Remedy",
+    "mbid": "160d0963-355d-4183-a451-b2e56b149a6c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/12245791",
+      "homepage": "https://remedymusicsweden.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/remedy-4",
+      "facebook": "https://www.facebook.com/Remedymusicsweden",
+      "spotify": "https://open.spotify.com/artist/0Z5hmVxMatrIWgNi989seP"
+    },
+    "fetched": "2026-11-29",
     "eventIds": [
       120
-    ],
-    "mbid": "160d0963-355d-4183-a451-b2e56b149a6c",
-    "links": {}
+    ]
   },
   "Ricky-Tick Big Band": {
     "genres": [
@@ -11088,6 +11210,33 @@
     "links": {},
     "fetched": "2026-11-20"
   },
+  "Suotana": {
+    "genres": [
+      "melodic death metal"
+    ],
+    "display": "Suotana",
+    "mbid": "d17ce3c9-4e95-4c34-ba66-b7a7d9ee15c8",
+    "links": {
+      "bandcamp": "https://suotana.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/5193748",
+      "spotify": "https://open.spotify.com/artist/3hGRvDW3UnwxI5OIsfwEGx",
+      "deezer": "https://www.deezer.com/artist/9024530",
+      "lastfm": "https://www.last.fm/music/Suotana",
+      "rateYourMusic": "https://rateyourmusic.com/artist/suotana",
+      "metalArchives": "https://www.metal-archives.com/bands/Suotana/3540377503",
+      "facebook": "https://www.facebook.com/Suotanaband",
+      "instagram": "https://www.instagram.com/suotanaofficial/",
+      "songkick": "https://www.songkick.com/artists/9483589",
+      "apple": "https://music.apple.com/fi/artist/1047599951",
+      "tidal": "https://tidal.com/artist/7286746",
+      "wikidata": "https://www.wikidata.org/wiki/Q53789374",
+      "youtube": "https://www.youtube.com/channel/UCWbfUay0MF0Sm89wQ2MjUIQ"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      80
+    ]
+  },
   "Superunknowns": {
     "genres": [],
     "display": "Superunknowns",
@@ -11283,7 +11432,8 @@
   },
   "Taemin": {
     "genres": [
-      "k-pop"
+      "k-pop",
+      "pop"
     ],
     "display": "TAEMIN",
     "eventIds": [
@@ -11332,7 +11482,8 @@
   "Tamikrest": {
     "genres": [
       "desert blues",
-      "african"
+      "african",
+      "world"
     ],
     "display": "Tamikrest",
     "mbid": "57b481d3-b44a-4573-9fce-2c2e21710912",
@@ -11412,6 +11563,25 @@
     "fetched": "2026-11-24",
     "eventIds": [
       581
+    ]
+  },
+  "Teini-Pää": {
+    "genres": [
+      "pop punk",
+      "wuss punk"
+    ],
+    "display": "Teini-Pää",
+    "mbid": "59d0eebd-dbb2-4aa1-89d4-66bba6611a02",
+    "links": {
+      "bandcamp": "https://teinipaa.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/7473034",
+      "spotify": "https://open.spotify.com/artist/2zxGggWSxfoWtprihkzo8Q",
+      "homepage": "https://teinipaa.com/",
+      "wikidata": "https://www.wikidata.org/wiki/Q113394064"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      567
     ]
   },
   "Teleks": {
@@ -11842,7 +12012,8 @@
   "The Miracle": {
     "genres": [
       "hardcore",
-      "progressive rock"
+      "progressive rock",
+      "straight edge"
     ],
     "display": "The Miracle",
     "mbid": "a8ec32b6-7ef0-4692-9ff5-756a7721bd68",
@@ -12104,7 +12275,8 @@
   "Thurston Moore Group": {
     "genres": [
       "indie rock",
-      "psychedelic"
+      "psychedelic",
+      "experimental"
     ],
     "display": "Thurston Moore Group",
     "mbid": "8221912e-6c34-4b6e-9cf6-93e7084efd30",
@@ -12655,30 +12827,6 @@
       632
     ]
   },
-  "UMO Jazz Orchestra": {
-    "genres": [
-      "jazz",
-      "big band",
-      "contemporary jazz"
-    ],
-    "display": "UMO Jazz Orchestra",
-    "mbid": "dec63f48-67f3-4a72-8355-5a7fd846c1b5",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/253169",
-      "spotify": "https://open.spotify.com/artist/1tF1OoWEyzysLCCBRwzDc1",
-      "homepage": "http://umohelsinki.fi/",
-      "instagram": "https://www.instagram.com/umojazz/",
-      "wikidata": "https://www.wikidata.org/wiki/Q11899326",
-      "youtube": "https://www.youtube.com/channel/UCC4myVssb8iqjwuMvMk6iLQ",
-      "wikipedia": "https://en.wikipedia.org/wiki/UMO_Jazz_Orchestra",
-      "x": "https://twitter.com/UMOJazz",
-      "facebook": "https://www.facebook.com/umohelsinkijazzorchestra"
-    },
-    "fetched": "2026-11-23",
-    "eventIds": [
-      496
-    ]
-  },
   "Uncle Acid and The Deadbeats": {
     "genres": [
       "psychedelic rock",
@@ -13071,7 +13219,8 @@
   "VIKI": {
     "genres": [
       "noise",
-      "folk"
+      "folk",
+      "seljacka muzika"
     ],
     "display": "Viki",
     "mbid": "63c06057-698f-4127-9869-249e6345358e",
@@ -13494,6 +13643,40 @@
       "songkick": "https://www.songkick.com/artists/269984"
     },
     "fetched": "2026-11-19"
+  },
+  "Wolfheart": {
+    "genres": [
+      "doom metal",
+      "melodic death metal"
+    ],
+    "display": "Wolfheart",
+    "mbid": "92e110a1-3ac2-48a3-ab5f-95ad7971d6de",
+    "links": {
+      "bandcamp": "https://wolfheart.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/1088682",
+      "discogs": "https://www.discogs.com/artist/3560244",
+      "spotify": "https://open.spotify.com/artist/11EAP8MX0cfrW9lzkK424H",
+      "deezer": "https://www.deezer.com/artist/985619",
+      "lastfm": "https://www.last.fm/music/Wolfheart",
+      "genius": "https://genius.com/artists/Wolfheart",
+      "homepage": "https://www.wolfheartmetal.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/wolfheart-1",
+      "metalArchives": "https://www.metal-archives.com/bands/Wolfheart/3540371106",
+      "x": "https://twitter.com/WolfheartFIN",
+      "facebook": "https://www.facebook.com/WolfheartRealm",
+      "instagram": "https://www.instagram.com/wolfheartofficial/",
+      "tiktok": "https://www.tiktok.com/@wolfheartmetal",
+      "songkick": "https://www.songkick.com/artists/345497",
+      "soundcloud": "https://soundcloud.com/wolfheart-official",
+      "apple": "https://music.apple.com/fi/artist/299415200",
+      "tidal": "https://tidal.com/artist/3565134",
+      "wikidata": "https://www.wikidata.org/wiki/Q23045601",
+      "youtube": "https://www.youtube.com/channel/UCste4tubsIwXT_hscrbqs8Q"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      80
+    ]
   },
   "Wolfmen": {
     "genres": [],

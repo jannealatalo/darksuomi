@@ -134,6 +134,9 @@ def main() -> int:
     except requests.RequestException as e:
         print(f"✗ Could not fetch {VENUE}: {e}")
         return 1
+    # The server sends no charset, so requests would fall back to Latin-1
+    # and turn "Pää" into "PÃ¤Ã¤". The page is UTF-8.
+    resp.encoding = "utf-8"
     gigs = parse(resp.text, date.today())
     print(f"✓ Found {len(gigs)} upcoming gigs at {VENUE}")
     if not gigs:

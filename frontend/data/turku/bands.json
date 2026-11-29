@@ -580,11 +580,23 @@
       "pop"
     ],
     "display": "F",
+    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7214455",
+      "spotify": "https://open.spotify.com/artist/38wI9qgPMb7FoMu2IrzXht",
+      "deezer": "https://www.deezer.com/artist/85769482",
+      "lastfm": "https://www.last.fm/music/F",
+      "genius": "https://genius.com/artists/F-fi",
+      "apple": "https://music.apple.com/us/artist/1523855831",
+      "facebook": "https://www.facebook.com/fvirallinen",
+      "instagram": "https://www.instagram.com/f_virallinen/",
+      "tidal": "https://tidal.com/artist/37049360",
+      "wikidata": "https://www.wikidata.org/wiki/Q47502692"
+    },
+    "fetched": "2026-11-29",
     "eventIds": [
       87
-    ],
-    "mbid": "38035f62-d28e-4839-b848-f83291910f1e",
-    "links": {}
+    ]
   },
   "For My Pain...": {
     "genres": [
@@ -676,7 +688,7 @@
       "rock",
       "suomirock"
     ],
-    "display": "Haloo Helsinki!",
+    "display": "HALOO HELSINKI!",
     "mbid": "e80bb0ef-c6bb-4769-8d35-4904617c5704",
     "links": {
       "discogs": "https://www.discogs.com/artist/1606296",
@@ -1480,6 +1492,39 @@
     },
     "fetched": "2026-11-19"
   },
+  "New Age Doom": {
+    "genres": [
+      "experimental"
+    ],
+    "display": "New Age Doom",
+    "mbid": "df2a6328-e9ed-4016-b499-a018547c8779",
+    "links": {
+      "bandcamp": "https://newagedoom.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/7954946",
+      "spotify": "https://open.spotify.com/artist/6iU5QzSQAqgii8yIGQp0Ni",
+      "homepage": "http://www.newagedoom.com/"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      27
+    ]
+  },
+  "NICK CAVEA SUOMEKSI": {
+    "genres": [
+      "post-punk",
+      "alternative rock",
+      "singer-songwriter"
+    ],
+    "display": "NICK CAVEA SUOMEKSI",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/0lAainP039EhZAMn4SgaOc"
+    },
+    "fetched": "2026-11-29",
+    "eventIds": [
+      15
+    ]
+  },
   "Nightbird": {
     "genres": [
       "folk"
@@ -1750,6 +1795,36 @@
       110
     ]
   },
+  "Pussy Riot": {
+    "genres": [
+      "punk",
+      "riot grrrl"
+    ],
+    "display": "Pussy Riot",
+    "eventIds": [
+      27
+    ],
+    "mbid": "631e3bc5-428a-432b-87f7-5d357a007fc0",
+    "links": {
+      "bandcamp": "https://pussyriot.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/2823210",
+      "spotify": "https://open.spotify.com/artist/2hThsqaVEAWhWPBXnaOfB9",
+      "deezer": "https://www.deezer.com/artist/4398019",
+      "homepage": "https://pussyriot.love/",
+      "apple": "https://music.apple.com/gb/artist/515935989",
+      "instagram": "https://www.instagram.com/pussyriot/",
+      "soundcloud": "https://soundcloud.com/pussy-riot",
+      "tidal": "https://tidal.com/artist/6099057",
+      "wikidata": "https://www.wikidata.org/wiki/Q7551",
+      "youtube": "https://www.youtube.com/channel/UCQYcCfKYfYMcuCsem8z5CyQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pussy_Riot",
+      "genius": "https://genius.com/artists/Pussy-riot",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pussy_riot_f1",
+      "x": "https://twitter.com/pussyrrriot",
+      "facebook": "https://www.facebook.com/wearepussyriot"
+    },
+    "fetched": "2026-11-20"
+  },
   "Radio Supernova": {
     "genres": [
       "shoegaze",
@@ -1789,7 +1864,8 @@
   "Raskasta Joulua": {
     "genres": [
       "metal",
-      "power metal"
+      "power metal",
+      "heavy metal"
     ],
     "display": "Raskasta Joulua",
     "eventIds": [
@@ -1857,11 +1933,18 @@
       "aor"
     ],
     "display": "Remedy",
+    "mbid": "160d0963-355d-4183-a451-b2e56b149a6c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/12245791",
+      "homepage": "https://remedymusicsweden.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/remedy-4",
+      "facebook": "https://www.facebook.com/Remedymusicsweden",
+      "spotify": "https://open.spotify.com/artist/0Z5hmVxMatrIWgNi989seP"
+    },
+    "fetched": "2026-11-29",
     "eventIds": [
       111
-    ],
-    "mbid": "160d0963-355d-4183-a451-b2e56b149a6c",
-    "links": {}
+    ]
   },
   "Ropsu": {
     "genres": [],
@@ -2514,9 +2597,8 @@
   },
   "VESALA": {
     "genres": [
-      "jazz",
-      "free jazz",
-      "drums"
+      "finnish pop",
+      "pop"
     ],
     "display": "VESALA",
     "mbid": "15507f7d-3210-45a5-90bb-b5bd9fac27b9",
