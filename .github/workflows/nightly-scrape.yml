@@ -56,6 +56,13 @@ jobs:
     if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # Every step's script runs through .github/step.sh, which notes failed
+    # steps for the health report at the end (scraper_health.py).
+    defaults:
+      run:
+        shell: bash .github/step.sh {0}
+    env:
+      PYTHONUNBUFFERED: "1"
 
     steps:
       - uses: actions/checkout@v5
@@ -231,7 +238,7 @@ jobs:
           for city in tampere oulu turku; do
             for f in scraper_${city}_*.py; do
               [ -e "$f" ] || continue
-              python "$f" || echo "::warning::$f failed"
+              bash .github/step.sh --try python "$f"
             done
             python genres.py --city "$city"
           done
@@ -331,6 +338,18 @@ jobs:
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
         run: python discord_events.py --apply
+
+      - name: Scraper health report (emailed only when something failed)
+        # Failed steps tonight, and on Mondays the venues with no new gig in
+        # 30 days; keeps frontend/data/scraper-health.json. Runs even when an
+        # earlier step stopped the job.
+        if: always()
+        continue-on-error: true
+        env:
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python scraper_health.py "$RUNNER_TEMP/failed-steps.tsv"
 
       - name: Commit and push data
         run: |
