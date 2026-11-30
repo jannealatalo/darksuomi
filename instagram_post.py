@@ -82,6 +82,7 @@ BAND_FILES = {
     "turku": ROOT / "frontend" / "data" / "turku" / "bands.json",
 }
 MAX_TAGS = 20  # Instagram's limit of people tagged in one picture
+MAX_POST_TAGS = 30  # more in one post and Instagram refuses it (see picture_tags)
 TAG_X, TAG_STEP = 0.15, 0.2  # tags along the gig's line (shares of the width)
 MAX_VENUE_MENTIONS = 15  # in the caption, the venues with most gigs first
 
@@ -136,45 +137,65 @@ def week_gigs(start: date) -> dict[str, list[dict]]:
     return out
 
 
-def band_handles() -> dict[tuple[str, int], list[str]]:
-    """(site, event id) -> the Instagram handles of the gig's bands, from
-    the band directory's links."""
-    out: dict[tuple[str, int], list[str]] = {}
+def band_handles() -> dict[tuple[str, int], list[tuple[str, str]]]:
+    """(site, event id) -> [(band name, Instagram handle)] for the gig's
+    bands, from the band directory's links."""
+    out: dict[tuple[str, int], list[tuple[str, str]]] = {}
     for site, path in BAND_FILES.items():
-        for band in g.load_json(path, {}).values():
+        for key, band in g.load_json(path, {}).items():
             url = (band.get("links") or {}).get("instagram") or ""
             m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", url)
             if not m or m.group(1).lower() in ("p", "explore", "reel", "accounts"):
                 continue
+            name = band.get("display") or key
             for event_id in band.get("eventIds", []):
                 handles = out.setdefault((site, event_id), [])
-                if m.group(1).lower() not in handles:
-                    handles.append(m.group(1).lower())
+                if m.group(1).lower() not in (h for _, h in handles):
+                    handles.append((name, m.group(1).lower()))
     return out
 
 
-def picture_tags(pages: list[list[tuple]]) -> list[dict]:
-    """The bands to tag in each picture, placed on their gig's line:
-    [{"image": 1, "username": ..., "x": ..., "y": ..., "gig": ...}]."""
+def picture_tags(pages: list[list[tuple]]) -> tuple[list[dict], list[dict]]:
+    """The bands to tag, placed on their gig's line, and the ones left out:
+    ([{"image": 1, "username": ..., "x": ..., "y": ..., "gig": ...}], [...]).
+
+    Instagram refuses a whole post (a bare "unknown error") with too many
+    tags: 30 went through, 39 didn't (tag test, 30.11.2026). So at most
+    MAX_POST_TAGS per post and MAX_TAGS per picture, each account once,
+    headliners first, then each gig's second band, and so on. The ones left
+    out go to mentions.txt, for a comment by hand."""
     handles = band_handles()
-    tags = []
+    candidates = []  # (place in the line-up, image, y, gig, username)
     for image, rows in enumerate(pages, 1):
         y = 48 + 150  # top of the list (padding + header)
-        seen: set[str] = set()
         for kind, value in rows:
             height = {"city": CITY_H, "day": DAY_H}.get(kind) or gig_height(value)
             if kind == "gig":
-                on_line = 0
-                for h in handles.get((value["_site"], value["id"]), []):
-                    if h not in seen and len(seen) < MAX_TAGS:
-                        seen.add(h)
-                        x = min(TAG_X + TAG_STEP * on_line, 0.9)
-                        on_line += 1
-                        tags.append({"image": image, "username": h, "x": round(x, 2),
-                                     "y": round((y + GIG_H / 2) / HEIGHT, 4),
-                                     "gig": gig_name(value)})
+                lineup = [a.casefold() for a in value.get("artists") or []]
+                found = handles.get((value["_site"], value["id"]), [])
+                ranked = sorted(found, key=lambda nh: lineup.index(nh[0].casefold())
+                                if nh[0].casefold() in lineup else 99)
+                for rank, (_, h) in enumerate(ranked):
+                    candidates.append((rank, image, y, gig_name(value), h))
             y += height
-    return tags
+    candidates.sort(key=lambda c: (c[0], c[1], c[2]))
+    chosen, left, seen, per_image = [], [], set(), {}
+    for rank, image, y, gig, h in candidates:
+        if h in seen:
+            continue
+        seen.add(h)
+        if len(chosen) < MAX_POST_TAGS and per_image.get(image, 0) < MAX_TAGS:
+            per_image[image] = per_image.get(image, 0) + 1
+            chosen.append((image, y, gig, h))
+        else:
+            left.append({"username": h, "gig": gig})
+    tags, on_line = [], {}
+    for image, y, gig, h in sorted(chosen, key=lambda c: (c[0], c[1])):
+        n = on_line[(image, y)] = on_line.get((image, y), -1) + 1
+        tags.append({"image": image, "username": h,
+                     "x": round(min(TAG_X + TAG_STEP * n, 0.9), 2),
+                     "y": round((y + GIG_H / 2) / HEIGHT, 4), "gig": gig})
+    return tags, left
 
 
 LIST_WIDTH = WIDTH - 2 * 64
@@ -379,9 +400,15 @@ def build(start: date) -> Path | None:
                 im.convert("RGB").crop((0, 0, WIDTH, HEIGHT)).save(
                     folder / f"{i}.jpg", "JPEG", quality=90, optimize=True)
     (folder / "caption.txt").write_text(caption(by_city, start) + "\n", encoding="utf-8")
-    tags = picture_tags(pages)
+    tags, left = picture_tags(pages)
     (folder / "tags.json").write_text(json.dumps(tags, indent=1, ensure_ascii=False) + "\n",
                                       encoding="utf-8")
+    # The bands that didn't fit in the tags, to paste into a comment by hand.
+    mentions = folder / "mentions.txt"
+    if left:
+        mentions.write_text(" ".join("@" + t["username"] for t in left) + "\n", encoding="utf-8")
+    elif mentions.exists():
+        mentions.unlink()
 
     # Keep the last weeks only.
     for old in OUT_DIR.iterdir():
@@ -545,10 +572,15 @@ def tag_test(folder: Path) -> None:
         except ApiError:
             print(f"  can't tag @{t['username']} at all")
     print(f"{len(good)} taggable band tags over {len(urls)} pictures")
-    for n in sorted({0, 5, 10, 15, 19, 20, 21, 25, 30, len(good)}):
-        if n > len(good):
-            continue
-        use = good[:n]
+    once, seen = [], set()
+    for t in good:
+        if t["username"] not in seen:
+            seen.add(t["username"])
+            once.append(t)
+    plans = [(f"{n:>2} tags", good[:n]) for n in sorted({20, 25, 30, 31, 32, 33, 34, 35, 36, 37, 38, len(good)})
+             if n <= len(good)]
+    plans.append((f"{len(once):>2} tags, each account once", once))
+    for label, use in plans:
         per = {i: [t for t in use if t["image"] == i] for i in range(1, len(urls) + 1)}
         try:
             children = []
@@ -565,7 +597,7 @@ def tag_test(folder: Path) -> None:
         except (ApiError, SystemExit) as e:
             result = f"REFUSED ({e})"
         counts = "+".join(str(len(per[i])) for i in per)
-        print(f"  {n:>2} tags ({counts} per picture): {result}")
+        print(f"  {label} ({counts} per picture): {result}")
 
 
 def main() -> int:
@@ -587,7 +619,7 @@ def main() -> int:
             info = api("GET", ig, fields="username,media_count")
             print(f"Token works: @{info.get('username')} ({info.get('media_count')} posts), id {ig}")
             pages = paginate(week_gigs(args.start or datetime.now().date()))
-            handles = {t["username"] for t in picture_tags(pages)}
+            handles = {t["username"] for t in picture_tags(pages)[0]}
             print(f"{len(handles)} band accounts this week would be tagged; Instagram "
                   "checks them only when posting (bad ones are left out then).")
         except ApiError as e:

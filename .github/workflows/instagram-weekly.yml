@@ -113,6 +113,14 @@ jobs:
               echo
               python3 -c "import json,sys; [print(f\"- picture {t['image']}: @{t['username']} ({t['gig']})\") for t in json.load(open(sys.argv[1], encoding='utf-8'))]" "$dir/tags.json"
             fi
+            if [ -f "$dir/mentions.txt" ]; then
+              echo
+              echo "**Not tagged** (a post takes 30 tags at most): paste into a comment by hand, along with any accounts the Post step couldn't tag:"
+              echo
+              echo '```'
+              cat "$dir/mentions.txt"
+              echo '```'
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post to Instagram
