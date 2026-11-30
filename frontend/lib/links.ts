@@ -26,6 +26,7 @@ export const VENUE_LINKS: Record<string, string> = {
   Kannusali: "https://www.espoo.fi/fi/kannusali",
   // Vantaa; Rokki Raikaa's "Vantaan suurimmat rokit" show.
   Myyrmäkihalli: "https://rokkiraikaa.fi/rokki-raikaa-vantaan-suurimmat-rokit/",
+  Tulisuudelma: "https://tulisuudelma.fi/",
   Sellosali: "https://www.espoo.fi/fi/sellosalin-tapahtumat?topics=Musiikki",
   "Espoon kulttuurikeskus": "https://www.espoo.fi/fi/espoon-kulttuurikeskus/espoon-kulttuurikeskuksen-tapahtumat",
   // Tuusula, at Hotel Krapi; the club gigs are listed in its web shop.

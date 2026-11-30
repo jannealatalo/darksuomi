@@ -2761,6 +2761,25 @@
     "venueDefault": "rock"
   },
   {
+    "artist": "Popeda",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2026-12-04T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2026-12-04-popeda",
+    "doors": "22:00",
+    "price": "30 €",
+    "id": 711,
+    "artists": [
+      "Popeda"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
+  },
+  {
     "artist": "Hardcore/Emo Club by DJ Larsen1c",
     "venue": "On the Rocks",
     "city": "Helsinki",
@@ -3151,6 +3170,25 @@
       "punk rock",
       "folk",
       "acoustic"
+    ]
+  },
+  {
+    "artist": "Kolmas Nainen",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2026-12-05T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2026-12-05-kolmas-nainen",
+    "doors": "22:00",
+    "price": "32 €",
+    "id": 712,
+    "artists": [
+      "Kolmas Nainen"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
     ]
   },
   {
@@ -3889,6 +3927,25 @@
       "hard rock"
     ],
     "venueDefault": "rock"
+  },
+  {
+    "artist": "Happoradio",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2026-12-11T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2026-12-11-happoradio",
+    "doors": "22:00",
+    "price": "24 €",
+    "id": 713,
+    "artists": [
+      "Happoradio"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
   },
   {
     "artist": "K30 Club: 80s Party",
@@ -7980,6 +8037,23 @@
     ]
   },
   {
+    "artist": "Revolveri",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2027-02-06T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2027-02-06-revolveri",
+    "doors": "22:00",
+    "price": "12 €",
+    "id": 714,
+    "artists": [
+      "Revolveri"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
     "id": 586,
     "artist": "jambo",
     "venue": "Tavastia Klubi",
@@ -8718,6 +8792,25 @@
     ]
   },
   {
+    "artist": "Uniklubi",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2027-02-19T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2027-02-19-uniklubi",
+    "doors": "22:00",
+    "price": "16 €",
+    "id": 715,
+    "artists": [
+      "Uniklubi"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "finnish rock"
+    ]
+  },
+  {
     "artist": "Saimaan Sävel Festivaali",
     "venue": "Korjaamo",
     "city": "Helsinki",
@@ -9004,6 +9097,24 @@
     "doors": "20:00",
     "status": "sold out",
     "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "Dingo",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2027-02-26T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2027-02-26-dingo",
+    "doors": "22:00",
+    "price": "18 €",
+    "id": 716,
+    "artists": [
+      "Dingo"
+    ],
+    "genres": [
+      "rock",
+      "suomirock"
+    ]
   },
   {
     "artist": "Whitechapel – Burn Forever Tour",
@@ -10686,6 +10797,26 @@
     ]
   },
   {
+    "artist": "Kotiteollisuus",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2027-03-26T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2027-03-26-kotiteollisuus",
+    "doors": "22:00",
+    "price": "16 €",
+    "id": 717,
+    "artists": [
+      "Kotiteollisuus"
+    ],
+    "genres": [
+      "metal",
+      "heavy metal",
+      "hard rock",
+      "finnish metal"
+    ]
+  },
+  {
     "id": 432,
     "artist": "Mouhous (klo 23:30)",
     "venue": "Tavastia Klubi",
@@ -11082,6 +11213,25 @@
     "genres": [
       "indie",
       "pop"
+    ]
+  },
+  {
+    "artist": "Yö",
+    "venue": "Tulisuudelma",
+    "city": "Vantaa",
+    "date": "2027-04-09T22:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/tulisuudelma/",
+    "eventUrl": "https://tulisuudelma.fi/#2027-04-09-y",
+    "doors": "22:00",
+    "price": "18 €",
+    "id": 718,
+    "artists": [
+      "Yö"
+    ],
+    "genres": [
+      "suomirock",
+      "rock",
+      "pop rock"
     ]
   },
   {

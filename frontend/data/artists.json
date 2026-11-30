@@ -323,6 +323,10 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Aatee81": {
+    "source": "error",
+    "tags": []
+  },
   "Aatulove": {
     "source": "musicbrainz",
     "matchedName": "Aatulove",
@@ -7583,6 +7587,10 @@
     "tags": [],
     "fetched": "2026-11-23"
   },
+  "Hotel Hollywood": {
+    "source": "error",
+    "tags": []
+  },
   "HOW THE GROUCH STOLE CHRISTMAS": {
     "source": "notfound",
     "tags": [],
@@ -12719,6 +12727,14 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Neon 2": {
+    "source": "lastfm",
+    "matchedName": "Neon 2",
+    "tags": [
+      "pop"
+    ],
+    "fetched": "2026-11-30"
+  },
   "NEON CITY GTA RAVE": {
     "source": "notfound",
     "tags": [],
@@ -15343,6 +15359,14 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-20"
+  },
+  "Ressu Redford": {
+    "source": "lastfm",
+    "matchedName": "Ressu Redford",
+    "tags": [
+      "pop"
+    ],
+    "fetched": "2026-11-30"
   },
   "Reunion Big Band": {
     "source": "notfound",
@@ -18218,6 +18242,15 @@
       "alternative"
     ],
     "fetched": "2026-11-24"
+  },
+  "Teflon Brothers": {
+    "source": "lastfm",
+    "matchedName": "Teflon Brothers",
+    "tags": [
+      "hip hop",
+      "rap"
+    ],
+    "fetched": "2026-11-30"
   },
   "Tehosekoitin": {
     "source": "lastfm",

@@ -62,7 +62,7 @@ VENUE_INSTAGRAM = {
     "On the Rocks": "ontherockshelsinki", "Lepakkomies": "lepishelsinki",
     "Bar Loose": "barloose", "Veikkaus Arena": "veikkausarena",
     "G Livelab": "glivelabhelsinki", "Tiivistämö": "tiivistamo",
-    "Suvilahti (Tuska)": "tuskafestival",
+    "Suvilahti (Tuska)": "tuskafestival", "Tulisuudelma": "tulisuudelma",
     "Nordis (Hellsinki Metal Festival)": "hellsinkimetalfestival", "Ääniwalli": "aaniwalli",
     "Helsingin Jäähalli": "helsinginjaahalli", "Olympiastadion": "olympiastadionhelsinki",
     "Dubrovnik": "dubrovnikclub", "Apollo Live Club": "apolloliveclub", "Allas Live": "allaslive",

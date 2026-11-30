@@ -67,6 +67,28 @@
     "*indie*"
   ],
   "artistOverrides": {
+    "Yö": {
+      "genres": [
+        "suomirock",
+        "rock",
+        "pop rock"
+      ],
+      "note": "Finnish rock band (Olli Lindholm's Yö); the one-letter-ish name finds nothing useful"
+    },
+    "Pasi & Anssi": {
+      "genres": [
+        "viihde",
+        "pop"
+      ],
+      "note": "Finnish entertainment duo at Tulisuudelma; Last.fm gave a Croatian punk band"
+    },
+    "Booster": {
+      "genres": [
+        "pop",
+        "dance"
+      ],
+      "note": "Party band at Tulisuudelma; Last.fm gave a jazz band of the same name"
+    },
     "nonexx": {
       "genres": [
         "rap",

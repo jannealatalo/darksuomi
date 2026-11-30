@@ -38,6 +38,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   Sellosali: v("Soittoniekanaukio 1 A", "02600", "Espoo"),
   Kannusali: v("Kannusillankatu 4", "02770", "Espoo"),
   "Krapin Paja": v("Rantatie 2", "04310", "Tuusula"),
+  Tulisuudelma: v("Hertaksentie 2", "01300", "Vantaa"),
   // Tampere
   "G Livelab Tampere": v("Puutarhakatu 1", "33100", "Tampere"),
   Pakkahuone: v("Tullikamarin aukio 2", "33100", "Tampere"),

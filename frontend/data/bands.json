@@ -2720,6 +2720,30 @@
     },
     "fetched": "2026-11-19"
   },
+  "Dingo": {
+    "genres": [
+      "rock",
+      "suomirock"
+    ],
+    "display": "Dingo",
+    "mbid": "f7c46d72-b6d1-4134-a34a-1f054b1aceb9",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/317157",
+      "spotify": "https://open.spotify.com/artist/2jW1i8fKDiIs2FYRDtSkB1",
+      "deezer": "https://www.deezer.com/artist/249986",
+      "homepage": "http://www.dingomania.fi/",
+      "apple": "https://music.apple.com/fi/artist/83054227",
+      "tidal": "https://tidal.com/artist/17861",
+      "wikidata": "https://www.wikidata.org/wiki/Q2569194",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dingo_(band)",
+      "lastfm": "https://www.last.fm/music/Dingo",
+      "songkick": "https://www.songkick.com/artists/114960"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      716
+    ]
+  },
   "Dome Runner": {
     "genres": [
       "industrial metal"
@@ -6216,6 +6240,31 @@
     },
     "fetched": "2026-11-19"
   },
+  "Kolmas Nainen": {
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ],
+    "display": "Kolmas Nainen",
+    "mbid": "7283c23d-38b8-4522-af24-1651136367aa",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/383782",
+      "spotify": "https://open.spotify.com/artist/1xm7iJLJRw7lcRM4MeoebZ",
+      "deezer": "https://www.deezer.com/artist/244907",
+      "homepage": "http://www.kolmasnainen.net/",
+      "wikidata": "https://www.wikidata.org/wiki/Q11872220",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kolmas_Nainen",
+      "rateYourMusic": "https://rateyourmusic.com/artist/kolmas_nainen",
+      "x": "https://twitter.com/3nainen",
+      "facebook": "https://www.facebook.com/KolmasNainenVirallinen",
+      "songkick": "https://www.songkick.com/artists/525410"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      712
+    ]
+  },
   "Kontravoid": {
     "genres": [
       "synthpop",
@@ -6294,7 +6343,8 @@
     "eventIds": [
       101,
       462,
-      579
+      579,
+      717
     ],
     "mbid": "44f49e8d-125c-47d4-bab1-37a8a46c5eb9",
     "links": {
@@ -9387,6 +9437,32 @@
       "youtube": "https://www.youtube.com/@poniyhtye"
     },
     "fetched": "2026-11-20"
+  },
+  "Popeda": {
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ],
+    "display": "Popeda",
+    "mbid": "c03b2a7e-1938-4a8a-83af-206c2f22df4c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/264333",
+      "spotify": "https://open.spotify.com/artist/2bEPloIrEwXQwm9myrXW2P",
+      "deezer": "https://www.deezer.com/artist/241068",
+      "homepage": "https://popeda.fi/",
+      "apple": "https://music.apple.com/gb/artist/74611549",
+      "tidal": "https://tidal.com/artist/56811",
+      "wikidata": "https://www.wikidata.org/wiki/Q3735355",
+      "wikipedia": "https://en.wikipedia.org/wiki/Popeda",
+      "rateYourMusic": "https://rateyourmusic.com/artist/popeda",
+      "facebook": "https://www.facebook.com/popedaofficial",
+      "songkick": "https://www.songkick.com/artists/328619"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      711
+    ]
   },
   "Post Pulse": {
     "genres": [
@@ -13150,6 +13226,32 @@
     "mbid": null,
     "links": {},
     "fetched": "2026-11-21"
+  },
+  "Uniklubi": {
+    "genres": [
+      "rock",
+      "suomirock",
+      "finnish rock"
+    ],
+    "display": "Uniklubi",
+    "mbid": "496c2c0a-839e-45fd-8bbc-83e94e961727",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/771051",
+      "spotify": "https://open.spotify.com/artist/6CFUvBnAcbb5MvaDE8bwou",
+      "deezer": "https://www.deezer.com/artist/17153",
+      "homepage": "http://www.uniklubi.net/",
+      "instagram": "https://www.instagram.com/uniklubi/",
+      "tidal": "https://tidal.com/artist/36529",
+      "wikidata": "https://www.wikidata.org/wiki/Q1467528",
+      "youtube": "https://www.youtube.com/channel/UCnLadmz00Rvvi0PVvWGhh8w",
+      "wikipedia": "https://en.wikipedia.org/wiki/Uniklubi",
+      "lastfm": "https://www.last.fm/music/Uniklubi",
+      "facebook": "https://www.facebook.com/UniklubiOfficial"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      715
+    ]
   },
   "UNKIND": {
     "genres": [
