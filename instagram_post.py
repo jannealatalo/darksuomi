@@ -85,7 +85,8 @@ MAX_TAGS = 20  # Instagram's limit of people tagged in one picture
 TAG_X, TAG_STEP = 0.15, 0.2  # tags along the gig's line (shares of the width)
 MAX_VENUE_MENTIONS = 15  # in the caption, the venues with most gigs first
 
-CITY_TITLES = {"helsinki": "HELSINKI", "tampere": "TAMPERE", "oulu": "OULU", "turku": "TURKU"}
+# Helsinki's list covers Espoo and Vantaa too.
+CITY_TITLES = {"helsinki": "GREATER HELSINKI AREA","tampere": "TAMPERE", "oulu": "OULU", "turku": "TURKU"}
 DAYS = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
 
 # Picture layout in pixels (must match CSS below). The list area is what's
@@ -108,7 +109,8 @@ CSS = """
 .list{height:LIST_HEIGHTpx;overflow:hidden}
 .city{height:62px;padding-top:16px;font-size:38px;line-height:46px;font-weight:800;color:#f472b6;letter-spacing:3px}
 .day{height:44px;padding-top:12px;font-size:24px;line-height:32px;font-weight:700;color:#a855f7;letter-spacing:2px}
-.gig{height:30px;font-size:24px;line-height:30px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gig{font-size:24px;line-height:30px;overflow-wrap:anywhere}
+.v{white-space:nowrap}
 .b{color:#f3f4f6;font-weight:600}.v{color:#9ca3af}
 .foot{margin-top:auto;height:60px;padding-top:24px;font-size:26px;color:#a855f7;text-align:center;letter-spacing:1px}
 """.replace("LIST_HEIGHT", str(LIST_HEIGHT))
@@ -160,7 +162,7 @@ def picture_tags(pages: list[list[tuple]]) -> list[dict]:
         y = 48 + 150  # top of the list (padding + header)
         seen: set[str] = set()
         for kind, value in rows:
-            height = {"city": CITY_H, "day": DAY_H, "gig": GIG_H}[kind]
+            height = {"city": CITY_H, "day": DAY_H}.get(kind) or gig_height(value)
             if kind == "gig":
                 on_line = 0
                 for h in handles.get((value["_site"], value["id"]), []):
@@ -169,10 +171,59 @@ def picture_tags(pages: list[list[tuple]]) -> list[dict]:
                         x = min(TAG_X + TAG_STEP * on_line, 0.9)
                         on_line += 1
                         tags.append({"image": image, "username": h, "x": round(x, 2),
-                                     "y": round((y + height / 2) / HEIGHT, 4),
+                                     "y": round((y + GIG_H / 2) / HEIGHT, 4),
                                      "gig": gig_name(value)})
             y += height
     return tags
+
+
+LIST_WIDTH = WIDTH - 2 * 64
+_FONTS: dict = {}
+
+
+def _font(bold: bool):
+    """The font the browser most likely draws with (same order as the CSS),
+    for measuring text; None if none is found."""
+    if bold not in _FONTS:
+        from PIL import ImageFont
+        names = (["seguisb.ttf", "NotoSans-SemiBold.ttf", "DejaVuSans-Bold.ttf"] if bold
+                 else ["segoeui.ttf", "NotoSans-Regular.ttf", "DejaVuSans.ttf"])
+        dirs = [Path(os.environ.get("WINDIR", "C:/Windows")) / "Fonts",
+                Path("/usr/share/fonts"), Path("/usr/local/share/fonts")]
+        _FONTS[bold] = None
+        for name in names:
+            found = next((f for d in dirs if d.exists() for f in d.rglob(name)), None)
+            if found:
+                _FONTS[bold] = ImageFont.truetype(str(found), 24)
+                break
+    return _FONTS[bold]
+
+
+def gig_height(e: dict) -> int:
+    """Pixels a gig line takes: long lines wrap instead of being cut, so
+    measure the words (bands bold, the venue kept on one line) and wrap them
+    like the browser does, with a little room to spare."""
+    bold, regular = _font(True), _font(False)
+    width = LIST_WIDTH * 0.94
+    def w(text: str, b: bool) -> float:
+        font = bold if b else regular
+        return font.getlength(text) if font else len(text) * (14.5 if b else 13)
+    units = [(word, True) for word in gig_name(e).split()]
+    units.append((f"· {e['venue']}", False))
+    lines, x = 1, 0.0
+    for word, b in units:
+        size = w(word, b)
+        space = w(" ", b) if x else 0
+        if x and x + space + size > width:
+            lines += 1
+            x = 0.0
+            space = 0
+        # A single word wider than a line breaks inside it (overflow-wrap).
+        while size > width:
+            lines += 1
+            size -= width
+        x += space + size
+    return GIG_H * lines
 
 
 def gig_name(e: dict) -> str:
@@ -206,16 +257,16 @@ def paginate(by_city: dict[str, list[dict]]) -> list[list[tuple]]:
         days: dict[str, list[dict]] = {}
         for e in gigs:
             days.setdefault(e["date"][:10], []).append(e)
-        city_h = CITY_H + sum(DAY_H + GIG_H * len(v) for v in days.values())
+        city_h = CITY_H + sum(DAY_H + sum(map(gig_height, v)) for v in days.values())
         if used > 0 and used + city_h > LIST_HEIGHT:
             new_page()
         city_on_page = False
         for day, events in days.items():
-            need = (0 if city_on_page else CITY_H) + DAY_H + GIG_H * len(events)
+            need = (0 if city_on_page else CITY_H) + DAY_H + sum(map(gig_height, events))
             if used + need > LIST_HEIGHT and used > 0:
                 new_page()
                 city_on_page = False
-                need = CITY_H + DAY_H + GIG_H * len(events)
+                need = CITY_H + DAY_H + sum(map(gig_height, events))
             if not city_on_page:
                 pages[-1].append(("city", city))
                 used += CITY_H
@@ -223,12 +274,12 @@ def paginate(by_city: dict[str, list[dict]]) -> list[list[tuple]]:
             pages[-1].append(("day", day))
             used += DAY_H
             for e in events:
-                if used + GIG_H > LIST_HEIGHT:  # one huge day: continue on a new picture
+                if used + gig_height(e) > LIST_HEIGHT:  # one huge day: continue on a new picture
                     new_page()
                     pages[-1] += [("city", city), ("day", day)]
                     used = CITY_H + DAY_H
                 pages[-1].append(("gig", e))
-                used += GIG_H
+                used += gig_height(e)
     return [p for p in pages if p]
 
 

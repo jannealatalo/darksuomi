@@ -2501,25 +2501,6 @@
     ]
   },
   {
-    "artist": "Pretty Marc, The Expected",
-    "venue": "Bar Loose",
-    "city": "Helsinki",
-    "date": "2026-12-03T19:30:00",
-    "ticketUrl": "https://barloose.com/live/pretty-marc-the-expected-2/",
-    "eventUrl": "https://barloose.com/live/pretty-marc-the-expected-2/",
-    "venueDefault": "rock",
-    "price": "9€",
-    "id": 637,
-    "artists": [
-      "Pretty Marc",
-      "The Expected"
-    ],
-    "genres": [
-      "indie rock",
-      "indie pop"
-    ]
-  },
-  {
     "artist": "THE DAZEHEAD / THE EXPECTED",
     "venue": "Bar Loose",
     "city": "Helsinki",

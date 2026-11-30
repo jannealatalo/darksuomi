@@ -12185,24 +12185,6 @@
     },
     "fetched": "2026-11-20"
   },
-  "The Expected": {
-    "genres": [
-      "indie rock",
-      "indie pop"
-    ],
-    "display": "The Expected",
-    "mbid": "4d385a25-2ea5-4e51-af2c-7b28d88e51e1",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/4919180",
-      "wikidata": "https://www.wikidata.org/wiki/Q18690301",
-      "spotify": "https://open.spotify.com/artist/5BSZ7yt6PS4m3s4kqZNCsC",
-      "wikipedia": "https://fi.wikipedia.org/wiki/The_Expected"
-    },
-    "fetched": "2026-11-27",
-    "eventIds": [
-      637
-    ]
-  },
   "THE EXPECTED": {
     "genres": [
       "indie rock",
