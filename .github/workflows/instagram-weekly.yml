@@ -20,9 +20,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "draft = pictures only, check = test the token, post = post to Instagram now"
+        description: "draft = pictures only, check = test the token, post = post to Instagram now, tagtest = how many band tags a post takes (publishes nothing)"
         type: choice
-        options: [draft, check, post]
+        options: [draft, check, post, tagtest]
         default: draft
       start:
         description: "First day, YYYY-MM-DD (empty = today)"
@@ -58,12 +58,16 @@ jobs:
       - name: Install dependencies
         run: pip install -r scraper-requirements.txt pillow
 
+      - name: Band tag test (publishes nothing)
+        if: env.MODE == 'tagtest'
+        run: python instagram_post.py --tag-test --no-build --start "${START:-$(date +%F)}"
+
       - name: Check the Instagram token
         if: env.MODE == 'check' || env.MODE == 'post'
         run: python instagram_post.py --check
 
       - name: Draw the pictures
-        if: env.MODE != 'check'
+        if: env.MODE != 'check' && env.MODE != 'tagtest'
         id: build
         run: |
           start="${START:-$(date +%F)}"
@@ -72,7 +76,7 @@ jobs:
 
       - name: Commit the pictures
         # Instagram fetches them from GitHub, so they must be pushed first.
-        if: env.MODE != 'check'
+        if: env.MODE != 'check' && env.MODE != 'tagtest'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -88,7 +92,7 @@ jobs:
           fi
 
       - name: Show them in the summary
-        if: env.MODE != 'check'
+        if: env.MODE != 'check' && env.MODE != 'tagtest'
         run: |
           dir="instagram/${{ steps.build.outputs.start }}"
           [ -d "$dir" ] || { echo "No gigs this week, nothing drawn." >> "$GITHUB_STEP_SUMMARY"; exit 0; }

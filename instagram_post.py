@@ -526,15 +526,59 @@ def publish(folder: Path) -> None:
     print(f"Posted {len(urls)} picture(s): {link}")
 
 
+def tag_test(folder: Path) -> None:
+    """Find out how many band tags Instagram takes in one carousel: builds
+    carousel containers with the first N accepted tags (spread over the
+    pictures as drawn) for several N and reports which ones Instagram
+    accepts. Nothing is published; unused containers expire in a day."""
+    ig = account_id()
+    pictures = sorted(folder.glob("*.jpg"), key=lambda p: int(p.stem))
+    urls = [f"{RAW_BASE}/{folder.name}/{p.name}" for p in pictures]
+    tags = json.loads((folder / "tags.json").read_text(encoding="utf-8"))
+    # Leave out accounts Instagram can't tag at all, so they don't muddle the test.
+    good = []
+    for t in tags:
+        try:
+            api("POST", f"{ig}/media", image_url=urls[t["image"] - 1], is_carousel_item="true",
+                user_tags=json.dumps([{k: t[k] for k in ("username", "x", "y")}]))
+            good.append(t)
+        except ApiError:
+            print(f"  can't tag @{t['username']} at all")
+    print(f"{len(good)} taggable band tags over {len(urls)} pictures")
+    for n in sorted({0, 5, 10, 15, 19, 20, 21, 25, 30, len(good)}):
+        if n > len(good):
+            continue
+        use = good[:n]
+        per = {i: [t for t in use if t["image"] == i] for i in range(1, len(urls) + 1)}
+        try:
+            children = []
+            for i, u in enumerate(urls, 1):
+                extra = {"user_tags": json.dumps([{k: t[k] for k in ("username", "x", "y")}
+                                                  for t in per[i]])} if per[i] else {}
+                children.append(api("POST", f"{ig}/media", image_url=u,
+                                    is_carousel_item="true", **extra)["id"])
+            for c in children:
+                wait_ready(c)
+            api("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(children),
+                caption="tag test, not published")
+            result = "accepted"
+        except (ApiError, SystemExit) as e:
+            result = f"REFUSED ({e})"
+        counts = "+".join(str(len(per[i])) for i in per)
+        print(f"  {n:>2} tags ({counts} per picture): {result}")
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--start", type=date.fromisoformat, help="first day (default: today)")
     p.add_argument("--check", action="store_true", help="only check the token and account")
     p.add_argument("--post", action="store_true", help="publish to Instagram")
     p.add_argument("--no-build", action="store_true", help="publish the folder built earlier")
+    p.add_argument("--tag-test", action="store_true",
+                   help="find how many band tags a carousel takes; publishes nothing")
     args = p.parse_args()
 
-    if (args.check or args.post) and not os.environ.get("INSTAGRAM_ACCESS_TOKEN"):
+    if (args.check or args.post or args.tag_test) and not os.environ.get("INSTAGRAM_ACCESS_TOKEN"):
         print("INSTAGRAM_ACCESS_TOKEN is not set.", file=sys.stderr)
         return 1
     if args.check:
@@ -557,6 +601,13 @@ def main() -> int:
         folder = build(start)
         if folder is None:
             return 0
+    if args.tag_test:
+        try:
+            tag_test(folder)
+        except ApiError as e:
+            print(e, file=sys.stderr)
+            return 1
+        return 0
     if args.post:
         if not (folder / "caption.txt").exists():
             print(f"Nothing built in {folder}.", file=sys.stderr)
