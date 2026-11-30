@@ -407,6 +407,16 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Adéla": {
+    "source": "lastfm",
+    "matchedName": "ADÉLA",
+    "tags": [
+      "pop",
+      "electropop",
+      "slovakia"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Aeonian Sorrow": {
     "source": "lastfm",
     "matchedName": "Aeonian Sorrow",
@@ -904,6 +914,14 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "and more!": {
+    "source": "musicbrainz",
+    "matchedName": "And More",
+    "mbid": "7dae1d96-86b1-4f3f-b7e2-2c97b01f9386",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Andrea Gibson’s Love Letter from the Afterlife": {
     "source": "notfound",
@@ -3209,6 +3227,14 @@
     ],
     "fetched": "2026-11-24"
   },
+  "CLUB 90's": {
+    "source": "musicbrainz",
+    "matchedName": "CLUB 90's",
+    "mbid": "c12f070e-7e8f-468d-b3b1-592d808f7e26",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Club Anvil": {
     "source": "notfound",
     "tags": [],
@@ -3223,6 +3249,22 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Club For Five": {
+    "source": "lastfm",
+    "matchedName": "Club For Five",
+    "tags": [
+      "a cappella"
+    ],
+    "fetched": "2026-11-30"
+  },
+  "Club for Five": {
+    "source": "lastfm",
+    "matchedName": "Club For Five",
+    "tags": [
+      "a cappella"
+    ],
+    "fetched": "2026-11-30"
   },
   "Club V": {
     "source": "notfound",
@@ -3438,6 +3480,11 @@
       "rock"
     ],
     "fetched": "2026-11-19"
+  },
+  "CRANKMA$": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Crashdiet": {
     "source": "lastfm",
@@ -3880,6 +3927,17 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Deep Sea Diver": {
+    "source": "lastfm",
+    "matchedName": "Deep Sea Diver",
+    "tags": [
+      "indie",
+      "indie rock",
+      "seattle",
+      "ambient"
+    ],
+    "fetched": "2026-11-30"
   },
   "Def Leppard and Goo Goo Dolls": {
     "source": "notfound",
@@ -5070,6 +5128,14 @@
       "moshcore"
     ],
     "fetched": "2026-11-25"
+  },
+  "Emo Nite": {
+    "source": "musicbrainz",
+    "matchedName": "Emo Nite",
+    "mbid": "007e8389-614d-42e3-84ca-92f80e813aab",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "EMO ORCHESTRA": {
     "source": "notfound",
@@ -8071,6 +8137,15 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "JALEN NGONDA": {
+    "source": "lastfm",
+    "matchedName": "Jalen Ngonda",
+    "tags": [
+      "soul",
+      "r&b"
+    ],
+    "fetched": "2026-11-30"
+  },
   "jambo": {
     "source": "lastfm",
     "matchedName": "Jambo",
@@ -8208,6 +8283,15 @@
     "country": "US",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Jason Ross": {
+    "source": "lastfm",
+    "matchedName": "Jason Ross",
+    "tags": [
+      "trance",
+      "electronic"
+    ],
+    "fetched": "2026-11-30"
   },
   "JATAO": {
     "source": "notfound",
@@ -9735,6 +9819,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Kotirauha": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Kotiteollisuus": {
     "source": "lastfm",
     "matchedName": "Kotiteollisuus",
@@ -10420,6 +10509,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Lionel Loueke Solo – Savoy JAZZFest 2027": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Liquid Stranger": {
     "source": "lastfm",
@@ -11516,6 +11610,16 @@
     ],
     "fetched": "2026-11-18"
   },
+  "MeriTuuli": {
+    "source": "lastfm",
+    "matchedName": "merituuli",
+    "tags": [
+      "folk",
+      "folk rock",
+      "pop"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Mersiv": {
     "source": "lastfm",
     "matchedName": "Mersiv",
@@ -11712,6 +11816,15 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Mikael Gabriel": {
+    "source": "lastfm",
+    "matchedName": "Mikael Gabriel",
+    "tags": [
+      "rap",
+      "hip hop"
+    ],
+    "fetched": "2026-11-30"
   },
   "Mikael Konttinen": {
     "source": "lastfm",
@@ -13258,6 +13371,11 @@
     "tags": [],
     "fetched": "2026-11-22"
   },
+  "OMJ 2027": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Omnium Gatherum": {
     "source": "lastfm",
     "matchedName": "Omnium Gatherum",
@@ -14280,6 +14398,11 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "Pop-girl special": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Popeda": {
     "source": "lastfm",
     "matchedName": "Popeda",
@@ -14382,6 +14505,15 @@
       "indie pop"
     ],
     "fetched": "2026-11-24"
+  },
+  "Pratt & Moody": {
+    "source": "lastfm",
+    "matchedName": "Pratt & Moody",
+    "tags": [
+      "soul",
+      "jazz"
+    ],
+    "fetched": "2026-11-30"
   },
   "Prestige": {
     "source": "lastfm",
@@ -14758,6 +14890,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Raised By TV Presents Gilmore Girls Trivia S": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
+  "Raised By TV Presents It's Always Sunny In Philadelphia S": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Raised By TV Presents Musical Trilogy Covering Rocky Horror Picture Show": {
     "source": "notfound",
@@ -16259,6 +16401,11 @@
     "tags": [],
     "fetched": "2026-11-26"
   },
+  "Showkuoro Aventurin joulukonsertti 2026": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Shrek Rave": {
     "source": "notfound",
     "tags": [],
@@ -16358,6 +16505,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Silent Movie Mondays – Sunrise": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Silent Planet": {
     "source": "lastfm",
@@ -16582,6 +16734,18 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "SMooCH": {
+    "source": "lastfm",
+    "matchedName": "Smooch",
+    "tags": [
+      "female vocal",
+      "punk",
+      "glam rock",
+      "glam",
+      "glam punk"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Snowed Out": {
     "source": "lastfm",
     "matchedName": "Snowed Out",
@@ -16739,6 +16903,17 @@
     ],
     "fetched": "2026-11-22"
   },
+  "Soul Asylum": {
+    "source": "lastfm",
+    "matchedName": "Soul Asylum",
+    "tags": [
+      "alternative rock",
+      "rock",
+      "grunge",
+      "alternative"
+    ],
+    "fetched": "2026-11-30"
+  },
   "SOUL FOOD": {
     "source": "lastfm",
     "matchedName": "Soul Food",
@@ -16810,6 +16985,11 @@
       "jpop"
     ],
     "fetched": "2026-11-19"
+  },
+  "SPELL SLAYERS LIVE | Magic": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Spike": {
     "source": "lastfm",
@@ -17522,6 +17702,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-23"
+  },
+  "SWINGIN’ CHRISTMAS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Swisher Sleep": {
     "source": "lastfm",
@@ -19121,6 +19306,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Tohakka -klubi": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Tohtori Getto": {
     "source": "lastfm",
     "matchedName": "Tohtori Getto",
@@ -19534,6 +19724,11 @@
       "hip hop"
     ],
     "fetched": "2026-11-19"
+  },
+  "Turku Jazz Festival 2027": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Turku Jazz Orchestra X Teppo Mäkynen X Mikko Hassinen": {
     "source": "notfound",
@@ -20618,6 +20813,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Väreet 2026": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Värttinä X Turku Jazz Orchestra": {
     "source": "notfound",
     "tags": [],
@@ -20690,6 +20890,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-21"
+  },
+  "We Jazz presents": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "We Love Helsinki": {
     "source": "notfound",
@@ -20810,6 +21015,11 @@
       "punk"
     ],
     "fetched": "2026-11-19"
+  },
+  "Wild Rumours": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
   },
   "Wilkinson": {
     "source": "lastfm",

@@ -636,7 +636,7 @@
     "genres": []
   },
   {
-    "artist": "Säädöt, Tabloited (est), Sumu + kikkerikisat",
+    "artist": "Kotirauha, Sumu, Säädöt + kikkerikisat",
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
     "date": "2026-12-03T19:00:00",
@@ -647,15 +647,12 @@
     "room": "Terassi Pub Yläkerta",
     "id": 104,
     "artists": [
-      "Säädöt",
-      "Tabloited",
+      "Kotirauha",
       "Sumu",
+      "Säädöt",
       "kikkerikisat"
     ],
     "genres": [
-      "diy",
-      "punk",
-      "ramopunk",
       "lo-fi",
       "lo-fi hip hop"
     ]

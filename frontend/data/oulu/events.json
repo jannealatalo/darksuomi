@@ -1458,6 +1458,32 @@
     ]
   },
   {
+    "artist": "Mikael Gabriel",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-04-09T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/mikael-gabriel/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/mikael-gabriel/",
+    "price": "33,00 € | VIP 48,00 €",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "Mikael Gabriel"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 80,
+    "artists": [
+      "Mikael Gabriel"
+    ],
+    "genres": [
+      "rap",
+      "hip hop"
+    ]
+  },
+  {
     "artist": "Haloo Helsinki! 20-vuotisjuhlakiertue",
     "venue": "Oulun Musiikkikeskus",
     "city": "Oulu",

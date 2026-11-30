@@ -1351,7 +1351,8 @@
       "facebook": "https://www.facebook.com/fvirallinen",
       "instagram": "https://www.instagram.com/f_virallinen/",
       "tidal": "https://tidal.com/artist/37049360",
-      "wikidata": "https://www.wikidata.org/wiki/Q47502692"
+      "wikidata": "https://www.wikidata.org/wiki/Q47502692",
+      "wikipedia": "https://fi.wikipedia.org/wiki/F_(artisti)"
     },
     "fetched": "2026-11-29",
     "eventIds": [
@@ -5442,25 +5443,6 @@
       "youtube": "https://www.youtube.com/@saadotyhtye",
       "facebook": "https://www.facebook.com/saadotyhtye",
       "tiktok": "https://www.tiktok.com/@saadotyhtye"
-    },
-    "fetched": "2026-11-21",
-    "eventIds": [
-      104
-    ]
-  },
-  "Tabloited": {
-    "genres": [
-      "diy",
-      "punk",
-      "ramopunk"
-    ],
-    "display": "Tabloited",
-    "mbid": "90a6a38a-5037-410d-a103-6fc4ef777d12",
-    "links": {
-      "bandcamp": "https://tabloited.bandcamp.com/",
-      "spotify": "https://open.spotify.com/artist/3hIuhixW9zB5hCIeZCWyKq",
-      "apple": "https://music.apple.com/ee/artist/1278210975",
-      "wikidata": "https://www.wikidata.org/wiki/Q130485336"
     },
     "fetched": "2026-11-21",
     "eventIds": [

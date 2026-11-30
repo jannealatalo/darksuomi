@@ -12902,30 +12902,32 @@
   },
   {
     "id": 80,
-    "artist": "Reaper Fest 2027: Wolfheart, April Art, Parasite Inc, Hammer King, Suotana",
+    "artist": "REAPER FEST 2027",
     "venue": "Tavastia Klubi",
     "city": "Helsinki",
     "date": "2027-09-17T00:00:00",
     "ticketUrl": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
     "artists": [
-      "Wolfheart",
-      "April Art",
-      "Parasite Inc",
-      "Hammer King",
-      "Suotana"
+      "REAPER FEST"
     ],
-    "genres": [
-      "doom metal",
-      "melodic death metal",
-      "alternative metal",
-      "rock",
-      "hard rock",
-      "metal",
-      "heavy metal",
-      "power metal"
-    ],
+    "genres": [],
     "room": "Tavastia-klubi",
     "detailsFetched": "2026-11-29"
+  },
+  {
+    "id": 708,
+    "artist": "REAPER FEST 2027",
+    "venue": "Tavastia Klubi",
+    "city": "Helsinki",
+    "date": "2027-09-17T00:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119664/",
+    "age": "K-18",
+    "room": "Tavastia-klubi",
+    "detailsFetched": "2026-11-30",
+    "artists": [
+      "REAPER FEST"
+    ],
+    "genres": []
   },
   {
     "artist": "Steve Hackett – Best of Genesis & Solo Gems",

@@ -1512,6 +1512,33 @@
       13
     ]
   },
+  "Mikael Gabriel": {
+    "genres": [
+      "rap",
+      "hip hop"
+    ],
+    "display": "Mikael Gabriel",
+    "mbid": "318e7af0-a6b5-44f3-b7d9-b5d33a377b99",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1404446",
+      "spotify": "https://open.spotify.com/artist/79Pc4RR5E625J7dK543jDw",
+      "deezer": "https://www.deezer.com/artist/532220",
+      "homepage": "http://www.mikaelgabriel.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mikael_gabriel",
+      "x": "https://twitter.com/MikaelGabriel",
+      "facebook": "https://www.facebook.com/MikaelGabriel",
+      "instagram": "https://www.instagram.com/mikaelgabriel/",
+      "apple": "https://music.apple.com/gb/artist/371073482",
+      "tidal": "https://tidal.com/artist/3700304",
+      "wikidata": "https://www.wikidata.org/wiki/Q4847498",
+      "youtube": "https://www.youtube.com/channel/UCnMX6nVQwPGjoMbjs2usu4Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mikael_Gabriel"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      80
+    ]
+  },
   "Mikkey Dee": {
     "genres": [
       "rock",

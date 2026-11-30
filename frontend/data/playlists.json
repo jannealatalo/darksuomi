@@ -53,11 +53,17 @@
     "hash": "551b09362cf3815079b5d27b0e44cca6e419dc82",
     "tracks": 20
   },
+  "https://kauppa.krapinpaja.fi/product/risto-k2027": {
+    "id": "1QFo3YaNAeLZoFUlpc3SNS",
+    "url": "https://open.spotify.com/playlist/1QFo3YaNAeLZoFUlpc3SNS",
+    "hash": "a2249bced3e515c2b93244cfa7c6cac98d82177d",
+    "tracks": 13
+  },
   "https://kauppa.krapinpaja.fi/product/vilkkumaa-s2026": {
     "id": "6GusAjOZpMF5y2huBr2LF4",
     "url": "https://open.spotify.com/playlist/6GusAjOZpMF5y2huBr2LF4",
-    "hash": "d23644250c0ff1497e8965cff4727c359e27ed8a",
-    "tracks": 14
+    "hash": "1557592fa240f9e0e0f6c772335cd70295699d0c",
+    "tracks": 18
   },
   "https://kulttuuritalo.fi/tapahtuma/2026-11-21/kult-wasted/": {
     "id": "32QrjBfURPEAt2RllgJ1H1",
@@ -104,8 +110,14 @@
   "https://kulttuuritalo.lippu.fi/event/Maija-Vilkkumaa-Karaoke-queen/165074/398964/details": {
     "id": "1YNveFlVjlyE0S7PtJ1iJb",
     "url": "https://open.spotify.com/playlist/1YNveFlVjlyE0S7PtJ1iJb",
-    "hash": "3dbd6e0c8e822efbab42ffc242421f9b39fa19f4",
-    "tracks": 14
+    "hash": "cb563a4f228bc49bbe14b54e79f70e4d9e9e9a58",
+    "tracks": 18
+  },
+  "https://tapahtumat.hel.fi/fi/events/helsinki:agq2zhxoya": {
+    "id": "0CGxmeRvoiOVLekI4THbHV",
+    "url": "https://open.spotify.com/playlist/0CGxmeRvoiOVLekI4THbHV",
+    "hash": "aeb61c65aeb25bb5a7073368441c566f5e9f3780",
+    "tracks": 17
   },
   "https://tavastiaklubi.fi/events/2026-11-19/kauko-royhka-voimaelain/121402/": {
     "id": "3FPSjEPXpR3bVRn6nV9VBu",
@@ -164,13 +176,13 @@
   "https://tavastiaklubi.fi/events/2026-12-01/the-hardkiss-ua/112283/": {
     "id": "6164WwMs9zoXlwL5Enb6du",
     "url": "https://open.spotify.com/playlist/6164WwMs9zoXlwL5Enb6du",
-    "hash": "7248c37b937427f929bcb13c42584688a94e5412",
-    "tracks": 18
+    "hash": "dbe55980f9f591490be720180fbf0e242b2fe4cc",
+    "tracks": 16
   },
   "https://tavastiaklubi.fi/events/2026-12-04/nelja-ruusua/119854/": {
     "id": "7BU9e3FJyfYHSaRaXezhkJ",
     "url": "https://open.spotify.com/playlist/7BU9e3FJyfYHSaRaXezhkJ",
-    "hash": "174fc4684630a88ce93eca43c9d7333b2a866aef",
+    "hash": "11c8500fc9afd40b735910ede454edf45ec5f987",
     "tracks": 18
   },
   "https://tavastiaklubi.fi/events/2026-12-05/blues-pills-graveyard-tour-2026/118975/": {
@@ -191,11 +203,23 @@
     "hash": "4761a12f99ab136d453c606314aa77d7c67cd01b",
     "tracks": 15
   },
+  "https://tavastiaklubi.fi/events/2027-01-29/sara/120427/": {
+    "id": "1QzRKGEmoXYUfzX1K2miME",
+    "url": "https://open.spotify.com/playlist/1QzRKGEmoXYUfzX1K2miME",
+    "hash": "0ed60e79f5a0c9d1375f846a719ae7a98b035be2",
+    "tracks": 14
+  },
   "https://www.dubrovnik.fi/keikat/maustetytot/": {
     "id": "1fPJM2YAhKV2uApk1KwiD4",
     "url": "https://open.spotify.com/playlist/1fPJM2YAhKV2uApk1KwiD4",
     "hash": "197f08674113c8d7a74ac4292090d7591a79f305",
     "tracks": 17
+  },
+  "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/": {
+    "id": "0OQW93PU7qDOrSFOtlFVBs",
+    "url": "https://open.spotify.com/playlist/0OQW93PU7qDOrSFOtlFVBs",
+    "hash": "980e351b13fa424a49b52b4720202877e2d61d6f",
+    "tracks": 18
   },
   "https://www.lepis.fi/tapahtumat/ongelma-katujen-aanet-karanneet-kaarmeet-villit-nautinnot-dj-paha-hakkaaja/": {
     "id": "5xoH8UUpZF6Ih6GdkTyKUw",
@@ -226,6 +250,12 @@
     "url": "https://open.spotify.com/playlist/7hHsyyOiQrOhe5EpM38mE9",
     "hash": "858be0ab450ebb455ba2db475cc93a3425ca090f",
     "tracks": 12
+  },
+  "https://www.lippu.fi/artist/vermilia/vermilia-noiduin-4274188/": {
+    "id": "6pS4Sm1WJnJjOwIIDzfoNO",
+    "url": "https://open.spotify.com/playlist/6pS4Sm1WJnJjOwIIDzfoNO",
+    "hash": "edc0b8115a077206305f75814c69fef808252120",
+    "tracks": 10
   },
   "https://www.lippu.fi/event/21330994": {
     "id": "7L9EZdwSQ5ahoDTpHjwBbV",
@@ -269,6 +299,12 @@
     "hash": "e22c61623f240e0b821254fc6ccea33e55edc342",
     "tracks": 13
   },
+  "https://www.lippu.fi/event/madmans-esprit-kulttuuritehdas-korjaamo-22290479/?affiliate=ADV&language=fi": {
+    "id": "6Uu6kMtuY6SLCqmvThbAk5",
+    "url": "https://open.spotify.com/playlist/6Uu6kMtuY6SLCqmvThbAk5",
+    "hash": "36b04b36f1dc4074c06691333d403e3a73f172b2",
+    "tracks": 10
+  },
   "https://www.lippu.fi/event/noora-louhimo-joulun-hetki-sellosali-22136428/": {
     "id": "3Lij4FZXDyo1L4zsMNxTjE",
     "url": "https://open.spotify.com/playlist/3Lij4FZXDyo1L4zsMNxTjE",
@@ -308,8 +344,8 @@
   "https://www.rocks.fi/tapahtumat/allt-swe-avralize-ger-bite-down-swe/": {
     "id": "5ANJ2V3geoNup9ZT4duUj1",
     "url": "https://open.spotify.com/playlist/5ANJ2V3geoNup9ZT4duUj1",
-    "hash": "8c04d35e3f938b173d269b86eb71201609c97246",
-    "tracks": 20
+    "hash": "a4ffe2e2eaaa40bae6238d4338a924d04bd94440",
+    "tracks": 22
   },
   "https://www.rocks.fi/tapahtumat/krypta/": {
     "id": "53TcjBT3Edv50k0o5VsRJa",
@@ -359,6 +395,12 @@
     "hash": "143d1fc3c2c9658f4258519427e1856a34d9d82a",
     "tracks": 27
   },
+  "https://www.tiketti.fi/demonic-death-judge-sunniva-elektrus-erektus-kuudes-linja-lippuja/121367": {
+    "id": "5eFsCZURv7X6Es2rhSuOnk",
+    "url": "https://open.spotify.com/playlist/5eFsCZURv7X6Es2rhSuOnk",
+    "hash": "a1c98f4c1bc6bb1257f898ac4ad8940132e3a075",
+    "tracks": 7
+  },
   "https://www.tiketti.fi/ghosts-on-tv-longing-louisa-dubrovnik-helsinki-lippuja/121020": {
     "id": "3nzyc3A157H5UYAHxFbCrX",
     "url": "https://open.spotify.com/playlist/3nzyc3A157H5UYAHxFbCrX",
@@ -374,8 +416,8 @@
   "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348": {
     "id": "7BcmvNlETp5GhsDQ82oXU6",
     "url": "https://open.spotify.com/playlist/7BcmvNlETp5GhsDQ82oXU6",
-    "hash": "d165f744b931153945f32c1cb09e0edec6d5f84c",
-    "tracks": 36
+    "hash": "fee2a2f05d54f11ed05cc37c26e864a448c55bfe",
+    "tracks": 43
   },
   "https://www.tiketti.fi/hif-2026-pre-club-on-the-rocks-helsinki-lippuja/120878": {
     "id": "0WEOFka8Fx5BfU4guQ12ON",
@@ -407,6 +449,18 @@
     "hash": "6c7927ae1277a7234ee84fe7d62aeff66acf7484",
     "tracks": 14
   },
+  "https://www.tiketti.fi/scythe-of-sorrow-frostbite-terror-rose-heaven-lepakkomies-lippuja/121422": {
+    "id": "7kMFUriI7SYDtr7p5ceIkL",
+    "url": "https://open.spotify.com/playlist/7kMFUriI7SYDtr7p5ceIkL",
+    "hash": "819d3719c279965f9caff12ad3b56b7acbff9bb2",
+    "tracks": 8
+  },
+  "https://www.tiketti.fi/spiritus-mortis-cardinals-folly-mount-palatine-caskets-open-lippuja/122442": {
+    "id": "4otBbDu9HioMGYxYejlMGQ",
+    "url": "https://open.spotify.com/playlist/4otBbDu9HioMGYxYejlMGQ",
+    "hash": "4977a0fe4a00b66fdc32995dbc5ce04abc632643",
+    "tracks": 17
+  },
   "https://www.tiketti.fi/tapahtuma/116496": {
     "id": "3XD6SLbsi6texryAMK5BCi",
     "url": "https://open.spotify.com/playlist/3XD6SLbsi6texryAMK5BCi",
@@ -422,8 +476,8 @@
   "https://www.tiketti.fi/tapahtuma/117803": {
     "id": "06tl9oERT7yrHXu9BAQ2wL",
     "url": "https://open.spotify.com/playlist/06tl9oERT7yrHXu9BAQ2wL",
-    "hash": "807d10f640970cb68732446d272848231219d23b",
-    "tracks": 24
+    "hash": "ba8b1f373e465b697b25bc4ee53c0cedbe89aa1c",
+    "tracks": 14
   },
   "https://www.tiketti.fi/tapahtuma/119847": {
     "id": "1siQ2TFO3lGVToogXH4Y6l",
@@ -437,10 +491,16 @@
     "hash": "1ee6f26833e978f8390b8e219ad8af9c066f3523",
     "tracks": 10
   },
+  "https://www.tiketti.fi/tapahtuma/120880": {
+    "id": "3JvMiY2DswePWYbLYsCmJO",
+    "url": "https://open.spotify.com/playlist/3JvMiY2DswePWYbLYsCmJO",
+    "hash": "a90cbf0b6a662004f13fe2ee1da6c57600c04c0b",
+    "tracks": 9
+  },
   "https://www.tiketti.fi/tapahtuma/120881": {
     "id": "6MMvrG2WrhZr8Cd6Z6yQAo",
     "url": "https://open.spotify.com/playlist/6MMvrG2WrhZr8Cd6Z6yQAo",
-    "hash": "2d26442c4c64b17984333988ae457a76f6530d2c",
+    "hash": "c00537e5e431ff5bb9041179b6f42f7ce2ee1069",
     "tracks": 17
   },
   "https://www.tiketti.fi/tapahtuma/120892": {

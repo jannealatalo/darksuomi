@@ -830,40 +830,6 @@
     },
     "fetched": "2026-11-20"
   },
-  "April Art": {
-    "genres": [
-      "alternative metal",
-      "rock",
-      "hard rock"
-    ],
-    "display": "April Art",
-    "mbid": "5f45af19-a744-4495-82b6-744c5a41f2ca",
-    "links": {
-      "bandcamp": "https://aprilart.bandcamp.com/",
-      "bandsintown": "https://www.bandsintown.com/a/11442497",
-      "discogs": "https://www.discogs.com/artist/7169460",
-      "spotify": "https://open.spotify.com/artist/5SIU6vqESwt2muetzRSX7f",
-      "deezer": "https://www.deezer.com/artist/7426884",
-      "lastfm": "https://www.last.fm/music/April+Art",
-      "genius": "https://genius.com/artists/April-art",
-      "homepage": "https://www.aprilart.de/",
-      "rateYourMusic": "https://rateyourmusic.com/artist/april-art",
-      "apple": "https://music.apple.com/de/artist/960840600",
-      "x": "https://twitter.com/AprilArtBand",
-      "facebook": "https://www.facebook.com/aprilartband",
-      "instagram": "https://www.instagram.com/AprilArtBand/",
-      "tiktok": "https://www.tiktok.com/@aprilart.official",
-      "songkick": "https://www.songkick.com/artists/9061394",
-      "soundcloud": "https://soundcloud.com/aprilart",
-      "tidal": "https://tidal.com/artist/6466153",
-      "wikidata": "https://www.wikidata.org/wiki/Q108085736",
-      "youtube": "https://www.youtube.com/user/AprilArtBand"
-    },
-    "fetched": "2026-11-29",
-    "eventIds": [
-      80
-    ]
-  },
   "Armoton": {
     "genres": [],
     "display": "Armoton",
@@ -3281,7 +3247,8 @@
       "facebook": "https://www.facebook.com/fvirallinen",
       "instagram": "https://www.instagram.com/f_virallinen/",
       "tidal": "https://tidal.com/artist/37049360",
-      "wikidata": "https://www.wikidata.org/wiki/Q47502692"
+      "wikidata": "https://www.wikidata.org/wiki/Q47502692",
+      "wikipedia": "https://fi.wikipedia.org/wiki/F_(artisti)"
     },
     "fetched": "2026-11-29",
     "eventIds": [
@@ -4129,25 +4096,6 @@
       "songkick": "https://www.songkick.com/artists/1409695"
     },
     "fetched": "2026-11-19"
-  },
-  "Hammer King": {
-    "genres": [
-      "heavy metal",
-      "power metal"
-    ],
-    "display": "Hammer King",
-    "mbid": "03ecca06-9c73-41b5-a068-cc6c47aacffa",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/4403328",
-      "homepage": "http://www.hammer-king.com/",
-      "metalArchives": "https://www.metal-archives.com/bands/Hammer_King/3540395840",
-      "facebook": "https://www.facebook.com/thehammerking",
-      "spotify": "https://open.spotify.com/artist/2tcBSFExl1h7oADhE85NXT"
-    },
-    "fetched": "2026-11-29",
-    "eventIds": [
-      80
-    ]
   },
   "Hanad Bandz": {
     "genres": [
@@ -8689,32 +8637,6 @@
     },
     "fetched": "2026-11-20"
   },
-  "Parasite Inc": {
-    "genres": [
-      "melodic death metal",
-      "metal"
-    ],
-    "display": "Parasite Inc.",
-    "mbid": "2e0fe7d5-89aa-46a8-9857-aa99d06abb2b",
-    "links": {
-      "bandcamp": "https://parasiteinc.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/3585017",
-      "spotify": "https://open.spotify.com/artist/54T3fmk25giTpL4mBmqIHy",
-      "deezer": "https://www.deezer.com/artist/3078761",
-      "homepage": "http://www.parasiteinc.de/",
-      "metalArchives": "https://www.metal-archives.com/bands/Parasite_Inc./3540297223",
-      "x": "https://twitter.com/parasiteinc",
-      "soundcloud": "https://soundcloud.com/parasite-inc",
-      "apple": "https://music.apple.com/de/artist/349342482",
-      "tidal": "https://tidal.com/artist/4719754",
-      "wikidata": "https://www.wikidata.org/wiki/Q17144622",
-      "youtube": "https://www.youtube.com/channel/UCEafZFdFUbWhEPCaLhe93qA"
-    },
-    "fetched": "2026-11-29",
-    "eventIds": [
-      80
-    ]
-  },
   "Pardon": {
     "genres": [],
     "display": "Pardon",
@@ -11210,33 +11132,6 @@
     "links": {},
     "fetched": "2026-11-20"
   },
-  "Suotana": {
-    "genres": [
-      "melodic death metal"
-    ],
-    "display": "Suotana",
-    "mbid": "d17ce3c9-4e95-4c34-ba66-b7a7d9ee15c8",
-    "links": {
-      "bandcamp": "https://suotana.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/5193748",
-      "spotify": "https://open.spotify.com/artist/3hGRvDW3UnwxI5OIsfwEGx",
-      "deezer": "https://www.deezer.com/artist/9024530",
-      "lastfm": "https://www.last.fm/music/Suotana",
-      "rateYourMusic": "https://rateyourmusic.com/artist/suotana",
-      "metalArchives": "https://www.metal-archives.com/bands/Suotana/3540377503",
-      "facebook": "https://www.facebook.com/Suotanaband",
-      "instagram": "https://www.instagram.com/suotanaofficial/",
-      "songkick": "https://www.songkick.com/artists/9483589",
-      "apple": "https://music.apple.com/fi/artist/1047599951",
-      "tidal": "https://tidal.com/artist/7286746",
-      "wikidata": "https://www.wikidata.org/wiki/Q53789374",
-      "youtube": "https://www.youtube.com/channel/UCWbfUay0MF0Sm89wQ2MjUIQ"
-    },
-    "fetched": "2026-11-29",
-    "eventIds": [
-      80
-    ]
-  },
   "Superunknowns": {
     "genres": [],
     "display": "Superunknowns",
@@ -11577,7 +11472,8 @@
       "discogs": "https://www.discogs.com/artist/7473034",
       "spotify": "https://open.spotify.com/artist/2zxGggWSxfoWtprihkzo8Q",
       "homepage": "https://teinipaa.com/",
-      "wikidata": "https://www.wikidata.org/wiki/Q113394064"
+      "wikidata": "https://www.wikidata.org/wiki/Q113394064",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Teini-P%C3%A4%C3%A4"
     },
     "fetched": "2026-11-29",
     "eventIds": [
@@ -13643,40 +13539,6 @@
       "songkick": "https://www.songkick.com/artists/269984"
     },
     "fetched": "2026-11-19"
-  },
-  "Wolfheart": {
-    "genres": [
-      "doom metal",
-      "melodic death metal"
-    ],
-    "display": "Wolfheart",
-    "mbid": "92e110a1-3ac2-48a3-ab5f-95ad7971d6de",
-    "links": {
-      "bandcamp": "https://wolfheart.bandcamp.com/",
-      "bandsintown": "https://www.bandsintown.com/a/1088682",
-      "discogs": "https://www.discogs.com/artist/3560244",
-      "spotify": "https://open.spotify.com/artist/11EAP8MX0cfrW9lzkK424H",
-      "deezer": "https://www.deezer.com/artist/985619",
-      "lastfm": "https://www.last.fm/music/Wolfheart",
-      "genius": "https://genius.com/artists/Wolfheart",
-      "homepage": "https://www.wolfheartmetal.com/",
-      "rateYourMusic": "https://rateyourmusic.com/artist/wolfheart-1",
-      "metalArchives": "https://www.metal-archives.com/bands/Wolfheart/3540371106",
-      "x": "https://twitter.com/WolfheartFIN",
-      "facebook": "https://www.facebook.com/WolfheartRealm",
-      "instagram": "https://www.instagram.com/wolfheartofficial/",
-      "tiktok": "https://www.tiktok.com/@wolfheartmetal",
-      "songkick": "https://www.songkick.com/artists/345497",
-      "soundcloud": "https://soundcloud.com/wolfheart-official",
-      "apple": "https://music.apple.com/fi/artist/299415200",
-      "tidal": "https://tidal.com/artist/3565134",
-      "wikidata": "https://www.wikidata.org/wiki/Q23045601",
-      "youtube": "https://www.youtube.com/channel/UCste4tubsIwXT_hscrbqs8Q"
-    },
-    "fetched": "2026-11-29",
-    "eventIds": [
-      80
-    ]
   },
   "Wolfmen": {
     "genres": [],

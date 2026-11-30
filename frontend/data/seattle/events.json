@@ -611,12 +611,13 @@
     "doors": "18:00",
     "id": 78,
     "artists": [
-      "Doctrine of Love",
+      "JALEN NGONDA",
       "Brooke Combe"
     ],
     "genres": [
-      "scotland",
-      "soul"
+      "soul",
+      "r&b",
+      "scotland"
     ]
   },
   {
@@ -960,7 +961,7 @@
     "genres": []
   },
   {
-    "artist": "Ancient Entities, Vulcan Death Grip, Almighty Conman the Third, Demansia",
+    "artist": "Ancient Entities, Demansia, Almighty Conman the Third, Vulcan Death Grip",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2026-11-29T19:00:00",
@@ -968,13 +969,13 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/ancient-entities-echoes-over-america-tour-29-nov",
     "doors": "19:00",
     "age": "21+",
-    "price": "$20.67",
+    "price": "$22.73",
     "id": 182,
     "artists": [
       "Ancient Entities",
-      "Vulcan Death Grip",
+      "Demansia",
       "Almighty Conman the Third",
-      "Demansia"
+      "Vulcan Death Grip"
     ],
     "genres": [
       "technical death metal",
@@ -1565,7 +1566,6 @@
       "The Fab Four"
     ],
     "genres": [
-      "cover",
       "piano",
       "roxy music",
       "cover version",
@@ -1659,7 +1659,7 @@
     "doors": "22:00",
     "id": 82,
     "artists": [
-      "2000's NIGHT"
+      "CLUB 90's"
     ],
     "genres": []
   },
@@ -2731,7 +2731,6 @@
       "punk covers",
       "garage punk",
       "rock",
-      "new zealand",
       "pop",
       "inmwt",
       "john peels ghost was here",
@@ -3027,6 +3026,23 @@
     "genres": []
   },
   {
+    "artist": "Jason Ross",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2026-12-11T23:00:00",
+    "ticketUrl": "https://www.axs.com/events/1433027/jason-ross-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1433027",
+    "doors": "23:00",
+    "id": 593,
+    "artists": [
+      "Jason Ross"
+    ],
+    "genres": [
+      "trance",
+      "electronic"
+    ]
+  },
+  {
     "artist": "Free Moore Tour",
     "venue": "Moore Theatre",
     "city": "Seattle",
@@ -3152,6 +3168,36 @@
       "More The Merrier"
     ],
     "genres": []
+  },
+  {
+    "artist": "SMooCH 2026, Deep Sea Diver, Soul Asylum",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2026-12-12T19:30:00",
+    "ticketUrl": "https://www.axs.com/events/1616986/smooch-2026-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1616986",
+    "doors": "19:30",
+    "id": 594,
+    "artists": [
+      "SMooCH",
+      "Deep Sea Diver",
+      "Soul Asylum"
+    ],
+    "genres": [
+      "female vocal",
+      "punk",
+      "glam rock",
+      "glam",
+      "glam punk",
+      "indie",
+      "indie rock",
+      "seattle",
+      "ambient",
+      "alternative rock",
+      "rock",
+      "grunge",
+      "alternative"
+    ]
   },
   {
     "artist": "The Emo Night Tour",
@@ -3859,6 +3905,21 @@
     ]
   },
   {
+    "artist": "Emo Nite",
+    "venue": "Neumos",
+    "city": "Seattle",
+    "date": "2026-12-18T21:00:00",
+    "ticketUrl": "https://www.axs.com/events/1695091/emo-nite-tickets?skin=neumos",
+    "eventUrl": "https://www.neumos.com/events/detail/emo-nite-tickets-1695091",
+    "doors": "21:00",
+    "age": "21+",
+    "id": 595,
+    "artists": [
+      "Emo Nite"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Heads Know x Dial Up",
     "venue": "Timbre Room",
     "city": "Seattle",
@@ -4114,6 +4175,31 @@
       "noise",
       "indie rock",
       "alternative rock"
+    ]
+  },
+  {
+    "artist": "CRANKMA$ - Playing Slayyyter, Adéla, Tinashe, and more!",
+    "venue": "Neumos",
+    "city": "Seattle",
+    "date": "2026-12-19T22:00:00",
+    "ticketUrl": "https://www.axs.com/events/1683774/crankma-playing-slayyyter-adela-tinashe-and-more-tickets?skin=neumos",
+    "eventUrl": "https://www.neumos.com/events/detail/crankma-playing-slayyyter-adela-tinashe-and-more-tickets-1683774",
+    "doors": "22:00",
+    "age": "21+",
+    "id": 596,
+    "artists": [
+      "CRANKMA$",
+      "Adéla",
+      "Tinashe",
+      "and more!"
+    ],
+    "genres": [
+      "pop",
+      "electropop",
+      "slovakia",
+      "r&b",
+      "soul",
+      "hip hop"
     ]
   },
   {
@@ -5274,7 +5360,6 @@
       "strange music",
       "hip hop",
       "rap",
-      "west coast",
       "alternative"
     ]
   },
@@ -5331,11 +5416,7 @@
     "artists": [
       "DUNGEONS & DRAG QUEENS"
     ],
-    "genres": [
-      "electropop",
-      "electronic",
-      "pop"
-    ]
+    "genres": []
   },
   {
     "artist": "Come Back To Earth: Mac Miller Live Band Tribute",
@@ -5961,6 +6042,24 @@
       "Blippi"
     ],
     "genres": []
+  },
+  {
+    "artist": "Pratt & Moody, Special Guests",
+    "venue": "Barboza",
+    "city": "Seattle",
+    "date": "2027-02-02T19:00:00",
+    "ticketUrl": "https://www.axs.com/events/1625002/pratt-moody-tickets?skin=barboza",
+    "eventUrl": "https://www.thebarboza.com/events/detail/pratt-moody-tickets-1625002",
+    "doors": "19:00",
+    "age": "21+",
+    "id": 597,
+    "artists": [
+      "Pratt & Moody"
+    ],
+    "genres": [
+      "soul",
+      "jazz"
+    ]
   },
   {
     "artist": "WHITEY MORGAN AND THE 78s",
@@ -7662,7 +7761,6 @@
       "SAXSQUATCH"
     ],
     "genres": [
-      "cover",
       "jazz",
       "sax"
     ]
@@ -8319,7 +8417,6 @@
     ],
     "genres": [
       "kora",
-      "mali",
       "gambia",
       "jazz"
     ]
