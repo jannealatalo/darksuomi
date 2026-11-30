@@ -12079,6 +12079,14 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Mikael Laurent": {
+    "source": "musicbrainz",
+    "matchedName": "Mikael Laurent",
+    "mbid": "9a5b5bf6-2f37-48c4-8581-8da26991e18a",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Mikey Flores": {
     "source": "notfound",
     "tags": [],
@@ -20291,6 +20299,15 @@
       "pagan metal"
     ],
     "fetched": "2026-11-21"
+  },
+  "U.D.O": {
+    "source": "lastfm",
+    "matchedName": "U.D.O.",
+    "tags": [
+      "heavy metal",
+      "hard rock"
+    ],
+    "fetched": "2026-11-30"
   },
   "U.K. Subs": {
     "source": "lastfm",

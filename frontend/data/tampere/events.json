@@ -2628,7 +2628,7 @@
   },
   {
     "artist": "louna0nline",
-    "venue": "Tullikamarin Klubi",
+    "venue": "Pakkahuone",
     "city": "Tampere",
     "date": "2027-02-18T20:00:00",
     "ticketUrl": "https://tullikamari.fi/tapahtumat/louna0nline-18-02-2027/",
@@ -2694,7 +2694,7 @@
     "genres": []
   },
   {
-    "artist": "Striker",
+    "artist": "U.D.O (GER) Triple Anniversary Tour 2027 + Striker",
     "venue": "Tavara-asema",
     "city": "Tampere",
     "date": "2027-02-20T18:00:00",
@@ -2705,10 +2705,12 @@
     "age": "K-18",
     "id": 11,
     "artists": [
+      "U.D.O",
       "Striker"
     ],
     "genres": [
       "heavy metal",
+      "hard rock",
       "speed metal"
     ]
   },
@@ -3047,6 +3049,27 @@
     "genres": [
       "pop",
       "folk"
+    ]
+  },
+  {
+    "artist": "Mikael Gabriel + support: Mikael Laurent",
+    "venue": "Pakkahuone",
+    "city": "Tampere",
+    "date": "2027-03-06T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/mikael-gabriel-support-mikael-laurent-06-03-2027/",
+    "doors": "19:00",
+    "price": "alk. 29,50€, ovelta 35€",
+    "age": "K-18",
+    "room": "Pakkahuone",
+    "id": 257,
+    "artists": [
+      "Mikael Gabriel",
+      "Mikael Laurent"
+    ],
+    "genres": [
+      "rap",
+      "hip hop"
     ]
   },
   {
@@ -3731,6 +3754,26 @@
       "african",
       "world",
       "blues"
+    ]
+  },
+  {
+    "artist": "Litku Klemetti",
+    "venue": "Tullikamarin Klubi",
+    "city": "Tampere",
+    "date": "2027-04-22T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/litku-klemetti-22-04-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/litku-klemetti-22-04-2027/",
+    "doors": "19:00",
+    "price": "alk. 28,50€, ovelta 30€",
+    "age": "K-18",
+    "room": "Klubi",
+    "id": 258,
+    "artists": [
+      "Litku Klemetti"
+    ],
+    "genres": [
+      "indie",
+      "lo-fi"
     ]
   },
   {

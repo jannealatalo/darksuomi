@@ -100,6 +100,11 @@ def parse_cards(page_html: str, titles: dict[str, str], venue_for) -> list[dict]
                 span.extract()
             acts.append(" ".join(h2.get_text(" ", strip=True).split()))
         title = titles.get(url.rstrip("/")) or ", ".join(a for a in acts if a)
+        # "+ Striker": the title names only the support acts; the headliner
+        # is the card's own heading ("U.D.O (GER) Triple Anniversary Tour 2027").
+        headline = card.select_one("h2.event-title")
+        if title.lstrip().startswith("+") and headline and headline.get_text(strip=True):
+            title = f"{' '.join(headline.get_text(' ', strip=True).split())} {title.strip()}"
         title = re.sub(r"^\+\s*", "", title).strip()
         if not title or NOT_A_GIG.search(title):
             continue
