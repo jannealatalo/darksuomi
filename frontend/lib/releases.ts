@@ -27,6 +27,8 @@ type RawRelease = {
   cover?: string | null;
   musicbrainz?: string;
   links?: Record<string, string>;
+  /** EPs only: MusicBrainz knows a CD, vinyl or cassette edition. */
+  physical?: boolean;
 };
 
 export type Release = {
@@ -40,12 +42,15 @@ export type Release = {
   cover?: string;
   links: [string, string][]; // [label, url]
   musicbrainz?: string;
-  /** Levykauppa Äx search for the band and title (CD/LP editions, pre-orders). */
-  shopUrl: string;
+  /** Levykauppa Äx search for the band and title (CD/LP editions, pre-orders);
+   * none for an EP with no known physical edition (many are digital only). */
+  shopUrl?: string;
 };
 
 /** A search, not the product page: an album usually has several editions,
  * and Äx's robots.txt asks bots not to use its search to look them up. */
+const isEp = (type: string) => type.toLowerCase().split(" ").includes("ep");
+
 function levykauppaX(band: string, title: string): string {
   return `https://www.levykauppax.fi/v2/search/?q=${encodeURIComponent(`${band} ${title}`)}`;
 }
@@ -75,7 +80,7 @@ function toRelease(r: RawRelease): Release {
     cover: r.cover ?? undefined,
     links: RELEASE_LINKS.filter(([k]) => urls[k]).map(([k, label]) => [label, urls[k]!]),
     musicbrainz: r.musicbrainz,
-    shopUrl: levykauppaX(r.band, r.title),
+    shopUrl: isEp(r.type) && !r.physical ? undefined : levykauppaX(r.band, r.title),
   };
 }
 

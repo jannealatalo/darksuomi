@@ -168,6 +168,16 @@ def mb_release_links(rg_id: str) -> dict:
     return links
 
 
+PHYSICAL = re.compile(r"\bCD\b|vinyl|cassette|\bLP\b", re.I)
+
+
+def mb_physical(rg_id: str) -> bool:
+    """Has the release group a CD, vinyl or cassette edition on MusicBrainz?"""
+    data = mb_get("release", {"release-group": rg_id, "inc": "media", "limit": 50}) or {}
+    return any(PHYSICAL.search(m.get("format") or "")
+               for release in data.get("releases", []) for m in release.get("media", []))
+
+
 def cover_url(rg_id: str) -> str | None:
     """A Cover Art Archive front cover that really loads: the 250 px thumbnail,
     else a bigger one (archive.org is sometimes missing the thumbnail)."""
@@ -289,6 +299,19 @@ def main() -> int:
                     r["links"] = {"deezer": deezer["link"], **(r.get("links") or {})}
             r["cover"] = cover
             r["coverChecked"] = today.isoformat()
+
+        # EPs: is there a CD/vinyl/cassette edition? Many EPs are digital
+        # only, and the page links Levykauppa Äx for an EP only when there
+        # is one (albums always get the link). Again after a week while none.
+        for r in releases.values():
+            if time.time() > deadline + 270:
+                break
+            if "ep" not in r.get("type", "").casefold().split():
+                continue
+            if r.get("physical") or (r.get("formatsChecked") or "") > links_recheck:
+                continue
+            r["physical"] = mb_physical(r["id"])
+            r["formatsChecked"] = today.isoformat()
 
         # The other services from one known link, once per release (song.link
         # allows only a few lookups a minute, so the rest wait for the next run).
