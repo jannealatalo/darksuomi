@@ -1,0 +1,282 @@
+[
+ {
+  "image": 1,
+  "username": "the_hardkiss",
+  "x": 0.15,
+  "y": 0.3356,
+  "gig": "THE HARDKISS"
+ },
+ {
+  "image": 1,
+  "username": "sondagband",
+  "x": 0.15,
+  "y": 0.3904,
+  "gig": "Søndag, Shere Khan, Limaiset Sedät"
+ },
+ {
+  "image": 1,
+  "username": "aeoniansorrow",
+  "x": 0.15,
+  "y": 0.4896,
+  "gig": "Aeonian Sorrow, As The Sun Falls, Halls Of Oblivion"
+ },
+ {
+  "image": 1,
+  "username": "asthesunfalls",
+  "x": 0.35,
+  "y": 0.4896,
+  "gig": "Aeonian Sorrow, As The Sun Falls, Halls Of Oblivion"
+ },
+ {
+  "image": 1,
+  "username": "hallsofoblivion",
+  "x": 0.55,
+  "y": 0.4896,
+  "gig": "Aeonian Sorrow, As The Sun Falls, Halls Of Oblivion"
+ },
+ {
+  "image": 1,
+  "username": "the69eyesofficial",
+  "x": 0.15,
+  "y": 0.5563,
+  "gig": "The 69 Eyes"
+ },
+ {
+  "image": 1,
+  "username": "iamdomerunner",
+  "x": 0.15,
+  "y": 0.6778,
+  "gig": "Vacuous, Dome Runner, Throat, Sisar"
+ },
+ {
+  "image": 1,
+  "username": "vacuousdeath",
+  "x": 0.35,
+  "y": 0.6778,
+  "gig": "Vacuous, Dome Runner, Throat, Sisar"
+ },
+ {
+  "image": 1,
+  "username": "alltband",
+  "x": 0.15,
+  "y": 0.7,
+  "gig": "ALLT, Avralize, Bite Down"
+ },
+ {
+  "image": 1,
+  "username": "avralizemusic",
+  "x": 0.35,
+  "y": 0.7,
+  "gig": "ALLT, Avralize, Bite Down"
+ },
+ {
+  "image": 1,
+  "username": "bitedownmusic",
+  "x": 0.55,
+  "y": 0.7,
+  "gig": "ALLT, Avralize, Bite Down"
+ },
+ {
+  "image": 2,
+  "username": "bib_band",
+  "x": 0.15,
+  "y": 0.2363,
+  "gig": "Beast In Black"
+ },
+ {
+  "image": 2,
+  "username": "nooralouhimoofficial",
+  "x": 0.15,
+  "y": 0.2585,
+  "gig": "Noora Louhimo"
+ },
+ {
+  "image": 2,
+  "username": "asla.jo",
+  "x": 0.15,
+  "y": 0.303,
+  "gig": "Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki"
+ },
+ {
+  "image": 2,
+  "username": "maryannhawkinsband",
+  "x": 0.35,
+  "y": 0.303,
+  "gig": "Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki"
+ },
+ {
+  "image": 2,
+  "username": "orvokki128",
+  "x": 0.55,
+  "y": 0.303,
+  "gig": "Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki"
+ },
+ {
+  "image": 2,
+  "username": "bluespills",
+  "x": 0.15,
+  "y": 0.3252,
+  "gig": "Blues Pills & Graveyard"
+ },
+ {
+  "image": 2,
+  "username": "graveyardmusic",
+  "x": 0.35,
+  "y": 0.3252,
+  "gig": "Blues Pills & Graveyard"
+ },
+ {
+  "image": 2,
+  "username": "hyljatyt",
+  "x": 0.15,
+  "y": 0.3696,
+  "gig": "Stam1na, Hyljätyt"
+ },
+ {
+  "image": 2,
+  "username": "stam1na_official",
+  "x": 0.35,
+  "y": 0.3696,
+  "gig": "Stam1na, Hyljätyt"
+ },
+ {
+  "image": 2,
+  "username": "kryptsdeath",
+  "x": 0.15,
+  "y": 0.4363,
+  "gig": "Krypts, Pestigore, Vermithor"
+ },
+ {
+  "image": 2,
+  "username": "vermithorhcdm",
+  "x": 0.35,
+  "y": 0.4363,
+  "gig": "Krypts, Pestigore, Vermithor"
+ },
+ {
+  "image": 2,
+  "username": "kantamusband",
+  "x": 0.15,
+  "y": 0.4585,
+  "gig": "Kryptareflat, Refusal, Kantamus, Surya"
+ },
+ {
+  "image": 2,
+  "username": "refusal.band",
+  "x": 0.35,
+  "y": 0.4585,
+  "gig": "Kryptareflat, Refusal, Kantamus, Surya"
+ },
+ {
+  "image": 2,
+  "username": "surya_ontherocks",
+  "x": 0.55,
+  "y": 0.4585,
+  "gig": "Kryptareflat, Refusal, Kantamus, Surya"
+ },
+ {
+  "image": 2,
+  "username": "kosmikud",
+  "x": 0.15,
+  "y": 0.4807,
+  "gig": "Viikate, Kosmikud"
+ },
+ {
+  "image": 2,
+  "username": "viikateofficial",
+  "x": 0.35,
+  "y": 0.4807,
+  "gig": "Viikate, Kosmikud"
+ },
+ {
+  "image": 3,
+  "username": "saadotyhtye",
+  "x": 0.15,
+  "y": 0.3133,
+  "gig": "Kotirauha, Sumu, Säädöt, kikkerikisat"
+ },
+ {
+  "image": 3,
+  "username": "bluespills",
+  "x": 0.15,
+  "y": 0.3681,
+  "gig": "Blues Pills, Graveyard"
+ },
+ {
+  "image": 3,
+  "username": "graveyardmusic",
+  "x": 0.35,
+  "y": 0.3681,
+  "gig": "Blues Pills, Graveyard"
+ },
+ {
+  "image": 3,
+  "username": "aeoniansorrow",
+  "x": 0.15,
+  "y": 0.4348,
+  "gig": "AEONIAN SORROW, AS THE SUN FALLS, HALLS OF OBLIVION"
+ },
+ {
+  "image": 3,
+  "username": "asthesunfalls",
+  "x": 0.35,
+  "y": 0.4348,
+  "gig": "AEONIAN SORROW, AS THE SUN FALLS, HALLS OF OBLIVION"
+ },
+ {
+  "image": 3,
+  "username": "hallsofoblivion",
+  "x": 0.55,
+  "y": 0.4348,
+  "gig": "AEONIAN SORROW, AS THE SUN FALLS, HALLS OF OBLIVION"
+ },
+ {
+  "image": 3,
+  "username": "iamdomerunner",
+  "x": 0.15,
+  "y": 0.5341,
+  "gig": "Vacuous, Dome Runner, Throat, Sisar"
+ },
+ {
+  "image": 3,
+  "username": "vacuousdeath",
+  "x": 0.35,
+  "y": 0.5341,
+  "gig": "Vacuous, Dome Runner, Throat, Sisar"
+ },
+ {
+  "image": 3,
+  "username": "arppamusic",
+  "x": 0.15,
+  "y": 0.7119,
+  "gig": "Arppa"
+ },
+ {
+  "image": 3,
+  "username": "dragsvik.helsinki",
+  "x": 0.15,
+  "y": 0.7341,
+  "gig": "DRAGSVIK, KÄTYRLAUMA, MAAILMANLOPPU, FERNET UNDERGROUND"
+ },
+ {
+  "image": 3,
+  "username": "rebekkaholi",
+  "x": 0.15,
+  "y": 0.8333,
+  "gig": "Rebekka Holi, Lauri Sukanen, Old Men's Burden"
+ },
+ {
+  "image": 4,
+  "username": "lustforlilyband",
+  "x": 0.15,
+  "y": 0.2363,
+  "gig": "What Awaits Us, Traitos Among Us, Lust For Lily"
+ },
+ {
+  "image": 4,
+  "username": "chainlineband",
+  "x": 0.15,
+  "y": 0.3356,
+  "gig": "Chainline, Gladenfold, The Primer"
+ }
+]
