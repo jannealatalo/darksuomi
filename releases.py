@@ -240,6 +240,12 @@ def main() -> int:
 
     bands = directory_bands()
     current = {b["id"] for b in bands}
+    # Genres always as the band directory has them now (its junk filter and
+    # genre overrides change), not as they were when the release was found.
+    by_id = {b["id"]: b for b in bands}
+    for r in releases.values():
+        if r.get("bandId") in by_id:
+            r["genres"] = by_id[r["bandId"]]["genres"][:5]
     todo = sorted((b for b in bands if checked.get(b["id"], "") < recheck),
                   key=lambda b: checked.get(b["id"], ""))
     print(f"{len(bands)} bands, {len(todo)} due")

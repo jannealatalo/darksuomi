@@ -1330,7 +1330,6 @@
       "bandId": "2d8be86e-dccf-481a-a01c-faf9e48edd6d",
       "genres": [
         "hyperpop",
-        "ass",
         "odecore"
       ],
       "links": {
@@ -1355,7 +1354,6 @@
       "bandId": "2d8be86e-dccf-481a-a01c-faf9e48edd6d",
       "genres": [
         "hyperpop",
-        "ass",
         "odecore"
       ],
       "links": {
@@ -1407,7 +1405,7 @@
       "genres": [
         "alternative rock",
         "rock",
-        "my top songs"
+        "blues rock"
       ],
       "cover": "https://coverartarchive.org/release-group/1524920e-dc99-45e4-9f6b-8a140ecc0afd/front-250",
       "links": {
@@ -1755,7 +1753,6 @@
       "band": "Tramhaus",
       "bandId": "dace0d40-f90f-4b3b-99da-aa99be756920",
       "genres": [
-        "netherlands",
         "post-punk",
         "rock"
       ],
@@ -1875,8 +1872,8 @@
       "bandId": "ac1739a6-4378-42fb-89f6-1f89e32e4369",
       "genres": [
         "rock",
-        "croatian",
-        "pop punk"
+        "pop punk",
+        "techno"
       ],
       "cover": "https://coverartarchive.org/release-group/40a29e92-eae7-491d-8105-b84bd1fac181/front-250",
       "links": {
@@ -1993,8 +1990,7 @@
       "band": "Gaerea",
       "bandId": "cc220a20-9cd4-4dc2-9164-dadd2bb85467",
       "genres": [
-        "black metal",
-        "portuguese"
+        "black metal"
       ],
       "cover": "https://coverartarchive.org/release-group/f675adf4-f03b-4698-9a15-12c399a431ac/front-250",
       "links": {
@@ -2353,8 +2349,7 @@
       "bandId": "1dc9f1ab-3748-46c5-ac64-4a1311680da5",
       "genres": [
         "symphonic metal",
-        "female fronted metal",
-        "better than tarja"
+        "female fronted metal"
       ],
       "cover": "https://coverartarchive.org/release-group/939be20b-39eb-4810-bde0-060286fe635f/front-250",
       "links": {
@@ -2376,7 +2371,7 @@
       "genres": [
         "power pop",
         "alternative rock",
-        "switzerland"
+        "indie rock"
       ],
       "cover": "https://coverartarchive.org/release-group/90ead16a-4be1-434f-b2dd-5ed07f2f2cf0/front-250",
       "links": {
