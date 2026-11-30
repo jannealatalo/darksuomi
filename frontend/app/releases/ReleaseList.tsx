@@ -62,6 +62,16 @@ function ReleaseRow({ release: r }: { release: Release }) {
               Details on MusicBrainz
             </a>
           )}
+          {(r.links.length > 0 || r.musicbrainz) && <span className="text-gray-600"> · </span>}
+          <a
+            href={r.shopUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            title="CD and vinyl at Levykauppa Äx"
+            className="text-amber-400/90 hover:text-amber-300"
+          >
+            Levykauppa Äx
+          </a>
         </p>
       </div>
     </li>

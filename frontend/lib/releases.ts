@@ -40,7 +40,15 @@ export type Release = {
   cover?: string;
   links: [string, string][]; // [label, url]
   musicbrainz?: string;
+  /** Levykauppa Äx search for the band and title (CD/LP editions, pre-orders). */
+  shopUrl: string;
 };
+
+/** A search, not the product page: an album usually has several editions,
+ * and Äx's robots.txt asks bots not to use its search to look them up. */
+function levykauppaX(band: string, title: string): string {
+  return `https://www.levykauppax.fi/v2/search/?q=${encodeURIComponent(`${band} ${title}`)}`;
+}
 
 /** Days back that "Out now" covers. */
 export const OUT_NOW_DAYS = 150;
@@ -67,6 +75,7 @@ function toRelease(r: RawRelease): Release {
     cover: r.cover ?? undefined,
     links: RELEASE_LINKS.filter(([k]) => urls[k]).map(([k, label]) => [label, urls[k]!]),
     musicbrainz: r.musicbrainz,
+    shopUrl: levykauppaX(r.band, r.title),
   };
 }
 
