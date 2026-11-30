@@ -9322,7 +9322,7 @@
     "detailsFetched": "2026-11-29"
   },
   {
-    "artist": "Pussy Riot: Riot Days",
+    "artist": "Pussy Riot, New Age Doom",
     "venue": "Korjaamo",
     "city": "Helsinki",
     "date": "2027-03-03T19:00:00",
@@ -9337,11 +9337,13 @@
     "room": "Vaunusali",
     "id": 386,
     "artists": [
-      "Pussy Riot"
+      "Pussy Riot",
+      "New Age Doom"
     ],
     "genres": [
       "punk",
-      "riot grrrl"
+      "riot grrrl",
+      "experimental"
     ]
   },
   {
@@ -12243,13 +12245,13 @@
   },
   {
     "id": 74,
-    "artist": "Scar Symmentry (SWE), Rise To Fall (ES), Meret",
+    "artist": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
     "venue": "Tavastia Klubi",
     "city": "Helsinki",
     "date": "2027-05-29T00:00:00",
     "ticketUrl": "https://tavastiaklubi.fi/events/2027-05-29/scar-symmentry-swe-rise-to-fall-es-meret/121326/",
     "artists": [
-      "Scar Symmentry",
+      "Scar Symmetry",
       "Rise To Fall",
       "Meret"
     ],

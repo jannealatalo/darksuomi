@@ -8290,6 +8290,23 @@
     },
     "fetched": "2026-11-20"
   },
+  "New Age Doom": {
+    "genres": [
+      "experimental"
+    ],
+    "display": "New Age Doom",
+    "mbid": "df2a6328-e9ed-4016-b499-a018547c8779",
+    "links": {
+      "bandcamp": "https://newagedoom.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/7954946",
+      "spotify": "https://open.spotify.com/artist/6iU5QzSQAqgii8yIGQp0Ni",
+      "homepage": "http://www.newagedoom.com/"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      386
+    ]
+  },
   "New Year": {
     "genres": [
       "slowcore",
@@ -10620,19 +10637,39 @@
     },
     "fetched": "2026-11-19"
   },
-  "Scar Symmentry": {
+  "Scar Symmetry": {
     "genres": [
       "melodic death metal",
       "progressive metal",
       "death metal"
     ],
-    "display": "Scar Symmentry",
+    "display": "Scar Symmetry",
+    "mbid": "b9a20306-a4f5-4d3c-8680-e9cdc7e3af5b",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/3173",
+      "discogs": "https://www.discogs.com/artist/508782",
+      "spotify": "https://open.spotify.com/artist/2PQVMx0BpRQhzMWLa7X0T6",
+      "deezer": "https://www.deezer.com/artist/65412",
+      "lastfm": "https://www.last.fm/music/Scar+Symmetry",
+      "genius": "https://genius.com/artists/Scar-symmetry",
+      "homepage": "https://www.scarsymmetryofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/scar-symmetry",
+      "metalArchives": "https://www.metal-archives.com/bands/Scar_Symmetry/32861",
+      "x": "https://twitter.com/ScarSymmetry",
+      "facebook": "https://www.facebook.com/scarsymmetry",
+      "instagram": "https://www.instagram.com/scarsymmetry/",
+      "songkick": "https://www.songkick.com/artists/420936",
+      "soundcloud": "https://soundcloud.com/scarsymmetry",
+      "apple": "https://music.apple.com/se/artist/81695527",
+      "tidal": "https://tidal.com/artist/3554796",
+      "wikidata": "https://www.wikidata.org/wiki/Q755127",
+      "youtube": "https://www.youtube.com/channel/UCt4grsCj7cTJM33kpS3mcsw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scar_Symmetry"
+    },
+    "fetched": "2026-11-30",
     "eventIds": [
       74
-    ],
-    "mbid": null,
-    "links": {},
-    "fetched": "2026-11-19"
+    ]
   },
   "Scheitan": {
     "genres": [

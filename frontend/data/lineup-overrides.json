@@ -26,5 +26,13 @@
   "https://45special.gapp.fi/event/6ad76a1300fccdf44ae94c48": {
     "artist": "Rotosrock: Rebekka Holi, Lauri Sukanen, Old Men's Burden",
     "note": "45 Special 5.12.2026; the listing names the bands only in its description"
+  },
+  "https://tavastiaklubi.fi/events/2027-05-29/scar-symmentry-swe-rise-to-fall-es-meret/121326/": {
+    "artist": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
+    "note": "Tavastia 29.5.2027; the venue spells it \"Scar Symmentry\""
+  },
+  "https://korjaamo.fi/tapahtumat/pussy-riot-riot-days/": {
+    "artist": "Pussy Riot, New Age Doom",
+    "note": "Korjaamo 3.3.2027; \"Riot Days\" is Pussy Riot's show, and New Age Doom supports on the tour"
   }
 }
