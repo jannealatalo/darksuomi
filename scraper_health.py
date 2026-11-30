@@ -35,6 +35,9 @@ from eventstore import CITIES, DATA_DIR, load_events
 from send_updates_email import send_smtp
 
 STATE_FILE = DATA_DIR / "scraper-health.json"
+# Each night's failed steps (the last RUN_NIGHTS), for darksuomi.fi/control.
+RUNS_FILE = DATA_DIR / "scraper-runs.json"
+RUN_NIGHTS = 14
 QUIET_DAYS = 30
 
 
@@ -47,6 +50,17 @@ def failures(path: Path | None) -> list[tuple[str, str]]:
         if what and (what, reason) not in rows:
             rows.append((what, reason))
     return rows
+
+
+def record_run(today: date, failed: list[tuple[str, str]]) -> None:
+    """Tonight's failed steps into RUNS_FILE (a second run the same day replaces it)."""
+    runs = json.loads(RUNS_FILE.read_text(encoding="utf-8")) if RUNS_FILE.exists() else {"nights": []}
+    nights = [n for n in runs.get("nights", []) if n["date"] != today.isoformat()]
+    nights.append({"date": today.isoformat(),
+                   "failed": [{"step": what, "reason": reason} for what, reason in failed]})
+    nights = sorted(nights, key=lambda n: n["date"])[-RUN_NIGHTS:]
+    RUNS_FILE.write_text(json.dumps({"nights": nights}, indent=2, ensure_ascii=False) + "\n",
+                         encoding="utf-8")
 
 
 def quiet_venues(today: date) -> list[str]:
@@ -87,6 +101,8 @@ def main() -> int:
 
     today = date.today()
     failed = failures(args.failed)
+    if not args.dry_run:
+        record_run(today, failed)
     quiet = quiet_venues(today)  # keeps the state current every night
     if not (args.monday or today.weekday() == 0):
         quiet = []

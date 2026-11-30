@@ -1,0 +1,76 @@
+/* The control room's CRT-terminal look; everything is scoped under .control-room. */
+.control-room {
+  --bg: #07030b;
+  --panel: rgba(28, 10, 40, 0.72);
+  --line: rgba(192, 132, 252, 0.18);
+  --edge: rgba(192, 132, 252, 0.45);
+  --hi: #f3e8ff;
+  --mid: #c4b5fd;
+  --dim: #8b7fa8;
+  --accent: #c084fc;
+  --pink: #f472b6;
+  --ok: #4ade80;
+  --warn: #fbbf24;
+  --bad: #f87171;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(126, 34, 206, 0.25), transparent 60%),
+    radial-gradient(ellipse at 100% 100%, rgba(219, 39, 119, 0.12), transparent 55%),
+    var(--bg);
+  color: var(--mid);
+  font-family: ui-monospace, "Cascadia Mono", "Consolas", "DejaVu Sans Mono", monospace;
+  min-height: 100vh;
+  position: relative;
+}
+/* Scanlines and a faint flicker over everything. */
+.control-room::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px);
+  animation: cr-flicker 6s infinite steps(1);
+}
+@keyframes cr-flicker {
+  0%, 96%, 100% { opacity: 1; }
+  97% { opacity: 0.75; }
+  98% { opacity: 0.95; }
+}
+.control-room .panel {
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6) inset, 0 0 24px rgba(168, 85, 247, 0.12);
+}
+.control-room .panel-title {
+  color: var(--accent);
+  letter-spacing: 0.25em;
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.control-room .glow { text-shadow: 0 0 12px rgba(192, 132, 252, 0.65); }
+.control-room .lamp {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+.control-room .lamp-ok { background: var(--ok); box-shadow: 0 0 8px var(--ok); }
+.control-room .lamp-warn { background: var(--warn); box-shadow: 0 0 8px var(--warn); }
+.control-room .lamp-bad { background: var(--bad); box-shadow: 0 0 10px var(--bad); animation: cr-blink 1.2s infinite; }
+.control-room .lamp-run { background: var(--accent); box-shadow: 0 0 10px var(--accent); animation: cr-blink 0.8s infinite; }
+.control-room .lamp-idle { background: #4b3d63; }
+@keyframes cr-blink { 50% { opacity: 0.35; } }
+.control-room .bar { background: linear-gradient(to top, #7e22ce, #c084fc); border-radius: 3px 3px 0 0; }
+.control-room .bar-hidden { background: rgba(192, 132, 252, 0.25); }
+.control-room .bar-bad { background: linear-gradient(to top, #991b1b, #f87171); border-radius: 3px 3px 0 0; }
+@media (prefers-reduced-motion: reduce) {
+  .control-room::after, .control-room .lamp { animation: none; }
+}
