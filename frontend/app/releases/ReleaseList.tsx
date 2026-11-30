@@ -33,7 +33,7 @@ function Section({ title, releases, empty }: { title: string; releases: Release[
 
 function ReleaseRow({ release: r }: { release: Release }) {
   return (
-    <li className="py-3 flex gap-3">
+    <li id={`release-${r.id}`} className="py-3 flex gap-3 scroll-mt-4">
       <Cover src={r.cover} />
       <div className="min-w-0">
         <p className="text-sm">

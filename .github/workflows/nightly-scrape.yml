@@ -270,11 +270,6 @@ jobs:
           python genres.py --city oulu
           python genres.py --city turku
 
-      - name: Daily updates log (new gigs since the last commit)
-        # frontend/data/updates.json -> darksuomi.fi/updates
-        continue-on-error: true
-        run: python changelog.py --mail-file "$RUNNER_TEMP/new-gigs.txt" --markdown-file "$RUNNER_TEMP/new-gigs.md"
-
       - name: Build expected setlists
         env:
           SETLISTFM_API_KEY: ${{ secrets.SETLISTFM_API_KEY }}
@@ -317,6 +312,12 @@ jobs:
         continue-on-error: true
         timeout-minutes: 12
         run: python releases.py
+
+      - name: Daily updates log (new gigs since the last commit)
+        # frontend/data/updates.json -> darksuomi.fi/updates. After the release
+        # radar, so tonight's new releases are listed too (owner email only).
+        continue-on-error: true
+        run: python changelog.py --mail-file "$RUNNER_TEMP/new-gigs.txt" --markdown-file "$RUNNER_TEMP/new-gigs.md"
 
       - name: Email the new gigs
         # To the owner (secrets SMTP_USERNAME, SMTP_PASSWORD = an app password,

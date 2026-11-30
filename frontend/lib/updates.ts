@@ -14,10 +14,23 @@ export type NewGig = {
   status?: string;
 };
 
+/** An album or EP first seen on the release radar that night. */
+export type NewRelease = {
+  /** MusicBrainz release group id; /releases#release-<id>. */
+  id: string;
+  band: string;
+  title: string;
+  type: string;
+  /** "2027-03-19", "2027-03" or "2027". */
+  date: string;
+  genres: string[];
+};
+
 export type UpdateDay = {
   /** The scrape's day, "2026-11-21". */
   day: string;
   gigs: NewGig[];
+  releases?: NewRelease[];
   /** New gigs per city that the default genre filter hides. */
   hidden: Partial<Record<CityKey, number>>;
 };
