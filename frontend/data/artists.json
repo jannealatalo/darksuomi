@@ -651,6 +651,17 @@
     ],
     "fetched": "2026-11-23"
   },
+  "Alcest": {
+    "source": "lastfm",
+    "matchedName": "Alcest",
+    "tags": [
+      "shoegaze",
+      "black metal",
+      "post-rock",
+      "atmospheric black metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Alchemy": {
     "source": "lastfm",
     "matchedName": "ALCHEMY",
@@ -883,6 +894,17 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "An Abstract Illusion": {
+    "source": "lastfm",
+    "matchedName": "An Abstract Illusion",
+    "tags": [
+      "progressive death metal",
+      "death metal",
+      "melodic death metal",
+      "progressive metal"
+    ],
+    "fetched": "2026-11-30"
   },
   "An Evening With CG5": {
     "source": "notfound",
@@ -3594,6 +3616,17 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Cult of Luna": {
+    "source": "lastfm",
+    "matchedName": "Cult of Luna",
+    "tags": [
+      "post-metal",
+      "sludge",
+      "doom metal",
+      "progressive metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Curse Upon a Prayer": {
     "source": "lastfm",
     "matchedName": "Curse Upon A Prayer",
@@ -4116,6 +4149,15 @@
       "minimal synth"
     ],
     "fetched": "2026-11-24"
+  },
+  "Der Weg Einer Freiheit": {
+    "source": "lastfm",
+    "matchedName": "Der Weg einer Freiheit",
+    "tags": [
+      "black metal",
+      "atmospheric black metal"
+    ],
+    "fetched": "2026-11-30"
   },
   "Deraps": {
     "source": "lastfm",
@@ -4990,6 +5032,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Einar Solberg": {
+    "source": "lastfm",
+    "matchedName": "Einar Solberg",
+    "tags": [
+      "progressive rock",
+      "pop"
+    ],
+    "fetched": "2026-11-30"
   },
   "Einvigi": {
     "source": "lastfm",
@@ -7089,6 +7140,17 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Health": {
+    "source": "lastfm",
+    "matchedName": "HEALTH",
+    "tags": [
+      "noise rock",
+      "experimental",
+      "noise",
+      "post-punk"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Heart Attack Man": {
     "source": "lastfm",
     "matchedName": "Heart Attack Man",
@@ -7373,6 +7435,18 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Heretoir": {
+    "source": "lastfm",
+    "matchedName": "Heretoir",
+    "tags": [
+      "black metal",
+      "shoegaze",
+      "depressive black metal",
+      "atmospheric black metal",
+      "post-black metal"
+    ],
+    "fetched": "2026-11-30"
   },
   "Herra Ylppö": {
     "source": "lastfm",
@@ -7762,6 +7836,17 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Igorrr": {
+    "source": "lastfm",
+    "matchedName": "Igorrr",
+    "tags": [
+      "breakcore",
+      "experimental",
+      "electronic",
+      "idm"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Iiro": {
     "source": "notfound",
     "tags": [],
@@ -7776,6 +7861,16 @@
       "metalcore"
     ],
     "fetched": "2026-11-19"
+  },
+  "Ikinä": {
+    "source": "lastfm",
+    "matchedName": "IKINÄ",
+    "tags": [
+      "alternative metal",
+      "progressive metal",
+      "metalcore"
+    ],
+    "fetched": "2026-11-30"
   },
   "Illansuu": {
     "source": "musicbrainz",
@@ -9248,6 +9343,16 @@
     ],
     "fetched": "2026-11-23"
   },
+  "Kalandra": {
+    "source": "lastfm",
+    "matchedName": "Petr Kalandra",
+    "tags": [
+      "folk",
+      "rock",
+      "blues"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Kalmaoke": {
     "source": "notfound",
     "tags": [],
@@ -9364,6 +9469,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-26"
+  },
+  "Karmanjakah": {
+    "source": "lastfm",
+    "matchedName": "Karmanjakah",
+    "tags": [
+      "progressive metal",
+      "djent"
+    ],
+    "fetched": "2026-11-30"
   },
   "Karnivool": {
     "source": "lastfm",
@@ -10742,6 +10856,16 @@
     "country": null,
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Long Distance Calling": {
+    "source": "lastfm",
+    "matchedName": "Long Distance Calling",
+    "tags": [
+      "post-rock",
+      "instrumental",
+      "progressive rock"
+    ],
+    "fetched": "2026-11-30"
   },
   "Longing Louisa": {
     "source": "musicbrainz",
@@ -13754,6 +13878,17 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "Pain of Salvation": {
+    "source": "lastfm",
+    "matchedName": "Pain of Salvation",
+    "tags": [
+      "progressive metal",
+      "progressive rock",
+      "progressive",
+      "metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Pakotie": {
     "source": "notfound",
     "tags": [],
@@ -14431,6 +14566,17 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Plini": {
+    "source": "lastfm",
+    "matchedName": "Plini",
+    "tags": [
+      "progressive metal",
+      "instrumental",
+      "progressive rock",
+      "fusion"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Plusminuszero": {
     "source": "notfound",
     "tags": [],
@@ -14520,6 +14666,15 @@
       "seen twice"
     ],
     "fetched": "2026-11-23"
+  },
+  "Polymoon": {
+    "source": "lastfm",
+    "matchedName": "Polymoon",
+    "tags": [
+      "psychedelic rock",
+      "space rock"
+    ],
+    "fetched": "2026-11-30"
   },
   "Polyphia": {
     "source": "lastfm",
@@ -16883,6 +17038,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Slow Crush": {
+    "source": "lastfm",
+    "matchedName": "Slow Crush",
+    "tags": [
+      "shoegaze",
+      "dream pop",
+      "post-rock"
+    ],
+    "fetched": "2026-11-30"
   },
   "Sludge Mother": {
     "source": "lastfm",
@@ -21014,6 +21179,15 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Vulkan": {
+    "source": "lastfm",
+    "matchedName": "Vulkan",
+    "tags": [
+      "progressive rock",
+      "progressive metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Vulvodynia": {
     "source": "lastfm",
     "matchedName": "Vulvodynia",
@@ -21117,6 +21291,17 @@
   "We Jazz presents": {
     "source": "notfound",
     "tags": [],
+    "fetched": "2026-11-30"
+  },
+  "We Lost The Sea": {
+    "source": "lastfm",
+    "matchedName": "We Lost the Sea",
+    "tags": [
+      "post-metal",
+      "post-rock",
+      "sludge",
+      "experimental"
+    ],
     "fetched": "2026-11-30"
   },
   "We Love Helsinki": {

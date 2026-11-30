@@ -49,6 +49,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   "Bar Kotelo": v("Sammonkatu 50", "33540", "Tampere"),
   "Nokia Arena": v("Kansikatu 3", "33100", "Tampere"),
   Varjobaari: v("Insinöörinkatu 38", "33720", "Tampere"),
+  "Hiedanranta (Ankea Festival)": v("Enqvistinkatu", "33270", "Tampere"),
   // Oulu
   "45 Special": v("Saaristonkatu 4", "90100", "Oulu"),
   Tarkastamo: v("Saaristonkatu 1c", "90100", "Oulu"),

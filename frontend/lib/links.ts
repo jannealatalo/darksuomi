@@ -41,6 +41,7 @@ export const VENUE_LINKS: Record<string, string> = {
   "Nokia Arena": "https://nokiaarena.fi/",
   "Bar Kotelo": "https://barkotelo.fi/",
   F54: "https://f54.fi/ohjelma/",
+  "Hiedanranta (Ankea Festival)": "https://ankeafestival.com/",
   "Hakametsän jäähallin piha-alue (Rokki Raikaa)": "https://rokkiraikaa.fi/tampere-2027/",
   // Oulu
   "45 Special": "https://45special.com/",

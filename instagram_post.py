@@ -68,7 +68,7 @@ VENUE_INSTAGRAM = {
     "Dubrovnik": "dubrovnikclub", "Apollo Live Club": "apolloliveclub", "Allas Live": "allaslive",
     "Espoon kulttuurikeskus": "espoonkulttuurikeskus", "Sellosali": "sellosali",
     "Krapin Paja": "krapinpaja",
-    "G Livelab Tampere": "glivelabtampere", "Pakkahuone": "tullikamaritre",
+    "G Livelab Tampere": "glivelabtampere", "Hiedanranta (Ankea Festival)": "ankeafestival", "Pakkahuone": "tullikamaritre",
     "Tullikamarin Klubi": "tullikamaritre", "Tavara-asema": "tavaraasematre",
     "Vastavirta-klubi": "vastavirta_klubi", "Olympia": "olympiakortteli",
     "Bar Kotelo": "barkotelo", "Nokia Arena": "nokiaarena", "Varjobaari": "varjobaari",
