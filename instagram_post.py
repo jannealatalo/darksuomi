@@ -86,7 +86,7 @@ TAG_X, TAG_STEP = 0.15, 0.2  # tags along the gig's line (shares of the width)
 MAX_VENUE_MENTIONS = 15  # in the caption, the venues with most gigs first
 
 # Helsinki's list covers Espoo and Vantaa too.
-CITY_TITLES = {"helsinki": "GREATER HELSINKI AREA","tampere": "TAMPERE", "oulu": "OULU", "turku": "TURKU"}
+CITY_TITLES = {"helsinki": "HELSINKI-ESPOO-VANTAA", "tampere": "TAMPERE", "oulu": "OULU", "turku": "TURKU"}
 DAYS = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
 
 # Picture layout in pixels (must match CSS below). The list area is what's
