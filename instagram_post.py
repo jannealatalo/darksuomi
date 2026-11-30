@@ -492,15 +492,34 @@ def publish(folder: Path) -> None:
     def tags_of(n: int) -> list[dict]:
         return [t for t in tags if t["image"] == n]
 
-    if len(urls) == 1:
-        container = item(ig, urls[0], tags_of(1), caption=text)
-    else:
-        children = [item(ig, u, tags_of(n), is_carousel_item="true")
-                    for n, u in enumerate(urls, 1)]
-        for c in children:
-            wait_ready(c)
-        container = api("POST", f"{ig}/media", media_type="CAROUSEL",
-                        children=",".join(children), caption=text)["id"]
+    # Instagram sometimes refuses the post with a bare "unknown error" (HTTP
+    # 500). Try again without the venue @mentions, then without band tags,
+    # so the week's gigs go out anyway; the log says what was left out.
+    plain = "\n".join(line for line in text.splitlines()
+                      if not line.startswith("📍")).replace("\n\n\n", "\n\n")
+    attempts = [("as drawn", text, True), ("without the venue mentions", plain, True),
+                ("without band tags or venue mentions", plain, False)]
+    container = None
+    for i, (label, caption_text, with_tags) in enumerate(attempts):
+        try:
+            if len(urls) == 1:
+                container = item(ig, urls[0], tags_of(1) if with_tags else [],
+                                 caption=caption_text)
+            else:
+                children = [item(ig, u, tags_of(n) if with_tags else [],
+                                 is_carousel_item="true")
+                            for n, u in enumerate(urls, 1)]
+                for c in children:
+                    wait_ready(c)
+                container = api("POST", f"{ig}/media", media_type="CAROUSEL",
+                                children=",".join(children), caption=caption_text)["id"]
+            if i:
+                print(f"Instagram took the post {label}.")
+            break
+        except ApiError as e:
+            print(f"Instagram refused the post {label}: {e}")
+    if container is None:
+        raise SystemExit("Instagram refused every version of the post.")
     wait_ready(container)
     media = api("POST", f"{ig}/media_publish", creation_id=container)["id"]
     link = api("GET", media, fields="permalink").get("permalink", media)
