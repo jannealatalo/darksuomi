@@ -63,15 +63,21 @@ function isCoreGenre(genre: string): boolean {
   return alwaysShowPatterns.some((re) => re.test(genre));
 }
 
-/** When the scraper last saved events, formatted in Finnish time. */
-export const lastScraped = new Date(meta.lastScraped).toLocaleString("fi-FI", {
-  timeZone: "Europe/Helsinki",
-  day: "numeric",
-  month: "numeric",
-  year: "numeric",
-  hour: "2-digit",
-  minute: "2-digit",
-});
+/** When the scraper last saved events, in Finnish time: "30.11.2026 at 05:28". */
+const scrapedParts = Object.fromEntries(
+  new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Europe/Helsinki",
+    day: "numeric",
+    month: "numeric",
+    year: "numeric",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  })
+    .formatToParts(new Date(meta.lastScraped))
+    .map((p) => [p.type, p.value]),
+);
+export const lastScraped = `${scrapedParts.day}.${scrapedParts.month}.${scrapedParts.year} at ${scrapedParts.hour}:${scrapedParts.minute}`;
 
 /**
  * "Today" in Finland on the day of the last scrape (YYYY-MM-DD). Using the
