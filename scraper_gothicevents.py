@@ -142,12 +142,11 @@ def post_details(url: str) -> dict:
     return out
 
 
-def feed_summaries() -> dict[str, str]:
+def feed_entries() -> list[dict]:
     """
-    Post URL -> the start of the post as plain text, for the newest
-    FEED_PAGES * 150 posts (Blogger's JSON feed gives 150 per request; about
-    a year of posts). Loading each post page from GitHub's runners gets
-    HTTP 429 from Google.
+    The newest FEED_PAGES * 150 posts from Blogger's JSON feed (150 per
+    request; about a year of posts). Loading the blog's HTML pages from
+    GitHub's runners gets HTTP 429 from Google; the feed gets through.
     """
     entries = []
     for page in range(FEED_PAGES):
@@ -162,12 +161,36 @@ def feed_summaries() -> dict[str, str]:
         entries += got
         if len(got) < 150:
             break
+    return entries
+
+
+def post_url(entry: dict) -> str | None:
+    url = next((l["href"] for l in entry.get("link", []) if l.get("rel") == "alternate"), None)
+    return url.replace("http://", "https://") if url else None
+
+
+def feed_items(entries: list[dict]) -> list[dict]:
+    """parse_list() from the post titles, when the events page is refused:
+    each title is an events-page line, "DATE TITLE, VENUE, CITY". Only lines
+    with no post of their own are missed."""
+    items = []
+    for e in entries:
+        url = post_url(e)
+        title = html.unescape(e.get("title", {}).get("$t", ""))
+        for item in parse_list(f"<div class='post-body'>{html.escape(title)}</div>"):
+            item["url"] = url or ""
+            items.append(item)
+    return items
+
+
+def feed_summaries(entries: list[dict]) -> dict[str, str]:
+    """Post URL -> the start of the post as plain text."""
     out = {}
     for e in entries:
-        url = next((l["href"] for l in e.get("link", []) if l.get("rel") == "alternate"), None)
+        url = post_url(e)
         text = html.unescape((e.get("summary") or e.get("content") or {}).get("$t", ""))
         if url and text:
-            out[url.replace("http://", "https://")] = " ".join(text.split())
+            out[url] = " ".join(text.split())
     return out
 
 
@@ -202,15 +225,26 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="only print, don't save")
     args = parser.parse_args()
 
-    resp = requests.get(LIST_URL, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
+    entries = feed_entries()
+    try:
+        resp = requests.get(LIST_URL, headers=HEADERS, timeout=30)
+        resp.raise_for_status()
+        listed = parse_list(resp.text)
+    except requests.RequestException as e:
+        # Google often answers GitHub's runners with 429 for the HTML pages.
+        print(f"  ! events page refused ({e.__class__.__name__}: "
+              f"{str(e)[:80]}); using the post titles in the feed instead")
+        listed = feed_items(entries)
+    if not listed:
+        print("✗ No events from the events page or the feed")
+        return 1
     today = date.today()
-    items = [i for i in parse_list(resp.text)
+    items = [i for i in listed
              if i["date"] >= today and i["city"].casefold() in SITE_OF_CITY
              and not any(city == i["city"].casefold() and w in words(i["venue"])
                          for city, w in CLOSED_VENUES)]
     print(f"Gothic Events Finland: {len(items)} upcoming events in Dark Suomi's cities")
-    summaries = feed_summaries() if items else {}
+    summaries = feed_summaries(entries)
 
     stores = {}
     scraped = {}
