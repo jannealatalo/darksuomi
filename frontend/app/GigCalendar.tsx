@@ -208,7 +208,7 @@ export default function GigCalendar({
           <LinkRow label="Media" links={MEDIA_SITES} />
         </>
       )}
-      <p>Last scraped {lastScraped}</p>
+      <p>Gigs and bands last updated from venue sites {lastScraped}</p>
     </nav>
   );
 
