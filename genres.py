@@ -193,6 +193,11 @@ def parse_title(title: str) -> list[dict]:
     m = re.match(r"^(.+?)\s+presents\s*:", title, flags=re.I)
     if m:
         title = m.group(1)
+    # "Headliner + special guests: A, B" -> "Headliner, A, B" (the colon rule
+    # below would otherwise drop the headliner).
+    # Same for "… and supports: A, B".
+    title = re.sub(r"(?<=\S)\s*(?:\+|,|&|with|and)?\s*(?:(?:special\s+)?guests?|supports?)"
+                   r"\s*:\s*", ", ", title, flags=re.I)
     # "<Festival / club night / show name>: band, band" -> just the bands.
     m = re.match(r"^([^:]*\b(?:festival|fest|club|klubi|presents|night|christmas|xmas|"
                  r"joulu\w*|tour|showcase|party|lisäkeikka|lisänäytös|extra show)\b[^:]*):\s*(.+)$",

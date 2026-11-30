@@ -573,12 +573,16 @@
     "room": "Klubi",
     "id": 30,
     "artists": [
-      "St. Aurora"
+      "St. Aurora",
+      "Melankolia"
     ],
     "genres": [
       "alternative",
       "emo",
-      "alternative rock"
+      "alternative rock",
+      "dark ambient",
+      "ambient",
+      "ethereal"
     ]
   },
   {
@@ -2046,13 +2050,18 @@
     "room": "Klubi",
     "id": 51,
     "artists": [
-      "WOLFRAM"
+      "WOLFRAM",
+      "Pretty"
     ],
     "genres": [
       "electronic",
       "disco",
       "ambient",
-      "electropop"
+      "electropop",
+      "garage rock",
+      "grunge",
+      "psychedelic",
+      "psychedelic rock"
     ]
   },
   {
@@ -2736,15 +2745,17 @@
     "room": "Pakkahuone",
     "id": 64,
     "artists": [
+      "Tarja Turunen",
       "Lily Löwe",
       "Symphonity"
     ],
     "genres": [
+      "symphonic metal",
+      "female fronted metal",
       "hard rock",
       "screamo",
       "female vocal",
       "power metal",
-      "symphonic metal",
       "symphonic power metal"
     ]
   },
@@ -2840,15 +2851,18 @@
     "age": "K-18",
     "id": 13,
     "artists": [
+      "Whitechapel",
       "Sylosis",
       "200 Stab Wounds",
       "Tribal Gaze"
     ],
     "genres": [
+      "deathcore",
+      "death metal",
+      "brutal deathcore",
       "melodic death metal",
       "thrash metal",
       "metalcore",
-      "death metal",
       "brutal death metal",
       "metal"
     ]
@@ -4046,11 +4060,14 @@
     "age": "K-18",
     "id": 21,
     "artists": [
+      "Scar Symmetry",
       "Rise To Fall",
       "Meret"
     ],
     "genres": [
       "melodic death metal",
+      "progressive metal",
+      "death metal",
       "modern metal",
       "metalcore",
       "atm metalcore",
@@ -4069,12 +4086,22 @@
     "age": "K-18",
     "id": 22,
     "artists": [
-      "Desperate Measures and supports",
+      "U.K. SUBS",
+      "Desperate Measures",
+      "Appendix",
       "Häiriköt"
     ],
     "genres": [
-      "ramopunk",
-      "punk"
+      "punk",
+      "punk rock",
+      "street punk",
+      "oi",
+      "youth crew",
+      "hardcore",
+      "straight edge",
+      "hardcore punk",
+      "finnish punk",
+      "ramopunk"
     ]
   },
   {
@@ -4206,12 +4233,14 @@
     "age": "K-18",
     "id": 24,
     "artists": [
-      "Kanonenfieber"
+      "Kanonenfieber",
+      "Groza"
     ],
     "genres": [
       "black metal",
       "death metal",
-      "blackened death metal"
+      "blackened death metal",
+      "melodic black metal"
     ]
   }
 ]

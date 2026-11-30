@@ -573,6 +573,18 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Akercocke": {
+    "source": "lastfm",
+    "matchedName": "Akercocke",
+    "tags": [
+      "death metal",
+      "black metal",
+      "blackened death metal",
+      "progressive death metal",
+      "progressive metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Aki Rissanen": {
     "source": "lastfm",
     "matchedName": "Aki Rissanen",
@@ -1294,10 +1306,31 @@
     ],
     "fetched": "2026-11-24"
   },
+  "ARCHSPIRE": {
+    "source": "lastfm",
+    "matchedName": "Archspire",
+    "tags": [
+      "technical death metal",
+      "death metal",
+      "brutal death metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Arcranius": {
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-21"
+  },
+  "Arcturus": {
+    "source": "lastfm",
+    "matchedName": "Arcturus",
+    "tags": [
+      "avant-garde metal",
+      "black metal",
+      "progressive metal",
+      "avant-garde"
+    ],
+    "fetched": "2026-11-30"
   },
   "Are": {
     "source": "lastfm",
@@ -1975,6 +2008,14 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "BEN'S DIAPERS": {
+    "source": "lastfm",
+    "matchedName": "Ben's Diapers",
+    "tags": [
+      "power pop"
+    ],
+    "fetched": "2026-11-30"
   },
   "Benjamin": {
     "source": "lastfm",
@@ -3730,6 +3771,16 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Dark Funeral": {
+    "source": "lastfm",
+    "matchedName": "Dark Funeral",
+    "tags": [
+      "black metal",
+      "swedish black metal",
+      "melodic black metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "DARK KOMET": {
     "source": "lastfm",
     "matchedName": "Dark Komet",
@@ -4858,6 +4909,16 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Edguy": {
+    "source": "lastfm",
+    "matchedName": "Edguy",
+    "tags": [
+      "power metal",
+      "heavy metal",
+      "metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Edicti": {
     "source": "lastfm",
     "matchedName": "Edicti",
@@ -5198,6 +5259,16 @@
       "garage rock revival"
     ],
     "fetched": "2026-11-24"
+  },
+  "Ensiferum": {
+    "source": "lastfm",
+    "matchedName": "Ensiferum",
+    "tags": [
+      "folk metal",
+      "viking metal",
+      "melodic death metal"
+    ],
+    "fetched": "2026-11-30"
   },
   "Eric Andre": {
     "source": "lastfm",
@@ -6565,6 +6636,15 @@
     "tags": [],
     "fetched": "2026-11-26"
   },
+  "Groza": {
+    "source": "lastfm",
+    "matchedName": "Groza",
+    "tags": [
+      "black metal",
+      "melodic black metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Guilt Trip": {
     "source": "lastfm",
     "matchedName": "Guilt Trip",
@@ -7120,6 +7200,17 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-23"
+  },
+  "HEILUNG": {
+    "source": "lastfm",
+    "matchedName": "Heilung",
+    "tags": [
+      "neofolk",
+      "folk",
+      "dark folk",
+      "nordic folk"
+    ],
+    "fetched": "2026-11-30"
   },
   "Heimo Ilman Menneisyyttä": {
     "source": "notfound",
@@ -11579,6 +11670,16 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Melankolia": {
+    "source": "lastfm",
+    "matchedName": "Melankolia",
+    "tags": [
+      "dark ambient",
+      "ambient",
+      "ethereal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Melrose Avenue": {
     "source": "lastfm",
     "matchedName": "Melrose avenue",
@@ -11595,6 +11696,17 @@
       "pop"
     ],
     "fetched": "2026-11-19"
+  },
+  "Mental Cruelty": {
+    "source": "lastfm",
+    "matchedName": "Mental Cruelty",
+    "tags": [
+      "deathcore",
+      "blackened deathcore",
+      "death metal",
+      "brutal death metal"
+    ],
+    "fetched": "2026-11-30"
   },
   "Mentulaiset": {
     "source": "notfound",
@@ -13068,6 +13180,15 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Norther": {
+    "source": "lastfm",
+    "matchedName": "Norther",
+    "tags": [
+      "melodic death metal",
+      "death metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Northlane": {
     "source": "lastfm",
     "matchedName": "Northlane",
@@ -14029,6 +14150,17 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-18"
+  },
+  "Perturbator": {
+    "source": "lastfm",
+    "matchedName": "Perturbator",
+    "tags": [
+      "synthwave",
+      "electronic",
+      "synthpop",
+      "industrial"
+    ],
+    "fetched": "2026-11-30"
   },
   "PERUTTU": {
     "source": "notfound",
@@ -15591,6 +15723,16 @@
     "tags": [],
     "fetched": "2026-11-20"
   },
+  "Rotting Christ": {
+    "source": "lastfm",
+    "matchedName": "Rotting Christ",
+    "tags": [
+      "black metal",
+      "melodic black metal",
+      "dark metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "RP Boo": {
     "source": "lastfm",
     "matchedName": "RP Boo",
@@ -16187,6 +16329,16 @@
     ],
     "fetched": "2026-11-18"
   },
+  "Scar Symmetry": {
+    "source": "lastfm",
+    "matchedName": "Scar Symmetry",
+    "tags": [
+      "melodic death metal",
+      "progressive metal",
+      "death metal"
+    ],
+    "fetched": "2026-11-30"
+  },
   "Scheitan": {
     "source": "lastfm",
     "matchedName": "Scheitan",
@@ -16619,6 +16771,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "SIRKUIT PREIKER": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-11-30"
+  },
   "Sisar": {
     "source": "lastfm",
     "matchedName": "Sisar",
@@ -16743,6 +16900,17 @@
       "glam rock",
       "glam",
       "glam punk"
+    ],
+    "fetched": "2026-11-30"
+  },
+  "SNIPE DRIVE": {
+    "source": "lastfm",
+    "matchedName": "Snipe Drive",
+    "tags": [
+      "alternative rock",
+      "rock",
+      "indie",
+      "indie rock"
     ],
     "fetched": "2026-11-30"
   },
@@ -19937,6 +20105,17 @@
     ],
     "fetched": "2026-11-21"
   },
+  "U.K. SUBS": {
+    "source": "lastfm",
+    "matchedName": "UK Subs",
+    "tags": [
+      "punk",
+      "punk rock",
+      "street punk",
+      "oi"
+    ],
+    "fetched": "2026-11-30"
+  },
   "U.K. SUBS (UK) – Final Tour with special guest": {
     "source": "notfound",
     "tags": [],
@@ -20334,6 +20513,17 @@
       "hardcore punk"
     ],
     "fetched": "2026-11-19"
+  },
+  "Venom": {
+    "source": "lastfm",
+    "matchedName": "Venom",
+    "tags": [
+      "black metal",
+      "thrash metal",
+      "heavy metal",
+      "nwobhm"
+    ],
+    "fetched": "2026-11-30"
   },
   "Vera Wall": {
     "source": "lastfm",

@@ -28,6 +28,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   Tiivistämö: v("Kaasutehtaankatu 1", "00540", "Helsinki"),
   "Suvilahti (Tuska)": v("Kaasutehtaankatu 1", "00540", "Helsinki"),
   Ääniwalli: v("Pälkäneentie 13", "00510", "Helsinki"),
+  "Nordis (Hellsinki Metal Festival)": v("Nordenskiöldinkatu 11-13", "00250", "Helsinki"),
   "Helsingin Jäähalli": v("Nordenskiöldinkatu 11-13", "00250", "Helsinki"),
   Olympiastadion: v("Paavo Nurmen tie 1", "00250", "Helsinki"),
   Dubrovnik: v("Eerikinkatu 11", "00100", "Helsinki"),

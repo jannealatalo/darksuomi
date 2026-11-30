@@ -205,6 +205,8 @@ function EventItem({
         </p>
       )}
 
+      {event.note && <p className="text-xs italic text-amber-300/80">{event.note}</p>}
+
       {event.genres && event.genres.length > 0 && (
         <p className="text-xs text-gray-400">{event.genres.slice(0, 4).join(" · ")}</p>
       )}

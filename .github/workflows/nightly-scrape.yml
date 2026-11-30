@@ -194,6 +194,15 @@ jobs:
             echo "Not Monday; skipping the weekly Tuska check."
           fi
 
+      - name: Hellsinki Metal Festival line-up (weekly, on Mondays)
+        continue-on-error: true
+        run: |
+          if [ "$(date +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python scraper_hellsinkimetal.py
+          else
+            echo "Not Monday; skipping the weekly Hellsinki Metal Festival check."
+          fi
+
       - name: Tag genres
         env:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}

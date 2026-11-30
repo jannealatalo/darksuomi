@@ -470,16 +470,17 @@
     "age": "K-18",
     "id": 438,
     "artists": [
+      "ARCHSPIRE",
       "Crown Magnetar",
       "The Zenith Passage",
       "Analepsy"
     ],
     "genres": [
-      "deathcore",
-      "brutal deathcore",
       "technical death metal",
       "death metal",
       "brutal death metal",
+      "deathcore",
+      "brutal deathcore",
       "slamming brutal death metal"
     ],
     "schedule": [
@@ -813,16 +814,17 @@
     "age": "K-18",
     "id": 439,
     "artists": [
+      "ARCHSPIRE",
       "Crown Magnetar",
       "The Zenith Passage",
       "Analepsy"
     ],
     "genres": [
-      "deathcore",
-      "brutal deathcore",
       "technical death metal",
       "death metal",
       "brutal death metal",
+      "deathcore",
+      "brutal deathcore",
       "slamming brutal death metal"
     ],
     "schedule": [
@@ -3698,6 +3700,7 @@
     "age": "K-18",
     "id": 441,
     "artists": [
+      "Mental Cruelty",
       "Ov Sulfur",
       "Extermination Dismemberment",
       "Arcranius"
@@ -3705,9 +3708,9 @@
     "genres": [
       "deathcore",
       "blackened deathcore",
+      "death metal",
       "brutal death metal",
-      "slamming brutal death metal",
-      "death metal"
+      "slamming brutal death metal"
     ]
   },
   {
@@ -12753,6 +12756,124 @@
     "genres": [
       "rock",
       "pop"
+    ]
+  },
+  {
+    "artist": "Hellsinki Metal Festival 2027: Edguy, Perturbator, Venom (Mantas & Abaddon), Dark Funeral, Ensiferum – Early Years feat. Jari Mäenpää, Rotting Christ, Nile, Arcturus, Akercocke, Bloodred Hourglass, Norther, Havukruunu, Noiduin",
+    "venue": "Nordis (Hellsinki Metal Festival)",
+    "city": "Helsinki",
+    "date": "2027-08-06T00:00:00",
+    "ticketUrl": "https://hellsinkimetalfestival.fi/",
+    "eventUrl": "https://hellsinkimetalfestival.fi/festivaali-info/#2027-08-06",
+    "venueDefault": "metal",
+    "note": "Day split not announced yet: every announced band is listed on both days until the festival says who plays which day.",
+    "id": 709,
+    "artists": [
+      "Edguy",
+      "Perturbator",
+      "Venom",
+      "Dark Funeral",
+      "Ensiferum",
+      "Rotting Christ",
+      "Nile",
+      "Arcturus",
+      "Akercocke",
+      "Bloodred Hourglass",
+      "Norther",
+      "Havukruunu",
+      "Noiduin"
+    ],
+    "genres": [
+      "power metal",
+      "heavy metal",
+      "metal",
+      "synthwave",
+      "electronic",
+      "synthpop",
+      "industrial",
+      "black metal",
+      "thrash metal",
+      "nwobhm",
+      "swedish black metal",
+      "melodic black metal",
+      "folk metal",
+      "viking metal",
+      "melodic death metal",
+      "dark metal",
+      "death metal",
+      "technical death metal",
+      "brutal death metal",
+      "avant-garde metal",
+      "progressive metal",
+      "avant-garde",
+      "blackened death metal",
+      "progressive death metal",
+      "metalcore",
+      "pagan black metal",
+      "pagan metal",
+      "finnish black metal",
+      "neofolk",
+      "folk",
+      "dark folk"
+    ]
+  },
+  {
+    "artist": "Hellsinki Metal Festival 2027: Edguy, Perturbator, Venom (Mantas & Abaddon), Dark Funeral, Ensiferum – Early Years feat. Jari Mäenpää, Rotting Christ, Nile, Arcturus, Akercocke, Bloodred Hourglass, Norther, Havukruunu, Noiduin",
+    "venue": "Nordis (Hellsinki Metal Festival)",
+    "city": "Helsinki",
+    "date": "2027-08-07T00:00:00",
+    "ticketUrl": "https://hellsinkimetalfestival.fi/",
+    "eventUrl": "https://hellsinkimetalfestival.fi/festivaali-info/#2027-08-07",
+    "venueDefault": "metal",
+    "note": "Day split not announced yet: every announced band is listed on both days until the festival says who plays which day.",
+    "id": 710,
+    "artists": [
+      "Edguy",
+      "Perturbator",
+      "Venom",
+      "Dark Funeral",
+      "Ensiferum",
+      "Rotting Christ",
+      "Nile",
+      "Arcturus",
+      "Akercocke",
+      "Bloodred Hourglass",
+      "Norther",
+      "Havukruunu",
+      "Noiduin"
+    ],
+    "genres": [
+      "power metal",
+      "heavy metal",
+      "metal",
+      "synthwave",
+      "electronic",
+      "synthpop",
+      "industrial",
+      "black metal",
+      "thrash metal",
+      "nwobhm",
+      "swedish black metal",
+      "melodic black metal",
+      "folk metal",
+      "viking metal",
+      "melodic death metal",
+      "dark metal",
+      "death metal",
+      "technical death metal",
+      "brutal death metal",
+      "avant-garde metal",
+      "progressive metal",
+      "avant-garde",
+      "blackened death metal",
+      "progressive death metal",
+      "metalcore",
+      "pagan black metal",
+      "pagan metal",
+      "finnish black metal",
+      "neofolk",
+      "folk",
+      "dark folk"
     ]
   },
   {

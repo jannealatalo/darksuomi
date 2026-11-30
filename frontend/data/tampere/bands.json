@@ -377,7 +377,8 @@
     },
     "fetched": "2026-11-21",
     "eventIds": [
-      9
+      9,
+      22
     ]
   },
   "Apulanta": {
@@ -992,6 +993,23 @@
     "fetched": "2026-11-24",
     "eventIds": [
       191
+    ]
+  },
+  "Desperate Measures": {
+    "genres": [
+      "youth crew",
+      "hardcore",
+      "straight edge"
+    ],
+    "display": "Desperate Measures",
+    "mbid": "73594e60-14bb-4301-9c21-24d27fc30b2f",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/774921",
+      "spotify": "https://open.spotify.com/artist/6WXzbbHC02JeISKHHbXTBS"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      22
     ]
   },
   "DHARMA GUNS": {
@@ -1827,6 +1845,30 @@
     "fetched": "2026-11-21",
     "eventIds": [
       52
+    ]
+  },
+  "Groza": {
+    "genres": [
+      "black metal",
+      "melodic black metal"
+    ],
+    "display": "Groza",
+    "mbid": "da23cd1c-e0bd-442b-bcbc-811285cd4fe6",
+    "links": {
+      "bandcamp": "https://groza-blackmetal.bandcamp.com/",
+      "spotify": "https://open.spotify.com/artist/5PC1B9qDXhyin3ZgyRcio7",
+      "lastfm": "https://www.last.fm/music/Groza",
+      "rateYourMusic": "https://rateyourmusic.com/artist/groza-1",
+      "metalArchives": "https://www.metal-archives.com/bands/Groza/3540444507",
+      "facebook": "https://www.facebook.com/grozaband",
+      "instagram": "https://www.instagram.com/groza_blackmetal/",
+      "songkick": "https://www.songkick.com/artists/9780674",
+      "wikidata": "https://www.wikidata.org/wiki/Q116768893",
+      "wikipedia": "https://en.wikipedia.org/wiki/Groza_(band)"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      24
     ]
   },
   "Haexler": {
@@ -3264,6 +3306,26 @@
     },
     "fetched": "2026-11-19"
   },
+  "Melankolia": {
+    "genres": [
+      "dark ambient",
+      "ambient",
+      "ethereal"
+    ],
+    "display": "Melankolia",
+    "mbid": "5c677cfa-9378-4773-9a7f-e8f4132eda4c",
+    "links": {
+      "bandcamp": "https://melankolia.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/1333863",
+      "homepage": "https://melankoliaambient.wordpress.com/",
+      "facebook": "https://www.facebook.com/officialmelankolia",
+      "spotify": "https://open.spotify.com/artist/57dRhxAgBC01FhrKlM03dI"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      30
+    ]
+  },
   "Melrose Avenue": {
     "genres": [
       "metalcore"
@@ -4314,6 +4376,20 @@
       185
     ]
   },
+  "Pretty": {
+    "genres": [
+      "garage rock",
+      "grunge",
+      "psychedelic"
+    ],
+    "display": "Pretty",
+    "eventIds": [
+      51
+    ],
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-11-19"
+  },
   "Pridian": {
     "genres": [
       "metalcore",
@@ -4813,6 +4889,40 @@
     "fetched": "2026-11-21",
     "eventIds": [
       57
+    ]
+  },
+  "Scar Symmetry": {
+    "genres": [
+      "melodic death metal",
+      "progressive metal",
+      "death metal"
+    ],
+    "display": "Scar Symmetry",
+    "mbid": "b9a20306-a4f5-4d3c-8680-e9cdc7e3af5b",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/3173",
+      "discogs": "https://www.discogs.com/artist/508782",
+      "spotify": "https://open.spotify.com/artist/2PQVMx0BpRQhzMWLa7X0T6",
+      "deezer": "https://www.deezer.com/artist/65412",
+      "lastfm": "https://www.last.fm/music/Scar+Symmetry",
+      "genius": "https://genius.com/artists/Scar-symmetry",
+      "homepage": "https://www.scarsymmetryofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/scar-symmetry",
+      "metalArchives": "https://www.metal-archives.com/bands/Scar_Symmetry/32861",
+      "x": "https://twitter.com/ScarSymmetry",
+      "facebook": "https://www.facebook.com/scarsymmetry",
+      "instagram": "https://www.instagram.com/scarsymmetry/",
+      "songkick": "https://www.songkick.com/artists/420936",
+      "soundcloud": "https://soundcloud.com/scarsymmetry",
+      "apple": "https://music.apple.com/se/artist/81695527",
+      "tidal": "https://tidal.com/artist/3554796",
+      "wikidata": "https://www.wikidata.org/wiki/Q755127",
+      "youtube": "https://www.youtube.com/channel/UCt4grsCj7cTJM33kpS3mcsw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Scar_Symmetry"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      21
     ]
   },
   "Screaming Thunders": {
@@ -5555,6 +5665,7 @@
     ],
     "display": "Tarja Turunen",
     "eventIds": [
+      64,
       227
     ],
     "mbid": null,
@@ -5951,6 +6062,34 @@
     },
     "fetched": "2026-11-20"
   },
+  "U.K. SUBS": {
+    "genres": [
+      "punk",
+      "punk rock",
+      "street punk"
+    ],
+    "display": "U.K. SUBS",
+    "mbid": "a57d7a1b-b7ef-4f36-bbf6-9f5a167cd08d",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/131370",
+      "spotify": "https://open.spotify.com/artist/4wsg78KGu80m8Xk37PY2uG",
+      "deezer": "https://www.deezer.com/artist/3486",
+      "lastfm": "https://www.last.fm/music/UK+Subs",
+      "homepage": "http://www.uksubs.co.uk/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/u_k__subs",
+      "x": "https://twitter.com/UKSubs",
+      "facebook": "https://www.facebook.com/UKSubs",
+      "songkick": "https://www.songkick.com/artists/40068",
+      "apple": "https://music.apple.com/gb/artist/3184335",
+      "tidal": "https://tidal.com/artist/3542252",
+      "wikidata": "https://www.wikidata.org/wiki/Q1479074",
+      "wikipedia": "https://en.wikipedia.org/wiki/U.K._Subs"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      22
+    ]
+  },
   "UMO Helsinki Jazz Orchestra": {
     "genres": [
       "guitar",
@@ -6264,6 +6403,42 @@
     "eventIds": [
       47
     ]
+  },
+  "Whitechapel": {
+    "genres": [
+      "deathcore",
+      "death metal",
+      "brutal deathcore"
+    ],
+    "display": "Whitechapel",
+    "eventIds": [
+      13
+    ],
+    "mbid": "56ba013c-610e-4d9b-98ed-c2ccff977a9e",
+    "links": {
+      "bandcamp": "https://whitechapelmetal.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/1624715",
+      "spotify": "https://open.spotify.com/artist/5274obTQJjzjyycRyJlfml",
+      "deezer": "https://www.deezer.com/artist/123972",
+      "homepage": "http://www.whitechapelband.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Whitechapel/100482",
+      "instagram": "https://www.instagram.com/whitechapelband/",
+      "soundcloud": "https://soundcloud.com/whitechapelofficial",
+      "apple": "https://music.apple.com/us/artist/127084107",
+      "tidal": "https://tidal.com/artist/3767580",
+      "wikidata": "https://www.wikidata.org/wiki/Q1138974",
+      "youtube": "https://www.youtube.com/channel/UCgSFuJpYy7QHxEoVkAevkOQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Whitechapel_(band)",
+      "bandsintown": "https://www.bandsintown.com/a/3647",
+      "lastfm": "https://www.last.fm/music/Whitechapel",
+      "genius": "https://genius.com/artists/Whitechapel",
+      "rateYourMusic": "https://rateyourmusic.com/artist/whitechapel-1",
+      "x": "https://twitter.com/whitechapelband",
+      "facebook": "https://www.facebook.com/whitechapelmetal",
+      "tiktok": "https://www.tiktok.com/@whitechapelmusic",
+      "songkick": "https://www.songkick.com/artists/93920"
+    },
+    "fetched": "2026-11-19"
   },
   "Witchcraft": {
     "genres": [

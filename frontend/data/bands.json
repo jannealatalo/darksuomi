@@ -288,6 +288,41 @@
       84
     ]
   },
+  "Akercocke": {
+    "genres": [
+      "death metal",
+      "black metal",
+      "blackened death metal"
+    ],
+    "display": "Akercocke",
+    "mbid": "fc1abced-ff90-4a42-9998-2e18cceef041",
+    "links": {
+      "bandcamp": "https://akercocke.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/7480",
+      "discogs": "https://www.discogs.com/artist/252563",
+      "spotify": "https://open.spotify.com/artist/0YAOC9q7XHpKplKYf7FMSp",
+      "deezer": "https://www.deezer.com/artist/117263",
+      "lastfm": "https://www.last.fm/music/Akercocke",
+      "genius": "https://genius.com/artists/Akercocke",
+      "rateYourMusic": "https://rateyourmusic.com/artist/akercocke",
+      "metalArchives": "https://www.metal-archives.com/bands/Akercocke/2707",
+      "x": "https://twitter.com/AkercockeBand",
+      "facebook": "https://www.facebook.com/akercockeofficial",
+      "instagram": "https://www.instagram.com/akercockeband/",
+      "songkick": "https://www.songkick.com/artists/88283",
+      "soundcloud": "https://soundcloud.com/akercocke",
+      "apple": "https://music.apple.com/gb/artist/42365401",
+      "tidal": "https://tidal.com/artist/3593342",
+      "wikidata": "https://www.wikidata.org/wiki/Q417451",
+      "youtube": "https://www.youtube.com/@AkercockeVEVO",
+      "wikipedia": "https://en.wikipedia.org/wiki/Akercocke"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
+  },
   "Akseli Hiltunen": {
     "genres": [
       "rock",
@@ -829,6 +864,75 @@
       "songkick": "https://www.songkick.com/artists/216253"
     },
     "fetched": "2026-11-20"
+  },
+  "ARCHSPIRE": {
+    "genres": [
+      "technical death metal",
+      "death metal",
+      "brutal death metal"
+    ],
+    "display": "Archspire",
+    "mbid": "89c3e96a-9dfe-4264-8995-4e5f9b0fb358",
+    "links": {
+      "bandcamp": "https://archspire.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/963006",
+      "discogs": "https://www.discogs.com/artist/2486631",
+      "spotify": "https://open.spotify.com/artist/7F9ZL4TJNr8AoU0UUQX8ih",
+      "deezer": "https://www.deezer.com/artist/416348",
+      "lastfm": "https://www.last.fm/music/Archspire",
+      "genius": "https://genius.com/artists/Archspire",
+      "rateYourMusic": "https://rateyourmusic.com/artist/archspire",
+      "metalArchives": "https://www.metal-archives.com/bands/Archspire/3540326229",
+      "apple": "https://music.apple.com/ca/artist/429852013",
+      "x": "https://twitter.com/archspireband",
+      "facebook": "https://www.facebook.com/Archspireband",
+      "instagram": "https://www.instagram.com/archspireofficial/",
+      "songkick": "https://www.songkick.com/artists/3223361",
+      "soundcloud": "https://soundcloud.com/archspire-music",
+      "tidal": "https://tidal.com/artist/4666965",
+      "wikidata": "https://www.wikidata.org/wiki/Q17521343",
+      "youtube": "https://www.youtube.com/channel/UCQjE9rDg8ikiB_4TKd9wqlQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Archspire"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      438,
+      439
+    ]
+  },
+  "Arcturus": {
+    "genres": [
+      "avant-garde metal",
+      "black metal",
+      "progressive metal"
+    ],
+    "display": "Arcturus",
+    "mbid": "20953548-6d06-4428-99a9-c284bfaa5514",
+    "links": {
+      "bandcamp": "https://arcturus-no.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/12021",
+      "discogs": "https://www.discogs.com/artist/256250",
+      "spotify": "https://open.spotify.com/artist/0UGvFl1tJ49Co99gaXZH9Z",
+      "deezer": "https://www.deezer.com/artist/8337",
+      "lastfm": "https://www.last.fm/music/Arcturus",
+      "genius": "https://genius.com/artists/Arcturus",
+      "rateYourMusic": "https://rateyourmusic.com/artist/arcturus",
+      "metalArchives": "https://www.metal-archives.com/bands/Arcturus/292",
+      "apple": "https://music.apple.com/no/artist/78495012",
+      "facebook": "https://www.facebook.com/arcturusnorway",
+      "instagram": "https://www.instagram.com/arcturus_norway/",
+      "songkick": "https://www.songkick.com/artists/249239",
+      "soundcloud": "https://soundcloud.com/arcturus-official",
+      "tidal": "https://tidal.com/artist/21259",
+      "wikidata": "https://www.wikidata.org/wiki/Q638241",
+      "youtube": "https://www.youtube.com/channel/UCL7HK8tImk1M4aBPCntiNqw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arcturus_(band)"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
   },
   "Armoton": {
     "genres": [],
@@ -1513,7 +1617,9 @@
     ],
     "display": "Bloodred Hourglass",
     "eventIds": [
-      66
+      66,
+      709,
+      710
     ],
     "mbid": "42004a2e-4066-4556-ba62-f88b9753f93d",
     "links": {
@@ -2289,6 +2395,41 @@
     },
     "fetched": "2026-11-20"
   },
+  "Dark Funeral": {
+    "genres": [
+      "black metal",
+      "swedish black metal",
+      "melodic black metal"
+    ],
+    "display": "Dark Funeral",
+    "mbid": "7561ff6c-2ab7-4776-9a9a-662f23b2effc",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/2274",
+      "discogs": "https://www.discogs.com/artist/262338",
+      "spotify": "https://open.spotify.com/artist/21ojeH5LNADIGzJKc3hIlE",
+      "deezer": "https://www.deezer.com/artist/7714",
+      "lastfm": "https://www.last.fm/music/Dark+Funeral",
+      "genius": "https://genius.com/artists/Dark-funeral",
+      "homepage": "http://www.darkfuneral.se/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/dark-funeral",
+      "metalArchives": "https://www.metal-archives.com/bands/Dark_Funeral/669",
+      "x": "https://twitter.com/DarkFuneral",
+      "facebook": "https://www.facebook.com/darkfuneral",
+      "instagram": "https://www.instagram.com/darkfuneralofficial/",
+      "tiktok": "https://www.tiktok.com/@darkfuneralofficial",
+      "songkick": "https://www.songkick.com/artists/354443",
+      "soundcloud": "https://soundcloud.com/darkfuneralofficial",
+      "apple": "https://music.apple.com/se/artist/256917288",
+      "tidal": "https://tidal.com/artist/54799",
+      "wikidata": "https://www.wikidata.org/wiki/Q2834192",
+      "wikipedia": "https://en.wikipedia.org/wiki/Dark_Funeral"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
+  },
   "Das Ich": {
     "genres": [
       "darkwave",
@@ -2801,6 +2942,41 @@
     },
     "fetched": "2026-11-21"
   },
+  "Edguy": {
+    "genres": [
+      "power metal",
+      "heavy metal",
+      "metal"
+    ],
+    "display": "Edguy",
+    "mbid": "83998f9c-846b-4294-aede-d7735531c901",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/4813",
+      "discogs": "https://www.discogs.com/artist/266113",
+      "spotify": "https://open.spotify.com/artist/3AGFqPP3gt5rMSvhR87Xxu",
+      "deezer": "https://www.deezer.com/artist/1788",
+      "lastfm": "https://www.last.fm/music/Edguy",
+      "genius": "https://genius.com/artists/Edguy",
+      "homepage": "https://www.edguy.net/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/edguy",
+      "metalArchives": "https://www.metal-archives.com/bands/Edguy/170",
+      "x": "https://twitter.com/edguy",
+      "facebook": "https://www.facebook.com/edguy",
+      "instagram": "https://www.instagram.com/edguyofficial/",
+      "songkick": "https://www.songkick.com/artists/561886",
+      "soundcloud": "https://soundcloud.com/edguyofficial",
+      "apple": "https://music.apple.com/de/artist/17249265",
+      "tidal": "https://tidal.com/artist/3554802",
+      "wikidata": "https://www.wikidata.org/wiki/Q158932",
+      "youtube": "https://www.youtube.com/user/edguyband",
+      "wikipedia": "https://en.wikipedia.org/wiki/Edguy"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
+  },
   "Edu Kehäkettunen": {
     "genres": [
       "rap",
@@ -3024,6 +3200,42 @@
     "fetched": "2026-11-23",
     "eventIds": [
       473
+    ]
+  },
+  "Ensiferum": {
+    "genres": [
+      "folk metal",
+      "viking metal",
+      "melodic death metal"
+    ],
+    "display": "Ensiferum",
+    "mbid": "6e64cbfa-1a60-450e-81f4-c044c868ab24",
+    "links": {
+      "bandcamp": "https://ensiferum.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/6875",
+      "discogs": "https://www.discogs.com/artist/272324",
+      "spotify": "https://open.spotify.com/artist/0krXCIkthz13P8o0v2tksH",
+      "deezer": "https://www.deezer.com/artist/3435",
+      "lastfm": "https://www.last.fm/music/Ensiferum",
+      "genius": "https://genius.com/artists/Ensiferum",
+      "homepage": "http://www.ensiferum.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/ensiferum",
+      "metalArchives": "https://www.metal-archives.com/bands/Ensiferum/332",
+      "x": "https://twitter.com/EnsiferumMetal",
+      "facebook": "https://www.facebook.com/Ensiferum",
+      "instagram": "https://www.instagram.com/ensiferummetal/",
+      "songkick": "https://www.songkick.com/artists/116064",
+      "soundcloud": "https://soundcloud.com/ensiferum-official",
+      "apple": "https://music.apple.com/fi/artist/71457774",
+      "tidal": "https://tidal.com/artist/3635206",
+      "wikidata": "https://www.wikidata.org/wiki/Q218178",
+      "youtube": "https://www.youtube.com/channel/UCJSZkYiD1tDoyw2icpflQRQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ensiferum"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
     ]
   },
   "Erika Vikman": {
@@ -4229,7 +4441,9 @@
     ],
     "display": "Havukruunu",
     "eventIds": [
-      357
+      357,
+      709,
+      710
     ],
     "mbid": "7f297ac5-95ee-40f2-8854-1fc8117bd4f4",
     "links": {
@@ -7380,6 +7594,42 @@
     },
     "fetched": "2026-11-20"
   },
+  "Mental Cruelty": {
+    "genres": [
+      "deathcore",
+      "blackened deathcore",
+      "death metal"
+    ],
+    "display": "Mental Cruelty",
+    "mbid": "dcd8adcd-ade8-4cf5-871b-ca9eca7b2712",
+    "links": {
+      "bandcamp": "https://mentalcruelty.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/12194913",
+      "discogs": "https://www.discogs.com/artist/3184431",
+      "spotify": "https://open.spotify.com/artist/2iE1NqruxoSxTvOpTCLkE9",
+      "deezer": "https://www.deezer.com/artist/11503899",
+      "lastfm": "https://www.last.fm/music/Mental+Cruelty",
+      "genius": "https://genius.com/artists/Mental-cruelty",
+      "homepage": "https://www.mentalcrueltyofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/mental-cruelty",
+      "metalArchives": "https://www.metal-archives.com/bands/Mental_Cruelty/3540418825",
+      "apple": "https://music.apple.com/de/artist/1183485446",
+      "x": "https://twitter.com/crueltymental",
+      "facebook": "https://www.facebook.com/MentalCruelty",
+      "instagram": "https://www.instagram.com/mental_cruelty/",
+      "tiktok": "https://www.tiktok.com/@mentalcrueltyofficial",
+      "songkick": "https://www.songkick.com/artists/9038829",
+      "soundcloud": "https://soundcloud.com/mentalcruelty",
+      "tidal": "https://tidal.com/artist/8341320",
+      "wikidata": "https://www.wikidata.org/wiki/Q107004553",
+      "youtube": "https://www.youtube.com/channel/UCPP0hCej0JX5hBT7p00N-Sw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mental_Cruelty"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      441
+    ]
+  },
   "Meret": {
     "genres": [
       "atm metalcore",
@@ -8157,6 +8407,41 @@
     },
     "fetched": "2026-11-19"
   },
+  "Nile": {
+    "genres": [
+      "death metal",
+      "technical death metal",
+      "brutal death metal"
+    ],
+    "display": "Nile",
+    "mbid": "adc68a50-38ee-456d-927e-715cbf74c0d5",
+    "links": {
+      "bandcamp": "https://nile.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/2846",
+      "discogs": "https://www.discogs.com/artist/37220",
+      "spotify": "https://open.spotify.com/artist/3v3VSKylQE69ztn5TUVlFE",
+      "deezer": "https://www.deezer.com/artist/6461",
+      "lastfm": "https://www.last.fm/music/Nile",
+      "genius": "https://genius.com/artists/Nile",
+      "homepage": "https://www.nile-official.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/nile",
+      "metalArchives": "https://www.metal-archives.com/bands/Nile/139",
+      "x": "https://twitter.com/nilecatacombs",
+      "facebook": "https://www.facebook.com/nilecatacombs",
+      "instagram": "https://www.instagram.com/nile_official/",
+      "songkick": "https://www.songkick.com/artists/209511",
+      "soundcloud": "https://soundcloud.com/nileofficial",
+      "apple": "https://music.apple.com/us/artist/65885099",
+      "tidal": "https://tidal.com/artist/6186",
+      "wikidata": "https://www.wikidata.org/wiki/Q660835",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nile_(band)"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
+  },
   "Nina Tapio": {
     "genres": [],
     "display": "Nina Tapio",
@@ -8222,7 +8507,9 @@
     },
     "fetched": "2026-11-24",
     "eventIds": [
-      578
+      578,
+      709,
+      710
     ]
   },
   "Noora Louhimo": {
@@ -8252,6 +8539,41 @@
       "facebook": "https://www.facebook.com/nooralouhimoofficial"
     },
     "fetched": "2026-11-20"
+  },
+  "Norther": {
+    "genres": [
+      "melodic death metal",
+      "death metal"
+    ],
+    "display": "Norther",
+    "mbid": "313a0007-b9d3-4036-921a-ce311f9795ad",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/16486",
+      "discogs": "https://www.discogs.com/artist/312041",
+      "spotify": "https://open.spotify.com/artist/7FYqu76teK16FSlw4ZYFhW",
+      "deezer": "https://www.deezer.com/artist/5704",
+      "lastfm": "https://www.last.fm/music/Norther",
+      "genius": "https://genius.com/artists/Norther",
+      "homepage": "https://www.northerofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/norther",
+      "metalArchives": "https://www.metal-archives.com/bands/Norther/1815",
+      "x": "https://twitter.com/northerband",
+      "facebook": "https://www.facebook.com/northerband",
+      "instagram": "https://www.instagram.com/wearenorther/",
+      "tiktok": "https://www.tiktok.com/@northerband",
+      "songkick": "https://www.songkick.com/artists/153873",
+      "soundcloud": "https://soundcloud.com/norther",
+      "apple": "https://music.apple.com/fi/artist/65620642",
+      "tidal": "https://tidal.com/artist/3569614",
+      "wikidata": "https://www.wikidata.org/wiki/Q643946",
+      "youtube": "https://www.youtube.com/channel/UCEp_97mgARIQ-s3uOr7K8ig",
+      "wikipedia": "https://en.wikipedia.org/wiki/Norther_(band)"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
   },
   "Northwind": {
     "genres": [
@@ -8819,6 +9141,43 @@
       "facebook": "https://www.facebook.com/pages/Penniless/334843230808"
     },
     "fetched": "2026-11-20"
+  },
+  "Perturbator": {
+    "genres": [
+      "synthwave",
+      "electronic",
+      "synthpop"
+    ],
+    "display": "Perturbator",
+    "mbid": "45c25199-fa62-4d4c-b0a2-11eeed6923c3",
+    "links": {
+      "bandcamp": "https://perturbator.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/2464978",
+      "discogs": "https://www.discogs.com/artist/3132455",
+      "spotify": "https://open.spotify.com/artist/244uLu9lkdw39BJwlul3k8",
+      "deezer": "https://www.deezer.com/artist/4740810",
+      "lastfm": "https://www.last.fm/music/Perturbator",
+      "genius": "https://genius.com/artists/Perturbator",
+      "homepage": "https://perturbator.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/perturbator",
+      "metalArchives": "https://www.metal-archives.com/artists/Perturbator/835000",
+      "apple": "https://music.apple.com/fr/artist/548930485",
+      "x": "https://twitter.com/The_Perturbator",
+      "facebook": "https://www.facebook.com/Perturbator",
+      "instagram": "https://www.instagram.com/perturbatormusic/",
+      "tiktok": "https://www.tiktok.com/@perturbatormusic",
+      "songkick": "https://www.songkick.com/artists/8421923",
+      "soundcloud": "https://soundcloud.com/perturbator",
+      "tidal": "https://tidal.com/artist/5166170",
+      "wikidata": "https://www.wikidata.org/wiki/Q20685120",
+      "youtube": "https://www.youtube.com/channel/UCXemm0lOxCrW_pRD1lhLhQg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Perturbator"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
   },
   "Pesso": {
     "genres": [
@@ -9826,6 +10185,42 @@
       "spotify": "https://open.spotify.com/artist/6mDJ7DQ4UxizF9ZshUJ4bi"
     },
     "fetched": "2026-11-20"
+  },
+  "Rotting Christ": {
+    "genres": [
+      "black metal",
+      "melodic black metal",
+      "dark metal"
+    ],
+    "display": "Rotting Christ",
+    "mbid": "2d576cfe-7669-4af0-a66a-86c8362f47c5",
+    "links": {
+      "bandcamp": "https://rottingchrist.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/56458",
+      "discogs": "https://www.discogs.com/artist/255309",
+      "spotify": "https://open.spotify.com/artist/7FhkwcO8Jd7BRWdllBpXBJ",
+      "deezer": "https://www.deezer.com/artist/5602",
+      "lastfm": "https://www.last.fm/music/Rotting+Christ",
+      "genius": "https://genius.com/artists/Rotting-christ",
+      "homepage": "https://www.rotting-christ.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/rotting-christ",
+      "metalArchives": "https://www.metal-archives.com/bands/Rotting_Christ/314",
+      "apple": "https://music.apple.com/gr/artist/28441629",
+      "x": "https://twitter.com/AthanatoiEste",
+      "facebook": "https://www.facebook.com/rottingchristofficial",
+      "instagram": "https://www.instagram.com/rottingchristofficial/",
+      "songkick": "https://www.songkick.com/artists/91102",
+      "soundcloud": "https://soundcloud.com/rotting-christ",
+      "tidal": "https://tidal.com/artist/3569648",
+      "wikidata": "https://www.wikidata.org/wiki/Q938889",
+      "youtube": "https://www.youtube.com/user/RottingChristOfficia",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rotting_Christ"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
   },
   "Ruissalo Amping": {
     "genres": [
@@ -12885,6 +13280,37 @@
       "facebook": "https://www.facebook.com/VenenunDei"
     },
     "fetched": "2026-11-20"
+  },
+  "Venom": {
+    "genres": [
+      "black metal",
+      "thrash metal",
+      "heavy metal"
+    ],
+    "display": "Venom",
+    "mbid": "d2ad8774-9173-4970-8427-06b04df201c1",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/251788",
+      "spotify": "https://open.spotify.com/artist/5fwaejlOHVBAw1KhIPPaQe",
+      "deezer": "https://www.deezer.com/artist/15775",
+      "lastfm": "https://www.last.fm/music/Venom",
+      "genius": "https://genius.com/artists/Venom-band",
+      "homepage": "http://www.venomslegions.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/venom",
+      "metalArchives": "https://www.metal-archives.com/bands/Venom/128",
+      "apple": "https://music.apple.com/gb/artist/3222127",
+      "facebook": "https://www.facebook.com/officialvenomband",
+      "instagram": "https://www.instagram.com/venom_band_official/",
+      "songkick": "https://www.songkick.com/artists/466777",
+      "tidal": "https://tidal.com/artist/3534270",
+      "wikidata": "https://www.wikidata.org/wiki/Q192861",
+      "wikipedia": "https://en.wikipedia.org/wiki/Venom_(band)"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      709,
+      710
+    ]
   },
   "Vera Wall": {
     "genres": [

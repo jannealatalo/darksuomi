@@ -34,7 +34,7 @@ def events_file(city: str | None = None) -> Path:
 # Fields a venue scraper may refresh on an already-known gig.
 REFRESHED_FIELDS = ("date", "ticketUrl", "eventUrl", "venue", "venueGenres",
                     "venueDefault", "price",
-                    "doors", "starts", "age", "schedule", "detailsFetched")
+                    "doors", "starts", "age", "schedule", "detailsFetched", "note")
 
 
 # Hand-made line-ups for gigs whose listing gives only an event name and
@@ -160,6 +160,8 @@ def merge(scraped: list[dict], events: list[dict]) -> int:
                 # Same event page: the title may have been updated (line-up
                 # completed, support act added), so keep it current.
                 existing["artist"] = event["artist"]
+                if "note" not in event:  # e.g. the festival gave the day split
+                    existing.pop("note", None)
             if event.get("status"):
                 existing["status"] = event["status"]
             continue

@@ -285,11 +285,14 @@
     "room": "Teatro",
     "id": 4,
     "artists": [
-      "URSUS FACTORY"
+      "URSUS FACTORY",
+      "SNIPE DRIVE"
     ],
     "genres": [
       "rock",
-      "alternative rock"
+      "alternative rock",
+      "indie",
+      "indie rock"
     ]
   },
   {
@@ -633,7 +636,8 @@
     "room": "Teatro",
     "id": 11,
     "artists": [
-      "COMBICHRIST"
+      "COMBICHRIST",
+      "SIRKUIT PREIKER"
     ],
     "genres": [
       "industrial",
@@ -669,7 +673,8 @@
     "room": "Teatro",
     "id": 13,
     "artists": [
-      "MOON SHOT"
+      "MOON SHOT",
+      "CVPRI"
     ],
     "genres": [
       "alternative rock",
@@ -782,12 +787,15 @@
     "room": "Teatro",
     "id": 14,
     "artists": [
-      "TURMION KÄTILÖT"
+      "TURMION KÄTILÖT",
+      "The Ghoulstars"
     ],
     "genres": [
       "industrial metal",
       "industrial",
-      "metal"
+      "metal",
+      "horror punk",
+      "heavy metal"
     ]
   },
   {
@@ -1069,7 +1077,8 @@
     "room": "Teatro",
     "id": 18,
     "artists": [
-      "LEMONATOR"
+      "LEMONATOR",
+      "BEN'S DIAPERS"
     ],
     "genres": [
       "power pop",
@@ -2014,12 +2023,16 @@
     "room": "Logomo-sali",
     "id": 107,
     "artists": [
+      "HEILUNG",
       "Lilith Max"
     ],
     "genres": [
+      "neofolk",
+      "folk",
+      "dark folk",
+      "nordic folk",
       "folk pop",
-      "singer-songwriter",
-      "folk"
+      "singer-songwriter"
     ]
   }
 ]

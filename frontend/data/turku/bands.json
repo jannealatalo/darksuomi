@@ -270,6 +270,20 @@
       56
     ]
   },
+  "BEN'S DIAPERS": {
+    "genres": [
+      "power pop"
+    ],
+    "display": "Ben's Diapers",
+    "mbid": "8ae0577f-2b40-4db8-bae5-0a07bba059e1",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1694611"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      18
+    ]
+  },
   "Benjamin": {
     "genres": [
       "pop"
@@ -725,6 +739,37 @@
     "fetched": "2026-11-29",
     "eventIds": [
       113
+    ]
+  },
+  "HEILUNG": {
+    "genres": [
+      "neofolk",
+      "folk",
+      "dark folk"
+    ],
+    "display": "Heilung",
+    "mbid": "e52c3c7a-1ded-49e0-91d3-f627658b3d8a",
+    "links": {
+      "bandcamp": "https://heilung.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/1977594",
+      "discogs": "https://www.discogs.com/artist/4706560",
+      "spotify": "https://open.spotify.com/artist/7sTKZr30LqC928DZ5P9mNQ",
+      "deezer": "https://www.deezer.com/artist/4969428",
+      "lastfm": "https://www.last.fm/music/Heilung",
+      "genius": "https://genius.com/artists/Heilung",
+      "rateYourMusic": "https://rateyourmusic.com/artist/heilung",
+      "facebook": "https://www.facebook.com/amplifiedhistory",
+      "instagram": "https://www.instagram.com/amplifiedhistory/",
+      "songkick": "https://www.songkick.com/artists/9349929",
+      "apple": "https://music.apple.com/dk/artist/536814752",
+      "tidal": "https://tidal.com/artist/4656760",
+      "wikidata": "https://www.wikidata.org/wiki/Q50179341",
+      "youtube": "https://www.youtube.com/channel/UC3Jvz7FpBsY73_wEjFV67wQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Heilung"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      107
     ]
   },
   "HUORA": {
@@ -2070,6 +2115,23 @@
     "links": {},
     "fetched": "2026-11-20"
   },
+  "SNIPE DRIVE": {
+    "genres": [
+      "alternative rock",
+      "rock",
+      "indie"
+    ],
+    "display": "Snipe Drive",
+    "mbid": "f8403460-0652-4f5f-9fd9-e9ab057bdf26",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/3958261",
+      "spotify": "https://open.spotify.com/artist/5ZHtImW3GyRJZUy92HudFp"
+    },
+    "fetched": "2026-11-30",
+    "eventIds": [
+      4
+    ]
+  },
   "Sonia": {
     "genres": [
       "pop",
@@ -2291,6 +2353,24 @@
     "fetched": "2026-11-24",
     "eventIds": [
       33
+    ]
+  },
+  "The Ghoulstars": {
+    "genres": [
+      "horror punk",
+      "heavy metal"
+    ],
+    "display": "The Ghoulstars",
+    "mbid": "1ca2c8eb-c497-411b-a589-2e1ed77444f7",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/2Pr3ThFZK0tnUDqDSlMuBX",
+      "deezer": "https://www.deezer.com/artist/370120852",
+      "apple": "https://music.apple.com/gb/artist/1872811142",
+      "tidal": "https://tidal.com/artist/73717813"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      14
     ]
   },
   "The New Tigers": {

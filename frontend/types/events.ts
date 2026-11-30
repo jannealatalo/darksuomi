@@ -26,6 +26,8 @@ export type Event = {
   genres?: string[];
   /** Band stage times, e.g. [{ time: "21:45", name: "Amorphis" }]. */
   schedule?: { time: string; name: string }[];
+  /** A short notice shown under the gig, e.g. a festival's unknown day split. */
+  note?: string;
   /** Set when the listed time is the start time, not doors ("19:00"). */
   starts?: string;
   /** Age limit as the venue writes it ("K-18", "Ikärajaton", ...). */
