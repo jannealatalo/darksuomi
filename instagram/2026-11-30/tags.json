@@ -45,35 +45,35 @@
   "image": 1,
   "username": "iamdomerunner",
   "x": 0.15,
-  "y": 0.6778,
+  "y": 0.6556,
   "gig": "Vacuous, Dome Runner, Throat, Sisar"
  },
  {
   "image": 1,
   "username": "vacuousdeath",
   "x": 0.35,
-  "y": 0.6778,
+  "y": 0.6556,
   "gig": "Vacuous, Dome Runner, Throat, Sisar"
  },
  {
   "image": 1,
   "username": "alltband",
   "x": 0.15,
-  "y": 0.7,
+  "y": 0.6778,
   "gig": "ALLT, Avralize, Bite Down"
  },
  {
   "image": 1,
   "username": "avralizemusic",
   "x": 0.35,
-  "y": 0.7,
+  "y": 0.6778,
   "gig": "ALLT, Avralize, Bite Down"
  },
  {
   "image": 1,
   "username": "bitedownmusic",
   "x": 0.55,
-  "y": 0.7,
+  "y": 0.6778,
   "gig": "ALLT, Avralize, Bite Down"
  },
  {
@@ -115,154 +115,154 @@
   "image": 2,
   "username": "bluespills",
   "x": 0.15,
-  "y": 0.3252,
+  "y": 0.3474,
   "gig": "Blues Pills & Graveyard"
  },
  {
   "image": 2,
   "username": "graveyardmusic",
   "x": 0.35,
-  "y": 0.3252,
+  "y": 0.3474,
   "gig": "Blues Pills & Graveyard"
  },
  {
   "image": 2,
   "username": "hyljatyt",
   "x": 0.15,
-  "y": 0.3696,
+  "y": 0.3919,
   "gig": "Stam1na, Hyljätyt"
  },
  {
   "image": 2,
   "username": "stam1na_official",
   "x": 0.35,
-  "y": 0.3696,
+  "y": 0.3919,
   "gig": "Stam1na, Hyljätyt"
  },
  {
   "image": 2,
   "username": "kryptsdeath",
   "x": 0.15,
-  "y": 0.4363,
+  "y": 0.4585,
   "gig": "Krypts, Pestigore, Vermithor"
  },
  {
   "image": 2,
   "username": "vermithorhcdm",
   "x": 0.35,
-  "y": 0.4363,
+  "y": 0.4585,
   "gig": "Krypts, Pestigore, Vermithor"
  },
  {
   "image": 2,
   "username": "kantamusband",
   "x": 0.15,
-  "y": 0.4585,
+  "y": 0.4807,
   "gig": "Kryptareflat, Refusal, Kantamus, Surya"
  },
  {
   "image": 2,
   "username": "refusal.band",
   "x": 0.35,
-  "y": 0.4585,
+  "y": 0.4807,
   "gig": "Kryptareflat, Refusal, Kantamus, Surya"
  },
  {
   "image": 2,
   "username": "surya_ontherocks",
   "x": 0.55,
-  "y": 0.4585,
+  "y": 0.4807,
   "gig": "Kryptareflat, Refusal, Kantamus, Surya"
  },
  {
   "image": 2,
   "username": "kosmikud",
   "x": 0.15,
-  "y": 0.4807,
+  "y": 0.503,
   "gig": "Viikate, Kosmikud"
  },
  {
   "image": 2,
   "username": "viikateofficial",
   "x": 0.35,
-  "y": 0.4807,
+  "y": 0.503,
   "gig": "Viikate, Kosmikud"
  },
  {
   "image": 3,
   "username": "saadotyhtye",
   "x": 0.15,
-  "y": 0.3133,
+  "y": 0.3356,
   "gig": "Kotirauha, Sumu, Säädöt, kikkerikisat"
  },
  {
   "image": 3,
   "username": "bluespills",
   "x": 0.15,
-  "y": 0.3681,
+  "y": 0.3904,
   "gig": "Blues Pills, Graveyard"
  },
  {
   "image": 3,
   "username": "graveyardmusic",
   "x": 0.35,
-  "y": 0.3681,
+  "y": 0.3904,
   "gig": "Blues Pills, Graveyard"
  },
  {
   "image": 3,
   "username": "aeoniansorrow",
   "x": 0.15,
-  "y": 0.4348,
+  "y": 0.457,
   "gig": "AEONIAN SORROW, AS THE SUN FALLS, HALLS OF OBLIVION"
  },
  {
   "image": 3,
   "username": "asthesunfalls",
   "x": 0.35,
-  "y": 0.4348,
+  "y": 0.457,
   "gig": "AEONIAN SORROW, AS THE SUN FALLS, HALLS OF OBLIVION"
  },
  {
   "image": 3,
   "username": "hallsofoblivion",
   "x": 0.55,
-  "y": 0.4348,
+  "y": 0.457,
   "gig": "AEONIAN SORROW, AS THE SUN FALLS, HALLS OF OBLIVION"
  },
  {
   "image": 3,
   "username": "iamdomerunner",
   "x": 0.15,
-  "y": 0.5341,
+  "y": 0.5785,
   "gig": "Vacuous, Dome Runner, Throat, Sisar"
  },
  {
   "image": 3,
   "username": "vacuousdeath",
   "x": 0.35,
-  "y": 0.5341,
+  "y": 0.5785,
   "gig": "Vacuous, Dome Runner, Throat, Sisar"
  },
  {
   "image": 3,
   "username": "arppamusic",
   "x": 0.15,
-  "y": 0.7119,
+  "y": 0.7563,
   "gig": "Arppa"
  },
  {
   "image": 3,
   "username": "dragsvik.helsinki",
   "x": 0.15,
-  "y": 0.7341,
+  "y": 0.7785,
   "gig": "DRAGSVIK, KÄTYRLAUMA, MAAILMANLOPPU, FERNET UNDERGROUND"
  },
  {
   "image": 3,
   "username": "rebekkaholi",
   "x": 0.15,
-  "y": 0.8333,
+  "y": 0.9,
   "gig": "Rebekka Holi, Lauri Sukanen, Old Men's Burden"
  },
  {
