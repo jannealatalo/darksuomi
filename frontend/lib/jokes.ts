@@ -79,6 +79,10 @@ export const TAGLINES = [
   "Mosh until the depression wears off. Or the battery.",
   "Recommended by four out of five people who aren't playing GTA VI right now.",
   "You've finished GTA VI? Fine. Here are some gigs.",
+  "Stand at the back, arms crossed. Traditional Finnish applause.",
+  "Finland has the most metal bands per capita. Someone has to go and see them.",
+  "Nobody will talk to you. That's the point.",
+  "Gig tonight, regret tomorrow. Worth it.",
 ];
 
 /** After "No cookies. No ads." in the header; one changes every 30 seconds. */
