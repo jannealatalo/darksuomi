@@ -17,6 +17,10 @@ on:
     # after the nightly scrape. An odd minute, as busy on-the-hour schedules
     # start late.
     - cron: "23 7 * * 1"
+    # Backup two and a half hours later: GitHub sometimes drops scheduled
+    # runs (it did on 30.11.2026). It does nothing if the week is already
+    # in instagram/posted.json.
+    - cron: "53 9 * * 1"
   workflow_dispatch:
     inputs:
       mode:
@@ -55,7 +59,17 @@ jobs:
           cache: pip
           cache-dependency-path: scraper-requirements.txt
 
+      - name: Already posted this week?
+        id: already
+        if: github.event_name == 'schedule'
+        run: |
+          if python3 -c "import json,sys; sys.exit(0 if sys.argv[1] in json.load(open('instagram/posted.json')) else 1)" "$(date +%F)" 2>/dev/null; then
+            echo "This week is already posted; the backup run has nothing to do."
+            echo "done=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Install dependencies
+        if: steps.already.outputs.done != 'true'
         run: pip install -r scraper-requirements.txt pillow
 
       - name: Band tag test (publishes nothing)
@@ -63,11 +77,11 @@ jobs:
         run: python instagram_post.py --tag-test --no-build --start "${START:-$(date +%F)}"
 
       - name: Check the Instagram token
-        if: env.MODE == 'check' || env.MODE == 'post'
+        if: steps.already.outputs.done != 'true' && (env.MODE == 'check' || env.MODE == 'post')
         run: python instagram_post.py --check
 
       - name: Draw the pictures
-        if: env.MODE != 'check' && env.MODE != 'tagtest'
+        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest'
         id: build
         run: |
           start="${START:-$(date +%F)}"
@@ -76,7 +90,7 @@ jobs:
 
       - name: Commit the pictures
         # Instagram fetches them from GitHub, so they must be pushed first.
-        if: env.MODE != 'check' && env.MODE != 'tagtest'
+        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -92,7 +106,7 @@ jobs:
           fi
 
       - name: Show them in the summary
-        if: env.MODE != 'check' && env.MODE != 'tagtest'
+        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest'
         run: |
           dir="instagram/${{ steps.build.outputs.start }}"
           [ -d "$dir" ] || { echo "No gigs this week, nothing drawn." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
@@ -124,5 +138,16 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post to Instagram
-        if: env.MODE == 'post'
+        if: steps.already.outputs.done != 'true' && env.MODE == 'post'
         run: python instagram_post.py --post --no-build --start "${{ steps.build.outputs.start }}"
+
+      - name: Record the post
+        # instagram/posted.json keeps the backup run from posting the week again.
+        if: steps.already.outputs.done != 'true' && env.MODE == 'post'
+        run: |
+          git add instagram/posted.json
+          git commit -m "Instagram posted ${{ steps.build.outputs.start }}"
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 10
+          done

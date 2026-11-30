@@ -45,6 +45,9 @@ from eventstore import CITIES, load_events
 
 ROOT = Path(__file__).resolve().parent
 OUT_DIR = ROOT / "instagram"
+# Weeks already posted ({"2026-11-30": "https://www.instagram.com/p/…"}), so
+# the backup schedule and repeated runs never post a week twice.
+POSTED_FILE = OUT_DIR / "posted.json"
 LOGO = ROOT / "frontend" / "public" / "logo.webp"
 RAW_BASE = "https://raw.githubusercontent.com/jannealatalo/darksuomi/main/instagram"
 GRAPH = "https://graph.facebook.com/v27.0"
@@ -504,6 +507,10 @@ def item(ig: str, url: str, tags: list[dict], **params) -> str:
 
 
 def publish(folder: Path) -> None:
+    posted = json.loads(POSTED_FILE.read_text(encoding="utf-8")) if POSTED_FILE.exists() else {}
+    if folder.name in posted:
+        raise SystemExit(f"The week of {folder.name} is already posted: {posted[folder.name]} "
+                         f"(remove it from {POSTED_FILE.name} to post again).")
     ig = account_id()
     pictures = sorted(folder.glob("*.jpg"), key=lambda p: int(p.stem))
     text = (folder / "caption.txt").read_text(encoding="utf-8").strip()
@@ -551,6 +558,8 @@ def publish(folder: Path) -> None:
     media = api("POST", f"{ig}/media_publish", creation_id=container)["id"]
     link = api("GET", media, fields="permalink").get("permalink", media)
     print(f"Posted {len(urls)} picture(s): {link}")
+    posted[folder.name] = link
+    POSTED_FILE.write_text(json.dumps(posted, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def tag_test(folder: Path) -> None:
