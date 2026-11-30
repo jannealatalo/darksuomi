@@ -25,6 +25,7 @@ export const NO_GIG_JOKES = [
   "No gigs today – but there's always [Zombie Eater](https://open.spotify.com/artist/1Gd0bnQiWDvWFnoMSJe2Ll).",
   "No gigs today, but no worries: play [Year of the Cobra](https://open.spotify.com/artist/1EVrYCCBDAobe64D8pUG0h) on 11.",
   "No gigs today – check out some old [Indica](https://open.spotify.com/artist/1Nc6H2qbH5SljekjNBTX7m) record instead.",
+  "Nothing today. Might as well sign up to [Pakana Festarit](https://www.pakanafestarit.fi/).",
 ];
 
 /** For several empty days in a row; "{n}" becomes the number of days. */
