@@ -29,6 +29,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   // Teurastamo courtyard, Kalasatama.
   "Teurastamo (Teurastamo Festivaali)": v("Työpajankatu 2", "00580", "Helsinki"),
   "Suvilahti (Tuska)": v("Kaasutehtaankatu 1", "00540", "Helsinki"),
+  "Kaivopuisto (Kaivopuisto Blues)": v("Kaivopuisto", "00140", "Helsinki"),
   "Suvilahti (Flow Festival)": v("Kaasutehtaankatu 1", "00540", "Helsinki"),
   Ääniwalli: v("Pälkäneentie 13", "00510", "Helsinki"),
   "Nordis (Hellsinki Metal Festival)": v("Nordenskiöldinkatu 11-13", "00250", "Helsinki"),
@@ -44,6 +45,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   Tulisuudelma: v("Hertaksentie 2", "01300", "Vantaa"),
   // Tampere
   "G Livelab Tampere": v("Puutarhakatu 1", "33100", "Tampere"),
+  "Ratina (Blockfest)": v("Ratinan suvanto", "33100", "Tampere"),
   Pakkahuone: v("Tullikamarin aukio 2", "33100", "Tampere"),
   "Tullikamarin Klubi": v("Tullikamarin aukio 2", "33100", "Tampere"),
   "Tavara-asema": v("Ratapihankatu 33", "33100", "Tampere"),
@@ -62,6 +64,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   Tukikohta: v("Sorvarintie 5", "90530", "Oulu"),
   Hevimesta: v("Isokatu 36", "90100", "Oulu"),
   Kantakrouvi: v("Uusikatu 23", "90100", "Oulu"),
+  "Kuusisaari (Qstock)": v("Kuusisaari", "90100", "Oulu"),
   "Oulun Energia Areena": v("Teuvo Pakkalan katu 11", "90130", "Oulu"),
   "Ouluhallin parkkialue (Rokki Raikaa)": v("Ouluhallintie 20", "90130", "Oulu"),
   // Turku

@@ -4361,6 +4361,16 @@
     ]
   },
   {
+    "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
+    "venue": "Tammerfest",
+    "city": "Tampere",
+    "date": "2027-07-22T00:00:00",
+    "ticketUrl": "https://tammerfest.fi/",
+    "eventUrl": "https://tammerfest.fi/#2027-07-22",
+    "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
+    "id": 263
+  },
+  {
     "artist": "Rokki Raikaa Tampere 2027 (23.–24.7.): D-A-D, Amorphis, Tarja Turunen, Sonata Arctica, Stratovarius, The 69 Eyes, Korpiklaani, Leningrad Cowboys, Charon, Peer Günt, Nyrkkitappelu, Huora",
     "venue": "Hakametsän jäähallin piha-alue (Rokki Raikaa)",
     "city": "Tampere",
@@ -4407,6 +4417,26 @@
       "punk rock",
       "finnish punk"
     ]
+  },
+  {
+    "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
+    "venue": "Tammerfest",
+    "city": "Tampere",
+    "date": "2027-07-23T00:00:00",
+    "ticketUrl": "https://tammerfest.fi/",
+    "eventUrl": "https://tammerfest.fi/#2027-07-23",
+    "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
+    "id": 264
+  },
+  {
+    "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
+    "venue": "Tammerfest",
+    "city": "Tampere",
+    "date": "2027-07-24T00:00:00",
+    "ticketUrl": "https://tammerfest.fi/",
+    "eventUrl": "https://tammerfest.fi/#2027-07-24",
+    "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
+    "id": 265
   },
   {
     "artist": "Glow Festival 2027",

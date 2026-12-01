@@ -195,13 +195,14 @@ export default function ControlPage() {
         {/* Quick actions */}
         <section className="panel p-4">
           <h2 className="panel-title"><span>Quick actions</span></h2>
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-3">
             {([
               ["Run nightly scrape", `${ACTIONS_URL}/workflows/nightly-scrape.yml`],
               ["Instagram draft", `${ACTIONS_URL}/workflows/instagram-weekly.yml`],
               ["TikTok video", `${ACTIONS_URL}/workflows/tiktok-weekly.yml`],
               ["All run logs", ACTIONS_URL],
               ["Daily updates", "/updates"],
+              ["Festivals", "/festivals"],
               ["Release radar", "/releases"],
               ["Stand-up", "/standup"],
               ["Band directory", "/bands"],

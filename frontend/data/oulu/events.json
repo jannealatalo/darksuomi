@@ -1710,5 +1710,25 @@
       "alternative rock",
       "alternative metal"
     ]
+  },
+  {
+    "artist": "Qstock 2027: Alesso (SE), Anna Puu, Apulanta, Arppa 8-pack, Bee & Bee Street Band, Bizi, Blind Channel, Cledos, Haloo Helsinki!, Ida, louna0nline, Michael Monroe Plays Hanoi Rocks, Mirella, OLGA, Pariisin Kevät, Paris Jackson (US), Tehosekoitin, Turmion Kätilöt",
+    "venue": "Kuusisaari (Qstock)",
+    "city": "Oulu",
+    "date": "2027-07-30T00:00:00",
+    "ticketUrl": "https://qstock.fi/",
+    "eventUrl": "https://qstock.fi/#2027-07-30",
+    "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
+    "id": 81
+  },
+  {
+    "artist": "Qstock 2027: Alesso (SE), Anna Puu, Apulanta, Arppa 8-pack, Bee & Bee Street Band, Bizi, Blind Channel, Cledos, Haloo Helsinki!, Ida, louna0nline, Michael Monroe Plays Hanoi Rocks, Mirella, OLGA, Pariisin Kevät, Paris Jackson (US), Tehosekoitin, Turmion Kätilöt",
+    "venue": "Kuusisaari (Qstock)",
+    "city": "Oulu",
+    "date": "2027-07-31T00:00:00",
+    "ticketUrl": "https://qstock.fi/",
+    "eventUrl": "https://qstock.fi/#2027-07-31",
+    "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
+    "id": 82
   }
 ]

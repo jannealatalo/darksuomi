@@ -228,6 +228,13 @@ jobs:
             echo "Not Monday; skipping the weekly Hellsinki Metal Festival check."
           fi
 
+      - name: Festivals across Finland (/festivals)
+        # Reads the other festival scrapers' gigs and ~15 festival sites;
+        # writes frontend/data/festivals.json and the festival days of
+        # Kaivopuisto Blues, Tammerfest, Qstock and Blockfest to the gig lists.
+        continue-on-error: true
+        run: python festivals.py
+
       - name: Tag genres
         env:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}

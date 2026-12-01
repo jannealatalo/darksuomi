@@ -277,6 +277,9 @@ export default function GigCalendar({
                 <Link href="/bands" className={NAV_BUTTON} title="Links to Spotify, Bandcamp, SoundCloud…">
                   Band Directory
                 </Link>
+                <Link href="/festivals" className={NAV_BUTTON} title="Festivals across Finland and their line-ups">
+                  Festivals
+                </Link>
                 <Link href="/releases" className={NAV_BUTTON} title="New and upcoming albums and EPs">
                   Release Radar
                 </Link>
