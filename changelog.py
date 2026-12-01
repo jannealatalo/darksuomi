@@ -3,8 +3,10 @@
 Daily updates log: which gigs tonight's scrape found that weren't there before.
 
 Run by the nightly job after the scrapers and genre tagging, before the data
-is committed. It compares each city's events.json with the last commit
-(`git show HEAD:<file>`): a gig whose id wasn't in the committed file is new.
+is committed. It compares each city's events.json with the last nightly
+data commit ("Nightly data update ...", or HEAD when there is none): a gig
+whose id wasn't in that commit is new. Gigs added by hand during the day
+(a new festival scraper run locally and pushed) so show up the next night.
 
   - frontend/data/updates.json gets a day entry (newest first, 120 days
     kept); a second run on the same day adds to that day's entry.
@@ -47,11 +49,19 @@ CITY_NAMES = {"helsinki": "Helsinki, Espoo & Vantaa", "tampere": "Tampere", "oul
 CITY_PATHS = {"helsinki": "/", "tampere": "/tampere", "oulu": "/oulu", "turku": "/turku"}
 
 
+def baseline() -> str:
+    """The last nightly data commit, or HEAD (the checkout needs the history:
+    fetch-depth in nightly-scrape.yml)."""
+    out = subprocess.run(["git", "log", "-1", "--format=%H", "--grep=^Nightly data update"],
+                         cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    return out or "HEAD"
+
+
 def committed_events(path: Path) -> list[dict] | None:
-    """The file as in the last commit; None when it isn't in git (yet)."""
+    """The file as in the last nightly commit; None when it isn't in git (yet)."""
     rel = path.relative_to(ROOT).as_posix()
     try:
-        out = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=ROOT, check=True,
+        out = subprocess.run(["git", "show", f"{baseline()}:{rel}"], cwd=ROOT, check=True,
                              capture_output=True).stdout
     except subprocess.CalledProcessError:
         return None
