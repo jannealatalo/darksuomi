@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import meta from "../../data/meta.json";
 import {
-  ACTIONS_URL, JOBS, REPO, feed, newGigsPerNight, nights, totals, venueBoard,
+  ACTIONS_URL, JOBS, REPO, feed, festivalBoard, newGigsPerNight, nights, totals, venueBoard,
 } from "../../lib/control";
 import { lastScraped } from "../../lib/events";
 import Ago from "./Ago";
@@ -29,6 +29,8 @@ function dayLabel(iso: string) {
 export default function ControlPage() {
   const t = totals();
   const board = venueBoard();
+  const fests = festivalBoard();
+  const festFailed = fests.filter((f) => f.state === "failed").length;
   const perNight = newGigsPerNight(14);
   const failNights = nights();
   const lastFailed = t.lastNight?.failed ?? [];
@@ -42,6 +44,7 @@ export default function ControlPage() {
     ["Venues", t.venues, quiet ? `${quiet} quiet ${QUIET_WARN}+ days` : "all finding gigs", quiet ? "var(--warn)" : undefined],
     ["Failed last night", lastFailed.length, t.lastNight ? dayLabel(t.lastNight.date) : "no report yet", lastFailed.length ? "var(--bad)" : undefined],
     ["New gigs · 7 nights", t.newThisWeek, "found by the scrapers"],
+    ["Festivals", t.festivals, festFailed ? `${festFailed} site(s) failed last night` : `${t.festivalActs} acts · checked ${dayLabel(t.festivalsUpdated)}`, festFailed ? "var(--bad)" : undefined],
     ["Stand-up shows", t.standup, "upcoming on /standup"],
     ["Release radar", t.releases, `${t.bands} bands in the directory`],
   ];
@@ -67,7 +70,7 @@ export default function ControlPage() {
         </header>
 
         {/* Tiles */}
-        <section className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3">
+        <section className="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-7 gap-3">
           {tiles.map(([label, value, sub, colour]) => (
             <div key={label} className="panel px-4 py-3">
               <div className="text-3xl font-black tabular-nums glow" style={{ color: colour ?? "var(--hi)" }}>{value}</div>
@@ -149,6 +152,35 @@ export default function ControlPage() {
               </div>
             ))}
           </div>
+        </section>
+
+        {/* Festival board */}
+        <section className="panel p-4">
+          <h2 className="panel-title">
+            <span>Festival board · /festivals</span>
+            <span className="text-[var(--dim)] tracking-normal font-normal normal-case flex gap-3 flex-wrap">
+              <span><span className="lamp lamp-ok mr-1" />line-up out</span>
+              <span><span className="lamp lamp-warn mr-1" />no acts yet</span>
+              <span><span className="lamp lamp-bad mr-1" />site failed last night</span>
+              <span><span className="lamp mr-1 opacity-40 lamp-warn" />over</span>
+            </span>
+          </h2>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-1 text-xs">
+            {fests.map((f) => {
+              const lamp = f.state === "failed" ? "lamp-bad" : f.state === "ok" ? "lamp-ok" : "lamp-warn";
+              return (
+                <li key={f.key} className={`flex items-center gap-2 ${f.state === "past" ? "opacity-40" : ""}`}
+                  title={`Line-up last changed ${dayLabel(f.lineupChanged)}`}>
+                  <span className={`lamp ${lamp}`} />
+                  <span className="tabular-nums text-[var(--dim)] w-11 shrink-0">{dayLabel(f.start)}</span>
+                  <a href={`/festivals#${f.key}`} className="truncate flex-1 text-[var(--mid)] hover:text-[var(--hi)]">
+                    {f.name} <span className="text-[var(--dim)]">· {f.city}</span>
+                  </a>
+                  <span className="tabular-nums text-[var(--hi)]" title="acts announced">{f.acts}</span>
+                </li>
+              );
+            })}
+          </ul>
         </section>
 
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-5">

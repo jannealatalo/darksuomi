@@ -11,6 +11,11 @@ import health from "../data/scraper-health.json";
 import runs from "../data/scraper-runs.json";
 import releaseData from "../data/releases.json";
 import bandData from "../data/bands.json";
+import ouluBandData from "../data/oulu/bands.json";
+import tampereBandData from "../data/tampere/bands.json";
+import turkuBandData from "../data/turku/bands.json";
+import festivalBandData from "../data/festival-bands.json";
+import { FESTIVALS, FESTIVALS_UPDATED, PAST_FESTIVALS, type Festival } from "./festivals";
 import { CITIES, type CityKey } from "./cities";
 import { getEvents, scrapeDay } from "./events";
 import { getShows } from "./standup";
@@ -32,8 +37,12 @@ export type Job = {
 };
 
 export const JOBS: Job[] = [
-  { name: "Nightly scrape", what: "All venue scrapers, genres, setlists, playlists, bands, releases, updates log, emails, Discord, health report",
+  { name: "Nightly scrape", what: "All venue scrapers, festivals, genres, setlists, playlists, bands, releases, updates log, emails, Discord, health report",
     crons: ["15 22 * * *", "47 1 * * *"], workflow: "nightly-scrape.yml", where: "GitHub" },
+  { name: "Festivals across Finland", what: "festivals.py → /festivals: festival sites + Tuska/Flow/Ruisrock… scrapers; festival days to city gig lists",
+    crons: [], inside: "Nightly scrape", where: "GitHub" },
+  { name: "Festival acts → band directory", what: "genres.py --festivals looks up line-ups; bands.py lists them on /bands",
+    crons: [], inside: "Nightly scrape", where: "GitHub" },
   { name: "Stand-up shows", what: "standup.py → /standup (venue scrapes + Helsinki/Espoo event APIs)",
     crons: [], inside: "Nightly scrape", where: "GitHub" },
   { name: "Gothic Events Finland", what: "Blog calendar: Varjobaari etc. (feed fallback when Google blocks)",
@@ -84,6 +93,43 @@ export function venueBoard(): { city: string; venues: VenueStatus[] }[] {
   }));
 }
 
+export type FestivalStatus = {
+  key: string;
+  name: string;
+  city: string;
+  start: string;
+  acts: number;
+  lineupChanged: string;
+  /** ok: line-up out · empty: no acts yet · failed: its site failed last night · past: over */
+  state: "ok" | "empty" | "failed" | "past";
+};
+
+/** Every festival on /festivals, coming up first, then the ones that are over. */
+export function festivalBoard(): FestivalStatus[] {
+  // festivals.py's step reports the sites that failed by name.
+  const failedText = (nights().at(-1)?.failed ?? [])
+    .filter((f) => /festival/i.test(f.step))
+    .map((f) => f.reason)
+    .join(" ");
+  const row = (f: Festival): FestivalStatus => ({
+    key: f.key, name: f.name, city: f.city, start: f.days[0], acts: f.acts.length,
+    lineupChanged: f.lineupChanged,
+    state: f.past ? "past" : failedText.includes(f.name) ? "failed" : f.acts.length ? "ok" : "empty",
+  });
+  return [...FESTIVALS.map(row), ...PAST_FESTIVALS.map(row)];
+}
+
+/** Bands in the directory: every city's and the festivals', counted once. */
+function directoryBands(): number {
+  const names = new Set<string>();
+  for (const data of [bandData, tampereBandData, ouluBandData, turkuBandData, festivalBandData]) {
+    for (const [key, b] of Object.entries(data as Record<string, { display?: string }>)) {
+      names.add((b.display || key).toLocaleLowerCase("fi"));
+    }
+  }
+  return names.size;
+}
+
 export type Night = { date: string; failed: { step: string; reason: string }[] };
 
 export function nights(): Night[] {
@@ -123,7 +169,10 @@ export function totals() {
     venues: Object.keys(health).length,
     standup: getShows().length,
     releases: (releaseData as { releases: unknown[] }).releases.length,
-    bands: Object.keys(bandData).length,
+    bands: directoryBands(),
+    festivals: FESTIVALS.length,
+    festivalActs: FESTIVALS.reduce((a, f) => a + f.acts.length, 0),
+    festivalsUpdated: FESTIVALS_UPDATED,
     newThisWeek: week.reduce((a, d) => a + d.shown + d.hidden, 0),
     lastNight: nights().at(-1) ?? null,
   };
