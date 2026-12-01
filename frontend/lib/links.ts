@@ -58,6 +58,7 @@ export const VENUE_LINKS: Record<string, string> = {
   Dynamo: "https://www.dynamoklubi.com/",
   "Apollo Turku": "https://apolloturku.fi/keikat",
   "Gatorade Center": "https://gatoradecenter.fi/tapahtumat/",
+  "Ruissalo (Ruisrock)": "https://ruisrock.fi/en/",
   "Taiteen talo": "https://taiteentalo.fi/tapahtumat/",
   // Seattle (the hidden /seattle experiment)
   "El Corazón": "https://www.elcorazonseattle.com/",

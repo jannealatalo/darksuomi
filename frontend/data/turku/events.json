@@ -2089,6 +2089,35 @@
     ]
   },
   {
+    "artist": "Ruisrock 2027: Calvin Harris, Kaija Koo, Anna Puu, Bee & Bee Street Band, Benjamin, BESS, Bizi, helmi marleena, Maustetytöt, OLGA, Robin Packalen, SANNI",
+    "venue": "Ruissalo (Ruisrock)",
+    "city": "Turku",
+    "date": "2027-07-09T00:00:00",
+    "ticketUrl": "https://ruisrock.fi/en/tickets/",
+    "eventUrl": "https://ruisrock.fi/en/#2027-07-09",
+    "note": "Some acts have no announced day yet: they are listed on every day still open until Ruisrock says who plays which day.",
+    "id": 118
+  },
+  {
+    "artist": "Ruisrock 2027: Calvin Harris, Kaija Koo, Anna Puu, Bee & Bee Street Band, Benjamin, BESS, Bizi, helmi marleena, Maustetytöt, OLGA, Robin Packalen, SANNI",
+    "venue": "Ruissalo (Ruisrock)",
+    "city": "Turku",
+    "date": "2027-07-10T00:00:00",
+    "ticketUrl": "https://ruisrock.fi/en/tickets/",
+    "eventUrl": "https://ruisrock.fi/en/#2027-07-10",
+    "note": "Some acts have no announced day yet: they are listed on every day still open until Ruisrock says who plays which day.",
+    "id": 119
+  },
+  {
+    "artist": "Ruisrock 2027: Haloo Helsinki!, J. Karjalainen, Mirella, Zen Café, Cledos, Ida, louna0nline, MELO, MOMO",
+    "venue": "Ruissalo (Ruisrock)",
+    "city": "Turku",
+    "date": "2027-07-11T00:00:00",
+    "ticketUrl": "https://ruisrock.fi/en/tickets/",
+    "eventUrl": "https://ruisrock.fi/en/#2027-07-11",
+    "id": 120
+  },
+  {
     "artist": "POHJOLA HEAVY JAZZ GROUP",
     "venue": "Logomo",
     "city": "Turku",

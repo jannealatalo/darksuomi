@@ -70,5 +70,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   Dynamo: v("Linnankatu 7", "20100", "Turku"),
   "Apollo Turku": v("Humalistonkatu 6", "20100", "Turku"),
   "Gatorade Center": v("Artukaistentie 8", "20210", "Turku"),
+  // Kansanpuisto, Ruissalo.
+  "Ruissalo (Ruisrock)": v("Ruissalon puistotie", "20100", "Turku"),
   "Taiteen talo": v("Nunnankatu 4", "20700", "Turku"),
 };
