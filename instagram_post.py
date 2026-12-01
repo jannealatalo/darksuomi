@@ -63,6 +63,7 @@ VENUE_INSTAGRAM = {
     "Bar Loose": "barloose", "Veikkaus Arena": "veikkausarena",
     "G Livelab": "glivelabhelsinki", "Tiivistämö": "tiivistamo",
     "Suvilahti (Tuska)": "tuskafestival",
+    "Suvilahti (Flow Festival)": "flowfestivalhelsinki",
     "Teurastamo (Teurastamo Festivaali)": "teurastamofestivaali", "Tulisuudelma": "tulisuudelma",
     "Nordis (Hellsinki Metal Festival)": "hellsinkimetalfestival", "Ääniwalli": "aaniwalli",
     "Helsingin Jäähalli": "helsinginjaahalli", "Olympiastadion": "olympiastadionhelsinki",

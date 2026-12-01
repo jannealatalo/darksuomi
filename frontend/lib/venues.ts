@@ -29,6 +29,7 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   // Teurastamo courtyard, Kalasatama.
   "Teurastamo (Teurastamo Festivaali)": v("Työpajankatu 2", "00580", "Helsinki"),
   "Suvilahti (Tuska)": v("Kaasutehtaankatu 1", "00540", "Helsinki"),
+  "Suvilahti (Flow Festival)": v("Kaasutehtaankatu 1", "00540", "Helsinki"),
   Ääniwalli: v("Pälkäneentie 13", "00510", "Helsinki"),
   "Nordis (Hellsinki Metal Festival)": v("Nordenskiöldinkatu 11-13", "00250", "Helsinki"),
   "Helsingin Jäähalli": v("Nordenskiöldinkatu 11-13", "00250", "Helsinki"),
