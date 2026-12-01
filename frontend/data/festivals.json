@@ -2,6 +2,84 @@
   "updated": "2026-12-01",
   "festivals": [
     {
+      "key": "madnessanddeath",
+      "name": "Madness and Death Fest",
+      "city": "Kuopio",
+      "place": "Sawohouse Underground",
+      "days": [
+        "2027-01-15",
+        "2027-01-16"
+      ],
+      "acts": [
+        "TROLLHEIMS GROTT",
+        "THE MIST FROM THE MOUNTAINS",
+        "ANTIHUMAN INDUSTRIES",
+        "MALUM",
+        "HELLBOOZER UNION",
+        "ARCHGOAT",
+        "KORGONTHURUS",
+        "CURSE UPON A PRAYER",
+        "THE CHAMBERLAIN",
+        "SOKEUS"
+      ],
+      "byDay": {
+        "2027-01-15": [
+          "TROLLHEIMS GROTT",
+          "THE MIST FROM THE MOUNTAINS",
+          "ANTIHUMAN INDUSTRIES",
+          "MALUM",
+          "HELLBOOZER UNION"
+        ],
+        "2027-01-16": [
+          "ARCHGOAT",
+          "KORGONTHURUS",
+          "CURSE UPON A PRAYER",
+          "THE CHAMBERLAIN",
+          "SOKEUS"
+        ]
+      },
+      "site": "https://biletti.fi/e/madness-and-death-fest-2027-kuopio",
+      "tickets": null,
+      "instagram": "sawomade",
+      "note": "Two days of Sawonian black metal. K-18.",
+      "lineupChanged": "2026-12-01"
+    },
+    {
+      "key": "kadotus",
+      "name": "Kadotus Metal Meeting",
+      "city": "Jyväskylä",
+      "place": "Tanssisali Lutakko",
+      "days": [
+        "2027-02-12",
+        "2027-02-13"
+      ],
+      "acts": [
+        "KIUAS",
+        "METSATÖLL (EE)",
+        "VETTEN ÄPÄRÄT",
+        "KALMAH",
+        "PAARA",
+        "VOIDFALLEN"
+      ],
+      "byDay": {
+        "2027-02-12": [
+          "KIUAS",
+          "METSATÖLL (EE)",
+          "VETTEN ÄPÄRÄT"
+        ],
+        "2027-02-13": [
+          "KALMAH",
+          "PAARA",
+          "VOIDFALLEN"
+        ]
+      },
+      "site": "https://www.jelmu.net/en/event/kadotus-metal-meeting-2027",
+      "tickets": "https://www.jelmu.net/event/kadotus-metal-meeting-2027-2pv",
+      "instagram": "lutakkoclub",
+      "note": "A two-day winter indoor metal festival. K-18.",
+      "lineupChanged": "2026-12-01"
+    },
+    {
       "key": "steelfest",
       "name": "Steelfest",
       "city": "Hyvinkää",
@@ -176,25 +254,25 @@
         "2027-07-03"
       ],
       "acts": [
-        "I Prevail",
-        "helmi marleena",
-        "Mirella",
-        "Huora",
         "Bullet For My Valentine",
-        "VIIVI",
         "MELO",
-        "Hevisaurus",
+        "VIIVI",
         "SPEED",
-        "Beast In Black",
+        "Hevisaurus",
         "LÄHIÖBOTOX",
-        "Children of Bodom",
-        "JVG",
-        "Efka Crush",
+        "I Prevail",
         "Blind Channel",
         "Joker Out",
+        "Children of Bodom",
         "EMNW",
+        "Beast In Black",
+        "Mirella",
+        "JVG",
+        "Huora",
+        "Zen Café",
+        "Efka Crush",
         "OLGA",
-        "Zen Café"
+        "helmi marleena"
       ],
       "byDay": null,
       "site": "https://www.provinssi.fi/",
@@ -392,6 +470,22 @@
       "lineupChanged": "2026-12-01"
     },
     {
+      "key": "puska",
+      "name": "Puska Metal Festival",
+      "city": "Helsinki",
+      "place": "venue TBA",
+      "days": [
+        "2027-07-10"
+      ],
+      "acts": [],
+      "byDay": null,
+      "site": "https://www.puskafestival.com/",
+      "tickets": null,
+      "instagram": "puskafestival",
+      "note": "Free entry, open to all – a DIY metal city festival held since 2010.",
+      "lineupChanged": "2026-12-01"
+    },
+    {
       "key": "porijazz",
       "name": "Pori Jazz",
       "city": "Pori",
@@ -514,6 +608,88 @@
       "lineupChanged": "2026-12-01"
     },
     {
+      "key": "mellakka",
+      "name": "Mellakka Festival",
+      "city": "Hämeenlinna",
+      "place": "Linnanpuisto",
+      "days": [
+        "2027-07-23",
+        "2027-07-24"
+      ],
+      "acts": [
+        "AHTI",
+        "AVERAGEKIDLUKE",
+        "BIZI",
+        "CLEDOS",
+        "COSTI",
+        "KORELON",
+        "Louna0nline",
+        "Sara Bee",
+        "Keiju",
+        "Momo",
+        "Sliki",
+        "uu$er",
+        "DW (JATKOT K18)"
+      ],
+      "byDay": null,
+      "site": "https://mellakkafestival.fi/",
+      "tickets": "https://www.tiketti.fi/tapahtuma/122276",
+      "instagram": "mellakkafestival",
+      "note": null,
+      "lineupChanged": "2026-12-01"
+    },
+    {
+      "key": "saimaapunk",
+      "name": "Saimaa Punk Festivaali",
+      "city": "Lappeenranta",
+      "place": "Linnoitus",
+      "days": [
+        "2027-07-23",
+        "2027-07-24"
+      ],
+      "acts": [
+        "Hyljätyt",
+        "Aivolävistys",
+        "Unkind",
+        "DISKELMÄ",
+        "Nyrkkitappelu",
+        "Satanic Surfers (SE)",
+        "Laineen Kasperi & Matkatoimisto",
+        "Niskaperseote",
+        "Hautaustoimisto",
+        "Appendix",
+        "Ypö-viis",
+        "Pikakassa",
+        "Huora",
+        "Zeke (US)"
+      ],
+      "byDay": {
+        "2027-07-23": [
+          "Hyljätyt",
+          "Aivolävistys",
+          "Unkind",
+          "DISKELMÄ",
+          "Nyrkkitappelu",
+          "Satanic Surfers (SE)"
+        ],
+        "2027-07-24": [
+          "Laineen Kasperi & Matkatoimisto",
+          "Niskaperseote",
+          "Hautaustoimisto",
+          "Appendix",
+          "Ypö-viis",
+          "Pikakassa",
+          "Huora",
+          "Zeke (US)"
+        ]
+      },
+      "site": "https://saimaapunkfestivaali.fi/",
+      "tickets": "https://www.tiketti.fi/saimaa-punk-festivaali-2027-lappeenrannan-linnoitus-lippuja/122197",
+      "instagram": "saimaapunkfestivaali",
+      "note": null,
+      "lineupChanged": "2026-12-01"
+    },
+    {
       "key": "kuopiorock",
       "name": "Kuopiorock",
       "city": "Kuopio",
@@ -553,6 +729,35 @@
       "tickets": null,
       "instagram": "kuopiorock",
       "note": null,
+      "lineupChanged": "2026-12-01"
+    },
+    {
+      "key": "harshways",
+      "name": "Harsh Ways Fest V",
+      "city": "Turku",
+      "place": "private venue",
+      "days": [
+        "2027-07-30",
+        "2027-07-31"
+      ],
+      "acts": [
+        "Black Leather Jesus",
+        "Karjalan Sissit",
+        "Richard Ramirez",
+        "Snuff",
+        "Ahola & Silander",
+        "Edge of Decay",
+        "Ochu",
+        "Oklep",
+        "Primitive Isolation Tactics",
+        "R.O.S.",
+        "Rotat"
+      ],
+      "byDay": null,
+      "site": "https://www.instagram.com/harshwayssyndicate/p/DgQbq1Ate0z/",
+      "tickets": null,
+      "instagram": "harshwayssyndicate",
+      "note": "Harsh noise and industrial. A private event – you are invited: entry 70 €, ask Harsh Ways Syndicate for details.",
       "lineupChanged": "2026-12-01"
     },
     {
@@ -744,6 +949,51 @@
       "tickets": "https://hellsinkimetalfestival.fi/",
       "instagram": "hellsinkimetalfestival",
       "note": "Day split not announced yet: every announced band is listed on both days until the festival says who plays which day.",
+      "lineupChanged": "2026-12-01"
+    },
+    {
+      "key": "pirtinvirta",
+      "name": "Pirtinvirran puistojuhlat",
+      "city": "Varkaus",
+      "place": "Itsenäisyydenpuisto",
+      "days": [
+        "2027-08-06",
+        "2027-08-07"
+      ],
+      "acts": [
+        "Happoradio",
+        "Kotiteollisuus",
+        "Maustetytöt",
+        "Krypta",
+        "Eläkeläiset",
+        "Kolmas Nainen",
+        "Olavi Uusivirta",
+        "Irina",
+        "Liisa Akimof",
+        "Jukka Poika",
+        "Magyar"
+      ],
+      "byDay": {
+        "2027-08-06": [
+          "Happoradio",
+          "Kotiteollisuus",
+          "Maustetytöt",
+          "Krypta",
+          "Eläkeläiset"
+        ],
+        "2027-08-07": [
+          "Kolmas Nainen",
+          "Olavi Uusivirta",
+          "Irina",
+          "Liisa Akimof",
+          "Jukka Poika",
+          "Magyar"
+        ]
+      },
+      "site": "https://pirtinvirranpuistojuhlat.fi/",
+      "tickets": "https://www.tiketti.fi/tapahtuma/122731",
+      "instagram": "pirtinvirranpuistojuhlat",
+      "note": null,
       "lineupChanged": "2026-12-01"
     },
     {

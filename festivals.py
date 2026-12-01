@@ -76,6 +76,22 @@ FESTIVALS: list[dict] = [
      "from_store": ("turku", "Ruissalo (Ruisrock)")},
 
     # Read from their own sites.
+    {"key": "madnessanddeath", "name": "Madness and Death Fest", "city": "Kuopio",
+     "place": "Sawohouse Underground", "instagram": "sawomade",
+     "site": "https://biletti.fi/e/madness-and-death-fest-2027-kuopio",
+     # No site of its own: dates and running order from the Biletti page
+     # (organiser SawoMaDe ry). Next year's needs a new link here.
+     "timetable": "https://biletti.fi/e/madness-and-death-fest-2027-kuopio",
+     "dates": ("2027-01-15", "2027-01-16"),
+     "note": "Two days of Sawonian black metal. K-18."},
+    {"key": "kadotus", "name": "Kadotus Metal Meeting", "city": "Jyväskylä",
+     "place": "Tanssisali Lutakko", "instagram": "lutakkoclub",
+     "site": "https://www.jelmu.net/en/event/kadotus-metal-meeting-2027",
+     "tickets": "https://www.jelmu.net/event/kadotus-metal-meeting-2027-2pv",
+     # A Jelmu event page per year; next year's needs a new link here.
+     "dates": ("2027-02-12", "2027-02-13"),
+     "day_lines": ("https://www.jelmu.net/en/event/kadotus-metal-meeting-2027", "Ikäraja"),
+     "note": "A two-day winter indoor metal festival. K-18."},
     {"key": "steelfest", "name": "Steelfest", "city": "Hyvinkää", "place": "Villatehdas",
      "site": "https://steelfest.fi/pages/steelfest-2027", "instagram": "steelfestofficial",
      # One text block of paragraphs: band names in capitals, set notes in
@@ -132,6 +148,37 @@ FESTIVALS: list[dict] = [
                     "Havukruunu", "Tinyhawk & Bizzarro", "Joku Iiris", "Black Magic Six",
                     "Anal Thunder", "Notkea Rotta Allstars", "Jonna Tervomaa", "Eläkeläiset",
                     "Aavikko", "Amuri", "Kohti Tuhoa", "BaBa ZuLa (TR)"]},
+    {"key": "saimaapunk", "name": "Saimaa Punk Festivaali", "city": "Lappeenranta",
+     "place": "Linnoitus", "site": "https://saimaapunkfestivaali.fi/",
+     "instagram": "saimaapunkfestivaali",
+     "tickets": "https://www.tiketti.fi/saimaa-punk-festivaali-2027-lappeenrannan-linnoitus-lippuja/122197",
+     "day_headings": ("https://saimaapunkfestivaali.fi/ohjelma/", "h2", "h4")},
+    {"key": "mellakka", "name": "Mellakka Festival", "city": "Hämeenlinna", "place": "Linnanpuisto",
+     "site": "https://mellakkafestival.fi/", "instagram": "mellakkafestival",
+     "tickets": "https://www.tiketti.fi/tapahtuma/122276",
+     "acts": ("https://mellakkafestival.fi/", "h3.elementor-heading-title")},
+    {"key": "puska", "name": "Puska Metal Festival", "city": "Helsinki", "place": "venue TBA",
+     "site": "https://www.puskafestival.com/", "instagram": "puskafestival",
+     # The site gives just "Puska 10.7.2027"; no venue or bands yet. Once a
+     # venue is out, set "place" (and "venue" + "acts" for the gig list).
+     "dates": ("2027-07-10", "2027-07-10"),
+     "note": "Free entry, open to all – a DIY metal city festival held since 2010."},
+    {"key": "harshways", "name": "Harsh Ways Fest V", "city": "Turku", "place": "private venue",
+     "site": "https://www.instagram.com/harshwayssyndicate/p/DgQbq1Ate0z/",
+     "instagram": "harshwayssyndicate",
+     # No website: everything is from the Instagram poster (27.11.2026),
+     # which can't be read nightly, so the line-up is typed in here.
+     "dates": ("2027-07-30", "2027-07-31"),
+     "known_acts": ["Black Leather Jesus", "Karjalan Sissit", "Richard Ramirez", "Snuff",
+                    "Ahola & Silander", "Edge of Decay", "Ochu", "Oklep",
+                    "Primitive Isolation Tactics", "R.O.S.", "Rotat"],
+     "note": "Harsh noise and industrial. A private event – you are invited: entry 70 €, "
+             "ask Harsh Ways Syndicate for details."},
+    {"key": "pirtinvirta", "name": "Pirtinvirran puistojuhlat", "city": "Varkaus",
+     "place": "Itsenäisyydenpuisto", "site": "https://pirtinvirranpuistojuhlat.fi/",
+     "instagram": "pirtinvirranpuistojuhlat",
+     "tickets": "https://www.tiketti.fi/tapahtuma/122731",
+     "day_lines": ("https://pirtinvirranpuistojuhlat.fi/", "Lipunmyynti")},
     {"key": "kaivopuistoblues", "name": "Kaivopuisto Blues", "city": "Helsinki",
      "place": "Kaivopuisto", "site": "https://kaivopuistoblues.fi/",
      "instagram": "kaivopuistoblues", "store": None, "venue": "Kaivopuisto (Kaivopuisto Blues)",
@@ -189,10 +236,15 @@ def site_dates(page: BeautifulSoup) -> list[date] | None:
 COUNTRY = re.compile(r"\s+(US|UK|SE|FI|DK|NO|DE|IS|EE|FR|NL|BE|IT|ES|PL|CA|AU|NZ|JP|IE|AT|CH)$")
 
 
+FILLER = re.compile(r"\W*(lisää tulossa|monta muuta|more to come|and many more)\W*$", re.I)
+
+
 def names(elements) -> list[str]:
     out: list[str] = []
     for el in elements:
         name = COUNTRY.sub(r" (\1)", text(el))
+        if FILLER.match(name):  # "LISÄÄ TULOSSA!", "+ monta muuta"
+            continue
         if name and len(name) < 80 and name not in out:
             out.append(name)
     return out
@@ -230,6 +282,48 @@ def scrape(fest: dict) -> dict | None:
             if day and found:
                 by_day.setdefault(day.isoformat(), []).extend(found)
             acts += [a for a in found if a not in acts]
+    elif "day_headings" in fest:
+        # One page: a weekday heading, then that day's acts (Saimaa Punk).
+        url, day_sel, act_sel = fest["day_headings"]
+        page, day = soup(url), None
+        headings = {id(h) for h in page.select(day_sel)}
+        for el in page.select(f"{day_sel}, {act_sel}"):  # document order
+            if id(el) in headings:
+                day = day_of(text(el), days)
+                continue
+            found = names([el])
+            if day and found:
+                by_day.setdefault(day.isoformat(), []).extend(found)
+            acts += [a for a in found if a not in acts]
+    elif "timetable" in fest:
+        # A plain-text running order: "Perjantai 15.1.2027", then "22:45 BAND"
+        # lines (Madness and Death Fest's Biletti page).
+        day = None
+        for line in soup(fest["timetable"]).get_text("\n").splitlines():
+            line = line.strip()
+            slot = re.match(r"\d{1,2}[:.]\d{2}\s+(.+)", line)
+            if not slot:
+                day = day_of(line, days) if re.match(r"[A-Za-zÄÖäö]+tai\b", line) else day
+                continue
+            name = COUNTRY.sub(r" (\1)", slot[1].strip())
+            if day and not re.match(r"ovet|doors", name, re.I):
+                by_day.setdefault(day.isoformat(), []).append(name)
+                acts += [name] if name not in acts else []
+    elif "day_lines" in fest:
+        # Plain text: "Pe 12.2.2027", then that day's acts one per line, up to
+        # the stop word (Kadotus's Jelmu page, Pirtinvirran puistojuhlat).
+        url, stop = fest["day_lines"]
+        day = None
+        for line in soup(url).get_text("\n").splitlines():
+            line = line.strip()
+            if day and line.startswith(stop):
+                break
+            if re.match(r"(Ma|Ti|Ke|To|Pe|La|Su)\s+\d{1,2}\.\d{1,2}\.\d{4}$", line):
+                day = day_of(line, days)
+            elif day and line and re.search(r"[A-ZÄÖ]", line):
+                name = COUNTRY.sub(r" (\1)", line)
+                by_day.setdefault(day.isoformat(), []).append(name)
+                acts += [name] if name not in acts else []
     elif "day_pages" in fest:
         urls, selector = fest["day_pages"]
         for url in urls:
@@ -333,7 +427,7 @@ def main() -> int:
             "byDay": found["byDay"], "site": fest["site"],
             "tickets": found.get("tickets") or fest.get("tickets"),
             "instagram": fest.get("instagram"),
-            "note": found.get("note"),
+            "note": found.get("note") or fest.get("note"),
             "lineupChanged": (prev.get("lineupChanged") if prev.get("acts") == found["acts"]
                               and prev.get("byDay") == found["byDay"] else today),
         }

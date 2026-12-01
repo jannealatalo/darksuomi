@@ -3,6 +3,7 @@ import Link from "next/link";
 import {
   FESTIVALS, FESTIVALS_UPDATED, type Festival, dayLabel, festivalDates, festivalsByMonth, fiDate,
 } from "../../lib/festivals";
+import { CONTACT_EMAIL, DISCORD_INVITE, INSTAGRAM_URL } from "../../lib/site";
 import SiteFooter from "../SiteFooter";
 import FestivalPunchline from "./FestivalPunchline";
 import "./festivals.css";
@@ -84,7 +85,7 @@ export default function FestivalsPage() {
           </div>
           <div className="space-y-2 min-w-0">
             <h1 className="text-3xl sm:text-4xl font-black text-white">
-              Festival summer 2027 <span aria-hidden="true">☀️🤘</span>
+              Finland Festivals 2027 <span aria-hidden="true">☀️🤘</span>
             </h1>
             <FestivalPunchline />
             <p className="text-sm text-gray-200 max-w-2xl">
@@ -92,6 +93,12 @@ export default function FestivalsPage() {
               pop – pick yours and start counting the days. Line-ups are what each festival has
               announced on its own site, checked every night (last on {fiDate(FESTIVALS_UPDATED)}).
               Festivals in Helsinki, Tampere, Turku and Oulu are in those cities&apos; gig lists too.
+            </p>
+            <p className="text-sm text-amber-200">
+              Missing a festival? Send us a note via{" "}
+              <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer" className={LINK}>Discord</a>,{" "}
+              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={LINK}>Instagram</a> or{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>email</a>.
             </p>
           </div>
         </header>
