@@ -88,21 +88,21 @@ export const TAGLINES = [
 /** Under the /festivals heading: festival gloom with a happy twist; one
  * changes every 30 seconds. */
 export const FESTIVAL_JOKES = [
-  "It will rain all weekend. At least the mud is free.",
-  "Three nights in a tent. Finally a reason to feel this bad – and it's the fun kind.",
+  "It will rain all weekend. But the mud is free.",
   "Your favourite band plays at 14:00 on a Thursday to twelve people. Front row, though.",
   "Finnish summer lasts two weeks and you're spending one in a field. Correct choice.",
-  "A beer costs 12 euros. Tears are still free, and so is the sunset.",
-  "The headliner cancelled. The portaloos didn't. Small mercies.",
+  "A beer costs 13 euros. Tears are still free, and so is the sunset.",
   "You'll lose your friends by Friday evening. You'll make new ones in the merch queue.",
-  "Endless queue, nightless night. Still the best weekend of the year.",
   "Sunburn on one side, frostbite on the other. Finnish summer, perfectly balanced.",
-  "Everything ends. Festivals especially. Buy next year's ticket on the way out.",
   "The mosquitoes will drink more than you do. Sharing is caring.",
   "Nobody remembers Saturday. That's how you know it was a good one.",
-  "Two favourite bands, same time slot. Life's cruellest choice. Pick the louder one.",
-  "The Monday after a festival is the darkest day of the year. Until the next line-up drops.",
-  "Mostly pop on the line-up? Somebody has to stand at the back looking grim. Happily.",
+  "Two favourite bands, same time slot. Pick the louder one.",
+  "The Monday after a festival is the darkest day of the year.",
+  "Daylight until 3 am. Terrible for a black metal set, great for finding your tent.",
+  "Nobody understands the lyrics, not even the band. Scream along anyway.",
+  "You came for the bands. The mosquitoes came for you. Nice to be wanted.",
+  "Mosquitoes don't care about genre. Pop fan or black metal kid, it's the same buffet.",
+  "Swatting mosquitoes: the only dance move that fits every band on the bill.",
 ];
 
 /** After "No cookies. No ads." in the header; one changes every 30 seconds. */
