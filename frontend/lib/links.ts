@@ -13,6 +13,7 @@ export const VENUE_LINKS: Record<string, string> = {
   "Helsingin Jäähalli": "https://helsinginjaahalli.fi/tapahtumat",
   Olympiastadion: "https://www.stadion.fi/en/events/events",
   "Suvilahti (Tuska)": "https://tuska.fi/",
+  "Teurastamo (Teurastamo Festivaali)": "https://teurastamofestivaali.fi/",
   "Nordis (Hellsinki Metal Festival)": "https://hellsinkimetalfestival.fi/",
   Korjaamo: "https://korjaamo.fi/tapahtumat/",
   Dubrovnik: "https://www.dubrovnik.fi/",

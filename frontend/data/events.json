@@ -12686,6 +12686,16 @@
     ]
   },
   {
+    "artist": "Teurastamo Festivaali 2027: Ruusut, Pariisin Kevät, Plutonium 74, Good Boys, Teksti-TV 666, Lala Salama, Marko Haavisto & Poutahaukat, Pambikallio, AB, fibi, Hissun Kissun",
+    "venue": "Teurastamo (Teurastamo Festivaali)",
+    "city": "Helsinki",
+    "date": "2027-06-12T14:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/teurastamofestivaali/",
+    "eventUrl": "https://teurastamofestivaali.fi/",
+    "venueDefault": "rock",
+    "id": 742
+  },
+  {
     "id": 76,
     "artist": "Wolf Parade (CAN)",
     "venue": "Tavastia Klubi",

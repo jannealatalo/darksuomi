@@ -26,6 +26,8 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   "Veikkaus Arena": v("Areenankuja 1", "00240", "Helsinki"),
   "G Livelab": v("Yrjönkatu 3", "00120", "Helsinki"),
   Tiivistämö: v("Kaasutehtaankatu 1", "00540", "Helsinki"),
+  // Teurastamo courtyard, Kalasatama.
+  "Teurastamo (Teurastamo Festivaali)": v("Työpajankatu 2", "00580", "Helsinki"),
   "Suvilahti (Tuska)": v("Kaasutehtaankatu 1", "00540", "Helsinki"),
   Ääniwalli: v("Pälkäneentie 13", "00510", "Helsinki"),
   "Nordis (Hellsinki Metal Festival)": v("Nordenskiöldinkatu 11-13", "00250", "Helsinki"),
