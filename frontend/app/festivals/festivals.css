@@ -1,0 +1,71 @@
+/* The festivals page's summery look; everything is scoped under .festival-page. */
+.festival-page {
+  background:
+    radial-gradient(ellipse 80% 50% at 15% 0%, rgba(236, 72, 153, 0.35), transparent 70%),
+    radial-gradient(ellipse 70% 45% at 95% 10%, rgba(251, 146, 60, 0.3), transparent 70%),
+    radial-gradient(ellipse 90% 60% at 50% 100%, rgba(56, 189, 248, 0.18), transparent 70%),
+    linear-gradient(180deg, #2a0b3d 0%, #160822 45%, #0b0714 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* The Dark Suomi logo with "Festivals" splashed across it. */
+.festival-page .fest-logo {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  flex-shrink: 0;
+}
+.festival-page .fest-logo img {
+  border-radius: 9999px;
+  box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.6), 0 0 40px rgba(236, 72, 153, 0.55);
+}
+.festival-page .fest-splash {
+  position: absolute;
+  left: 50%;
+  bottom: -14px;
+  transform: translateX(-50%) rotate(-9deg);
+  padding: 0.2rem 0.85rem 0.25rem;
+  font-size: 1.6rem;
+  font-weight: 900;
+  font-style: italic;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(90deg, #f59e0b, #ec4899 55%, #a855f7);
+  border-radius: 6px;
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45), inset 0 0 0 2px rgba(255, 255, 255, 0.35);
+  white-space: nowrap;
+}
+/* A few confetti dots around the logo. */
+.festival-page .fest-logo::before,
+.festival-page .fest-logo::after {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+}
+.festival-page .fest-logo::before {
+  width: 14px; height: 14px; top: 6px; right: -4px;
+  background: #fbbf24;
+  box-shadow: -150px 40px 0 -3px #22d3ee, -20px 150px 0 -4px #a3e635, -170px 120px 0 -2px #f472b6;
+}
+.festival-page .fest-logo::after {
+  width: 10px; height: 10px; top: -8px; left: 40px;
+  background: #f472b6;
+  box-shadow: 120px 110px 0 -1px #c084fc, 70px -4px 0 -2px #22d3ee;
+}
+
+.festival-page .fest-card {
+  background: rgba(15, 8, 26, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-left: 4px solid var(--fest-colour);
+  backdrop-filter: blur(4px);
+}
+.festival-page .fest-colour { color: var(--fest-colour); }
+.festival-page .fest-chip {
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+  padding: 0.1rem 0.6rem;
+}
+.festival-page .fest-chip:hover { border-color: var(--fest-colour, #f472b6); color: #fff; }

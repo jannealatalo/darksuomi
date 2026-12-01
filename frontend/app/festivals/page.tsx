@@ -4,6 +4,8 @@ import {
   FESTIVALS, FESTIVALS_UPDATED, type Festival, dayLabel, festivalDates, festivalsByMonth, fiDate,
 } from "../../lib/festivals";
 import SiteFooter from "../SiteFooter";
+import FestivalPunchline from "./FestivalPunchline";
+import "./festivals.css";
 
 export const metadata: Metadata = {
   title: "Festivals in Finland – Dark Suomi",
@@ -11,11 +13,13 @@ export const metadata: Metadata = {
     "Summer festivals across Finland, from Tuska, Nummirock and Steelfest to Ruisrock, Flow and Kuopiorock: dates, places and the line-ups announced so far, updated every night.",
 };
 
-const LINK = "text-purple-400 hover:text-purple-300";
+const LINK = "text-pink-300 hover:text-amber-200";
+// One summer colour per month, for the card edges and month headings.
+const MONTH_COLOURS = ["#fbbf24", "#f472b6", "#22d3ee", "#a3e635", "#fb923c", "#c084fc"];
 
 function Lineup({ f }: { f: Festival }) {
   if (f.acts.length === 0) {
-    return <p className="text-sm text-gray-500 italic">No acts announced on the festival&apos;s site yet.</p>;
+    return <p className="text-sm text-gray-400 italic">Line-up still under wraps – keep an eye on their Instagram!</p>;
   }
   if (f.byDay) {
     return (
@@ -34,10 +38,10 @@ function Lineup({ f }: { f: Festival }) {
 
 function FestivalCard({ f }: { f: Festival }) {
   return (
-    <li id={f.key} className="scroll-mt-4 rounded-lg border border-gray-800 bg-gray-950 p-4 space-y-3">
+    <li id={f.key} className="fest-card scroll-mt-4 rounded-xl p-4 space-y-3">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h3 className="text-xl font-bold text-gray-100">{f.name}</h3>
-        <span className="text-sm text-purple-300 tabular-nums">{festivalDates(f.days)}</span>
+        <span className="fest-colour text-sm font-semibold tabular-nums">{festivalDates(f.days)}</span>
       </div>
       <p className="text-sm text-gray-400">
         {f.city} · {f.place}
@@ -65,30 +69,40 @@ function FestivalCard({ f }: { f: Festival }) {
 export default function FestivalsPage() {
   const months = festivalsByMonth();
   return (
-    <main className="min-h-screen bg-black text-gray-300">
-      <div className="max-w-4xl mx-auto px-6 py-10">
+    <main className="festival-page text-gray-300">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
         <p className="mb-6 text-sm">
           <Link href="/" className={LINK}>← Upcoming gigs</Link>
-          <span className="text-gray-600"> · </span>
+          <span className="text-gray-500"> · </span>
           <Link href="/bands" className={LINK}>Band Directory</Link>
         </p>
-        <header className="mb-6 space-y-2">
-          <h1 className="text-3xl font-bold text-gray-100">Festivals in Finland</h1>
-          <p className="text-sm text-gray-400 max-w-2xl">
-            {FESTIVALS.length} festivals around Finland, from metal and rock to blues, jazz and pop.
-            The line-ups are what each festival has announced on its own site, checked every night
-            (last on {fiDate(FESTIVALS_UPDATED)}). Festivals in Helsinki, Tampere, Turku and Oulu are
-            in those cities&apos; gig lists too.
-          </p>
-          <nav className="flex flex-wrap gap-x-3 gap-y-1 text-xs pt-1" aria-label="Festivals">
-            {FESTIVALS.map((f) => (
-              <a key={f.key} href={`#${f.key}`} className="text-gray-400 hover:text-gray-100">{f.name}</a>
-            ))}
-          </nav>
+        <header className="mb-8 flex flex-col sm:flex-row sm:items-center gap-6">
+          <div className="fest-logo self-center sm:self-auto">
+            {/* eslint-disable-next-line @next/next/no-img-element -- small static logo */}
+            <img src="/logo.webp" alt="Dark Suomi" width={160} height={160} />
+            <span className="fest-splash" aria-hidden="true">Festivals</span>
+          </div>
+          <div className="space-y-2 min-w-0">
+            <h1 className="text-3xl sm:text-4xl font-black text-white">
+              Festival summer 2027 <span aria-hidden="true">☀️🤘</span>
+            </h1>
+            <FestivalPunchline />
+            <p className="text-sm text-gray-200 max-w-2xl">
+              {FESTIVALS.length} festivals around Finland, from metal and rock to blues, jazz and
+              pop – pick yours and start counting the days. Line-ups are what each festival has
+              announced on its own site, checked every night (last on {fiDate(FESTIVALS_UPDATED)}).
+              Festivals in Helsinki, Tampere, Turku and Oulu are in those cities&apos; gig lists too.
+            </p>
+          </div>
         </header>
-        {months.map(({ month, festivals }) => (
-          <section key={month} className="mb-8">
-            <h2 className="text-sm font-bold tracking-widest uppercase text-purple-400 mb-3">{month}</h2>
+        <nav className="flex flex-wrap gap-2 text-xs mb-8" aria-label="Festivals">
+          {FESTIVALS.map((f) => (
+            <a key={f.key} href={`#${f.key}`} className="fest-chip text-gray-200">{f.name}</a>
+          ))}
+        </nav>
+        {months.map(({ month, festivals }, i) => (
+          <section key={month} className="mb-10" style={{ "--fest-colour": MONTH_COLOURS[i % MONTH_COLOURS.length] } as React.CSSProperties}>
+            <h2 className="fest-colour text-sm font-black tracking-[0.25em] uppercase mb-3">{month}</h2>
             <ul className="space-y-4">
               {festivals.map((f) => <FestivalCard key={f.key} f={f} />)}
             </ul>
