@@ -1115,7 +1115,7 @@
     "genres": []
   },
   {
-    "artist": "Afterbirth Pulp, Running Savage, No Signs Of Serenity, Jettizon",
+    "artist": "Running Savage, No Signs Of Serenity, Jettizon",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2026-12-01T19:00:00",
@@ -1126,7 +1126,6 @@
     "price": "$14.48",
     "id": 183,
     "artists": [
-      "Afterbirth Pulp",
       "Running Savage",
       "No Signs Of Serenity",
       "Jettizon"
@@ -2371,7 +2370,7 @@
     ]
   },
   {
-    "artist": "Jeremiah Chiu",
+    "artist": "Jeremiah Chiu, Max Stephens",
     "venue": "Barboza",
     "city": "Seattle",
     "date": "2026-12-08T19:00:00",
@@ -2381,7 +2380,8 @@
     "age": "21+",
     "id": 41,
     "artists": [
-      "Jeremiah Chiu"
+      "Jeremiah Chiu",
+      "Max Stephens"
     ],
     "genres": [
       "ambient",
@@ -2763,6 +2763,34 @@
     "id": 416,
     "artists": [
       "Anaya"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "EMERGENCE DnB",
+    "venue": "Kremwerk",
+    "city": "Seattle",
+    "date": "2026-12-10T21:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/10/emergence-dnb",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/10/emergence-dnb",
+    "doors": "21:00",
+    "id": 604,
+    "artists": [
+      "EMERGENCE DnB"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "TZK & Compound Records",
+    "venue": "Timbre Room",
+    "city": "Seattle",
+    "date": "2026-12-10T21:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/10/tzk-compound-records",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/10/tzk-compound-records",
+    "doors": "21:00",
+    "id": 605,
+    "artists": [
+      "TZK & Compound Records"
     ],
     "genres": []
   },
@@ -3170,6 +3198,39 @@
     "genres": []
   },
   {
+    "artist": "T4T: All Trans & Non-Binary VARIETY Show",
+    "venue": "Timbre Room",
+    "city": "Seattle",
+    "date": "2026-12-12T19:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/12/t4t-all-trans-non-binary-drag-variety-show",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/12/t4t-all-trans-non-binary-drag-variety-show",
+    "doors": "19:00",
+    "id": 606,
+    "artists": [
+      "T4T"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "SAFE SPACE, Why It Gotta Be White Christmas??!??",
+    "venue": "Kremwerk",
+    "city": "Seattle",
+    "date": "2026-12-12T19:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/12/safe-space",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/12/safe-space",
+    "doors": "19:00",
+    "id": 607,
+    "artists": [
+      "SAFE SPACE",
+      "Why It Gotta Be White Christmas??!??"
+    ],
+    "genres": [
+      "rap metal",
+      "alternative metal",
+      "rapmetal"
+    ]
+  },
+  {
     "artist": "SMooCH 2026, Deep Sea Diver, Soul Asylum",
     "venue": "Showbox",
     "city": "Seattle",
@@ -3250,6 +3311,28 @@
       "noise rock",
       "heavy-psych",
       "united states"
+    ]
+  },
+  {
+    "artist": "Angine de Poitrine, zouz",
+    "venue": "Showbox SoDo",
+    "city": "Seattle",
+    "date": "2026-12-12T20:00:00",
+    "ticketUrl": "https://www.axs.com/events/1497554/angine-de-poitrine-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1497554",
+    "doors": "20:00",
+    "id": 598,
+    "artists": [
+      "Angine de Poitrine",
+      "zouz"
+    ],
+    "genres": [
+      "math rock",
+      "progressive rock",
+      "experimental",
+      "psychedelic rock",
+      "alternative rock",
+      "quebec"
     ]
   },
   {
@@ -3367,22 +3450,25 @@
     ]
   },
   {
-    "artist": "Angine de Poitrine",
+    "artist": "Angine de Poitrine, zouz",
     "venue": "Paramount Theatre",
     "city": "Seattle",
     "date": "2026-12-13T20:00:00",
-    "ticketUrl": "https://www.stgpresents.org/events/angine-de-poitrine/",
-    "eventUrl": "https://www.stgpresents.org/events/angine-de-poitrine/",
+    "ticketUrl": "https://www.axs.com/events/1498003/angine-de-poitrine-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1498003",
     "doors": "20:00",
     "id": 275,
     "artists": [
-      "Angine de Poitrine"
+      "Angine de Poitrine",
+      "zouz"
     ],
     "genres": [
       "math rock",
       "progressive rock",
       "experimental",
-      "psychedelic rock"
+      "psychedelic rock",
+      "alternative rock",
+      "quebec"
     ]
   },
   {
@@ -4203,6 +4289,24 @@
     ]
   },
   {
+    "artist": "Flow State w/ Auria",
+    "venue": "Timbre Room",
+    "city": "Seattle",
+    "date": "2026-12-19T22:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/19/flow-state-auria",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/19/flow-state-auria",
+    "doors": "22:00",
+    "id": 608,
+    "artists": [
+      "Flow State",
+      "Auria"
+    ],
+    "genres": [
+      "melodic hardcore",
+      "hardcore"
+    ]
+  },
+  {
     "artist": "Jingle All The Gay",
     "venue": "Neptune Theatre",
     "city": "Seattle",
@@ -4252,7 +4356,7 @@
     ]
   },
   {
-    "artist": "Magenta Wave",
+    "artist": "MAGENTA WAVE",
     "venue": "The Crocodile",
     "city": "Seattle",
     "date": "2026-12-20T20:00:00",
@@ -4261,7 +4365,7 @@
     "doors": "20:00",
     "id": 102,
     "artists": [
-      "Magenta Wave"
+      "MAGENTA WAVE"
     ],
     "genres": []
   },
@@ -4738,6 +4842,27 @@
       "Raised by TV"
     ],
     "genres": []
+  },
+  {
+    "artist": "palettes, Zailee Haze + waltzerr",
+    "venue": "Barboza",
+    "city": "Seattle",
+    "date": "2027-01-07T19:00:00",
+    "ticketUrl": "https://www.axs.com/events/1726776/palettes-tickets?skin=barboza",
+    "eventUrl": "https://www.thebarboza.com/events/detail/palettes-tickets-1726776",
+    "doors": "19:00",
+    "age": "21+",
+    "id": 599,
+    "artists": [
+      "palettes",
+      "Zailee Haze",
+      "waltzerr"
+    ],
+    "genres": [
+      "seattle",
+      "pop punk",
+      "united states"
+    ]
   },
   {
     "artist": "THEM, Special Guests",
@@ -5987,7 +6112,7 @@
     "genres": []
   },
   {
-    "artist": "Saidan, Trhä, Barbelith",
+    "artist": "Saidan, Trhä, Barbelith, Hellslaught",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2027-01-31T19:00:00",
@@ -6000,7 +6125,8 @@
     "artists": [
       "Saidan",
       "Trhä",
-      "Barbelith"
+      "Barbelith",
+      "Hellslaught"
     ],
     "genres": [
       "power metal",
@@ -6012,7 +6138,8 @@
       "raw black metal",
       "post-black metal",
       "depressive black metal",
-      "screamo"
+      "screamo",
+      "thrash metal"
     ]
   },
   {
@@ -7523,6 +7650,37 @@
     ]
   },
   {
+    "artist": "Escape the Fate, The Word Alive, Eyes Set to Kill, The Haunt, Renesans",
+    "venue": "El Corazón",
+    "city": "Seattle",
+    "date": "2027-03-15T18:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/escape-the-fate-the-last-goodbye-tour-15-mar",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/escape-the-fate-the-last-goodbye-tour-15-mar",
+    "doors": "18:00",
+    "age": "All ages",
+    "id": 603,
+    "artists": [
+      "Escape the Fate",
+      "The Word Alive",
+      "Eyes Set to Kill",
+      "The Haunt",
+      "Renesans"
+    ],
+    "genres": [
+      "post-hardcore",
+      "screamo",
+      "emocore",
+      "hardcore",
+      "metalcore",
+      "garage rock",
+      "alternative rock",
+      "post-punk",
+      "rock",
+      "blues",
+      "deathcore"
+    ]
+  },
+  {
     "artist": "Teenage Fanclub",
     "venue": "Neptune Theatre",
     "city": "Seattle",
@@ -7645,6 +7803,25 @@
       "rock",
       "alternative rock",
       "indie pop"
+    ]
+  },
+  {
+    "artist": "WINYAH",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-03-23T20:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/winyah-23-mar",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/winyah-23-mar",
+    "doors": "20:00",
+    "id": 602,
+    "artists": [
+      "WINYAH"
+    ],
+    "genres": [
+      "indie rock",
+      "rock",
+      "alternative",
+      "indie"
     ]
   },
   {

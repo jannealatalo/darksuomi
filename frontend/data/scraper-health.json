@@ -16,16 +16,16 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Espoon kulttuurikeskus": {
-    "maxId": 677,
-    "lastNew": "2026-11-30"
+    "maxId": 740,
+    "lastNew": "2026-12-01"
   },
   "helsinki/G Livelab": {
     "maxId": 696,
     "lastNew": "2026-11-30"
   },
   "helsinki/Helsingin Jäähalli": {
-    "maxId": 689,
-    "lastNew": "2026-11-30"
+    "maxId": 724,
+    "lastNew": "2026-12-01"
   },
   "helsinki/KULT": {
     "maxId": 633,
@@ -36,16 +36,16 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Korjaamo": {
-    "maxId": 695,
-    "lastNew": "2026-11-30"
+    "maxId": 728,
+    "lastNew": "2026-12-01"
   },
   "helsinki/Krapin Paja": {
     "maxId": 666,
     "lastNew": "2026-11-30"
   },
   "helsinki/Kulttuuritalo": {
-    "maxId": 632,
-    "lastNew": "2026-11-30"
+    "maxId": 741,
+    "lastNew": "2026-12-01"
   },
   "helsinki/Kuudes Linja": {
     "maxId": 602,
@@ -76,8 +76,8 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Sellosali": {
-    "maxId": 431,
-    "lastNew": "2026-11-30"
+    "maxId": 733,
+    "lastNew": "2026-12-01"
   },
   "helsinki/Semifinal": {
     "maxId": 556,
@@ -92,8 +92,8 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Tiivistämö": {
-    "maxId": 688,
-    "lastNew": "2026-11-30"
+    "maxId": 723,
+    "lastNew": "2026-12-01"
   },
   "helsinki/Tulisuudelma": {
     "maxId": 718,
@@ -104,8 +104,8 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Ääniwalli": {
-    "maxId": 447,
-    "lastNew": "2026-11-30"
+    "maxId": 729,
+    "lastNew": "2026-12-01"
   },
   "oulu/45 Special": {
     "maxId": 77,
@@ -156,8 +156,8 @@
     "lastNew": "2026-11-30"
   },
   "tampere/G Livelab Tampere": {
-    "maxId": 183,
-    "lastNew": "2026-11-30"
+    "maxId": 262,
+    "lastNew": "2026-12-01"
   },
   "tampere/Hakametsän jäähallin piha-alue (Rokki Raikaa)": {
     "maxId": 227,
@@ -172,16 +172,16 @@
     "lastNew": "2026-11-30"
   },
   "tampere/Pakkahuone": {
-    "maxId": 231,
-    "lastNew": "2026-11-30"
+    "maxId": 257,
+    "lastNew": "2026-12-01"
   },
   "tampere/Tavara-asema": {
     "maxId": 228,
     "lastNew": "2026-11-30"
   },
   "tampere/Tullikamarin Klubi": {
-    "maxId": 237,
-    "lastNew": "2026-11-30"
+    "maxId": 258,
+    "lastNew": "2026-12-01"
   },
   "tampere/Varjobaari": {
     "maxId": 216,
@@ -200,8 +200,12 @@
     "lastNew": "2026-11-30"
   },
   "turku/Fuusio": {
-    "maxId": 113,
-    "lastNew": "2026-11-30"
+    "maxId": 116,
+    "lastNew": "2026-12-01"
+  },
+  "turku/Fuusio/ Level 2": {
+    "maxId": 117,
+    "lastNew": "2026-12-01"
   },
   "turku/Gatorade Center": {
     "maxId": 98,
@@ -212,7 +216,7 @@
     "lastNew": "2026-11-30"
   },
   "turku/Musiikkitalo Fuuga": {
-    "maxId": 104,
-    "lastNew": "2026-11-30"
+    "maxId": 114,
+    "lastNew": "2026-12-01"
   }
 }

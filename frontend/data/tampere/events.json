@@ -3956,6 +3956,24 @@
     "genres": []
   },
   {
+    "artist": "Goldielocks: ROCKSTARGF (levyjulkkarit) + Alia Selene",
+    "venue": "G Livelab Tampere",
+    "city": "Tampere",
+    "date": "2027-05-07T20:00:00",
+    "ticketUrl": "https://glivelab.fi/tampere/events/goldielocks-rockstargf-levyjulkkarit-alia-selene-6b081afc8d06740221292880/",
+    "eventUrl": "https://glivelab.fi/tampere/events/goldielocks-rockstargf-levyjulkkarit-alia-selene-6b081afc8d06740221292880/",
+    "id": 262,
+    "artists": [
+      "Goldielocks",
+      "Alia Selene"
+    ],
+    "genres": [
+      "grime",
+      "electronic",
+      "electro"
+    ]
+  },
+  {
     "artist": "Cyrille Aimée (FR/US) & UMO Helsinki Jazz Orchestra",
     "venue": "G Livelab Tampere",
     "city": "Tampere",

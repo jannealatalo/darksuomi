@@ -1458,7 +1458,7 @@
     ]
   },
   {
-    "artist": "Mikael Gabriel",
+    "artist": "Mikael Gabriel + Mikael Laurent",
     "venue": "Tarkastamo",
     "city": "Oulu",
     "date": "2027-04-09T20:00:00",
@@ -1469,6 +1469,10 @@
     "schedule": [
       {
         "time": "21:00",
+        "name": "Mikael Laurent"
+      },
+      {
+        "time": "22:00",
         "name": "Mikael Gabriel"
       }
     ],
@@ -1476,7 +1480,8 @@
     "detailsFetched": true,
     "id": 80,
     "artists": [
-      "Mikael Gabriel"
+      "Mikael Gabriel",
+      "Mikael Laurent"
     ],
     "genres": [
       "rap",

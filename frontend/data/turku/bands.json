@@ -225,7 +225,8 @@
     ],
     "display": "Barrel",
     "eventIds": [
-      65
+      65,
+      115
     ],
     "mbid": "cdf9a9f5-1564-458e-82e6-b9a449e889de",
     "links": {
@@ -548,6 +549,21 @@
       75
     ]
   },
+  "Efka Crush": {
+    "genres": [
+      "electronic",
+      "cloud rap"
+    ],
+    "display": "Efka Crush",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7F5rSmDXew3j6VX4e60dJF"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      28
+    ]
+  },
   "emma & matilda": {
     "genres": [
       "bedroom pop",
@@ -811,7 +827,8 @@
     ],
     "display": "Iron Wings",
     "eventIds": [
-      65
+      65,
+      115
     ],
     "mbid": "092b22a9-397c-42d6-9894-6f02fbd05c59",
     "links": {
@@ -1476,6 +1493,27 @@
       100
     ]
   },
+  "Miseria Ultima": {
+    "genres": [
+      "ebm",
+      "dark electro"
+    ],
+    "display": "Miseria Ultima",
+    "mbid": "cdbdfd19-09a2-4954-bead-92efc2b23647",
+    "links": {
+      "bandcamp": "https://miseriaultima.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/5983665",
+      "homepage": "http://miseriaultima.com/",
+      "instagram": "https://www.instagram.com/miseriaultima/",
+      "youtube": "https://www.youtube.com/user/miseriaultima",
+      "spotify": "https://open.spotify.com/artist/5dreICjobUXpX6DT6J8fHi",
+      "facebook": "https://www.facebook.com/miseriaultima"
+    },
+    "fetched": "2026-11-23",
+    "eventIds": [
+      117
+    ]
+  },
   "MOON SHOT": {
     "genres": [
       "alternative rock",
@@ -1588,6 +1626,29 @@
     "fetched": "2026-11-24",
     "eventIds": [
       59
+    ]
+  },
+  "NoiZu": {
+    "genres": [
+      "house",
+      "electronic"
+    ],
+    "display": "Noizu",
+    "mbid": "d0f31126-6b12-4d5a-a08b-c31af0287c71",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/5761791",
+      "spotify": "https://open.spotify.com/artist/3VRyybsQu0MDG0F2LBxnv7",
+      "deezer": "https://www.deezer.com/artist/11651043",
+      "apple": "https://music.apple.com/gb/artist/1228808084",
+      "x": "https://twitter.com/noizusound",
+      "facebook": "https://www.facebook.com/noizusound",
+      "instagram": "https://www.instagram.com/noizusound/",
+      "soundcloud": "https://soundcloud.com/noizusound",
+      "tidal": "https://tidal.com/artist/7573246"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      117
     ]
   },
   "Noora Louhimo": {
@@ -2054,6 +2115,26 @@
     },
     "fetched": "2026-11-20"
   },
+  "Saimaa": {
+    "genres": [
+      "progressive rock"
+    ],
+    "display": "Saimaa",
+    "mbid": "b8b36888-0670-46d4-86a6-337c4fadf4fd",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/481333",
+      "spotify": "https://open.spotify.com/artist/5Y24oYaTX3VOvtAcG2XlQR",
+      "deezer": "https://www.deezer.com/artist/1393340",
+      "instagram": "https://www.instagram.com/saimaaband/",
+      "wikidata": "https://www.wikidata.org/wiki/Q44784683",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Saimaa_(yhtye)",
+      "facebook": "https://www.facebook.com/saimaaband"
+    },
+    "fetched": "2026-11-28",
+    "eventIds": [
+      114
+    ]
+  },
   "SARA": {
     "genres": [
       "alternative rock",
@@ -2079,6 +2160,24 @@
     "fetched": "2026-11-24",
     "eventIds": [
       15
+    ]
+  },
+  "Sekret Teknik": {
+    "genres": [
+      "synthpop",
+      "synthwave",
+      "ebm"
+    ],
+    "display": "Sekret Teknik",
+    "mbid": "3dd7d666-413d-47f3-99bc-131d78c972ca",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4579083",
+      "spotify": "https://open.spotify.com/artist/45IMRN6mTXPKWkULmvbCOq",
+      "facebook": "https://www.facebook.com/sekretteknik"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      117
     ]
   },
   "Sin Cos Tan": {
@@ -2148,6 +2247,23 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Sonia_(singer)"
     },
     "fetched": "2026-11-20"
+  },
+  "Sortaja": {
+    "genres": [
+      "powernoise",
+      "ebm",
+      "rhythmic noise"
+    ],
+    "display": "Sortaja",
+    "mbid": "0b3644a7-9e7d-4ea6-b550-9c81fdac4580",
+    "links": {
+      "bandcamp": "https://sortaja.bandcamp.com/",
+      "facebook": "https://www.facebook.com/Sortaja"
+    },
+    "fetched": "2026-11-23",
+    "eventIds": [
+      117
+    ]
   },
   "Spiritus Mortis": {
     "genres": [
@@ -2262,6 +2378,23 @@
     "fetched": "2026-11-24",
     "eventIds": [
       65
+    ]
+  },
+  "Sum Of Seven": {
+    "genres": [
+      "progressive",
+      "metal",
+      "progressive metal"
+    ],
+    "display": "Sum of Seven",
+    "mbid": "89a0bacc-1f53-4745-9ede-f49c2de8a5b2",
+    "links": {
+      "bandcamp": "https://sumofsevenofficial.bandcamp.com/",
+      "spotify": "https://open.spotify.com/artist/3ijgRcXqHe4HHDxO4r4edW"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      115
     ]
   },
   "Suurlähettiläät": {

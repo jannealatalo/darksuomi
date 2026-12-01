@@ -2195,8 +2195,7 @@
     ],
     "venueDefault": "rock",
     "price": "20 € at the door",
-    "detailsFetched": "2026-11-29",
-    "status": "sold out"
+    "detailsFetched": "2026-11-29"
   },
   {
     "artist": "Dolly Parton Tribute",
@@ -2456,7 +2455,7 @@
     "starts": "19:00"
   },
   {
-    "artist": "Lavina",
+    "artist": "Lavina: Lavina (21:00), Numento (klo 19:30)",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2026-12-03T19:00:00",
@@ -2466,11 +2465,15 @@
     "price": "30,25 €",
     "id": 565,
     "artists": [
-      "Lavina"
+      "Lavina",
+      "Numento"
     ],
     "genres": [
       "progressive metal",
-      "metal"
+      "metal",
+      "female fronted metal",
+      "thrash metal",
+      "alternative metal"
     ]
   },
   {
@@ -2559,13 +2562,13 @@
     ]
   },
   {
-    "artist": "Vacuous + Dome Runner + Throat + Sisar",
+    "artist": "Vacuous + Dome Runner + Throat + Sisar: Vacuous (21:45), Dome Runner (21:00), Throat (klo 20:15), Sisar (klo 19:30)",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
-    "date": "2026-12-04T18:00:00",
+    "date": "2026-12-04T19:00:00",
     "ticketUrl": "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140",
     "eventUrl": "https://www.facebook.com/events/26257480677282184",
-    "doors": "18:00",
+    "doors": "19:00",
     "price": "20–25 €",
     "id": 566,
     "artists": [
@@ -4844,6 +4847,26 @@
     ]
   },
   {
+    "artist": "Eläintarha: Jaanat, Hugo Cajan & Todellisuus, Mara Balls",
+    "venue": "Tiivistämö",
+    "city": "Helsinki",
+    "date": "2026-12-18T19:00:00",
+    "starts": "19:00",
+    "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrczrc33u",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrczrc33u",
+    "price": "Vapaa pääsy",
+    "id": 723,
+    "artists": [
+      "Jaanat",
+      "Hugo Cajan & Todellisuus",
+      "Mara Balls"
+    ],
+    "genres": [
+      "rock",
+      "psychedelic"
+    ]
+  },
+  {
     "id": 21,
     "artist": "Von Hertzen Brothers - Rarities 25th Anniversary Tour",
     "venue": "Tavastia Klubi",
@@ -5039,7 +5062,7 @@
     "detailsFetched": "2026-11-29"
   },
   {
-    "artist": "Under the Mistle Tease 2026 – Burleskikabaree",
+    "artist": "Under the Mistle Tease 2026",
     "venue": "KULT",
     "city": "Helsinki",
     "date": "2026-12-19T18:30:00",
@@ -5148,7 +5171,7 @@
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-19T22:00:00",
-    "ticketUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq7kuagpe",
+    "ticketUrl": "https://www.tickettailor.com/events/hanadbandzeuropetour",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq7kuagpe",
     "id": 319,
     "artists": [
@@ -7366,7 +7389,7 @@
   },
   {
     "id": 278,
-    "artist": "Helsinski (Levyjulkkarit)",
+    "artist": "Helsinski (Levyjulkkarit)",
     "venue": "Semifinal",
     "city": "Helsinki",
     "date": "2027-01-29T20:00:00",
@@ -10081,6 +10104,23 @@
     ]
   },
   {
+    "artist": "Litku Klemetti",
+    "venue": "Sellosali",
+    "city": "Espoo",
+    "date": "2027-03-12T19:00:00",
+    "starts": "19:00",
+    "ticketUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq6scxvd4",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq6scxvd4",
+    "id": 733,
+    "artists": [
+      "Litku Klemetti"
+    ],
+    "genres": [
+      "indie",
+      "lo-fi"
+    ]
+  },
+  {
     "id": 425,
     "artist": "Markus Krunegård (SWE)",
     "venue": "Tavastia Klubi",
@@ -10292,6 +10332,30 @@
       "spanish guitar"
     ],
     "starts": "19:00"
+  },
+  {
+    "artist": "OSMIUM (Hildur Guðnadóttir, James Ginzburg, Rully Shabara, Sam Slater)",
+    "venue": "Ääniwalli",
+    "city": "Helsinki",
+    "date": "2027-03-17T00:00:00",
+    "eventUrl": "https://aaniwalli.fi/events/2027-03-17-osmium_hildur_gunadttir_james_ginzburg_rully_shabara_sam_slater",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/122944",
+    "room": "Room 1",
+    "price": "48,50 €",
+    "age": "K-18",
+    "id": 729,
+    "artists": [
+      "OSMIUM (Hildur Guðnadóttir",
+      "James Ginzburg",
+      "Rully Shabara",
+      "Sam Slater)"
+    ],
+    "genres": [
+      "power ambient",
+      "electronic",
+      "experimental",
+      "electroacoustic"
+    ]
   },
   {
     "artist": "The Halo Effect – European Tour 2027",
@@ -10665,6 +10729,32 @@
     ],
     "price": "alk. 53,60€",
     "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "Goldielocks",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-03-24T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/goldielocks-kulttuuritehdas-korjaamo-22468588/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/goldielocks/",
+    "venueGenres": [
+      "indie-ja-alternative",
+      "pop",
+      "rock"
+    ],
+    "doors": "19:00",
+    "price": "25 € / 28 €",
+    "age": "K-18",
+    "room": "Vaunusali",
+    "id": 728,
+    "artists": [
+      "Goldielocks"
+    ],
+    "genres": [
+      "grime",
+      "electronic",
+      "electro"
+    ]
   },
   {
     "id": 67,
@@ -11044,6 +11134,24 @@
     ]
   },
   {
+    "artist": "Emilia Sisco",
+    "venue": "Espoon kulttuurikeskus",
+    "city": "Espoo",
+    "date": "2027-04-02T19:00:00",
+    "starts": "19:00",
+    "ticketUrl": "https://www.lippu.fi/event/emilia-sisco-espoon-kulttuurikeskus-22461787/",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agra2vuyy4",
+    "id": 740,
+    "artists": [
+      "Emilia Sisco"
+    ],
+    "genres": [
+      "reggae",
+      "blues",
+      "soul"
+    ]
+  },
+  {
     "id": 71,
     "artist": "J. Karjalainen",
     "venue": "Tavastia Klubi",
@@ -11232,6 +11340,24 @@
       "suomirock",
       "rock",
       "pop rock"
+    ]
+  },
+  {
+    "artist": "ARES - TRILOGIA",
+    "venue": "Helsingin Jäähalli",
+    "city": "Helsinki",
+    "date": "2027-04-10T18:00:00",
+    "ticketUrl": "https://helsinginjaahalli.fi/events/ares",
+    "eventUrl": "https://helsinginjaahalli.fi/events/ares",
+    "price": "alk. 49,90 €",
+    "id": 724,
+    "artists": [
+      "ARES"
+    ],
+    "genres": [
+      "melodic death metal",
+      "hip hop",
+      "nederhop"
     ]
   },
   {
@@ -11557,6 +11683,26 @@
     ],
     "price": "alk. 53,60€",
     "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "Marc Almond (UK)",
+    "venue": "Kulttuuritalo",
+    "city": "Helsinki",
+    "date": "2027-04-20T18:30:00",
+    "eventUrl": "https://gothiceventsfinland.blogspot.com/2026/11/20042027-marc-almond-uk-kulttuuritalo.html",
+    "ticketUrl": "https://www.livenation.fi/marc-almond-tickets-adp239https://www.lippu.fi/artist/marc-almond/",
+    "venueDefault": "goth",
+    "doors": "18:30",
+    "id": 741,
+    "artists": [
+      "Marc Almond"
+    ],
+    "genres": [
+      "new wave",
+      "pop",
+      "cabaret",
+      "new romantic"
+    ]
   },
   {
     "id": 282,
@@ -12238,7 +12384,7 @@
     ]
   },
   {
-    "artist": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.–22.5. 2027",
+    "artist": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.-22.5. 2027",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
     "date": "2027-05-21T15:30:00",
@@ -12376,13 +12522,13 @@
   },
   {
     "id": 74,
-    "artist": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
+    "artist": "Scar Symmentry (SWE), Rise To Fall (ES), Meret",
     "venue": "Tavastia Klubi",
     "city": "Helsinki",
     "date": "2027-05-29T00:00:00",
     "ticketUrl": "https://tavastiaklubi.fi/events/2027-05-29/scar-symmentry-swe-rise-to-fall-es-meret/121326/",
     "artists": [
-      "Scar Symmetry",
+      "Scar Symmentry",
       "Rise To Fall",
       "Meret"
     ],

@@ -9,7 +9,6 @@
     "source": "darksuomi",
     "price": "20 € ovelta",
     "age": "K-18",
-    "status": "sold out",
     "room": "Semifinal"
   },
   {
@@ -350,6 +349,16 @@
     "age": "K-18"
   },
   {
+    "title": "KokoTeatterin kevään Stand Upit",
+    "venue": "KokoTeatteri",
+    "city": "Helsinki",
+    "date": "2027-02-12T19:00:00",
+    "ticketUrl": "https://www.kokoteatteri.fi/event-details/kokoteatterin-kevaan-stand-upit-2027-02-12-19-00#tickets-picker",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrcdm47wm",
+    "source": "helsinki-api",
+    "price": "24–38,90 €"
+  },
+  {
     "title": "Club Act!One",
     "venue": "Studio Pasila",
     "city": "Helsinki",
@@ -492,6 +501,16 @@
     "age": "K-18"
   },
   {
+    "title": "KokoTeatterin kevään Stand Upit",
+    "venue": "KokoTeatteri",
+    "city": "Helsinki",
+    "date": "2027-04-09T19:00:00",
+    "ticketUrl": "https://www.kokoteatteri.fi/event-details/kokoteatterin-kevaan-stand-upit-2027-02-12-19-00#tickets-picker",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrcdm5bbq",
+    "source": "helsinki-api",
+    "price": "24–38,90 €"
+  },
+  {
     "title": "Sinkku Stand up -ilta",
     "venue": "Kannusali",
     "city": "Espoo",
@@ -510,6 +529,17 @@
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/kulke:70011",
     "source": "helsinki-api",
     "price": "35,90 €"
+  },
+  {
+    "title": "Itäkuskus Stand Up",
+    "venue": "Stoa",
+    "city": "Helsinki",
+    "date": "2027-05-05T18:00:00",
+    "ticketUrl": "https://tapahtumat.hel.fi/fi/events/jiiri:77d5d475-86d7-f111-a05b-70a8a52b1c07",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/jiiri:77d5d475-86d7-f111-a05b-70a8a52b1c07",
+    "source": "helsinki-api",
+    "age": "K-18",
+    "price": "24,50 / 19 €"
   },
   {
     "title": "Laura Haimila & Ursula Herlin: Pari juttuu -stand up -esitys",

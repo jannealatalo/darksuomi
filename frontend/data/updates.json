@@ -1,5 +1,129 @@
 [
   {
+    "day": "2026-12-01",
+    "gigs": [
+      {
+        "id": 115,
+        "city": "turku",
+        "artist": "Iron Wings (LV), Barrel & Sum Of Seven",
+        "venue": "Fuusio",
+        "place": "Turku",
+        "date": "2026-12-11T00:00:00",
+        "genres": [
+          "thrash metal",
+          "heavy metal",
+          "jazz"
+        ]
+      },
+      {
+        "id": 723,
+        "city": "helsinki",
+        "artist": "Eläintarha: Jaanat, Hugo Cajan & Todellisuus, Mara Balls",
+        "venue": "Tiivistämö",
+        "place": "Helsinki",
+        "date": "2026-12-18T19:00:00",
+        "genres": [
+          "rock",
+          "psychedelic"
+        ]
+      },
+      {
+        "id": 117,
+        "city": "turku",
+        "artist": "Miseria Ultima, Sekret Teknik, Sortaja, NoiZu",
+        "venue": "Fuusio/ Level 2",
+        "place": "Turku",
+        "date": "2027-02-27T20:00:00",
+        "genres": [
+          "ebm",
+          "dark electro",
+          "synthpop"
+        ]
+      },
+      {
+        "id": 733,
+        "city": "helsinki",
+        "artist": "Litku Klemetti",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-03-12T19:00:00",
+        "genres": [
+          "indie",
+          "lo-fi"
+        ]
+      },
+      {
+        "id": 729,
+        "city": "helsinki",
+        "artist": "OSMIUM (Hildur Guðnadóttir, James Ginzburg, Rully Shabara, Sam Slater)",
+        "venue": "Ääniwalli",
+        "place": "Helsinki",
+        "date": "2027-03-17T00:00:00",
+        "genres": [
+          "power ambient",
+          "electronic",
+          "experimental"
+        ]
+      },
+      {
+        "id": 114,
+        "city": "turku",
+        "artist": "Saimaa",
+        "venue": "Musiikkitalo Fuuga",
+        "place": "Turku",
+        "date": "2027-03-27T19:00:00",
+        "genres": [
+          "progressive rock"
+        ]
+      },
+      {
+        "id": 740,
+        "city": "helsinki",
+        "artist": "Emilia Sisco",
+        "venue": "Espoon kulttuurikeskus",
+        "place": "Espoo",
+        "date": "2027-04-02T19:00:00",
+        "genres": [
+          "reggae",
+          "blues",
+          "soul"
+        ]
+      },
+      {
+        "id": 724,
+        "city": "helsinki",
+        "artist": "ARES - TRILOGIA",
+        "venue": "Helsingin Jäähalli",
+        "place": "Helsinki",
+        "date": "2027-04-10T18:00:00",
+        "genres": [
+          "melodic death metal",
+          "hip hop",
+          "nederhop"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 2,
+      "tampere": 1,
+      "turku": 1
+    },
+    "releases": [
+      {
+        "id": "40a7be37-43a5-4099-90d7-8a5959e97a0c",
+        "band": "Kalandra",
+        "title": "The Other Side",
+        "type": "Album",
+        "date": "2026-11-13",
+        "genres": [
+          "folk",
+          "rock",
+          "blues"
+        ]
+      }
+    ]
+  },
+  {
     "day": "2026-11-30",
     "gigs": [],
     "hidden": {

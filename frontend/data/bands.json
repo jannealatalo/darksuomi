@@ -934,6 +934,27 @@
       710
     ]
   },
+  "ARES": {
+    "genres": [
+      "melodic death metal",
+      "hip hop",
+      "nederhop"
+    ],
+    "display": "Ares",
+    "mbid": "2e3e1e55-39bb-4590-87c4-e9d2169bd1e8",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/1iRlPYW9AnnyLTPfy53Mj9",
+      "deezer": "https://www.deezer.com/artist/330010",
+      "instagram": "https://www.instagram.com/arestiaris/",
+      "apple": "https://music.apple.com/fi/artist/1477848196",
+      "tidal": "https://tidal.com/artist/32313351",
+      "wikidata": "https://www.wikidata.org/wiki/Q85981648"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      724
+    ]
+  },
   "Armoton": {
     "genres": [],
     "display": "Armoton",
@@ -3223,7 +3244,8 @@
     },
     "fetched": "2026-11-23",
     "eventIds": [
-      473
+      473,
+      740
     ]
   },
   "Ensiferum": {
@@ -4048,6 +4070,30 @@
     },
     "fetched": "2026-11-21"
   },
+  "Goldielocks": {
+    "genres": [
+      "grime",
+      "electronic",
+      "electro"
+    ],
+    "display": "Goldielocks",
+    "mbid": "441f8d9e-3d21-41fd-8e41-c1330ed7815b",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5v1NrlZC6GuQq2Ci8H1A59",
+      "deezer": "https://www.deezer.com/artist/4539888",
+      "rateYourMusic": "https://rateyourmusic.com/artist/goldielocks-1",
+      "instagram": "https://www.instagram.com/goldielocks__official/",
+      "tiktok": "https://www.tiktok.com/@goldielocks11111",
+      "apple": "https://music.apple.com/fi/artist/1684772428",
+      "tidal": "https://tidal.com/artist/6196380",
+      "wikidata": "https://www.wikidata.org/wiki/Q131716530",
+      "youtube": "https://www.youtube.com/channel/UCWQb2X_kgRVcbfsR6ic3OzQ"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      728
+    ]
+  },
   "good boys": {
     "genres": [
       "hip hop",
@@ -4416,6 +4462,30 @@
     },
     "fetched": "2026-11-21"
   },
+  "Happoradio": {
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ],
+    "display": "Happoradio",
+    "mbid": "5d9e1ac7-2eea-4d9a-9697-9cdc3544dddb",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/383792",
+      "homepage": "http://www.happoradio.net/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/happoradio",
+      "facebook": "https://www.facebook.com/HapporadioOfficial",
+      "instagram": "https://www.instagram.com/happoradio/",
+      "songkick": "https://www.songkick.com/artists/75716",
+      "wikidata": "https://www.wikidata.org/wiki/Q2757200",
+      "youtube": "https://www.youtube.com/channel/UC-AFBOPyntkwr0jl3qo6I1w",
+      "spotify": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      713
+    ]
+  },
   "Hauntees": {
     "genres": [],
     "display": "Hauntees",
@@ -4777,6 +4847,18 @@
       "facebook": "https://www.facebook.com/HorizonIgnited"
     },
     "fetched": "2026-11-20"
+  },
+  "Hugo Cajan": {
+    "genres": [],
+    "display": "Hugo Cajan",
+    "mbid": "7b3c1140-72a7-4ccf-a42d-11c7ad2ce05e",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/2qtz8c5VZQMusKI1B24MW2"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      723
+    ]
   },
   "Hulda Huima": {
     "genres": [
@@ -5248,6 +5330,18 @@
     },
     "fetched": "2026-11-20"
   },
+  "Jaanat": {
+    "genres": [],
+    "display": "Jaanat",
+    "mbid": "e9ad8cf7-559c-45c4-b59d-be8366af940c",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7hj4gVL2tE0bNp2wMiTD32"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      723
+    ]
+  },
   "Jacob Banks": {
     "genres": [
       "soul"
@@ -5319,6 +5413,26 @@
     "fetched": "2026-11-25",
     "eventIds": [
       586
+    ]
+  },
+  "James Ginzburg": {
+    "genres": [
+      "power ambient"
+    ],
+    "display": "James Ginzburg",
+    "mbid": "2a7e80b5-3093-4bf7-8a0a-e6d166e03a6e",
+    "links": {
+      "bandcamp": "https://jamesginzburg.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/504524",
+      "homepage": "http://www.jamesginzburg.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/james-ginzburg",
+      "x": "https://twitter.com/jamesginzburg",
+      "soundcloud": "https://soundcloud.com/jamesginzburg",
+      "spotify": "https://open.spotify.com/artist/0oTrbHqDA4umUkkOTXbiAE"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      729
     ]
   },
   "JAMES MARRIOTT": {
@@ -6790,7 +6904,8 @@
     },
     "fetched": "2026-11-23",
     "eventIds": [
-      475
+      475,
+      733
     ]
   },
   "Loboda": {
@@ -7242,6 +7357,54 @@
       "facebook": "https://www.facebook.com/mansionalma"
     },
     "fetched": "2026-11-19"
+  },
+  "Mara Balls": {
+    "genres": [
+      "rock",
+      "psychedelic"
+    ],
+    "display": "Mara Balls",
+    "mbid": "557cfb94-cddb-48dc-be3a-ac29348788b9",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4422356",
+      "homepage": "http://www.maraballs.com/",
+      "wikidata": "https://www.wikidata.org/wiki/Q56461281",
+      "spotify": "https://open.spotify.com/artist/1Jh4IqgvAA9gsBdCajOZ9u"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      723
+    ]
+  },
+  "Marc Almond": {
+    "genres": [
+      "new wave",
+      "pop",
+      "cabaret"
+    ],
+    "display": "Marc Almond",
+    "mbid": "d67e6b0a-d2c6-4e4a-ba30-7834701535a1",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1505251",
+      "spotify": "https://open.spotify.com/artist/7nBZYpVAH6bD0QlD7Mpil7",
+      "deezer": "https://www.deezer.com/artist/4748",
+      "lastfm": "https://www.last.fm/music/Marc+Almond",
+      "homepage": "http://www.marcalmond.co.uk/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/marc_almond",
+      "apple": "https://music.apple.com/gb/artist/367827",
+      "x": "https://twitter.com/MarcAlmond",
+      "facebook": "https://www.facebook.com/MarcAlmondOfficial",
+      "instagram": "https://www.instagram.com/marcalmondofficial/",
+      "songkick": "https://www.songkick.com/artists/492810",
+      "soundcloud": "https://soundcloud.com/marc-almond-official",
+      "tidal": "https://tidal.com/artist/10948",
+      "wikidata": "https://www.wikidata.org/wiki/Q452166",
+      "youtube": "https://www.youtube.com/channel/UCu0JrQZ7_8MyvC8_j3kIo7w"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      741
+    ]
   },
   "Mari Kalkun": {
     "genres": [
@@ -8684,6 +8847,32 @@
     },
     "fetched": "2026-11-19"
   },
+  "Numento": {
+    "genres": [
+      "female fronted metal",
+      "progressive metal",
+      "thrash metal"
+    ],
+    "display": "NUMENTO",
+    "mbid": "b6dbffde-da8d-45fd-9180-7bff8daaaf32",
+    "links": {
+      "bandcamp": "https://numento.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/7637766",
+      "spotify": "https://open.spotify.com/artist/3t5HzeySOZvzNSEpvDiA5M",
+      "deezer": "https://www.deezer.com/artist/14991975",
+      "metalArchives": "https://www.metal-archives.com/bands/Numento/3540462401",
+      "instagram": "https://www.instagram.com/numentoband/",
+      "apple": "https://music.apple.com/gb/artist/1397354866",
+      "tidal": "https://tidal.com/artist/9948915",
+      "youtube": "https://www.youtube.com/channel/UC_3YNrisPhQufU6IJmOEnMg",
+      "lastfm": "https://www.last.fm/music/NUMENTO",
+      "facebook": "https://www.facebook.com/numentofin"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      565
+    ]
+  },
   "Oceans Ate Alaska": {
     "genres": [
       "metalcore",
@@ -10055,6 +10244,20 @@
       120
     ]
   },
+  "Revolveri": {
+    "genres": [
+      "rock"
+    ],
+    "display": "Revolveri",
+    "mbid": "b2763e6c-6560-4ba8-8710-bf8cc6453ada",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/761356"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      714
+    ]
+  },
   "Ricky-Tick Big Band": {
     "genres": [
       "jazz",
@@ -10336,6 +10539,23 @@
       538
     ]
   },
+  "Rully Shabara": {
+    "genres": [
+      "electronic",
+      "experimental",
+      "electroacoustic"
+    ],
+    "display": "Rully Shabara",
+    "mbid": "9fc2d29a-2023-4ac8-8130-bc4f5aa05e97",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2351254",
+      "spotify": "https://open.spotify.com/artist/2NZpxwQJewjRKkW3bDBWgu"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      729
+    ]
+  },
   "RUSH": {
     "genres": [
       "progressive rock",
@@ -10545,6 +10765,25 @@
     },
     "fetched": "2026-11-19"
   },
+  "Sam Slater)": {
+    "genres": [],
+    "display": "Sam Slater",
+    "mbid": "c4b3f547-6ac5-4547-939b-cba073b5d6ac",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/5170725",
+      "spotify": "https://open.spotify.com/artist/7CBbqdnpSKylujNPI0h1io",
+      "deezer": "https://www.deezer.com/artist/12099110",
+      "homepage": "https://www.sssslater.eu/",
+      "facebook": "https://www.facebook.com/sam.slater.music",
+      "instagram": "https://www.instagram.com/sam.slater.music/",
+      "apple": "https://music.apple.com/us/artist/1191260063",
+      "tidal": "https://tidal.com/artist/9982668"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      729
+    ]
+  },
   "Samuli Edelmann": {
     "genres": [
       "pop"
@@ -10713,36 +10952,16 @@
     },
     "fetched": "2026-11-19"
   },
-  "Scar Symmetry": {
+  "Scar Symmentry": {
     "genres": [
       "melodic death metal",
       "progressive metal",
       "death metal"
     ],
-    "display": "Scar Symmetry",
-    "mbid": "b9a20306-a4f5-4d3c-8680-e9cdc7e3af5b",
-    "links": {
-      "bandsintown": "https://www.bandsintown.com/a/3173",
-      "discogs": "https://www.discogs.com/artist/508782",
-      "spotify": "https://open.spotify.com/artist/2PQVMx0BpRQhzMWLa7X0T6",
-      "deezer": "https://www.deezer.com/artist/65412",
-      "lastfm": "https://www.last.fm/music/Scar+Symmetry",
-      "genius": "https://genius.com/artists/Scar-symmetry",
-      "homepage": "https://www.scarsymmetryofficial.com/",
-      "rateYourMusic": "https://rateyourmusic.com/artist/scar-symmetry",
-      "metalArchives": "https://www.metal-archives.com/bands/Scar_Symmetry/32861",
-      "x": "https://twitter.com/ScarSymmetry",
-      "facebook": "https://www.facebook.com/scarsymmetry",
-      "instagram": "https://www.instagram.com/scarsymmetry/",
-      "songkick": "https://www.songkick.com/artists/420936",
-      "soundcloud": "https://soundcloud.com/scarsymmetry",
-      "apple": "https://music.apple.com/se/artist/81695527",
-      "tidal": "https://tidal.com/artist/3554796",
-      "wikidata": "https://www.wikidata.org/wiki/Q755127",
-      "youtube": "https://www.youtube.com/channel/UCt4grsCj7cTJM33kpS3mcsw",
-      "wikipedia": "https://en.wikipedia.org/wiki/Scar_Symmetry"
-    },
-    "fetched": "2026-11-30",
+    "display": "Scar Symmentry",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-12-01",
     "eventIds": [
       74
     ]
@@ -14185,6 +14404,31 @@
       "lastfm": "https://www.last.fm/music/Young+Gun+Silver+Fox"
     },
     "fetched": "2026-11-19"
+  },
+  "Yö": {
+    "genres": [
+      "suomirock",
+      "rock",
+      "pop rock"
+    ],
+    "display": "Yö",
+    "mbid": "a35d2112-4137-4c14-89fb-58e02036c326",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/378844",
+      "spotify": "https://open.spotify.com/artist/3m0tK2ilcQE0NkGlbxJ56q",
+      "deezer": "https://www.deezer.com/artist/215575",
+      "homepage": "http://www.likaisetlegendat.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/yo",
+      "facebook": "https://www.facebook.com/yoofficial",
+      "apple": "https://music.apple.com/fi/artist/80716382",
+      "tidal": "https://tidal.com/artist/65011",
+      "wikidata": "https://www.wikidata.org/wiki/Q2033456",
+      "youtube": "https://www.youtube.com/user/Yoyhtye"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      718
+    ]
   },
   "ZERA": {
     "genres": [

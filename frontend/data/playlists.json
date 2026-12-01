@@ -5,6 +5,18 @@
     "hash": "4ee2352be170033f47cdcaa2fb2d3bd0e81872d2",
     "tracks": 13
   },
+  "https://glivelab.fi/events/g-livelab-helsinki-10-vuotta-modem-waldemar-blom-6ac4e37e2157f84d8dddd9cd/": {
+    "id": "653Ew1qHDesqPJvzdXhwdh",
+    "url": "https://open.spotify.com/playlist/653Ew1qHDesqPJvzdXhwdh",
+    "hash": "905fa17f4b47e7f73d534188e9571b6470d93b8d",
+    "tracks": 11
+  },
+  "https://glivelab.fi/events/kaseva-6aa9041cb7a25a2b008f541e/": {
+    "id": "06ZUd4YMx3k79EUHXmh8o5",
+    "url": "https://open.spotify.com/playlist/06ZUd4YMx3k79EUHXmh8o5",
+    "hash": "7de53d79f9580e0217f7559faa22596315555992",
+    "tracks": 24
+  },
   "https://glivelab.fi/events/neov-ruissalo-amping-6995742bb4588faa143afc17/": {
     "id": "2LLt4fX3pcj3rRYRyFwe1j",
     "url": "https://open.spotify.com/playlist/2LLt4fX3pcj3rRYRyFwe1j",
@@ -17,11 +29,23 @@
     "hash": "66b2e1bcaaef4cccddfe0f76c40b0875c823a5cc",
     "tracks": 9
   },
+  "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/": {
+    "id": "4apnDbWLyS2CSxxEAUSRWS",
+    "url": "https://open.spotify.com/playlist/4apnDbWLyS2CSxxEAUSRWS",
+    "hash": "bd9bde14cfc7f453678b9b7b3fc9d6567334ac12",
+    "tracks": 6
+  },
   "https://helsinginjaahalli.fi/events/beast-in-black-return-of-the-beast": {
     "id": "3nzyUslTGZaxqMt4c4AgLx",
     "url": "https://open.spotify.com/playlist/3nzyUslTGZaxqMt4c4AgLx",
     "hash": "f19be3f5e19aa1381d7318b2e377247c0f9e8d50",
     "tracks": 17
+  },
+  "https://helsinginjaahalli.fi/events/bullet-for-my-valentine": {
+    "id": "6ZVCpakKqW9lFeLBlaJSKj",
+    "url": "https://open.spotify.com/playlist/6ZVCpakKqW9lFeLBlaJSKj",
+    "hash": "ea5a47a5a9db9888e9603ddc46f0abb7623c7a7c",
+    "tracks": 20
   },
   "https://kauppa.krapinpaja.fi/product/anssi-kela-s2026": {
     "id": "2Ueg7lulEI9wtajrCDlsp4",
@@ -104,8 +128,14 @@
   "https://kulttuuritalo.lippu.fi/event/Black-Devils-30th-Anniversary-Show-K-18/164504/396636/details": {
     "id": "5Z7ih3bPnCelZyVnxjqIQd",
     "url": "https://open.spotify.com/playlist/5Z7ih3bPnCelZyVnxjqIQd",
-    "hash": "c245176f0bcad50de4e4a0e4bb6004e6f83176f4",
+    "hash": "8dbdf9c892b31fa165261f02622bdb970756b77c",
     "tracks": 22
+  },
+  "https://kulttuuritalo.lippu.fi/event/IMMINENCE-(SWE/165438/400127/details": {
+    "id": "7xHJABWBP9JdOHC2683LiB",
+    "url": "https://open.spotify.com/playlist/7xHJABWBP9JdOHC2683LiB",
+    "hash": "00b49b5e5599a34d839a4b18276d7b35a06e3b10",
+    "tracks": 11
   },
   "https://kulttuuritalo.lippu.fi/event/Maija-Vilkkumaa-Karaoke-queen/165074/398964/details": {
     "id": "1YNveFlVjlyE0S7PtJ1iJb",
@@ -118,6 +148,12 @@
     "url": "https://open.spotify.com/playlist/0CGxmeRvoiOVLekI4THbHV",
     "hash": "aeb61c65aeb25bb5a7073368441c566f5e9f3780",
     "tracks": 17
+  },
+  "https://tapahtumat.hel.fi/fi/events/helsinki:agrczrc33u": {
+    "id": "1MjDfbE8BnxN0Zve07D6HA",
+    "url": "https://open.spotify.com/playlist/1MjDfbE8BnxN0Zve07D6HA",
+    "hash": "8b80d8a784f947764ef3ac72b091eb5adc7c7ec4",
+    "tracks": 6
   },
   "https://tavastiaklubi.fi/events/2026-11-19/kauko-royhka-voimaelain/121402/": {
     "id": "3FPSjEPXpR3bVRn6nV9VBu",
@@ -209,6 +245,12 @@
     "hash": "0ed60e79f5a0c9d1375f846a719ae7a98b035be2",
     "tracks": 14
   },
+  "https://tavastiaklubi.fi/events/2027-02-05/crashdiet-swe/119073/": {
+    "id": "787SxZOwSpiH2Aru0QrM9P",
+    "url": "https://open.spotify.com/playlist/787SxZOwSpiH2Aru0QrM9P",
+    "hash": "ba64c9386cd81c27112038ab4d300e5c1dfab202",
+    "tracks": 15
+  },
   "https://www.dubrovnik.fi/keikat/maustetytot/": {
     "id": "1fPJM2YAhKV2uApk1KwiD4",
     "url": "https://open.spotify.com/playlist/1fPJM2YAhKV2uApk1KwiD4",
@@ -250,6 +292,12 @@
     "url": "https://open.spotify.com/playlist/7hHsyyOiQrOhe5EpM38mE9",
     "hash": "858be0ab450ebb455ba2db475cc93a3425ca090f",
     "tracks": 12
+  },
+  "https://www.lippu.fi/artist/tulisuudelma/": {
+    "id": "4FLKyiF8J6bWLNnIbOR6FW",
+    "url": "https://open.spotify.com/playlist/4FLKyiF8J6bWLNnIbOR6FW",
+    "hash": "38b4e33fbe7c5e407c468062431bbf8c9082f5d2",
+    "tracks": 22
   },
   "https://www.lippu.fi/artist/vermilia/vermilia-noiduin-4274188/": {
     "id": "6pS4Sm1WJnJjOwIIDzfoNO",
@@ -542,7 +590,7 @@
   "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140": {
     "id": "0tPdnnJI2SqQYK3HnaduJP",
     "url": "https://open.spotify.com/playlist/0tPdnnJI2SqQYK3HnaduJP",
-    "hash": "cb05a317e34ed27588aad7c23358e059e6246343",
+    "hash": "b362c0261027067cb2a4d71dada86269c9b3f64d",
     "tracks": 8
   },
   "https://www.tiketti.fi/wyatt-e-be-five-the-hierophant-uk-w-radien-bar-loose-lippuja/121030": {

@@ -476,6 +476,34 @@
     ]
   },
   {
+    "artist": "Iron Wings (LV), Barrel & Sum Of Seven",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2026-12-11T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/nirvana-iron-wings-lv-barrel-sum-of-seven-nirvana/",
+    "eventUrl": "https://fuusioturku.fi/events/nirvana-iron-wings-lv-barrel-sum-of-seven-nirvana/",
+    "room": "Nirvana",
+    "id": 115,
+    "artists": [
+      "Iron Wings",
+      "Barrel & Sum Of Seven"
+    ],
+    "genres": [
+      "thrash metal",
+      "heavy metal",
+      "jazz",
+      "hardcore",
+      "emo",
+      "cello",
+      "progressive",
+      "metal",
+      "progressive metal",
+      "progressive rock",
+      "melodic metal",
+      "prog"
+    ]
+  },
+  {
     "artist": "M",
     "venue": "Dynamo",
     "city": "Turku",
@@ -873,6 +901,20 @@
       "brutal death metal",
       "melodic death metal"
     ]
+  },
+  {
+    "artist": "Flashy New Years",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2026-12-31T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/flashy-new-years-livesali/",
+    "eventUrl": "https://fuusioturku.fi/events/flashy-new-years-livesali/",
+    "room": "Livesali",
+    "id": 116,
+    "artists": [
+      "Flashy New Years"
+    ],
+    "genres": []
   },
   {
     "artist": "Happea Ja Mysticaa, Los Hewonpaskos, Crackwhore",
@@ -1449,6 +1491,34 @@
     ]
   },
   {
+    "artist": "Miseria Ultima, Sekret Teknik, Sortaja, NoiZu",
+    "venue": "Fuusio/ Level 2",
+    "city": "Turku",
+    "date": "2027-02-27T20:00:00",
+    "eventUrl": "https://gothiceventsfinland.blogspot.com/2026/11/27022027-miseria-ultima-sekret-teknik.html",
+    "ticketUrl": "https://app.cluby.com/fuusio/buy/membership/VENUE_STATUS_0we8j71_2m8dpdjEnnakot:",
+    "venueDefault": "goth",
+    "id": 117,
+    "artists": [
+      "Miseria Ultima",
+      "Sekret Teknik",
+      "Sortaja",
+      "NoiZu"
+    ],
+    "genres": [
+      "ebm",
+      "dark electro",
+      "synthpop",
+      "synthwave",
+      "powernoise",
+      "rhythmic noise",
+      "tbm",
+      "tribal industrial",
+      "house",
+      "electronic"
+    ]
+  },
+  {
     "artist": "Pussy Riot, New Age Doom",
     "venue": "Logomo",
     "city": "Turku",
@@ -1482,7 +1552,7 @@
     "genres": []
   },
   {
-    "artist": "RUUSUT",
+    "artist": "RUUSUT + support: Efka Crush",
     "venue": "Logomo",
     "city": "Turku",
     "date": "2027-03-06T00:00:00",
@@ -1491,12 +1561,14 @@
     "room": "Teatro",
     "id": 28,
     "artists": [
-      "RUUSUT"
+      "RUUSUT",
+      "Efka Crush"
     ],
     "genres": [
       "electronic",
       "synthpop",
-      "pop"
+      "pop",
+      "cloud rap"
     ]
   },
   {
@@ -1806,6 +1878,23 @@
     "genres": [
       "indie",
       "pop"
+    ]
+  },
+  {
+    "artist": "Saimaa",
+    "venue": "Musiikkitalo Fuuga",
+    "city": "Turku",
+    "date": "2027-03-27T19:00:00",
+    "ticketUrl": "https://liput.musiikkitalofuuga.fi/fi/buyingflow/tickets/16299/24187/",
+    "eventUrl": "https://www.musiikkitalofuuga.fi/events/saimaa/",
+    "doors": "19:00",
+    "room": "Konserttisali",
+    "id": 114,
+    "artists": [
+      "Saimaa"
+    ],
+    "genres": [
+      "progressive rock"
     ]
   },
   {
