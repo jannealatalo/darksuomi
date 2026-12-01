@@ -30,6 +30,12 @@ export type Job = {
   what: string;
   /** Cron in UTC ("15 22 * * *"); several = backups. Empty: runs inside another job. */
   crons: string[];
+  /**
+   * Upstash QStash schedule in Helsinki time ("15 0 * * *"): it calls GitHub's
+   * workflow_dispatch API on time, as GitHub's own crons run late or not at
+   * all. The crons above are then backups that skip work already done.
+   */
+  qstash?: string;
   workflow?: string;
   /** Runs inside the nightly scrape on these weekdays only (0 = Sun). */
   inside?: string;
@@ -38,7 +44,7 @@ export type Job = {
 
 export const JOBS: Job[] = [
   { name: "Nightly scrape", what: "All venue scrapers, festivals, genres, setlists, playlists, bands, releases, updates log, emails, Discord, health report",
-    crons: ["15 22 * * *", "47 1 * * *"], workflow: "nightly-scrape.yml", where: "GitHub" },
+    crons: ["15 22 * * *", "47 1 * * *"], qstash: "15 0 * * *", workflow: "nightly-scrape.yml", where: "GitHub" },
   { name: "Festivals across Finland", what: "festivals.py → /festivals: festival sites + Tuska/Flow/Ruisrock… scrapers; festival days to city gig lists",
     crons: [], inside: "Nightly scrape", where: "GitHub" },
   { name: "Festival acts → band directory", what: "genres.py --festivals looks up line-ups; bands.py lists them on /bands",
@@ -52,7 +58,7 @@ export const JOBS: Job[] = [
   { name: "Release radar", what: "MusicBrainz albums & EPs, 6 min per night",
     crons: [], inside: "Nightly scrape", where: "GitHub" },
   { name: "Instagram weekly post", what: "GIGS THIS WEEK carousel to @darksuomievents",
-    crons: ["23 7 * * 1", "53 9 * * 1"], workflow: "instagram-weekly.yml", where: "GitHub" },
+    crons: ["23 7 * * 1", "53 9 * * 1"], qstash: "23 9 * * 1", workflow: "instagram-weekly.yml", where: "GitHub" },
   { name: "TikTok weekend video", what: "THIS WEEKEND video emailed to the owner",
     crons: ["37 9 * * 4"], workflow: "tiktok-weekly.yml", where: "GitHub" },
   { name: "Instagram follows", what: "Follows gig bands as @darksuomievents (max 40/day)",

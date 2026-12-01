@@ -14,12 +14,22 @@ type Run = {
   event: string;
 };
 
-/** Next time a simple cron ("m h * * dow" or "m h * * *", UTC) fires after `now`. */
-function nextRun(cron: string, now: Date): Date {
+/** Helsinki wall-clock time of `d`, written as if it were UTC (for date maths). */
+const helsinkiWall = (d: Date) =>
+  Date.parse(d.toLocaleString("sv-SE", { timeZone: "Europe/Helsinki" }).replace(" ", "T") + "Z");
+
+/**
+ * Next time a simple cron ("m h * * dow" or "m h * * *") fires after `now`:
+ * UTC for GitHub's crons, Helsinki time (summer time included) for QStash's.
+ */
+function nextRun(cron: string, now: Date, helsinki = false): Date {
   const [m, h, , , dow] = cron.split(" ");
+  const today = new Date(helsinki ? helsinkiWall(now) : now.getTime());
   for (let add = 0; add < 8; add++) {
-    const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + add, +h, +m));
-    if (d > now && (dow === "*" || +dow === d.getUTCDay())) return d;
+    const wall = Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() + add, +h, +m);
+    // Helsinki: shift by the UTC offset in force at that time.
+    const d = new Date(helsinki ? wall - (helsinkiWall(new Date(wall)) - wall) : wall);
+    if (d > now && (dow === "*" || +dow === new Date(wall).getUTCDay())) return d;
   }
   return now;
 }
@@ -72,9 +82,14 @@ export default function LiveJobs({ jobs, repo }: { jobs: Job[]; repo: string }) 
         const running = job.workflow
           ? runs?.find((r) => r.path.endsWith(`/${job.workflow}`) && r.status !== "completed")
           : undefined;
-        const next = job.crons.length && now !== null
-          ? job.crons.map((c) => nextRun(c, new Date(now))).sort((a, b) => a.getTime() - b.getTime())[0]
-          : null;
+        // QStash starts it on time; GitHub's own crons are only backups then.
+        const next = now === null
+          ? null
+          : job.qstash
+            ? nextRun(job.qstash, new Date(now), true)
+            : job.crons.length
+              ? job.crons.map((c) => nextRun(c, new Date(now))).sort((a, b) => a.getTime() - b.getTime())[0]
+              : null;
         let lamp = "lamp-idle";
         let state = job.inside ? `inside ${job.inside}` : job.where === "This PC" ? "scheduled task on this PC" : "—";
         if (running) {
@@ -108,7 +123,9 @@ export default function LiveJobs({ jobs, repo }: { jobs: Job[]; repo: string }) 
             {next && now !== null && (
               <div className="text-right shrink-0">
                 <div className="text-xs text-[var(--mid)] tabular-nums">{until(next, now)}</div>
-                <div className="text-[10px] text-[var(--dim)] uppercase">{fiTime(next)}</div>
+                <div className="text-[10px] text-[var(--dim)] uppercase">
+                  {fiTime(next)}{job.qstash ? " · QStash" : " · GitHub cron"}
+                </div>
               </div>
             )}
           </li>
