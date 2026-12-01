@@ -9,6 +9,7 @@
     "source": "darksuomi",
     "price": "20 € ovelta",
     "age": "K-18",
+    "status": "sold out",
     "room": "Semifinal"
   },
   {
@@ -247,6 +248,16 @@
     "source": "espoo-api",
     "age": "K-18",
     "price": "15 €"
+  },
+  {
+    "title": "Maunula Stand up",
+    "venue": "Maunula-talo",
+    "city": "Helsinki",
+    "date": "2027-01-21T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/eventseries/3948857/?affiliate=tfi",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/jiiri:cb674855-fcc6-f111-aaaf-7c1e52366b32",
+    "source": "helsinki-api",
+    "price": "Vapaa pääsy"
   },
   {
     "title": "Club Act!One",

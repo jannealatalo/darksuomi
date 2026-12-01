@@ -1808,6 +1808,20 @@
     ]
   },
   {
+    "artist": "KUUMAA",
+    "venue": "Logomo",
+    "city": "Turku",
+    "date": "2027-03-25T00:00:00",
+    "ticketUrl": "https://logomo.fi/tapahtuma/kuumaa",
+    "eventUrl": "https://logomo.fi/tapahtuma/kuumaa",
+    "room": "Logomo-sali",
+    "id": 122,
+    "artists": [
+      "KUUMAA"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Jaakko Kulta",
     "venue": "Apollo Turku",
     "city": "Turku",
@@ -2001,6 +2015,21 @@
     ]
   },
   {
+    "artist": "COSTEE + support: TUPE",
+    "venue": "Logomo",
+    "city": "Turku",
+    "date": "2027-04-10T00:00:00",
+    "ticketUrl": "https://logomo.lippu.fi/event/COSTEE-+-support:-TUPE/168783/414024/details",
+    "eventUrl": "https://logomo.fi/tapahtuma/costee-support-tupe",
+    "room": "Logomo-sali",
+    "id": 123,
+    "artists": [
+      "COSTEE",
+      "TUPE"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Sgt. Pepper’s 60 Years: The Beatles Tribute Show",
     "venue": "Musiikkitalo Fuuga",
     "city": "Turku",
@@ -2053,6 +2082,20 @@
     ]
   },
   {
+    "artist": "SKOR & Marko Hietala: Music of King Crimson",
+    "venue": "Logomo",
+    "city": "Turku",
+    "date": "2027-05-13T00:00:00",
+    "ticketUrl": "https://logomo.lippu.fi/event/SKOR-and-Marko-Hietala:-Music-of-King-Crimson-K-18/168683/413540/details",
+    "eventUrl": "https://logomo.fi/tapahtuma/skor-marko-hietala-music-of-king-crimson",
+    "room": "Teatro",
+    "id": 124,
+    "artists": [
+      "SKOR & Marko Hietala"
+    ],
+    "genres": []
+  },
+  {
     "artist": "WITCHCRAFT (SE) + support",
     "venue": "Logomo",
     "city": "Turku",
@@ -2096,7 +2139,33 @@
     "ticketUrl": "https://ruisrock.fi/en/tickets/",
     "eventUrl": "https://ruisrock.fi/en/#2027-07-09",
     "note": "Some acts have no announced day yet: they are listed on every day still open until Ruisrock says who plays which day.",
-    "id": 118
+    "id": 118,
+    "artists": [
+      "Calvin Harris",
+      "Kaija Koo",
+      "Anna Puu",
+      "Bee & Bee Street Band",
+      "Benjamin",
+      "BESS",
+      "Bizi",
+      "helmi marleena",
+      "Maustetytöt",
+      "OLGA",
+      "Robin Packalen",
+      "SANNI"
+    ],
+    "genres": [
+      "electronic",
+      "dance",
+      "electro",
+      "disco",
+      "pop",
+      "finnish pop",
+      "rap",
+      "hip hop",
+      "indie pop",
+      "psychobilly"
+    ]
   },
   {
     "artist": "Ruisrock 2027: Calvin Harris, Kaija Koo, Anna Puu, Bee & Bee Street Band, Benjamin, BESS, Bizi, helmi marleena, Maustetytöt, OLGA, Robin Packalen, SANNI",
@@ -2106,7 +2175,33 @@
     "ticketUrl": "https://ruisrock.fi/en/tickets/",
     "eventUrl": "https://ruisrock.fi/en/#2027-07-10",
     "note": "Some acts have no announced day yet: they are listed on every day still open until Ruisrock says who plays which day.",
-    "id": 119
+    "id": 119,
+    "artists": [
+      "Calvin Harris",
+      "Kaija Koo",
+      "Anna Puu",
+      "Bee & Bee Street Band",
+      "Benjamin",
+      "BESS",
+      "Bizi",
+      "helmi marleena",
+      "Maustetytöt",
+      "OLGA",
+      "Robin Packalen",
+      "SANNI"
+    ],
+    "genres": [
+      "electronic",
+      "dance",
+      "electro",
+      "disco",
+      "pop",
+      "finnish pop",
+      "rap",
+      "hip hop",
+      "indie pop",
+      "psychobilly"
+    ]
   },
   {
     "artist": "Ruisrock 2027: Haloo Helsinki!, J. Karjalainen, Mirella, Zen Café, Cledos, Ida, louna0nline, MELO, MOMO",
@@ -2115,7 +2210,30 @@
     "date": "2027-07-11T00:00:00",
     "ticketUrl": "https://ruisrock.fi/en/tickets/",
     "eventUrl": "https://ruisrock.fi/en/#2027-07-11",
-    "id": 120
+    "id": 120,
+    "artists": [
+      "Haloo Helsinki!",
+      "J. Karjalainen",
+      "Mirella",
+      "Zen Café",
+      "Cledos",
+      "Ida",
+      "louna0nline",
+      "MELO",
+      "MOMO"
+    ],
+    "genres": [
+      "pop rock",
+      "rock",
+      "suomirock",
+      "singer-songwriter",
+      "blues",
+      "pop",
+      "jonnerap",
+      "plugg",
+      "electronic",
+      "rap"
+    ]
   },
   {
     "artist": "POHJOLA HEAVY JAZZ GROUP",

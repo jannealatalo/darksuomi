@@ -76,7 +76,8 @@
       "soundcloud": "https://soundcloud.com/alcest-music",
       "tidal": "https://tidal.com/artist/3939495",
       "wikidata": "https://www.wikidata.org/wiki/Q1517060",
-      "youtube": "https://www.youtube.com/channel/UCiglljVztEd0FR315fA9dmQ"
+      "youtube": "https://www.youtube.com/channel/UCiglljVztEd0FR315fA9dmQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alcest"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -152,11 +153,44 @@
       "soundcloud": "https://soundcloud.com/anabstractillusion",
       "tidal": "https://tidal.com/artist/8033158",
       "wikidata": "https://www.wikidata.org/wiki/Q136995345",
-      "youtube": "https://www.youtube.com/channel/UCcRWEnVeL_E8SUYzpxekGyA"
+      "youtube": "https://www.youtube.com/channel/UCcRWEnVeL_E8SUYzpxekGyA",
+      "wikipedia": "https://en.wikipedia.org/wiki/An_Abstract_Illusion"
     },
     "fetched": "2026-12-01",
     "festivals": [
       "ankea"
+    ]
+  },
+  "Angine de Poitrine": {
+    "genres": [
+      "math rock",
+      "progressive rock",
+      "experimental"
+    ],
+    "display": "Angine de Poitrine",
+    "mbid": "5fd29907-c3c5-4b1d-a799-7cf9bbd288fc",
+    "links": {
+      "bandcamp": "https://anginedepoitrine.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/15537640",
+      "discogs": "https://www.discogs.com/artist/14721643",
+      "spotify": "https://open.spotify.com/artist/13NmOYYfvONNZ9mn2qn8P2",
+      "deezer": "https://www.deezer.com/artist/268295892",
+      "lastfm": "https://www.last.fm/music/Angine+de+poitrine",
+      "genius": "https://genius.com/artists/Angine-de-poitrine",
+      "homepage": "https://anginedepoitrine.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/angine-de-poitrine",
+      "apple": "https://music.apple.com/ca/artist/1750092191",
+      "facebook": "https://www.facebook.com/angine.poitrine",
+      "instagram": "https://www.instagram.com/anginedepoitrine/",
+      "songkick": "https://www.songkick.com/artists/10366104",
+      "tidal": "https://tidal.com/artist/48213083",
+      "wikidata": "https://www.wikidata.org/wiki/Q138112351",
+      "youtube": "https://www.youtube.com/channel/UCX6REY5w2ZRmSOSbibakqnQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Angine_de_Poitrine"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "flow"
     ]
   },
   "Anna Puu": {
@@ -291,6 +325,33 @@
     "fetched": "2026-11-30",
     "festivals": [
       "hellsinki"
+    ]
+  },
+  "Ashen Tomb": {
+    "genres": [
+      "death metal"
+    ],
+    "display": "Ashen Tomb",
+    "mbid": "a6752b87-9fbf-4070-b6b7-c3a94fe190c1",
+    "links": {
+      "bandcamp": "https://ashentomb.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/12372769",
+      "spotify": "https://open.spotify.com/artist/5mb4olmngvFtQqAbfBd2Bl",
+      "deezer": "https://www.deezer.com/artist/179313607",
+      "lastfm": "https://www.last.fm/music/Ashen+Tomb",
+      "genius": "https://genius.com/artists/Ashen-tomb",
+      "rateYourMusic": "https://rateyourmusic.com/artist/ashen-tomb",
+      "metalArchives": "https://www.metal-archives.com/bands/Ashen_Tomb/3540510857",
+      "facebook": "https://www.facebook.com/AshenTomb",
+      "instagram": "https://www.instagram.com/ashentomb/",
+      "songkick": "https://www.songkick.com/artists/10221304",
+      "apple": "https://music.apple.com/fi/artist/1638779240",
+      "tidal": "https://tidal.com/artist/33733049",
+      "youtube": "https://www.youtube.com/@AshenTomb"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "nummirock"
     ]
   },
   "Atlas": {
@@ -440,6 +501,30 @@
       "ruisrock"
     ]
   },
+  "Bizi": {
+    "genres": [
+      "rap",
+      "hip hop"
+    ],
+    "display": "Bizi",
+    "mbid": "e4c937cd-c4ca-4dbf-bb5c-03d2dc052815",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7049099",
+      "spotify": "https://open.spotify.com/artist/3sMD9js59UX6gYODxbg1VV",
+      "deezer": "https://www.deezer.com/artist/1390310",
+      "genius": "https://genius.com/artists/Bizi",
+      "rateYourMusic": "https://rateyourmusic.com/artist/bizi",
+      "instagram": "https://www.instagram.com/bettarecognize/",
+      "tidal": "https://tidal.com/artist/5419196",
+      "wikidata": "https://www.wikidata.org/wiki/Q65145985",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Bizi_(artisti)"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "qstock",
+      "ruisrock"
+    ]
+  },
   "Black Magic Six": {
     "genres": [
       "rock"
@@ -559,6 +644,40 @@
     "fetched": "2026-11-20",
     "festivals": [
       "provinssi"
+    ]
+  },
+  "Calvin Harris": {
+    "genres": [
+      "electronic",
+      "dance",
+      "electro"
+    ],
+    "display": "Calvin Harris",
+    "mbid": "8dd98bdc-80ec-4e93-8509-2f46bafc09a7",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/4733",
+      "discogs": "https://www.discogs.com/artist/121246",
+      "spotify": "https://open.spotify.com/artist/05KDKIpxshxrB9BMewaCBW",
+      "deezer": "https://www.deezer.com/artist/12178",
+      "lastfm": "https://www.last.fm/music/Calvin+Harris",
+      "genius": "https://genius.com/artists/Calvin-harris",
+      "homepage": "https://calvinharris.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/calvin-harris",
+      "apple": "https://music.apple.com/gb/artist/201955086",
+      "x": "https://twitter.com/CalvinHarris",
+      "facebook": "https://www.facebook.com/19366141168",
+      "instagram": "https://www.instagram.com/calvinharris/",
+      "tiktok": "https://www.tiktok.com/@calvinharris",
+      "songkick": "https://www.songkick.com/artists/82547",
+      "soundcloud": "https://soundcloud.com/calvinharris",
+      "tidal": "https://tidal.com/artist/18075238",
+      "wikidata": "https://www.wikidata.org/wiki/Q81637",
+      "youtube": "https://www.youtube.com/channel/UC7gBGvPJsQHkO7ByuY5uaMw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Calvin_Harris"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "ruisrock"
     ]
   },
   "Celestial Sanctuary": {
@@ -755,7 +874,8 @@
       "soundcloud": "https://soundcloud.com/cult-of-luna",
       "tidal": "https://tidal.com/artist/3616303",
       "wikidata": "https://www.wikidata.org/wiki/Q1143521",
-      "youtube": "https://www.youtube.com/channel/UCgXfedHrL3D7uxHX9oiYBbQ"
+      "youtube": "https://www.youtube.com/channel/UCgXfedHrL3D7uxHX9oiYBbQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cult_of_Luna"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -880,7 +1000,8 @@
       "apple": "https://music.apple.com/de/artist/363526020",
       "tidal": "https://tidal.com/artist/4479035",
       "wikidata": "https://www.wikidata.org/wiki/Q1197938",
-      "youtube": "https://www.youtube.com/channel/UCE5l5JqwS9t22B--KSW8HeA"
+      "youtube": "https://www.youtube.com/channel/UCE5l5JqwS9t22B--KSW8HeA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Der_Weg_einer_Freiheit"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -1000,6 +1121,41 @@
       "ankea"
     ]
   },
+  "Eluveitie": {
+    "genres": [
+      "folk metal",
+      "melodic death metal",
+      "pagan metal"
+    ],
+    "display": "Eluveitie",
+    "mbid": "8000598a-5edb-401c-8e6d-36b167feaf38",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/7055",
+      "discogs": "https://www.discogs.com/artist/508784",
+      "spotify": "https://open.spotify.com/artist/5X0N2k3qMnI8kSrGJT3kfT",
+      "deezer": "https://www.deezer.com/artist/6253",
+      "lastfm": "https://www.last.fm/music/Eluveitie",
+      "genius": "https://genius.com/artists/Eluveitie",
+      "homepage": "http://eluveitie.ch/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/eluveitie",
+      "metalArchives": "https://www.metal-archives.com/bands/Eluveitie/13991",
+      "x": "https://twitter.com/eluveitie",
+      "facebook": "https://www.facebook.com/eluveitie",
+      "instagram": "https://www.instagram.com/eluveitie_official/",
+      "tiktok": "https://www.tiktok.com/@eluveitie_official",
+      "songkick": "https://www.songkick.com/artists/281032",
+      "soundcloud": "https://soundcloud.com/eluveitie",
+      "apple": "https://music.apple.com/ch/artist/269358403",
+      "tidal": "https://tidal.com/artist/3565330",
+      "wikidata": "https://www.wikidata.org/wiki/Q75788",
+      "youtube": "https://www.youtube.com/channel/UClV0x3k5Oxm7vREoLEOPeGg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Eluveitie"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "johnsmith"
+    ]
+  },
   "Eläkeläiset": {
     "genres": [
       "humppa",
@@ -1080,7 +1236,8 @@
       "soundcloud": "https://soundcloud.com/emmaruthrundleofficial",
       "tidal": "https://tidal.com/artist/5552323",
       "wikidata": "https://www.wikidata.org/wiki/Q17411149",
-      "youtube": "https://www.youtube.com/channel/UCMVknn-rYSi3yMugP-OY0Fg"
+      "youtube": "https://www.youtube.com/channel/UCMVknn-rYSi3yMugP-OY0Fg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Emma_Ruth_Rundle"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -1385,7 +1542,8 @@
       "songkick": "https://www.songkick.com/artists/75716",
       "wikidata": "https://www.wikidata.org/wiki/Q2757200",
       "youtube": "https://www.youtube.com/channel/UC-AFBOPyntkwr0jl3qo6I1w",
-      "spotify": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd"
+      "spotify": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd",
+      "wikipedia": "https://en.wikipedia.org/wiki/Happoradio"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -1470,7 +1628,8 @@
       "soundcloud": "https://soundcloud.com/healthnoise",
       "tidal": "https://tidal.com/artist/3571162",
       "wikidata": "https://www.wikidata.org/wiki/Q656287",
-      "youtube": "https://www.youtube.com/channel/UCet0ZrYmw-V_hsGPb7KsiOQ"
+      "youtube": "https://www.youtube.com/channel/UCet0ZrYmw-V_hsGPb7KsiOQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Health_(band)"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -1509,6 +1668,24 @@
     "fetched": "2026-11-20",
     "festivals": [
       "tuska"
+    ]
+  },
+  "helmi marleena": {
+    "genres": [],
+    "display": "helmi marleena",
+    "mbid": "9ff2c3fb-6d93-498d-bc0a-b7e5121d6699",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7J1WgHwoB353m2teuaxwgK",
+      "deezer": "https://www.deezer.com/artist/308265251",
+      "instagram": "https://www.instagram.com/helmimarleena/",
+      "apple": "https://music.apple.com/gb/artist/1801226178",
+      "tidal": "https://tidal.com/artist/55347540",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Helmi_Hollstr%C3%B6m"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "provinssi",
+      "ruisrock"
     ]
   },
   "Heretoir": {
@@ -1680,7 +1857,8 @@
       "soundcloud": "https://soundcloud.com/igorrr",
       "tidal": "https://tidal.com/artist/3949100",
       "wikidata": "https://www.wikidata.org/wiki/Q2486120",
-      "youtube": "https://www.youtube.com/channel/UC_3P0PpZrIhXLtV8kwsaC9Q"
+      "youtube": "https://www.youtube.com/channel/UC_3P0PpZrIhXLtV8kwsaC9Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Igorrr"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -1701,7 +1879,8 @@
       "facebook": "https://www.facebook.com/Ikinaface",
       "instagram": "https://www.instagram.com/ikinagram/",
       "wikidata": "https://www.wikidata.org/wiki/Q28792621",
-      "youtube": "https://www.youtube.com/channel/UCKe3rUEOIdStTIk-8Fwqnbg"
+      "youtube": "https://www.youtube.com/channel/UCKe3rUEOIdStTIk-8Fwqnbg",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Ikin%C3%A4"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -2150,7 +2329,8 @@
       "apple": "https://music.apple.com/de/artist/311618819",
       "tidal": "https://tidal.com/artist/3658977",
       "wikidata": "https://www.wikidata.org/wiki/Q557384",
-      "youtube": "https://www.youtube.com/channel/UC6qNRblTuI22Zeiwa6wQ5Kw"
+      "youtube": "https://www.youtube.com/channel/UC6qNRblTuI22Zeiwa6wQ5Kw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Long_Distance_Calling_(band)"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -2378,6 +2558,19 @@
       "ruisrock"
     ]
   },
+  "Momo": {
+    "genres": [],
+    "display": "Momo",
+    "mbid": "87b50204-c4f4-4a2c-8734-e5f9305981f5",
+    "links": {
+      "wikidata": "https://www.wikidata.org/wiki/Q12771912",
+      "spotify": "https://open.spotify.com/artist/5rTVXZeHuD0wYlEfNU53Qq"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "mellakka"
+    ]
+  },
   "Nelli Matula": {
     "genres": [
       "pop"
@@ -2493,6 +2686,40 @@
       "hellsinki",
       "johnsmith",
       "nummirock"
+    ]
+  },
+  "Nothing But Thieves": {
+    "genres": [
+      "alternative rock",
+      "rock",
+      "indie rock"
+    ],
+    "display": "Nothing But Thieves",
+    "mbid": "7e2e4e3a-4e85-4d5a-b78e-5e4afd467a3e",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/1460592",
+      "discogs": "https://www.discogs.com/artist/4234599",
+      "spotify": "https://open.spotify.com/artist/1kDGbuxWknIKx4FlgWxiSp",
+      "deezer": "https://www.deezer.com/artist/2210161",
+      "lastfm": "https://www.last.fm/music/Nothing+But+Thieves",
+      "genius": "https://genius.com/artists/Nothing-but-thieves",
+      "homepage": "https://www.nbthieves.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/nothing_but_thieves",
+      "apple": "https://music.apple.com/gb/artist/524830875",
+      "x": "https://twitter.com/NBThieves",
+      "facebook": "https://www.facebook.com/NothingButThieves",
+      "instagram": "https://www.instagram.com/NothingButThieves/",
+      "tiktok": "https://www.tiktok.com/@nbthieves",
+      "songkick": "https://www.songkick.com/artists/4441173",
+      "soundcloud": "https://soundcloud.com/nothingbutthieves",
+      "tidal": "https://tidal.com/artist/5164477",
+      "wikidata": "https://www.wikidata.org/wiki/Q20684996",
+      "youtube": "https://www.youtube.com/channel/UCAZtC3nKx-BGomyQz0Vhh3Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nothing_but_Thieves"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "ilosaarirock"
     ]
   },
   "Numento": {
@@ -2655,7 +2882,8 @@
       "songkick": "https://www.songkick.com/artists/167079",
       "soundcloud": "https://soundcloud.com/pain-of-salvation",
       "tidal": "https://tidal.com/artist/3659742",
-      "wikidata": "https://www.wikidata.org/wiki/Q757386"
+      "wikidata": "https://www.wikidata.org/wiki/Q757386",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pain_of_Salvation"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -2753,6 +2981,35 @@
       "hellsinki"
     ]
   },
+  "Pete Parkkonen": {
+    "genres": [
+      "rock",
+      "idols",
+      "grunge"
+    ],
+    "display": "Pete Parkkonen",
+    "mbid": "23ed5677-44df-44ec-813a-24324996a96d",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1798769",
+      "spotify": "https://open.spotify.com/artist/7zX44fpv6srJt3HfBv0GCn",
+      "deezer": "https://www.deezer.com/artist/153286",
+      "lastfm": "https://www.last.fm/music/Pete%20Parkkonen",
+      "genius": "https://genius.com/artists/Pete-parkkonen",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pete_parkkonen",
+      "x": "https://twitter.com/peteparkkonen",
+      "facebook": "https://www.facebook.com/PeteParkkonenOfficial",
+      "instagram": "https://www.instagram.com/peteparkkonen/",
+      "songkick": "https://www.songkick.com/artists/3720136",
+      "tidal": "https://tidal.com/artist/3558042",
+      "wikidata": "https://www.wikidata.org/wiki/Q15304393",
+      "youtube": "https://www.youtube.com/user/PeteParkkonenVEVO",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pete_Parkkonen"
+    },
+    "fetched": "2026-12-02",
+    "festivals": [
+      "tammerfest"
+    ]
+  },
   "Pikakassa": {
     "genres": [
       "grindcore",
@@ -2797,7 +3054,8 @@
       "soundcloud": "https://soundcloud.com/plini",
       "tidal": "https://tidal.com/artist/6723134",
       "wikidata": "https://www.wikidata.org/wiki/Q56303103",
-      "youtube": "https://www.youtube.com/channel/UC-MEgsEcEkbSuPWpu4a-PzQ"
+      "youtube": "https://www.youtube.com/channel/UC-MEgsEcEkbSuPWpu4a-PzQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Plini"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -3054,7 +3312,8 @@
       "apple": "https://music.apple.com/be/artist/1235181300",
       "tidal": "https://tidal.com/artist/8757741",
       "wikidata": "https://www.wikidata.org/wiki/Q122850417",
-      "youtube": "https://www.youtube.com/channel/UC24RZLzqN8LpkcjMIxme4Xg"
+      "youtube": "https://www.youtube.com/channel/UC24RZLzqN8LpkcjMIxme4Xg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slow_Crush"
     },
     "fetched": "2026-12-01",
     "festivals": [
@@ -3492,7 +3751,8 @@
       "instagram": "https://www.instagram.com/welostthesea/",
       "tidal": "https://tidal.com/artist/5893814",
       "wikidata": "https://www.wikidata.org/wiki/Q50082918",
-      "youtube": "https://www.youtube.com/channel/UCcFnz2KuNSlIcRAgRgu7SgQ"
+      "youtube": "https://www.youtube.com/channel/UCcFnz2KuNSlIcRAgRgu7SgQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/We_Lost_the_Sea"
     },
     "fetched": "2026-12-01",
     "festivals": [

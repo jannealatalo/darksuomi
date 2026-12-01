@@ -1123,7 +1123,7 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/afterbirth-pulp-running-savage-no-sign-of-serenity-jettizon-01-dec",
     "doors": "19:00",
     "age": "All ages",
-    "price": "$14.48",
+    "price": "$16.55",
     "id": 183,
     "artists": [
       "Running Savage",
@@ -2924,7 +2924,7 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/missio-love-heartbreak-tour-11-dec",
     "doors": "19:30",
     "age": "All ages",
-    "price": "$25.31–$155.72",
+    "price": "$33.30–$155.72",
     "id": 152,
     "artists": [
       "MISSIO",
@@ -3054,7 +3054,7 @@
     "genres": []
   },
   {
-    "artist": "Jason Ross",
+    "artist": "Jason Ross, OUTOFNOWHERE",
     "venue": "Showbox",
     "city": "Seattle",
     "date": "2026-12-11T23:00:00",
@@ -3063,7 +3063,8 @@
     "doors": "23:00",
     "id": 593,
     "artists": [
-      "Jason Ross"
+      "Jason Ross",
+      "OUTOFNOWHERE"
     ],
     "genres": [
       "trance",
@@ -3450,25 +3451,22 @@
     ]
   },
   {
-    "artist": "Angine de Poitrine, zouz",
+    "artist": "Angine de Poitrine",
     "venue": "Paramount Theatre",
     "city": "Seattle",
     "date": "2026-12-13T20:00:00",
-    "ticketUrl": "https://www.axs.com/events/1498003/angine-de-poitrine-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
-    "eventUrl": "https://www.showboxpresents.com/events/detail/1498003",
+    "ticketUrl": "https://www.stgpresents.org/events/angine-de-poitrine/",
+    "eventUrl": "https://www.stgpresents.org/events/angine-de-poitrine/",
     "doors": "20:00",
     "id": 275,
     "artists": [
-      "Angine de Poitrine",
-      "zouz"
+      "Angine de Poitrine"
     ],
     "genres": [
       "math rock",
       "progressive rock",
       "experimental",
-      "psychedelic rock",
-      "alternative rock",
-      "quebec"
+      "psychedelic rock"
     ]
   },
   {
@@ -3584,6 +3582,22 @@
       "Irene the Alien",
       "Ify Nwadiwe",
       "Midori Monet"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Dead Poet Society x Honey Revenge, HUNNY, Broadside",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2026-12-16T18:30:00",
+    "ticketUrl": "https://www.axs.com/events/1536062/dead-poet-society-x-honey-revenge-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1536062",
+    "doors": "18:30",
+    "id": 609,
+    "artists": [
+      "Dead Poet Society x Honey Revenge",
+      "HUNNY",
+      "Broadside"
     ],
     "genres": []
   },
@@ -5085,7 +5099,7 @@
     ]
   },
   {
-    "artist": "Brake Down, RockMomEnough, The Basement",
+    "artist": "Brake Down, RockMomEnough, The Basement Seattle",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2027-01-10T15:00:00",
@@ -5098,13 +5112,9 @@
     "artists": [
       "Brake Down",
       "RockMomEnough",
-      "The Basement"
+      "The Basement Seattle"
     ],
-    "genres": [
-      "gothic rock",
-      "folk",
-      "moroccan"
-    ]
+    "genres": []
   },
   {
     "artist": "Brandi Carlile",
@@ -5595,6 +5605,20 @@
     ]
   },
   {
+    "artist": "The Frim",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-01-22T22:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/the-frim-tickets-2005305586992",
+    "eventUrl": "https://www.eventbrite.com/e/the-frim-tickets-2005305586992",
+    "doors": "22:00",
+    "id": 631,
+    "artists": [
+      "The Frim"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Indie Rock (all ages)",
     "venue": "Clock-Out Lounge",
     "city": "Seattle",
@@ -5989,6 +6013,20 @@
     ]
   },
   {
+    "artist": "Mark Lanegan – A Celebration In Seattle",
+    "venue": "Paramount Theatre",
+    "city": "Seattle",
+    "date": "2027-01-29T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/mark-lanegan-a-celebration-in-seattle/",
+    "eventUrl": "https://www.stgpresents.org/events/mark-lanegan-a-celebration-in-seattle/",
+    "doors": "20:00",
+    "id": 620,
+    "artists": [
+      "Mark Lanegan"
+    ],
+    "genres": []
+  },
+  {
     "artist": "RAY LAU",
     "venue": "The Crocodile",
     "city": "Seattle",
@@ -6141,6 +6179,21 @@
       "screamo",
       "thrash metal"
     ]
+  },
+  {
+    "artist": "Nat & Alex Wolff, Special Guests",
+    "venue": "Barboza",
+    "city": "Seattle",
+    "date": "2027-01-31T19:00:00",
+    "ticketUrl": "https://www.axs.com/events/1718690/nat-alex-wolff-tickets?skin=barboza",
+    "eventUrl": "https://www.thebarboza.com/events/detail/nat-alex-wolff-tickets-1718690",
+    "doors": "19:00",
+    "age": "All ages",
+    "id": 610,
+    "artists": [
+      "Nat & Alex Wolff"
+    ],
+    "genres": []
   },
   {
     "artist": "STAMPTOWN",
@@ -6491,6 +6544,21 @@
     "id": 315,
     "artists": [
       "Aaron Chen"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "William Shakespeare’s Romeo + Juliet in Concert",
+    "venue": "Paramount Theatre",
+    "city": "Seattle",
+    "date": "2027-02-13T19:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/william-shakespeares-romeo-juliet-in-concert/",
+    "eventUrl": "https://www.stgpresents.org/events/william-shakespeares-romeo-juliet-in-concert/",
+    "doors": "19:00",
+    "id": 621,
+    "artists": [
+      "William Shakespeare’s Romeo",
+      "Juliet in Concert"
     ],
     "genres": []
   },
@@ -7218,6 +7286,20 @@
     "genres": []
   },
   {
+    "artist": "Brothel in Belize",
+    "venue": "Bottlerocket Social Hall Seattle",
+    "city": "Seattle",
+    "date": "2027-03-05T20:30:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/brothel-in-belize-05-mar",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/brothel-in-belize-05-mar",
+    "doors": "20:30",
+    "id": 613,
+    "artists": [
+      "Brothel in Belize"
+    ],
+    "genres": []
+  },
+  {
     "artist": "MC4D",
     "venue": "Substation",
     "city": "Seattle",
@@ -7787,6 +7869,34 @@
     ]
   },
   {
+    "artist": "Forrest Nolan - Indie Movie Soundtrack Live",
+    "venue": "Bottlerocket Social Hall Seattle",
+    "city": "Seattle",
+    "date": "2027-03-22T20:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/forrest-nolan-indie-movie-soundtrack-live-22-mar",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/forrest-nolan-indie-movie-soundtrack-live-22-mar",
+    "doors": "20:00",
+    "id": 614,
+    "artists": [
+      "Forrest Nolan"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Yoke Lore",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-03-22T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/yoke-lore/",
+    "eventUrl": "https://www.stgpresents.org/events/yoke-lore/",
+    "doors": "20:00",
+    "id": 622,
+    "artists": [
+      "Yoke Lore"
+    ],
+    "genres": []
+  },
+  {
     "artist": "JOHNNIE GUILBERT",
     "venue": "Bottlerocket Social Hall Seattle",
     "city": "Seattle",
@@ -7823,6 +7933,20 @@
       "alternative",
       "indie"
     ]
+  },
+  {
+    "artist": "Nish Kumar",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-03-23T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/nish-kumar/",
+    "eventUrl": "https://www.stgpresents.org/events/nish-kumar/",
+    "doors": "20:00",
+    "id": 623,
+    "artists": [
+      "Nish Kumar"
+    ],
+    "genres": []
   },
   {
     "artist": "Dynazty, TYR, Dominum, Edge of Paradise",
@@ -7910,6 +8034,20 @@
       "industrial",
       "synthpop"
     ]
+  },
+  {
+    "artist": "Castlevania 40",
+    "venue": "Paramount Theatre",
+    "city": "Seattle",
+    "date": "2027-03-24T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/castlevania-40/",
+    "eventUrl": "https://www.stgpresents.org/events/castlevania-40/",
+    "doors": "20:00",
+    "id": 624,
+    "artists": [
+      "Castlevania 40"
+    ],
+    "genres": []
   },
   {
     "artist": "MST3K LIVE",
@@ -8778,6 +8916,20 @@
     ]
   },
   {
+    "artist": "President",
+    "venue": "Paramount Theatre",
+    "city": "Seattle",
+    "date": "2027-04-18T18:30:00",
+    "ticketUrl": "https://www.stgpresents.org/events/president-2027/",
+    "eventUrl": "https://www.stgpresents.org/events/president-2027/",
+    "doors": "18:30",
+    "id": 625,
+    "artists": [
+      "President"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Elder",
     "venue": "Neptune Theatre",
     "city": "Seattle",
@@ -9070,6 +9222,20 @@
     "genres": []
   },
   {
+    "artist": "Kelsey Cook",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-05-01T18:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/kelsey-cook/",
+    "eventUrl": "https://www.stgpresents.org/events/kelsey-cook/",
+    "doors": "18:00",
+    "id": 626,
+    "artists": [
+      "Kelsey Cook"
+    ],
+    "genres": []
+  },
+  {
     "artist": "HENGE",
     "venue": "Substation",
     "city": "Seattle",
@@ -9103,6 +9269,22 @@
       "space rock",
       "stoner rock",
       "noise rock"
+    ]
+  },
+  {
+    "artist": "Jacob Banks",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-05-02T19:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/jacob-banks/",
+    "eventUrl": "https://www.stgpresents.org/events/jacob-banks/",
+    "doors": "19:00",
+    "id": 627,
+    "artists": [
+      "Jacob Banks"
+    ],
+    "genres": [
+      "soul"
     ]
   },
   {
@@ -9366,6 +9548,23 @@
     "genres": []
   },
   {
+    "artist": "Seven Spires, Æther Realm, Lords of the Trident",
+    "venue": "El Corazón",
+    "city": "Seattle",
+    "date": "2027-05-13T18:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/seven-spires-aether-realm-the-pale-bones-and-bloodshed-tour-2027-13-may",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/seven-spires-aether-realm-the-pale-bones-and-bloodshed-tour-2027-13-may",
+    "doors": "18:00",
+    "age": "All ages",
+    "id": 615,
+    "artists": [
+      "Seven Spires",
+      "Æther Realm",
+      "Lords of the Trident"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Jhené Aiko",
     "venue": "Climate Pledge Arena",
     "city": "Seattle",
@@ -9584,6 +9783,20 @@
       "electronic",
       "electronica"
     ]
+  },
+  {
+    "artist": "Christina P",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-05-16T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/christina-p/",
+    "eventUrl": "https://www.stgpresents.org/events/christina-p/",
+    "doors": "20:00",
+    "id": 628,
+    "artists": [
+      "Christina P"
+    ],
+    "genres": []
   },
   {
     "artist": "Two Door Cinema Club",
@@ -9991,6 +10204,20 @@
     "genres": []
   },
   {
+    "artist": "Adam Ray and Andrew Santino: STEPDADS",
+    "venue": "Paramount Theatre",
+    "city": "Seattle",
+    "date": "2027-06-19T19:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/adam-ray-andrew-santino/",
+    "eventUrl": "https://www.stgpresents.org/events/adam-ray-andrew-santino/",
+    "doors": "19:00",
+    "id": 629,
+    "artists": [
+      "Adam Ray and Andrew Santino"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Bianca Del Rio",
     "venue": "Moore Theatre",
     "city": "Seattle",
@@ -10252,6 +10479,20 @@
     "genres": [
       "podcast"
     ]
+  },
+  {
+    "artist": "Small Town Murder",
+    "venue": "Moore Theatre",
+    "city": "Seattle",
+    "date": "2027-10-02T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/small-town-murder/",
+    "eventUrl": "https://www.stgpresents.org/events/small-town-murder/",
+    "doors": "20:00",
+    "id": 630,
+    "artists": [
+      "Small Town Murder"
+    ],
+    "genres": []
   },
   {
     "artist": "Jimmy Carr",

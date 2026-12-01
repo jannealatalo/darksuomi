@@ -992,7 +992,7 @@
     "genres": []
   },
   {
-    "artist": "AAVIKKO - YDINTALVI: METEOR VORTEX, MALAMUTE, GREEN KING",
+    "artist": "AAVIKKO - YDINTALVI METEOR VORTEX, PE 11.12. KLO 22-:00-> LA 12.12. KLO 21:00->: GREEN KING, MALAMUTE,",
     "venue": "Bar Kotelo",
     "city": "Tampere",
     "date": "2026-12-11T00:00:00",
@@ -1002,18 +1002,13 @@
     "price": "10€/PÄIVÄ",
     "id": 197,
     "artists": [
-      "METEOR VORTEX",
-      "MALAMUTE",
-      "GREEN KING"
+      "AAVIKKO",
+      "PE 11.12. KLO 22-:00-> LA 12.12. KLO 21:00->",
+      "MALAMUTE"
     ],
     "genres": [
-      "rock",
-      "psych rock",
-      "space rock",
-      "stoner rock",
       "indie",
-      "powerpop",
-      "heavy metal"
+      "powerpop"
     ]
   },
   {
@@ -1110,7 +1105,7 @@
     ]
   },
   {
-    "artist": "AAVIKKO - YDINTALVI: KING COYOTE, MONSTERNAUT, CRANEIUM, ORBITER",
+    "artist": "AAVIKKO - YDINTALVI METEOR VORTEX, PE 11.12. KLO 22-:00-> LA 12.12. KLO 21:00->: MONSTERNAUT, KING COYOTE, ORBITER, CRANEIUM",
     "venue": "Bar Kotelo",
     "city": "Tampere",
     "date": "2026-12-12T00:00:00",
@@ -1120,17 +1115,17 @@
     "price": "10€/PÄIVÄ",
     "id": 198,
     "artists": [
+      "AAVIKKO",
+      "PE 11.12. KLO 22-:00-> LA 12.12. KLO 21:00->",
       "KING COYOTE",
-      "MONSTERNAUT",
-      "CRANEIUM",
-      "ORBITER"
+      "ORBITER",
+      "CRANEIUM"
     ],
     "genres": [
-      "stoner rock",
-      "stoner",
-      "rock",
       "stoner doom",
-      "doom metal"
+      "doom metal",
+      "rock",
+      "stoner rock"
     ]
   },
   {
@@ -1689,8 +1684,8 @@
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
     "date": "2026-12-31T21:30:00",
-    "ticketUrl": "https://vastavirta.net/",
-    "eventUrl": "https://vastavirta.net/#2026-12-31-2130",
+    "ticketUrl": "https://facebook.com/events/s/new-years-invasion-2027-skyjog/1130592909577305/",
+    "eventUrl": "https://facebook.com/events/s/new-years-invasion-2027-skyjog/1130592909577305/",
     "doors": "21:30",
     "price": "12 € / 14 €",
     "room": "Vastavirta-Klubi (alakerta)",
@@ -2333,6 +2328,23 @@
       "jazz rock",
       "rock"
     ]
+  },
+  {
+    "artist": "Waltari",
+    "venue": "Tullikamarin Klubi",
+    "city": "Tampere",
+    "date": "2027-02-04T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/waltari-04-02-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/waltari-04-02-2027/",
+    "doors": "19:00",
+    "price": "alk. 27,50€, ovelta 30€",
+    "age": "K-18",
+    "room": "Klubi",
+    "id": 270,
+    "artists": [
+      "Waltari"
+    ],
+    "genres": []
   },
   {
     "artist": "ISKELMÄ GAALA 2027",
@@ -3164,6 +3176,23 @@
     ]
   },
   {
+    "artist": "KUUMAA",
+    "venue": "Pakkahuone",
+    "city": "Tampere",
+    "date": "2027-03-12T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/kuumaa-12-03-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/kuumaa-12-03-2027/",
+    "doors": "19:00",
+    "price": "alk. 49€, ovelta 55€",
+    "age": "K-18",
+    "room": "Pakkahuone",
+    "id": 271,
+    "artists": [
+      "KUUMAA"
+    ],
+    "genres": []
+  },
+  {
     "artist": "ELLIMEI + Aali",
     "venue": "G Livelab Tampere",
     "city": "Tampere",
@@ -3178,6 +3207,23 @@
     "genres": [
       "pop"
     ]
+  },
+  {
+    "artist": "KUUMAA",
+    "venue": "Pakkahuone",
+    "city": "Tampere",
+    "date": "2027-03-13T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/kuumaa-13-03-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/kuumaa-13-03-2027/",
+    "doors": "19:00",
+    "price": "alk. 49€, ovelta 55€",
+    "age": "K-18",
+    "room": "Pakkahuone",
+    "id": 272,
+    "artists": [
+      "KUUMAA"
+    ],
+    "genres": []
   },
   {
     "artist": "The Ghost Of Bruce Springsteen & The E Street Band",
@@ -3623,6 +3669,26 @@
     "genres": []
   },
   {
+    "artist": "Vesala",
+    "venue": "Pakkahuone",
+    "city": "Tampere",
+    "date": "2027-04-10T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/vesala-10-04-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/vesala-10-04-2027/",
+    "doors": "19:00",
+    "price": "alk. 39,50€, ovelta 45€",
+    "age": "K-18",
+    "room": "Pakkahuone",
+    "id": 273,
+    "artists": [
+      "Vesala"
+    ],
+    "genres": [
+      "finnish pop",
+      "pop"
+    ]
+  },
+  {
     "artist": "tba",
     "venue": "Pakkahuone",
     "city": "Tampere",
@@ -3685,6 +3751,26 @@
       "Ville Ahonen"
     ],
     "genres": []
+  },
+  {
+    "artist": "good boys",
+    "venue": "Tullikamarin Klubi",
+    "city": "Tampere",
+    "date": "2027-04-17T20:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/good-boys-17-04-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/good-boys-17-04-2027/",
+    "doors": "20:00",
+    "price": "alk. 28,50€, ovelta 30€",
+    "age": "K-18",
+    "room": "Klubi",
+    "id": 274,
+    "artists": [
+      "good boys"
+    ],
+    "genres": [
+      "hip hop",
+      "rap"
+    ]
   },
   {
     "artist": "Aino & Hajonneet + Sibyl Vane (EE)",
@@ -4368,14 +4454,32 @@
     "ticketUrl": "https://tammerfest.fi/",
     "eventUrl": "https://tammerfest.fi/#2027-07-22",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 263
+    "id": 263,
+    "artists": [
+      "Zen Café",
+      "Kaija Koo",
+      "Aliisa Syrjä",
+      "Maija Vilkkumaa",
+      "Miljoonasade",
+      "Olavi Uusivirta",
+      "Pete Parkkonen",
+      "Popeda"
+    ],
+    "genres": [
+      "pop",
+      "rock",
+      "singer-songwriter",
+      "suomirock",
+      "idols",
+      "grunge"
+    ]
   },
   {
     "artist": "Rokki Raikaa Tampere 2027 (23.–24.7.): D-A-D, Amorphis, Tarja Turunen, Sonata Arctica, Stratovarius, The 69 Eyes, Korpiklaani, Leningrad Cowboys, Charon, Peer Günt, Nyrkkitappelu, Huora",
     "venue": "Hakametsän jäähallin piha-alue (Rokki Raikaa)",
     "city": "Tampere",
     "date": "2027-07-23T00:00:00",
-    "ticketUrl": "https://www.lippu.fi/artist/rokki-raikaa/rokki-raikaa-tampere-2027-4182607/",
+    "ticketUrl": "https://www.lippu.fi/eventseries/name-4182607",
     "eventUrl": "https://rokkiraikaa.fi/tampere-2027/",
     "age": "K-18",
     "id": 227,
@@ -4426,7 +4530,25 @@
     "ticketUrl": "https://tammerfest.fi/",
     "eventUrl": "https://tammerfest.fi/#2027-07-23",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 264
+    "id": 264,
+    "artists": [
+      "Zen Café",
+      "Kaija Koo",
+      "Aliisa Syrjä",
+      "Maija Vilkkumaa",
+      "Miljoonasade",
+      "Olavi Uusivirta",
+      "Pete Parkkonen",
+      "Popeda"
+    ],
+    "genres": [
+      "pop",
+      "rock",
+      "singer-songwriter",
+      "suomirock",
+      "idols",
+      "grunge"
+    ]
   },
   {
     "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
@@ -4436,7 +4558,25 @@
     "ticketUrl": "https://tammerfest.fi/",
     "eventUrl": "https://tammerfest.fi/#2027-07-24",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 265
+    "id": 265,
+    "artists": [
+      "Zen Café",
+      "Kaija Koo",
+      "Aliisa Syrjä",
+      "Maija Vilkkumaa",
+      "Miljoonasade",
+      "Olavi Uusivirta",
+      "Pete Parkkonen",
+      "Popeda"
+    ],
+    "genres": [
+      "pop",
+      "rock",
+      "singer-songwriter",
+      "suomirock",
+      "idols",
+      "grunge"
+    ]
   },
   {
     "artist": "Glow Festival 2027",

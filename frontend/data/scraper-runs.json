@@ -8,6 +8,15 @@
           "reason": "✗ Could not fetch Tulisuudelma: 403 Client Error: Forbidden for url: https://tulisuudelma.fi/"
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "failed": [
+        {
+          "step": "scraper_tulisuudelma.py",
+          "reason": "✗ Could not fetch Tulisuudelma: 403 Client Error: Forbidden for url: https://tulisuudelma.fi/"
+        }
+      ]
     }
   ]
 }

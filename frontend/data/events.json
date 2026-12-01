@@ -2195,7 +2195,8 @@
     ],
     "venueDefault": "rock",
     "price": "20 € at the door",
-    "detailsFetched": "2026-11-29"
+    "detailsFetched": "2026-11-29",
+    "status": "sold out"
   },
   {
     "artist": "Dolly Parton Tribute",
@@ -2920,7 +2921,7 @@
     ]
   },
   {
-    "artist": "Helsinki Ilman Natseja 10 V: Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki",
+    "artist": "Helsinki Ilman Natseja 10 V: Kukkatalo (klo 22:00), Asla Jo (klo 21:15), Mary Ann Hawkins (20:30), Teini-Pää (klo 19:45), Orvokki (klo 19:00)",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2026-12-05T18:30:00",
@@ -4847,7 +4848,7 @@
     ]
   },
   {
-    "artist": "Eläintarha: Jaanat, Hugo Cajan & Todellisuus, Mara Balls",
+    "artist": "Eläintarha: Mara Balls, Hugo Cajan & Todellisuus,Jaanat",
     "venue": "Tiivistämö",
     "city": "Helsinki",
     "date": "2026-12-18T19:00:00",
@@ -4857,14 +4858,15 @@
     "price": "Vapaa pääsy",
     "id": 723,
     "artists": [
-      "Jaanat",
+      "Mara Balls",
       "Hugo Cajan & Todellisuus",
-      "Mara Balls"
+      "Jaanat"
     ],
     "genres": [
       "rock",
       "psychedelic"
-    ]
+    ],
+    "age": "S/K-18"
   },
   {
     "id": 21,
@@ -5062,7 +5064,7 @@
     "detailsFetched": "2026-11-29"
   },
   {
-    "artist": "Under the Mistle Tease 2026",
+    "artist": "Under the Mistle Tease 2026 – Burleskikabaree",
     "venue": "KULT",
     "city": "Helsinki",
     "date": "2026-12-19T18:30:00",
@@ -5279,7 +5281,7 @@
     "room": "Semifinal",
     "doors": "19:00",
     "price": "24 € at the door",
-    "detailsFetched": "2026-11-24",
+    "detailsFetched": "2026-12-02",
     "artists": [
       "ANI"
     ],
@@ -5457,7 +5459,7 @@
     "room": "Semifinal",
     "doors": "19:00",
     "price": "16 € at the door",
-    "detailsFetched": "2026-11-24",
+    "detailsFetched": "2026-12-02",
     "artists": [
       "Hauta Wizard",
       "E. Sydänpuu & Veren Vangit"
@@ -6231,7 +6233,7 @@
     "room": "Semifinal",
     "doors": "20:00",
     "price": "17 € at the door",
-    "detailsFetched": "2026-11-24",
+    "detailsFetched": "2026-12-02",
     "artists": [
       "Satu Lii",
       "Hanhani"
@@ -6371,6 +6373,26 @@
       "rock",
       "punk",
       "hardcore"
+    ]
+  },
+  {
+    "id": 754,
+    "artist": "Kuudesta Kymmeneen",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2027-01-15T18:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "18:00",
+    "price": "18€ at the door",
+    "detailsFetched": "2026-12-02",
+    "artists": [
+      "Kuudesta Kymmeneen"
+    ],
+    "genres": [
+      "rock"
     ]
   },
   {
@@ -6634,7 +6656,7 @@
     "starts": "19:00"
   },
   {
-    "artist": "Lämpiöklubi: SoulSisters: Swing Noir",
+    "artist": "Lämpiöklubi: SoulSisters Swing Noir",
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-01-16T19:00:00",
@@ -7128,7 +7150,8 @@
       "rock",
       "hard rock",
       "glam rock"
-    ]
+    ],
+    "status": "sold out"
   },
   {
     "id": 38,
@@ -7267,6 +7290,22 @@
     ],
     "genres": [],
     "starts": "19:00"
+  },
+  {
+    "artist": "Kajos",
+    "venue": "On the Rocks",
+    "city": "Helsinki",
+    "date": "2027-01-28T19:00:00",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/122833",
+    "eventUrl": "https://www.rocks.fi/tapahtumat/kajos/",
+    "venueGenres": [
+      "other"
+    ],
+    "id": 756,
+    "artists": [
+      "Kajos"
+    ],
+    "genres": []
   },
   {
     "artist": "Rakkaudella Rauli – Tähtiin kirjoitettu tarina 29.1.2027",
@@ -9527,7 +9566,7 @@
     "room": "Tavastia-klubi",
     "doors": "19:00",
     "price": "55 € at the door",
-    "detailsFetched": "2026-11-24",
+    "detailsFetched": "2026-12-02",
     "artists": [
       "Vesala"
     ],
@@ -9622,7 +9661,7 @@
     "room": "Tavastia-klubi",
     "doors": "20:00",
     "price": "55 € at the door",
-    "detailsFetched": "2026-11-24",
+    "detailsFetched": "2026-12-02",
     "artists": [
       "Vesala"
     ],
@@ -9701,6 +9740,23 @@
     ]
   },
   {
+    "artist": "Maustetytöt - MT Unplugged",
+    "venue": "Espoon kulttuurikeskus",
+    "city": "Espoo",
+    "date": "2027-03-06T14:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/maustetytot-mt-unplugged-espoon-kulttuurikeskus-22119375/",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqkr7shke",
+    "id": 518,
+    "artists": [
+      "Maustetytöt"
+    ],
+    "genres": [
+      "indie pop",
+      "pop"
+    ],
+    "starts": "14:00"
+  },
+  {
     "artist": "Saxon (GB) – Gods of Thunder Tour",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
@@ -9750,23 +9806,6 @@
     "doors": "19:00",
     "status": "sold out",
     "detailsFetched": "2026-11-29"
-  },
-  {
-    "artist": "Maustetytöt - MT Unplugged",
-    "venue": "Espoon kulttuurikeskus",
-    "city": "Espoo",
-    "date": "2027-03-06T19:00:00",
-    "ticketUrl": "https://www.lippu.fi/event/maustetytot-mt-unplugged-espoon-kulttuurikeskus-22119375/",
-    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agqkr7shke",
-    "id": 518,
-    "artists": [
-      "Maustetytöt"
-    ],
-    "genres": [
-      "indie pop",
-      "pop"
-    ],
-    "starts": "19:00"
   },
   {
     "artist": "Kauko Röyhkä: 90-luvun absurdismi",
@@ -10227,6 +10266,40 @@
     "starts": "19:00"
   },
   {
+    "artist": "MetalKULT: Assemble The Chariots + Enemies Everywhere + Omnivortex + Ashen Sky",
+    "venue": "KULT",
+    "city": "Helsinki",
+    "date": "2027-03-13T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/metalkult-assemble-the-chariots-helsingin-kulttuuritalo-22454043/",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-03-13/metalkult-assemble-the-chariots-enemies-everywhere-omnivortex-ashen-sky/",
+    "venueGenres": [
+      "rock-ja-metalli"
+    ],
+    "doors": "19:00",
+    "schedule": [
+      {
+        "time": "19:45",
+        "name": "Show starts"
+      }
+    ],
+    "age": "K-18",
+    "price": "alk. 29,00€",
+    "detailsFetched": "2026-12-02",
+    "id": 760,
+    "artists": [
+      "Assemble The Chariots",
+      "Enemies Everywhere",
+      "Omnivortex",
+      "Ashen Sky"
+    ],
+    "genres": [
+      "deathcore",
+      "symphonic deathcore",
+      "black metal",
+      "death metal"
+    ]
+  },
+  {
     "id": 281,
     "artist": "The Arki",
     "venue": "Semifinal",
@@ -10471,7 +10544,7 @@
       "soul-funk-ja-rb"
     ],
     "doors": "19:00",
-    "price": "44,90 € / 55 €",
+    "price": "53,60 € / 55 €",
     "age": "K-18",
     "room": "Vaunusali",
     "id": 391,
@@ -10516,6 +10589,34 @@
       "hardcore"
     ],
     "starts": "19:00"
+  },
+  {
+    "artist": "Pelle Miljoona & Pispala Punks, Vaavi",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-03-19T20:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/pelle-miljoona-pispala-punks-vaavi-kulttuuritehdas-korjaamo-22480917/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/pelle-miljoona-pispala-punks-vaavi/",
+    "venueGenres": [
+      "punk-ja-hardcore"
+    ],
+    "doors": "20:00",
+    "price": "25 € / 27 €",
+    "age": "K-18",
+    "room": "Vaunusali",
+    "id": 767,
+    "artists": [
+      "Pelle Miljoona & Pispala Punks",
+      "Vaavi"
+    ],
+    "genres": [
+      "punk",
+      "punk rock",
+      "suomipunk",
+      "post-punk",
+      "finnish punk",
+      "new wave"
+    ]
   },
   {
     "artist": "UMO Helsinki Jazz Orchestra & Satu Sopanen – Taikapeitto",
@@ -10629,6 +10730,27 @@
       "pop"
     ],
     "starts": "19:00"
+  },
+  {
+    "artist": "Visigoth Metal Fest: Finntroll, Midjungards, Folkrim, Bad Trick",
+    "venue": "On the Rocks",
+    "city": "Helsinki",
+    "date": "2027-03-20T19:00:00",
+    "ticketUrl": "https://www.tiketti.fi/visigoth-metal-fest-on-the-rocks-helsinki-lippuja/121149",
+    "eventUrl": "https://www.rocks.fi/tapahtumat/visigoth-metal-fest-finntroll-midjungards-folkrim-bad-trick/",
+    "venueGenres": [
+      "metal"
+    ],
+    "id": 757,
+    "artists": [
+      "Finntroll",
+      "Midjungards",
+      "Folkrim",
+      "Bad Trick"
+    ],
+    "genres": [
+      "metal"
+    ]
   },
   {
     "id": 65,
@@ -10977,7 +11099,7 @@
     "detailsFetched": "2026-11-29"
   },
   {
-    "artist": "Jonna Tervomaa",
+    "artist": "Jonna Tervomaa + Kanerva",
     "venue": "Sellosali",
     "city": "Espoo",
     "date": "2027-03-31T19:00:00",
@@ -10985,7 +11107,8 @@
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq6rflac4",
     "id": 431,
     "artists": [
-      "Jonna Tervomaa"
+      "Jonna Tervomaa",
+      "Kanerva"
     ],
     "genres": [
       "pop",
@@ -11477,6 +11600,50 @@
     ]
   },
   {
+    "artist": "Steve ’n’ Seagulls",
+    "venue": "KULT",
+    "city": "Helsinki",
+    "date": "2027-04-16T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/kult-live-steve-n-seagulls-helsingin-kulttuuritalo-22470908/",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-04-16/kult-steve-n-seagulls/",
+    "venueGenres": [
+      "jazz-ja-viihdemusiikki",
+      "punk-ja-indie"
+    ],
+    "doors": "19:00",
+    "schedule": [
+      {
+        "time": "20:00",
+        "name": "Show starts"
+      }
+    ],
+    "age": "K-18",
+    "price": "alk. 33,00€",
+    "detailsFetched": "2026-12-02",
+    "id": 758,
+    "artists": [
+      "Steve ’n’ Seagulls"
+    ],
+    "genres": [
+      "viihde",
+      "indie"
+    ]
+  },
+  {
+    "artist": "Hawraman – Vuoriston syvyyksistä kevään säveliin",
+    "venue": "Espoon kulttuurikeskus",
+    "city": "Espoo",
+    "date": "2027-04-16T19:00:00",
+    "starts": "19:00",
+    "ticketUrl": "https://www.lippu.fi/artist/hawraman/hawraman-4299729/",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrbfcwk6a",
+    "id": 777,
+    "artists": [
+      "Hawraman"
+    ],
+    "genres": []
+  },
+  {
     "artist": "F, Orvokki",
     "venue": "Korjaamo",
     "city": "Helsinki",
@@ -11685,12 +11852,12 @@
     "detailsFetched": "2026-11-29"
   },
   {
-    "artist": "Marc Almond (UK)",
+    "artist": "Marc Almond (UK) – 70th Birthday Celebration Tour",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
     "date": "2027-04-20T18:30:00",
-    "eventUrl": "https://gothiceventsfinland.blogspot.com/2026/11/20042027-marc-almond-uk-kulttuuritalo.html",
-    "ticketUrl": "https://www.livenation.fi/marc-almond-tickets-adp239https://www.lippu.fi/artist/marc-almond/",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-04-20/marc-almond-uk/",
+    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Marc-Almond-K-18/168699/413563/details",
     "venueDefault": "goth",
     "doors": "18:30",
     "id": 741,
@@ -11702,7 +11869,14 @@
       "pop",
       "cabaret",
       "new romantic"
-    ]
+    ],
+    "venueGenres": [
+      "punk-ja-indie",
+      "rock-ja-metalli"
+    ],
+    "price": "alk. 28,00€",
+    "age": "K-18",
+    "detailsFetched": "2026-12-02"
   },
   {
     "id": 282,
@@ -12202,6 +12376,22 @@
     "starts": "19:00"
   },
   {
+    "id": 751,
+    "artist": "KUUMAA",
+    "venue": "Tavastia Klubi",
+    "city": "Helsinki",
+    "date": "2027-05-07T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-05-07/kuumaa/122963/",
+    "age": "K-18",
+    "room": "Tavastia-klubi",
+    "doors": "20:00",
+    "detailsFetched": "2026-12-02",
+    "artists": [
+      "KUUMAA"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Sabaton",
     "venue": "Veikkaus Arena",
     "city": "Helsinki",
@@ -12238,6 +12428,22 @@
       "rock"
     ],
     "starts": "19:00"
+  },
+  {
+    "id": 752,
+    "artist": "KUUMAA",
+    "venue": "Tavastia Klubi",
+    "city": "Helsinki",
+    "date": "2027-05-08T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-05-08/kuumaa/122966/",
+    "age": "K-18",
+    "room": "Tavastia-klubi",
+    "doors": "20:00",
+    "detailsFetched": "2026-12-02",
+    "artists": [
+      "KUUMAA"
+    ],
+    "genres": []
   },
   {
     "artist": "Bianca del Rio – It Gets Bitter",
@@ -12384,7 +12590,7 @@
     ]
   },
   {
-    "artist": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.-22.5. 2027",
+    "artist": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.–22.5. 2027",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
     "date": "2027-05-21T15:30:00",
@@ -12547,6 +12753,32 @@
     "detailsFetched": "2026-11-29"
   },
   {
+    "id": 753,
+    "artist": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
+    "venue": "Tavastia Klubi",
+    "city": "Helsinki",
+    "date": "2027-05-29T00:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-05-29/scar-symmetry-swe-rise-to-fall-es-meret/121326/",
+    "age": "K-18",
+    "room": "Tavastia-klubi",
+    "price": "35 € at the door",
+    "detailsFetched": "2026-12-02",
+    "artists": [
+      "Scar Symmetry",
+      "Rise To Fall",
+      "Meret"
+    ],
+    "genres": [
+      "melodic death metal",
+      "progressive metal",
+      "death metal",
+      "modern metal",
+      "metalcore",
+      "atm metalcore",
+      "rock progresivo"
+    ]
+  },
+  {
     "artist": "Raswaa koneeseen vol. 2!",
     "venue": "On the Rocks",
     "city": "Helsinki",
@@ -12693,7 +12925,30 @@
     "ticketUrl": "https://www.lippu.fi/artist/teurastamofestivaali/",
     "eventUrl": "https://teurastamofestivaali.fi/",
     "venueDefault": "rock",
-    "id": 742
+    "id": 742,
+    "artists": [
+      "Ruusut",
+      "Pariisin Kevät",
+      "Plutonium 74",
+      "Good Boys",
+      "Teksti-TV 666",
+      "Lala Salama",
+      "Marko Haavisto & Poutahaukat",
+      "Pambikallio",
+      "AB",
+      "fibi",
+      "Hissun Kissun"
+    ],
+    "genres": [
+      "electronic",
+      "synthpop",
+      "pop",
+      "rock",
+      "rautalanka",
+      "indie rock",
+      "dream pop",
+      "psychedelic pop"
+    ]
   },
   {
     "id": 76,
@@ -13054,7 +13309,21 @@
     "date": "2027-07-30T00:00:00",
     "ticketUrl": "https://kaivopuistoblues.fi/",
     "eventUrl": "https://kaivopuistoblues.fi/#2027-07-30",
-    "id": 746
+    "id": 746,
+    "artists": [
+      "TOTO",
+      "Hurts",
+      "Kool & The Gang",
+      "Blues Royalty",
+      "D.K. Harrell",
+      "The Amy Winehouse Band",
+      "SF-Blues",
+      "Emilia Sisco & The Northern Lights",
+      "Ina Forsman"
+    ],
+    "genres": [
+      "blues"
+    ]
   },
   {
     "artist": "Jytäkesä Go-Go 2027: Tehosekoitin, The Hellacopters (SE), Antti Autio, The Good The Bad and The Zugly (NO), The Courettes (DK), Death Hawks, Havukruunu, Tinyhawk & Bizzarro, Joku Iiris, Black Magic Six, Anal Thunder, Notkea Rotta Allstars, Jonna Tervomaa, Eläkeläiset, Aavikko, Amuri, Kohti Tuhoa, BaBa ZuLa (TR)",
@@ -13064,7 +13333,47 @@
     "ticketUrl": "https://www.tiketti.fi/jytakesa-go-go-2027-suvilahti-helsinki-lippuja/119733",
     "eventUrl": "https://jytakesagogo.com/#2027-07-30",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 748
+    "id": 748,
+    "artists": [
+      "Tehosekoitin",
+      "The Hellacopters",
+      "Antti Autio",
+      "The Good The Bad and The Zugly",
+      "The Courettes",
+      "Death Hawks",
+      "Havukruunu",
+      "Tinyhawk & Bizzarro",
+      "Joku Iiris",
+      "Black Magic Six",
+      "Anal Thunder",
+      "Notkea Rotta Allstars",
+      "Jonna Tervomaa",
+      "Eläkeläiset",
+      "Aavikko",
+      "Amuri",
+      "Kohti Tuhoa",
+      "BaBa ZuLa"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "punk",
+      "indie",
+      "singer-songwriter",
+      "psychedelic rock",
+      "progressive rock",
+      "black metal",
+      "pagan black metal",
+      "pagan metal",
+      "finnish black metal",
+      "instrumental rock",
+      "psychedelic",
+      "instrumental",
+      "pop",
+      "humppa",
+      "folk",
+      "stand-up"
+    ]
   },
   {
     "artist": "Kaivopuisto Blues 2027: Santana (US), Rag’n’ Bone Man (UK), Erja Lyytinen (FI), Eagle-Eye Cherry (SE), Thorbjørn Risager & The Black Tornado (DK), Honey B & T-Bones (FI), Wentus Blues Band (FI), Emma Salokoski Duo (FI)",
@@ -13073,7 +13382,21 @@
     "date": "2027-07-31T00:00:00",
     "ticketUrl": "https://kaivopuistoblues.fi/",
     "eventUrl": "https://kaivopuistoblues.fi/#2027-07-31",
-    "id": 747
+    "id": 747,
+    "artists": [
+      "Santana",
+      "Rag’n’ Bone Man",
+      "Erja Lyytinen",
+      "Eagle-Eye Cherry",
+      "Thorbjørn Risager & The Black Tornado",
+      "Honey B & T-Bones",
+      "Wentus Blues Band",
+      "Emma Salokoski Duo"
+    ],
+    "genres": [
+      "blues",
+      "blues rock"
+    ]
   },
   {
     "artist": "Jytäkesä Go-Go 2027: Tehosekoitin, The Hellacopters (SE), Antti Autio, The Good The Bad and The Zugly (NO), The Courettes (DK), Death Hawks, Havukruunu, Tinyhawk & Bizzarro, Joku Iiris, Black Magic Six, Anal Thunder, Notkea Rotta Allstars, Jonna Tervomaa, Eläkeläiset, Aavikko, Amuri, Kohti Tuhoa, BaBa ZuLa (TR)",
@@ -13083,7 +13406,47 @@
     "ticketUrl": "https://www.tiketti.fi/jytakesa-go-go-2027-suvilahti-helsinki-lippuja/119733",
     "eventUrl": "https://jytakesagogo.com/#2027-07-31",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 749
+    "id": 749,
+    "artists": [
+      "Tehosekoitin",
+      "The Hellacopters",
+      "Antti Autio",
+      "The Good The Bad and The Zugly",
+      "The Courettes",
+      "Death Hawks",
+      "Havukruunu",
+      "Tinyhawk & Bizzarro",
+      "Joku Iiris",
+      "Black Magic Six",
+      "Anal Thunder",
+      "Notkea Rotta Allstars",
+      "Jonna Tervomaa",
+      "Eläkeläiset",
+      "Aavikko",
+      "Amuri",
+      "Kohti Tuhoa",
+      "BaBa ZuLa"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "punk",
+      "indie",
+      "singer-songwriter",
+      "psychedelic rock",
+      "progressive rock",
+      "black metal",
+      "pagan black metal",
+      "pagan metal",
+      "finnish black metal",
+      "instrumental rock",
+      "psychedelic",
+      "instrumental",
+      "pop",
+      "humppa",
+      "folk",
+      "stand-up"
+    ]
   },
   {
     "artist": "Hellsinki Metal Festival 2027: Edguy, Perturbator, Venom (Mantas & Abaddon), Dark Funeral, Ensiferum – Early Years feat. Jari Mäenpää, Rotting Christ, Nile, Arcturus, Akercocke, Bloodred Hourglass, Norther, Havukruunu, Noiduin",
@@ -13222,7 +13585,27 @@
       "electronic",
       "pop"
     ],
-    "artists": []
+    "artists": [
+      "The Strokes",
+      "Robyn",
+      "Massive Attack",
+      "Slayyyter",
+      "Tove Lo",
+      "Angine de Poitrine",
+      "Nia Archives",
+      "Tierra Whack",
+      "Alewya",
+      "The Womack Sisters",
+      "LTJ Bukem",
+      "Shy FX",
+      "Rage",
+      "Melo",
+      "emma & matilda",
+      "louna0nline",
+      "Good Boys",
+      "Glayden",
+      "Hopeasiivet"
+    ]
   },
   {
     "artist": "Flow Festival 2027: The Strokes, Robyn, Massive Attack, Slayyyter, Tove Lo, Angine de Poitrine, Nia Archives, Tierra Whack, Alewya, The Womack Sisters, LTJ Bukem, Shy FX + Rage, Melo, emma & matilda, louna0nline, Good Boys, Glayden, Hopeasiivet",
@@ -13243,7 +13626,27 @@
       "electronic",
       "pop"
     ],
-    "artists": []
+    "artists": [
+      "The Strokes",
+      "Robyn",
+      "Massive Attack",
+      "Slayyyter",
+      "Tove Lo",
+      "Angine de Poitrine",
+      "Nia Archives",
+      "Tierra Whack",
+      "Alewya",
+      "The Womack Sisters",
+      "LTJ Bukem",
+      "Shy FX",
+      "Rage",
+      "Melo",
+      "emma & matilda",
+      "louna0nline",
+      "Good Boys",
+      "Glayden",
+      "Hopeasiivet"
+    ]
   },
   {
     "artist": "Flow Festival 2027: The Strokes, Robyn, Massive Attack, Slayyyter, Tove Lo, Angine de Poitrine, Nia Archives, Tierra Whack, Alewya, The Womack Sisters, LTJ Bukem, Shy FX + Rage, Melo, emma & matilda, louna0nline, Good Boys, Glayden, Hopeasiivet",
@@ -13264,7 +13667,27 @@
       "electronic",
       "pop"
     ],
-    "artists": []
+    "artists": [
+      "The Strokes",
+      "Robyn",
+      "Massive Attack",
+      "Slayyyter",
+      "Tove Lo",
+      "Angine de Poitrine",
+      "Nia Archives",
+      "Tierra Whack",
+      "Alewya",
+      "The Womack Sisters",
+      "LTJ Bukem",
+      "Shy FX",
+      "Rage",
+      "Melo",
+      "emma & matilda",
+      "louna0nline",
+      "Good Boys",
+      "Glayden",
+      "Hopeasiivet"
+    ]
   },
   {
     "artist": "Behm",
@@ -13410,6 +13833,34 @@
       "punk"
     ],
     "doors": "18:30"
+  },
+  {
+    "artist": "A Comic Soul: Luke Kidgell: Live in Europe",
+    "venue": "Kulttuuritalo",
+    "city": "Helsinki",
+    "date": "2027-09-15T17:30:00",
+    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Luke-Kidgell:-Live-in-Europe-K-18/168706/413578/details",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-09-15/a-comic-soul-luke-kidgell-live-in-europe/",
+    "venueGenres": [
+      "stand-up-ja-viihde"
+    ],
+    "doors": "17:30",
+    "schedule": [
+      {
+        "time": "19:00",
+        "name": "Show starts"
+      }
+    ],
+    "age": "K-18",
+    "price": "alk. 28,00€",
+    "detailsFetched": "2026-12-02",
+    "id": 759,
+    "artists": [
+      "A Comic Soul"
+    ],
+    "genres": [
+      "stand-up"
+    ]
   },
   {
     "id": 80,
@@ -13569,6 +14020,24 @@
     "genres": [
       "gothic metal",
       "female fronted metal",
+      "metal"
+    ]
+  },
+  {
+    "artist": "Dream Theater",
+    "venue": "Veikkaus Arena",
+    "city": "Helsinki",
+    "date": "2027-10-20T00:00:00",
+    "ticketUrl": "https://www.ticketmaster.fi/artist/dream-theater-lippuja/1212",
+    "eventUrl": "https://www.veikkausarena.fi/all-events/dream-theater-tickets-ae1784#2027-10-20",
+    "venueGenres": [
+      "metal"
+    ],
+    "id": 763,
+    "artists": [
+      "Dream Theater"
+    ],
+    "genres": [
       "metal"
     ]
   },

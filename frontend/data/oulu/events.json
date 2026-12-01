@@ -1011,6 +1011,34 @@
     ]
   },
   {
+    "artist": "VEACE-TOUR: Good boys, AB",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-02-13T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/veace-tour-good-boys-ab/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/veace-tour-good-boys-ab/",
+    "price": "26,00 €",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "AB"
+      },
+      {
+        "time": "22:00",
+        "name": "Good boys"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 84,
+    "artists": [
+      "Good boys",
+      "AB"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Uniklubi",
     "venue": "Toppila Klubi",
     "city": "Oulu",
@@ -1215,7 +1243,8 @@
     ],
     "genres": [
       "progressive rock"
-    ]
+    ],
+    "age": "K-18"
   },
   {
     "artist": "Ruusut + Vesta",
@@ -1333,6 +1362,29 @@
     ]
   },
   {
+    "artist": "Kuumaa",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-03-19T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/kuumaa/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/kuumaa/",
+    "price": "49,00 € | VIP 69,00 €",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "Kuumaa"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 85,
+    "artists": [
+      "Kuumaa"
+    ],
+    "genres": []
+  },
+  {
     "artist": "HUORA + LÄHIÖBOTOX + Saa Kiljua",
     "venue": "Tullisali",
     "city": "Oulu",
@@ -1358,6 +1410,29 @@
       "rock",
       "alternative"
     ]
+  },
+  {
+    "artist": "Kuumaa",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-03-20T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/kuumaa-2/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/kuumaa-2/",
+    "price": "49,00 € | VIP 69,00 €",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "Kuumaa"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 86,
+    "artists": [
+      "Kuumaa"
+    ],
+    "genres": []
   },
   {
     "artist": "louna0nline: starseed album tour",
@@ -1668,7 +1743,7 @@
     "venue": "Ouluhallin parkkialue (Rokki Raikaa)",
     "city": "Oulu",
     "date": "2027-07-02T00:00:00",
-    "ticketUrl": "https://www.lippu.fi/artist/rokki-raikaa/rokki-raikaa-oulu-2027-4182606/",
+    "ticketUrl": "https://www.lippu.fi/eventseries/name-4182606",
     "eventUrl": "https://rokkiraikaa.fi/oulu-2027/",
     "age": "K-18",
     "id": 45,
@@ -1719,7 +1794,31 @@
     "ticketUrl": "https://qstock.fi/",
     "eventUrl": "https://qstock.fi/#2027-07-30",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 81
+    "id": 81,
+    "artists": [
+      "Alesso",
+      "Anna Puu",
+      "Apulanta",
+      "Arppa 8-pack",
+      "Bee & Bee Street Band",
+      "Bizi",
+      "Blind Channel",
+      "Cledos",
+      "Haloo Helsinki!",
+      "Ida",
+      "louna0nline",
+      "Michael Monroe",
+      "Mirella",
+      "OLGA",
+      "Pariisin Kevät",
+      "Paris Jackson",
+      "Tehosekoitin",
+      "Turmion Kätilöt"
+    ],
+    "genres": [
+      "glam rock",
+      "hard rock"
+    ]
   },
   {
     "artist": "Qstock 2027: Alesso (SE), Anna Puu, Apulanta, Arppa 8-pack, Bee & Bee Street Band, Bizi, Blind Channel, Cledos, Haloo Helsinki!, Ida, louna0nline, Michael Monroe Plays Hanoi Rocks, Mirella, OLGA, Pariisin Kevät, Paris Jackson (US), Tehosekoitin, Turmion Kätilöt",
@@ -1729,6 +1828,30 @@
     "ticketUrl": "https://qstock.fi/",
     "eventUrl": "https://qstock.fi/#2027-07-31",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 82
+    "id": 82,
+    "artists": [
+      "Alesso",
+      "Anna Puu",
+      "Apulanta",
+      "Arppa 8-pack",
+      "Bee & Bee Street Band",
+      "Bizi",
+      "Blind Channel",
+      "Cledos",
+      "Haloo Helsinki!",
+      "Ida",
+      "louna0nline",
+      "Michael Monroe",
+      "Mirella",
+      "OLGA",
+      "Pariisin Kevät",
+      "Paris Jackson",
+      "Tehosekoitin",
+      "Turmion Kätilöt"
+    ],
+    "genres": [
+      "glam rock",
+      "hard rock"
+    ]
   }
 ]

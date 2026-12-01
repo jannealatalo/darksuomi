@@ -1,5 +1,277 @@
 [
   {
+    "day": "2026-12-02",
+    "gigs": [
+      {
+        "id": 754,
+        "city": "helsinki",
+        "artist": "Kuudesta Kymmeneen",
+        "venue": "Semifinal",
+        "place": "Helsinki",
+        "date": "2027-01-15T18:00:00",
+        "genres": [
+          "rock"
+        ]
+      },
+      {
+        "id": 760,
+        "city": "helsinki",
+        "artist": "MetalKULT: Assemble The Chariots + Enemies Everywhere + Omnivortex + Ashen Sky",
+        "venue": "KULT",
+        "place": "Helsinki",
+        "date": "2027-03-13T19:00:00",
+        "genres": [
+          "deathcore",
+          "symphonic deathcore",
+          "black metal"
+        ]
+      },
+      {
+        "id": 767,
+        "city": "helsinki",
+        "artist": "Pelle Miljoona & Pispala Punks, Vaavi",
+        "venue": "Korjaamo",
+        "place": "Helsinki",
+        "date": "2027-03-19T20:00:00",
+        "genres": [
+          "punk",
+          "punk rock",
+          "suomipunk"
+        ]
+      },
+      {
+        "id": 757,
+        "city": "helsinki",
+        "artist": "Visigoth Metal Fest: Finntroll, Midjungards, Folkrim, Bad Trick",
+        "venue": "On the Rocks",
+        "place": "Helsinki",
+        "date": "2027-03-20T19:00:00",
+        "genres": [
+          "metal"
+        ]
+      },
+      {
+        "id": 758,
+        "city": "helsinki",
+        "artist": "Steve ’n’ Seagulls",
+        "venue": "KULT",
+        "place": "Helsinki",
+        "date": "2027-04-16T19:00:00",
+        "genres": [
+          "viihde",
+          "indie"
+        ]
+      },
+      {
+        "id": 753,
+        "city": "helsinki",
+        "artist": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
+        "venue": "Tavastia Klubi",
+        "place": "Helsinki",
+        "date": "2027-05-29T00:00:00",
+        "genres": [
+          "melodic death metal",
+          "progressive metal",
+          "death metal"
+        ]
+      },
+      {
+        "id": 742,
+        "city": "helsinki",
+        "artist": "Teurastamo Festivaali 2027: Ruusut, Pariisin Kevät, Plutonium 74, Good Boys, Teksti-TV 666, Lala Salama, Marko Haavisto & Poutahaukat, Pambikallio, AB, fibi, Hissun Kissun",
+        "venue": "Teurastamo (Teurastamo Festivaali)",
+        "place": "Helsinki",
+        "date": "2027-06-12T14:00:00",
+        "genres": [
+          "electronic",
+          "synthpop",
+          "pop"
+        ]
+      },
+      {
+        "id": 120,
+        "city": "turku",
+        "artist": "Ruisrock 2027: Haloo Helsinki!, J. Karjalainen, Mirella, Zen Café, Cledos, Ida, louna0nline, MELO, MOMO",
+        "venue": "Ruissalo (Ruisrock)",
+        "place": "Turku",
+        "date": "2027-07-11T00:00:00",
+        "genres": [
+          "pop rock",
+          "rock",
+          "suomirock"
+        ]
+      },
+      {
+        "id": 263,
+        "city": "tampere",
+        "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
+        "venue": "Tammerfest",
+        "place": "Tampere",
+        "date": "2027-07-22T00:00:00",
+        "genres": [
+          "pop",
+          "rock",
+          "singer-songwriter"
+        ]
+      },
+      {
+        "id": 264,
+        "city": "tampere",
+        "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
+        "venue": "Tammerfest",
+        "place": "Tampere",
+        "date": "2027-07-23T00:00:00",
+        "genres": [
+          "pop",
+          "rock",
+          "singer-songwriter"
+        ]
+      },
+      {
+        "id": 265,
+        "city": "tampere",
+        "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
+        "venue": "Tammerfest",
+        "place": "Tampere",
+        "date": "2027-07-24T00:00:00",
+        "genres": [
+          "pop",
+          "rock",
+          "singer-songwriter"
+        ]
+      },
+      {
+        "id": 746,
+        "city": "helsinki",
+        "artist": "Kaivopuisto Blues 2027: TOTO (US), Hurts (UK), Kool & The Gang (US), Blues Royalty (US), D.K. Harrell (US), The Amy Winehouse Band (UK), SF-Blues (FI), Emilia Sisco & The Northern Lights (FI), Ina Forsman (FI)",
+        "venue": "Kaivopuisto (Kaivopuisto Blues)",
+        "place": "Helsinki",
+        "date": "2027-07-30T00:00:00",
+        "genres": [
+          "blues"
+        ]
+      },
+      {
+        "id": 748,
+        "city": "helsinki",
+        "artist": "Jytäkesä Go-Go 2027: Tehosekoitin, The Hellacopters (SE), Antti Autio, The Good The Bad and The Zugly (NO), The Courettes (DK), Death Hawks, Havukruunu, Tinyhawk & Bizzarro, Joku Iiris, Black Magic Six, Anal Thunder, Notkea Rotta Allstars, Jonna Tervomaa, Eläkeläiset, Aavikko, Amuri, Kohti Tuhoa, BaBa ZuLa (TR)",
+        "venue": "Suvilahti (Jytäkesä Go-Go)",
+        "place": "Helsinki",
+        "date": "2027-07-30T00:00:00",
+        "genres": [
+          "rock",
+          "suomirock",
+          "punk"
+        ]
+      },
+      {
+        "id": 81,
+        "city": "oulu",
+        "artist": "Qstock 2027: Alesso (SE), Anna Puu, Apulanta, Arppa 8-pack, Bee & Bee Street Band, Bizi, Blind Channel, Cledos, Haloo Helsinki!, Ida, louna0nline, Michael Monroe Plays Hanoi Rocks, Mirella, OLGA, Pariisin Kevät, Paris Jackson (US), Tehosekoitin, Turmion Kätilöt",
+        "venue": "Kuusisaari (Qstock)",
+        "place": "Oulu",
+        "date": "2027-07-30T00:00:00",
+        "genres": [
+          "glam rock",
+          "hard rock"
+        ]
+      },
+      {
+        "id": 747,
+        "city": "helsinki",
+        "artist": "Kaivopuisto Blues 2027: Santana (US), Rag’n’ Bone Man (UK), Erja Lyytinen (FI), Eagle-Eye Cherry (SE), Thorbjørn Risager & The Black Tornado (DK), Honey B & T-Bones (FI), Wentus Blues Band (FI), Emma Salokoski Duo (FI)",
+        "venue": "Kaivopuisto (Kaivopuisto Blues)",
+        "place": "Helsinki",
+        "date": "2027-07-31T00:00:00",
+        "genres": [
+          "blues",
+          "blues rock"
+        ]
+      },
+      {
+        "id": 749,
+        "city": "helsinki",
+        "artist": "Jytäkesä Go-Go 2027: Tehosekoitin, The Hellacopters (SE), Antti Autio, The Good The Bad and The Zugly (NO), The Courettes (DK), Death Hawks, Havukruunu, Tinyhawk & Bizzarro, Joku Iiris, Black Magic Six, Anal Thunder, Notkea Rotta Allstars, Jonna Tervomaa, Eläkeläiset, Aavikko, Amuri, Kohti Tuhoa, BaBa ZuLa (TR)",
+        "venue": "Suvilahti (Jytäkesä Go-Go)",
+        "place": "Helsinki",
+        "date": "2027-07-31T00:00:00",
+        "genres": [
+          "rock",
+          "suomirock",
+          "punk"
+        ]
+      },
+      {
+        "id": 82,
+        "city": "oulu",
+        "artist": "Qstock 2027: Alesso (SE), Anna Puu, Apulanta, Arppa 8-pack, Bee & Bee Street Band, Bizi, Blind Channel, Cledos, Haloo Helsinki!, Ida, louna0nline, Michael Monroe Plays Hanoi Rocks, Mirella, OLGA, Pariisin Kevät, Paris Jackson (US), Tehosekoitin, Turmion Kätilöt",
+        "venue": "Kuusisaari (Qstock)",
+        "place": "Oulu",
+        "date": "2027-07-31T00:00:00",
+        "genres": [
+          "glam rock",
+          "hard rock"
+        ]
+      },
+      {
+        "id": 743,
+        "city": "helsinki",
+        "artist": "Flow Festival 2027: The Strokes, Robyn, Massive Attack, Slayyyter, Tove Lo, Angine de Poitrine, Nia Archives, Tierra Whack, Alewya, The Womack Sisters, LTJ Bukem, Shy FX + Rage, Melo, emma & matilda, louna0nline, Good Boys, Glayden, Hopeasiivet",
+        "venue": "Suvilahti (Flow Festival)",
+        "place": "Helsinki",
+        "date": "2027-08-13T00:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "pop"
+        ]
+      },
+      {
+        "id": 744,
+        "city": "helsinki",
+        "artist": "Flow Festival 2027: The Strokes, Robyn, Massive Attack, Slayyyter, Tove Lo, Angine de Poitrine, Nia Archives, Tierra Whack, Alewya, The Womack Sisters, LTJ Bukem, Shy FX + Rage, Melo, emma & matilda, louna0nline, Good Boys, Glayden, Hopeasiivet",
+        "venue": "Suvilahti (Flow Festival)",
+        "place": "Helsinki",
+        "date": "2027-08-14T00:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "pop"
+        ]
+      },
+      {
+        "id": 745,
+        "city": "helsinki",
+        "artist": "Flow Festival 2027: The Strokes, Robyn, Massive Attack, Slayyyter, Tove Lo, Angine de Poitrine, Nia Archives, Tierra Whack, Alewya, The Womack Sisters, LTJ Bukem, Shy FX + Rage, Melo, emma & matilda, louna0nline, Good Boys, Glayden, Hopeasiivet",
+        "venue": "Suvilahti (Flow Festival)",
+        "place": "Helsinki",
+        "date": "2027-08-15T00:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "pop"
+        ]
+      },
+      {
+        "id": 763,
+        "city": "helsinki",
+        "artist": "Dream Theater",
+        "venue": "Veikkaus Arena",
+        "place": "Helsinki",
+        "date": "2027-10-20T00:00:00",
+        "genres": [
+          "metal"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 5,
+      "tampere": 5,
+      "oulu": 3,
+      "turku": 5
+    }
+  },
+  {
     "day": "2026-12-01",
     "gigs": [
       {

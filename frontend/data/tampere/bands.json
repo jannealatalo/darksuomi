@@ -51,14 +51,14 @@
       "suomirock"
     ],
     "display": "A.W. Yrjänä",
-    "eventIds": [
-      38
-    ],
     "mbid": null,
     "links": {
       "spotify": "https://open.spotify.com/artist/5AQHsalGnFAZsyS6xqe9vO"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      38
+    ]
   },
   "Aali": {
     "genres": [],
@@ -144,10 +144,6 @@
       "punk"
     ],
     "display": "Aino & Hajonneet",
-    "eventIds": [
-      8,
-      172
-    ],
     "mbid": "1db4f293-ba92-41aa-a59f-bca643dfd317",
     "links": {
       "bandcamp": "https://ainojahajonneet.bandcamp.com/",
@@ -160,7 +156,11 @@
       "lastfm": "https://www.last.fm/music/Aino+&+Hajonneet",
       "facebook": "https://www.facebook.com/ainojahajonneet"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      8,
+      172
+    ]
   },
   "Aivoproteesi": {
     "genres": [
@@ -225,12 +225,40 @@
       "soundcloud": "https://soundcloud.com/alcest-music",
       "tidal": "https://tidal.com/artist/3939495",
       "wikidata": "https://www.wikidata.org/wiki/Q1517060",
-      "youtube": "https://www.youtube.com/channel/UCiglljVztEd0FR315fA9dmQ"
+      "youtube": "https://www.youtube.com/channel/UCiglljVztEd0FR315fA9dmQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alcest"
     },
     "fetched": "2026-12-01",
     "eventIds": [
       254,
       255
+    ]
+  },
+  "Aliisa Syrjä": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Aliisa Syrjä",
+    "mbid": "2cf08034-54b2-4c26-ac89-78e3e75e58eb",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/13674865",
+      "spotify": "https://open.spotify.com/artist/22MRXgWTSxSeQG9NLCMezd",
+      "deezer": "https://www.deezer.com/artist/154238372",
+      "apple": "https://music.apple.com/gb/artist/1599971112",
+      "instagram": "https://www.instagram.com/aliisasyrja/",
+      "soundcloud": "https://soundcloud.com/aliisasyrja",
+      "tidal": "https://tidal.com/artist/29705806",
+      "wikidata": "https://www.wikidata.org/wiki/Q115632134",
+      "youtube": "https://www.youtube.com/channel/UCGRQcY-Ao6whf2v1dWP0zRg",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Aliisa_Syrj%C3%A4",
+      "genius": "https://genius.com/artists/Aliisa-syrja",
+      "tiktok": "https://www.tiktok.com/@aliisasyrja"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      263,
+      264,
+      265
     ]
   },
   "AMORPHIS": {
@@ -240,9 +268,6 @@
       "death metal"
     ],
     "display": "Amorphis",
-    "eventIds": [
-      78
-    ],
     "mbid": "efaefde1-e09b-4d49-9d8e-b1304d2ece8d",
     "links": {
       "discogs": "https://www.discogs.com/artist/113365",
@@ -266,7 +291,10 @@
       "tiktok": "https://www.tiktok.com/@amorphisband",
       "songkick": "https://www.songkick.com/artists/295968"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      78
+    ]
   },
   "Amorphis": {
     "genres": [
@@ -345,7 +373,8 @@
       "soundcloud": "https://soundcloud.com/anabstractillusion",
       "tidal": "https://tidal.com/artist/8033158",
       "wikidata": "https://www.wikidata.org/wiki/Q136995345",
-      "youtube": "https://www.youtube.com/channel/UCcRWEnVeL_E8SUYzpxekGyA"
+      "youtube": "https://www.youtube.com/channel/UCcRWEnVeL_E8SUYzpxekGyA",
+      "wikipedia": "https://en.wikipedia.org/wiki/An_Abstract_Illusion"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -395,9 +424,6 @@
       "singer-songwriter"
     ],
     "display": "Antti Autio",
-    "eventIds": [
-      33
-    ],
     "mbid": "bf6c9ae2-2c50-4c51-ab0d-89838bff2b93",
     "links": {
       "spotify": "https://open.spotify.com/artist/3KUc1iwMflU36B2qtCnt6n",
@@ -407,7 +433,10 @@
       "lastfm": "https://www.last.fm/music/Antti+Autio",
       "facebook": "https://www.facebook.com/anttiautiovirallinen"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      33
+    ]
   },
   "Antti Lötjönen": {
     "genres": [
@@ -501,9 +530,6 @@
       "8-bit"
     ],
     "display": "Arottenbit",
-    "eventIds": [
-      222
-    ],
     "mbid": "94eec095-65c7-43d5-9db0-58962e99c1c7",
     "links": {
       "bandcamp": "https://arottenbit2029.bandcamp.com/",
@@ -515,7 +541,10 @@
       "x": "https://twitter.com/arottenbit",
       "facebook": "https://www.facebook.com/arottenbit666"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      222
+    ]
   },
   "AS THE SUN FALLS": {
     "genres": [
@@ -548,9 +577,6 @@
       "political"
     ],
     "display": "Asa",
-    "eventIds": [
-      40
-    ],
     "mbid": "01aaa1b4-4b35-48a3-8a00-5d82591d93d1",
     "links": {
       "discogs": "https://www.discogs.com/artist/222365",
@@ -561,7 +587,10 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Asa_(rapper)",
       "x": "https://twitter.com/AsaMasa80"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      40
+    ]
   },
   "Assemble The Chariots": {
     "genres": [
@@ -610,15 +639,15 @@
   "Aukusti Koivisto": {
     "genres": [],
     "display": "Aukusti Koivisto",
-    "eventIds": [
-      145
-    ],
     "mbid": "eb06e899-77c4-43c5-ba6a-4d30fb2813ed",
     "links": {
       "discogs": "https://www.discogs.com/artist/4436969",
       "spotify": "https://open.spotify.com/artist/6g48J2z9sTnZY4XFlN52Nx"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      145
+    ]
   },
   "Ayno": {
     "genres": [
@@ -641,9 +670,6 @@
       "metalcore"
     ],
     "display": "Balance Breach",
-    "eventIds": [
-      49
-    ],
     "mbid": "7e1e1dcc-ade8-4cac-bb2a-2d80a61c8c89",
     "links": {
       "discogs": "https://www.discogs.com/artist/10745575",
@@ -666,7 +692,10 @@
       "tiktok": "https://www.tiktok.com/@balancebreach",
       "songkick": "https://www.songkick.com/artists/9842454"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      49
+    ]
   },
   "Benjamin": {
     "genres": [
@@ -715,9 +744,6 @@
       "alternative metal"
     ],
     "display": "Block of Flats",
-    "eventIds": [
-      56
-    ],
     "mbid": "4a2c8d5f-5830-4196-ba48-0603067014db",
     "links": {
       "bandcamp": "https://blockofflats.bandcamp.com/",
@@ -729,7 +755,10 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/Block_of_Flats",
       "facebook": "https://www.facebook.com/blockofflats"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      56
+    ]
   },
   "BLOODRED HOURGLASS": {
     "genres": [
@@ -767,9 +796,6 @@
       "stoner rock"
     ],
     "display": "Blues Pills",
-    "eventIds": [
-      4
-    ],
     "mbid": "5f982ce1-ede9-4949-b0b4-e65dcfae787e",
     "links": {
       "bandcamp": "https://bluespills.bandcamp.com/",
@@ -791,7 +817,10 @@
       "facebook": "https://www.facebook.com/BluesPills",
       "songkick": "https://www.songkick.com/artists/4934323"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      4
+    ]
   },
   "Bolt Cross": {
     "genres": [
@@ -813,9 +842,6 @@
       "viking metal"
     ],
     "display": "Brymir",
-    "eventIds": [
-      15
-    ],
     "mbid": "8b848759-779b-4069-bb5c-b4d2b725b4f8",
     "links": {
       "bandcamp": "https://brymir.bandcamp.com/",
@@ -839,7 +865,10 @@
       "facebook": "https://www.facebook.com/Brymir",
       "songkick": "https://www.songkick.com/artists/1966677"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      15
+    ]
   },
   "Charlie Hunter": {
     "genres": [
@@ -966,7 +995,8 @@
       "soundcloud": "https://soundcloud.com/cult-of-luna",
       "tidal": "https://tidal.com/artist/3616303",
       "wikidata": "https://www.wikidata.org/wiki/Q1143521",
-      "youtube": "https://www.youtube.com/channel/UCgXfedHrL3D7uxHX9oiYBbQ"
+      "youtube": "https://www.youtube.com/channel/UCgXfedHrL3D7uxHX9oiYBbQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Cult_of_Luna"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -1125,7 +1155,8 @@
       "apple": "https://music.apple.com/de/artist/363526020",
       "tidal": "https://tidal.com/artist/4479035",
       "wikidata": "https://www.wikidata.org/wiki/Q1197938",
-      "youtube": "https://www.youtube.com/channel/UCE5l5JqwS9t22B--KSW8HeA"
+      "youtube": "https://www.youtube.com/channel/UCE5l5JqwS9t22B--KSW8HeA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Der_Weg_einer_Freiheit"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -1299,9 +1330,6 @@
       "power metal"
     ],
     "display": "Dynazty",
-    "eventIds": [
-      66
-    ],
     "mbid": "34ed5c5f-24ca-4034-b9f7-1fa8e476d9be",
     "links": {
       "discogs": "https://www.discogs.com/artist/2673933",
@@ -1320,7 +1348,10 @@
       "facebook": "https://www.facebook.com/dynaztyband",
       "songkick": "https://www.songkick.com/artists/3891671"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      66
+    ]
   },
   "Dänkki Briha": {
     "genres": [
@@ -1367,9 +1398,6 @@
       "hardcore punk"
     ],
     "display": "ecotage",
-    "eventIds": [
-      81
-    ],
     "mbid": "fab25cd1-569f-4d30-b6a5-0d976fcbf977",
     "links": {
       "bandcamp": "https://ecotagehc.bandcamp.com/",
@@ -1377,7 +1405,10 @@
       "spotify": "https://open.spotify.com/artist/4Nd03QRzc520p0TNnialwa",
       "rateYourMusic": "https://rateyourmusic.com/artist/ecotage"
     },
-    "fetched": "2026-11-21"
+    "fetched": "2026-11-21",
+    "eventIds": [
+      81
+    ]
   },
   "Edicti": {
     "genres": [
@@ -1485,7 +1516,8 @@
       "soundcloud": "https://soundcloud.com/emmaruthrundleofficial",
       "tidal": "https://tidal.com/artist/5552323",
       "wikidata": "https://www.wikidata.org/wiki/Q17411149",
-      "youtube": "https://www.youtube.com/channel/UCMVknn-rYSi3yMugP-OY0Fg"
+      "youtube": "https://www.youtube.com/channel/UCMVknn-rYSi3yMugP-OY0Fg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Emma_Ruth_Rundle"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -1521,9 +1553,6 @@
       "pop"
     ],
     "display": "Erika Vikman",
-    "eventIds": [
-      39
-    ],
     "mbid": "18664f08-9700-4154-91cc-b7ac4e62da80",
     "links": {
       "discogs": "https://www.discogs.com/artist/4174619",
@@ -1543,7 +1572,10 @@
       "facebook": "https://www.facebook.com/100058083068487",
       "tiktok": "https://www.tiktok.com/@Erikavikmanofficial"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      39
+    ]
   },
   "Eva & Manu": {
     "genres": [
@@ -1782,14 +1814,14 @@
   "Frank Zappa Memorial Pancake Breakfast": {
     "genres": [],
     "display": "Frank Zappa Memorial Pancake Breakfast",
-    "eventIds": [
-      133
-    ],
     "mbid": "7c17d6ff-d157-417e-ab23-7bda514ffbfb",
     "links": {
       "facebook": "https://www.facebook.com/FrankZappaMemorialPancakeBreakfast"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      133
+    ]
   },
   "Fredrik Ljungkvist": {
     "genres": [
@@ -1851,9 +1883,6 @@
       "drone"
     ],
     "display": "Fulci",
-    "eventIds": [
-      222
-    ],
     "mbid": "aa299c3e-ba6d-46fc-99df-313ce341bc20",
     "links": {
       "bandcamp": "https://tropicalsun.bandcamp.com/",
@@ -1874,7 +1903,10 @@
       "tiktok": "https://www.tiktok.com/@fulcicult",
       "songkick": "https://www.songkick.com/artists/10141347"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      222
+    ]
   },
   "Garbagemen": {
     "genres": [
@@ -1936,11 +1968,28 @@
       "apple": "https://music.apple.com/fi/artist/1684772428",
       "tidal": "https://tidal.com/artist/6196380",
       "wikidata": "https://www.wikidata.org/wiki/Q131716530",
-      "youtube": "https://www.youtube.com/channel/UCWQb2X_kgRVcbfsR6ic3OzQ"
+      "youtube": "https://www.youtube.com/channel/UCWQb2X_kgRVcbfsR6ic3OzQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Goldielocks"
     },
     "fetched": "2026-12-01",
     "eventIds": [
       262
+    ]
+  },
+  "good boys": {
+    "genres": [
+      "hip hop",
+      "rap"
+    ],
+    "display": "Good Boys",
+    "mbid": "4167aaf0-c4ca-4f9f-806e-97f49868f362",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/481237",
+      "spotify": "https://open.spotify.com/artist/79hIs89TAEz3EhIuYAJ4bU"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      274
     ]
   },
   "Graveyard": {
@@ -1950,9 +1999,6 @@
       "hard rock"
     ],
     "display": "Graveyard",
-    "eventIds": [
-      4
-    ],
     "mbid": "4db1a745-6fd0-4801-9cce-99e88bf855e6",
     "links": {
       "bandcamp": "https://graveyard-sweden.bandcamp.com/",
@@ -1972,7 +2018,10 @@
       "facebook": "https://www.facebook.com/graveyardofficial",
       "songkick": "https://www.songkick.com/artists/468973"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      4
+    ]
   },
   "Graveyard Johnnys": {
     "genres": [
@@ -2017,24 +2066,6 @@
     "fetched": "2026-11-21",
     "eventIds": [
       81
-    ]
-  },
-  "GREEN KING": {
-    "genres": [
-      "heavy metal"
-    ],
-    "display": "Green King",
-    "mbid": "ed988a3b-4684-4169-b91f-9fc310196d9e",
-    "links": {
-      "bandcamp": "https://greenking.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/12391693",
-      "metalArchives": "https://www.metal-archives.com/bands/Green_King/3540454337",
-      "spotify": "https://open.spotify.com/artist/0vmy1xmiHus6DOw1Yl1zYh",
-      "facebook": "https://www.facebook.com/greenkingband"
-    },
-    "fetched": "2026-11-21",
-    "eventIds": [
-      197
     ]
   },
   "Greg Foat": {
@@ -2229,7 +2260,8 @@
       "soundcloud": "https://soundcloud.com/healthnoise",
       "tidal": "https://tidal.com/artist/3571162",
       "wikidata": "https://www.wikidata.org/wiki/Q656287",
-      "youtube": "https://www.youtube.com/channel/UCet0ZrYmw-V_hsGPb7KsiOQ"
+      "youtube": "https://www.youtube.com/channel/UCet0ZrYmw-V_hsGPb7KsiOQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Health_(band)"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -2350,10 +2382,6 @@
       "punk rock"
     ],
     "display": "Huora",
-    "eventIds": [
-      70,
-      227
-    ],
     "mbid": "fe93169c-f312-4771-ad9b-a06727dea862",
     "links": {
       "discogs": "https://www.discogs.com/artist/5646283",
@@ -2363,7 +2391,11 @@
       "x": "https://twitter.com/huora_official",
       "facebook": "https://www.facebook.com/Huoraofficial"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      70,
+      227
+    ]
   },
   "Häiriköt": {
     "genres": [
@@ -2371,10 +2403,6 @@
       "punk"
     ],
     "display": "Häiriköt",
-    "eventIds": [
-      9,
-      22
-    ],
     "mbid": "876c8724-e5a7-415b-be46-3a6331b6435e",
     "links": {
       "discogs": "https://www.discogs.com/artist/854341",
@@ -2384,7 +2412,11 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/H%C3%A4irik%C3%B6t",
       "rateYourMusic": "https://rateyourmusic.com/artist/hairikot"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      9,
+      22
+    ]
   },
   "Idän Voima": {
     "genres": [
@@ -2392,16 +2424,16 @@
       "progressive rock"
     ],
     "display": "Idän Voima",
-    "eventIds": [
-      141
-    ],
     "mbid": "1796ec53-c4db-4cd1-be82-94ac70d26597",
     "links": {
       "instagram": "https://www.instagram.com/idanvoima/",
       "spotify": "https://open.spotify.com/artist/4jSuniwjdnDiusdDsO6WwA",
       "facebook": "https://www.facebook.com/idanvoima"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      141
+    ]
   },
   "Igorrr": {
     "genres": [
@@ -2431,7 +2463,8 @@
       "soundcloud": "https://soundcloud.com/igorrr",
       "tidal": "https://tidal.com/artist/3949100",
       "wikidata": "https://www.wikidata.org/wiki/Q2486120",
-      "youtube": "https://www.youtube.com/channel/UC_3P0PpZrIhXLtV8kwsaC9Q"
+      "youtube": "https://www.youtube.com/channel/UC_3P0PpZrIhXLtV8kwsaC9Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Igorrr"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -2453,7 +2486,8 @@
       "facebook": "https://www.facebook.com/Ikinaface",
       "instagram": "https://www.instagram.com/ikinagram/",
       "wikidata": "https://www.wikidata.org/wiki/Q28792621",
-      "youtube": "https://www.youtube.com/channel/UCKe3rUEOIdStTIk-8Fwqnbg"
+      "youtube": "https://www.youtube.com/channel/UCKe3rUEOIdStTIk-8Fwqnbg",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Ikin%C3%A4"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -2549,9 +2583,6 @@
       "pop"
     ],
     "display": "Jaakko Kulta",
-    "eventIds": [
-      161
-    ],
     "mbid": "d02f581c-9441-44d4-b986-e44d0c20383f",
     "links": {
       "spotify": "https://open.spotify.com/artist/3yKaJcys5vfZv2nE2IURyO",
@@ -2559,7 +2590,10 @@
       "instagram": "https://www.instagram.com/jaakkokulta/",
       "tiktok": "https://www.tiktok.com/@jaakkokultah"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      161
+    ]
   },
   "jambo": {
     "genres": [
@@ -2699,9 +2733,6 @@
       "rock"
     ],
     "display": "Jonna Tervomaa",
-    "eventIds": [
-      155
-    ],
     "mbid": "f9da4391-d307-4a49-8fe0-5859a20735a0",
     "links": {
       "bandcamp": "https://jonnat.bandcamp.com/",
@@ -2715,7 +2746,10 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Jonna_Tervomaa",
       "facebook": "https://www.facebook.com/JonnaTervomaa"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      155
+    ]
   },
   "Joonas Leppänen": {
     "genres": [],
@@ -2774,9 +2808,6 @@
       "garage rock"
     ],
     "display": "Jukka Nousiainen",
-    "eventIds": [
-      48
-    ],
     "mbid": "0d84b7f2-186e-4bfa-9f38-c05f68fdd3e9",
     "links": {
       "discogs": "https://www.discogs.com/artist/1055573",
@@ -2784,7 +2815,10 @@
       "spotify": "https://open.spotify.com/artist/4caz6Vj1VQmQkDY7ABEhUn",
       "wikipedia": "https://fi.wikipedia.org/wiki/Jukka_Nousiainen"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      48
+    ]
   },
   "Julma Henri": {
     "genres": [
@@ -2873,9 +2907,6 @@
       "blackened death metal"
     ],
     "display": "Kanonenfieber",
-    "eventIds": [
-      24
-    ],
     "mbid": "b0016af8-3953-47ce-b865-475a770d7b17",
     "links": {
       "discogs": "https://www.discogs.com/artist/8833954",
@@ -2898,7 +2929,10 @@
       "tiktok": "https://www.tiktok.com/@kanonenfieber",
       "songkick": "https://www.songkick.com/artists/10203988"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      24
+    ]
   },
   "Karmanjakah": {
     "genres": [
@@ -3126,9 +3160,6 @@
       "hardcore punk"
     ],
     "display": "Kovaa Rasvaa",
-    "eventIds": [
-      81
-    ],
     "mbid": "9bfdf44f-f275-4528-b13f-09f76e852898",
     "links": {
       "bandcamp": "https://kovaarasvaa.bandcamp.com/",
@@ -3136,7 +3167,10 @@
       "spotify": "https://open.spotify.com/artist/7BcgBWAVeWM6uAqLvKu1yF",
       "facebook": "https://www.facebook.com/KovaaRasvaa"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      81
+    ]
   },
   "KRATTI": {
     "genres": [
@@ -3161,9 +3195,6 @@
       "progressive rock"
     ],
     "display": "Krypta",
-    "eventIds": [
-      52
-    ],
     "mbid": "7873ba71-f516-4632-8eeb-27fb0af25990",
     "links": {
       "bandcamp": "https://kryptayhtye.bandcamp.com/",
@@ -3174,7 +3205,10 @@
       "facebook": "https://www.facebook.com/krypta.yhtye",
       "tiktok": "https://www.tiktok.com/@krypta.yhtye"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      52
+    ]
   },
   "Kukkatalo": {
     "genres": [
@@ -3304,9 +3338,6 @@
       "iskelmä"
     ],
     "display": "Laura Voutilainen",
-    "eventIds": [
-      156
-    ],
     "mbid": "8b01cb99-95e6-4d21-a9f3-afa9570b5191",
     "links": {
       "discogs": "https://www.discogs.com/artist/1096179",
@@ -3322,7 +3353,10 @@
       "rateYourMusic": "https://rateyourmusic.com/artist/laura_voutilainen",
       "facebook": "https://www.facebook.com/LauraVoutilainenOfficial"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      156
+    ]
   },
   "Lee Rocker": {
     "genres": [
@@ -3496,7 +3530,8 @@
       "apple": "https://music.apple.com/de/artist/311618819",
       "tidal": "https://tidal.com/artist/3658977",
       "wikidata": "https://www.wikidata.org/wiki/Q557384",
-      "youtube": "https://www.youtube.com/channel/UC6qNRblTuI22Zeiwa6wQ5Kw"
+      "youtube": "https://www.youtube.com/channel/UC6qNRblTuI22Zeiwa6wQ5Kw",
+      "wikipedia": "https://en.wikipedia.org/wiki/Long_Distance_Calling_(band)"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -3543,9 +3578,6 @@
       "rap"
     ],
     "display": "louna0nline",
-    "eventIds": [
-      62
-    ],
     "mbid": "3d66dfc8-b1a2-4e24-81f5-cbdaf4ad6112",
     "links": {
       "spotify": "https://open.spotify.com/artist/363l8KbAMnNgWeNfH9m6Jy",
@@ -3554,7 +3586,10 @@
       "apple": "https://music.apple.com/fi/artist/1776178529",
       "tidal": "https://tidal.com/artist/51389763"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      62
+    ]
   },
   "Lubomyr Melnyk": {
     "genres": [
@@ -3657,9 +3692,6 @@
       "groove metal"
     ],
     "display": "LÄHIÖBOTOX",
-    "eventIds": [
-      70
-    ],
     "mbid": "6cd9bab1-a48f-432f-adc1-6a14f7761d43",
     "links": {
       "discogs": "https://www.discogs.com/artist/7347516",
@@ -3671,7 +3703,10 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/L%C3%A4hi%C3%B6botox",
       "facebook": "https://www.facebook.com/lahiobotox"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      70
+    ]
   },
   "Maa Ilmasta": {
     "genres": [
@@ -3687,6 +3722,35 @@
     "fetched": "2026-11-21",
     "eventIds": [
       141
+    ]
+  },
+  "Maija Vilkkumaa": {
+    "genres": [
+      "rock",
+      "singer-songwriter",
+      "pop"
+    ],
+    "display": "Maija Vilkkumaa",
+    "mbid": "5de56a0c-8860-4f7d-a819-51b8dd993ae6",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/524934",
+      "spotify": "https://open.spotify.com/artist/4LhCodjo3UFI0Bu0ZYuOP5",
+      "deezer": "https://www.deezer.com/artist/67091",
+      "homepage": "http://www.maijavilkkumaa.fi/",
+      "instagram": "https://www.instagram.com/maijavilkkumaa/",
+      "tidal": "https://tidal.com/artist/12064",
+      "wikidata": "https://www.wikidata.org/wiki/Q267644",
+      "wikipedia": "https://en.wikipedia.org/wiki/Maija_Vilkkumaa",
+      "lastfm": "https://www.last.fm/music/Maija+Vilkkumaa",
+      "rateYourMusic": "https://rateyourmusic.com/artist/maija_vilkkumaa",
+      "x": "https://twitter.com/maijavilkkumaa",
+      "facebook": "https://www.facebook.com/maijavilkkumaa"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      263,
+      264,
+      265
     ]
   },
   "MALAMUTE": {
@@ -3714,9 +3778,6 @@
       "hip hop"
     ],
     "display": "Mariska",
-    "eventIds": [
-      19
-    ],
     "mbid": "4a69da79-be66-41f8-83e5-dc3027a8d41b",
     "links": {
       "discogs": "https://www.discogs.com/artist/353298",
@@ -3731,7 +3792,10 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Mariska_(rapper)",
       "facebook": "https://www.facebook.com/mariskaofficial"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      19
+    ]
   },
   "Marjo Leinonen": {
     "genres": [
@@ -3761,9 +3825,6 @@
       "electronic"
     ],
     "display": "MASTER BOOT RECORD",
-    "eventIds": [
-      222
-    ],
     "mbid": "604dd351-5f3a-479f-b33a-615db3b2dcfb",
     "links": {
       "bandcamp": "https://masterbootrecord.bandcamp.com/",
@@ -3786,7 +3847,10 @@
       "tiktok": "https://www.tiktok.com/@master_boot_record",
       "songkick": "https://www.songkick.com/artists/9707659"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      222
+    ]
   },
   "Melankolia": {
     "genres": [
@@ -3813,9 +3877,6 @@
       "metalcore"
     ],
     "display": "Melrose avenue",
-    "eventIds": [
-      61
-    ],
     "mbid": "736ef674-df25-4757-9d6e-f2ca8482c3e5",
     "links": {
       "spotify": "https://open.spotify.com/artist/21VOqis8anMJTRx6GqI13b",
@@ -3828,7 +3889,10 @@
       "facebook": "https://www.facebook.com/melroseavenueband",
       "tiktok": "https://www.tiktok.com/@melroseavenue_"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      61
+    ]
   },
   "Meret": {
     "genres": [
@@ -3836,9 +3900,6 @@
       "rock progresivo"
     ],
     "display": "meret",
-    "eventIds": [
-      21
-    ],
     "mbid": "4e3189b8-d8c2-4383-ab0e-9d53bc0aaed0",
     "links": {
       "bandcamp": "https://meret.bandcamp.com/",
@@ -3850,24 +3911,9 @@
       "tidal": "https://tidal.com/artist/5052951",
       "facebook": "https://www.facebook.com/meretofficial"
     },
-    "fetched": "2026-11-19"
-  },
-  "METEOR VORTEX": {
-    "genres": [
-      "rock",
-      "psych rock",
-      "space rock"
-    ],
-    "display": "Meteor Vortex",
-    "mbid": "77afefe5-4199-44d9-949d-4d5c03f76290",
-    "links": {
-      "bandcamp": "https://meteorvortex.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/6812947",
-      "facebook": "https://www.facebook.com/MeteorVortex"
-    },
-    "fetched": "2026-11-21",
+    "fetched": "2026-11-19",
     "eventIds": [
-      197
+      21
     ]
   },
   "Micke Björklöf & Blue Strip": {
@@ -4063,7 +4109,10 @@
     },
     "fetched": "2026-11-24",
     "eventIds": [
-      230
+      230,
+      263,
+      264,
+      265
     ]
   },
   "Mimosa": {
@@ -4136,24 +4185,6 @@
       167
     ]
   },
-  "MONSTERNAUT": {
-    "genres": [
-      "stoner rock",
-      "stoner"
-    ],
-    "display": "Monsternaut",
-    "mbid": "1e6083b4-9145-46bb-8fc4-346db8956d19",
-    "links": {
-      "bandcamp": "https://monsternaut.bandcamp.com/",
-      "discogs": "https://www.discogs.com/artist/4340316",
-      "instagram": "https://www.instagram.com/monsternautband/",
-      "facebook": "https://www.facebook.com/Monsternaut"
-    },
-    "fetched": "2026-11-21",
-    "eventIds": [
-      198
-    ]
-  },
   "Moon Shot": {
     "genres": [
       "alternative rock",
@@ -4193,9 +4224,6 @@
       "rap"
     ],
     "display": "Mouhous",
-    "eventIds": [
-      67
-    ],
     "mbid": "472a0b69-bd5e-4b67-b3c5-33fc1b8b1366",
     "links": {
       "discogs": "https://www.discogs.com/artist/5859733",
@@ -4204,7 +4232,10 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/Mouhous_(yhtye)",
       "rateYourMusic": "https://rateyourmusic.com/artist/mouhous"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      67
+    ]
   },
   "Möyhy-Veikot": {
     "genres": [
@@ -4242,9 +4273,6 @@
       "pop"
     ],
     "display": "Nelli Matula",
-    "eventIds": [
-      18
-    ],
     "mbid": "b2980cb8-513d-496b-bb74-c5b99e725609",
     "links": {
       "discogs": "https://www.discogs.com/artist/5195388",
@@ -4257,7 +4285,10 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Nelli_Matula",
       "facebook": "https://www.facebook.com/nellimatulamusic"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      18
+    ]
   },
   "Nenerchy": {
     "genres": [
@@ -4286,9 +4317,6 @@
       "alternative metal"
     ],
     "display": "Never Obey Again",
-    "eventIds": [
-      49
-    ],
     "mbid": "66aa370c-12de-4f77-8a02-986c1619a52e",
     "links": {
       "discogs": "https://www.discogs.com/artist/13579417",
@@ -4301,7 +4329,10 @@
       "x": "https://twitter.com/NeverObeyAgain",
       "facebook": "https://www.facebook.com/neverobeyagain"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      49
+    ]
   },
   "New Age Doom": {
     "genres": [
@@ -4407,9 +4438,6 @@
       "rock"
     ],
     "display": "Noora Louhimo",
-    "eventIds": [
-      16
-    ],
     "mbid": "0265d648-8c3c-4b8e-a54d-2f9f41ae7a69",
     "links": {
       "discogs": "https://www.discogs.com/artist/3703099",
@@ -4424,7 +4452,10 @@
       "x": "https://twitter.com/nooralouhimo",
       "facebook": "https://www.facebook.com/nooralouhimoofficial"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      16
+    ]
   },
   "Nyrkkitappelu": {
     "genres": [
@@ -4491,7 +4522,10 @@
     },
     "fetched": "2026-11-24",
     "eventIds": [
-      25
+      25,
+      263,
+      264,
+      265
     ]
   },
   "OLGA": {
@@ -4571,16 +4605,16 @@
       "art pop"
     ],
     "display": "Orvokki",
-    "eventIds": [
-      150
-    ],
     "mbid": "d024bce3-b20d-4da6-948e-d0855f64ab79",
     "links": {
       "bandcamp": "https://orvokki.bandcamp.com/",
       "spotify": "https://open.spotify.com/artist/2hIwNfBlBynlhicFEDBk7e",
       "instagram": "https://www.instagram.com/orvokki128/"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      150
+    ]
   },
   "Pain of Salvation": {
     "genres": [
@@ -4607,7 +4641,8 @@
       "songkick": "https://www.songkick.com/artists/167079",
       "soundcloud": "https://soundcloud.com/pain-of-salvation",
       "tidal": "https://tidal.com/artist/3659742",
-      "wikidata": "https://www.wikidata.org/wiki/Q757386"
+      "wikidata": "https://www.wikidata.org/wiki/Q757386",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pain_of_Salvation"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -4709,14 +4744,14 @@
   "Pekka Laine & The Enchanted": {
     "genres": [],
     "display": "Pekka Laine & The Enchanted",
-    "eventIds": [
-      55
-    ],
     "mbid": "bf538ce0-cd7a-44c5-ad60-7a88c9a06e99",
     "links": {
       "facebook": "https://www.facebook.com/pekkalainemusic"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      55
+    ]
   },
   "Pekka Tapani": {
     "genres": [],
@@ -4756,9 +4791,6 @@
       "rock"
     ],
     "display": "Penniless",
-    "eventIds": [
-      135
-    ],
     "mbid": "af954ef9-433f-493a-8091-16090c00b327",
     "links": {
       "discogs": "https://www.discogs.com/artist/533830",
@@ -4768,7 +4800,10 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Penniless_(band)",
       "facebook": "https://www.facebook.com/pages/Penniless/334843230808"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      135
+    ]
   },
   "Pesso": {
     "genres": [
@@ -4776,9 +4811,6 @@
       "indie"
     ],
     "display": "Pesso",
-    "eventIds": [
-      164
-    ],
     "mbid": "8e736d5c-78f0-4a68-a6f8-425dadcb3ead",
     "links": {
       "discogs": "https://www.discogs.com/artist/372198",
@@ -4786,20 +4818,54 @@
       "instagram": "https://www.instagram.com/mcpesso/",
       "facebook": "https://www.facebook.com/mcpesso"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      164
+    ]
+  },
+  "Pete Parkkonen": {
+    "genres": [
+      "rock",
+      "idols",
+      "grunge"
+    ],
+    "display": "Pete Parkkonen",
+    "mbid": "23ed5677-44df-44ec-813a-24324996a96d",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1798769",
+      "spotify": "https://open.spotify.com/artist/7zX44fpv6srJt3HfBv0GCn",
+      "deezer": "https://www.deezer.com/artist/153286",
+      "lastfm": "https://www.last.fm/music/Pete%20Parkkonen",
+      "genius": "https://genius.com/artists/Pete-parkkonen",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pete_parkkonen",
+      "x": "https://twitter.com/peteparkkonen",
+      "facebook": "https://www.facebook.com/PeteParkkonenOfficial",
+      "instagram": "https://www.instagram.com/peteparkkonen/",
+      "songkick": "https://www.songkick.com/artists/3720136",
+      "tidal": "https://tidal.com/artist/3558042",
+      "wikidata": "https://www.wikidata.org/wiki/Q15304393",
+      "youtube": "https://www.youtube.com/user/PeteParkkonenVEVO",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pete_Parkkonen"
+    },
+    "fetched": "2026-12-02",
+    "eventIds": [
+      263,
+      264,
+      265
+    ]
   },
   "Pihalla": {
     "genres": [],
     "display": "Pihalla",
-    "eventIds": [
-      142
-    ],
     "mbid": "c7ff8807-7eb6-47d2-890c-72ac77fe19b7",
     "links": {
       "homepage": "https://www.team.fi/artist/pihalla/",
       "spotify": "https://open.spotify.com/artist/292JyZtx8shEK2YEacPHS5"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      142
+    ]
   },
   "Pihlaja": {
     "genres": [
@@ -4887,7 +4953,8 @@
       "soundcloud": "https://soundcloud.com/plini",
       "tidal": "https://tidal.com/artist/6723134",
       "wikidata": "https://www.wikidata.org/wiki/Q56303103",
-      "youtube": "https://www.youtube.com/channel/UC-MEgsEcEkbSuPWpu4a-PzQ"
+      "youtube": "https://www.youtube.com/channel/UC-MEgsEcEkbSuPWpu4a-PzQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Plini"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -4915,12 +4982,12 @@
   "Pohjola Heavy Jazz Group": {
     "genres": [],
     "display": "Pohjola Heavy Jazz Group",
-    "eventIds": [
-      82
-    ],
     "mbid": "b58b1e3a-2074-426f-b3dc-31a880df90ef",
     "links": {},
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      82
+    ]
   },
   "Pojat": {
     "genres": [
@@ -4988,7 +5055,10 @@
     },
     "fetched": "2026-11-21",
     "eventIds": [
-      44
+      44,
+      263,
+      264,
+      265
     ]
   },
   "PORTION BOYS": {
@@ -5022,12 +5092,12 @@
       "psychedelic"
     ],
     "display": "Pretty",
-    "eventIds": [
-      51
-    ],
     "mbid": null,
     "links": {},
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      51
+    ]
   },
   "Pridian": {
     "genres": [
@@ -5036,14 +5106,14 @@
       "industrial metal"
     ],
     "display": "Pridian",
-    "eventIds": [
-      15
-    ],
     "mbid": "e518cb84-fe6a-4938-b6bb-deaa5c8309d3",
     "links": {
       "spotify": "https://open.spotify.com/artist/6j9qQhHkmEilFly1bGSvpN"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      15
+    ]
   },
   "Pussy Riot": {
     "genres": [
@@ -5051,9 +5121,6 @@
       "riot grrrl"
     ],
     "display": "Pussy Riot",
-    "eventIds": [
-      153
-    ],
     "mbid": "631e3bc5-428a-432b-87f7-5d357a007fc0",
     "links": {
       "bandcamp": "https://pussyriot.bandcamp.com/",
@@ -5073,7 +5140,10 @@
       "x": "https://twitter.com/pussyrrriot",
       "facebook": "https://www.facebook.com/wearepussyriot"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      153
+    ]
   },
   "Puuluup": {
     "genres": [
@@ -5134,9 +5204,6 @@
       "sludge metal"
     ],
     "display": "radien",
-    "eventIds": [
-      101
-    ],
     "mbid": "5d775853-b5cc-4b86-8c0c-06127c577cb6",
     "links": {
       "bandcamp": "https://radien.bandcamp.com/",
@@ -5146,7 +5213,10 @@
       "spotify": "https://open.spotify.com/artist/5DLktzlhXK4yTPSA7CD862",
       "facebook": "https://www.facebook.com/radienband"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      101
+    ]
   },
   "Radio Supernova": {
     "genres": [
@@ -5155,16 +5225,16 @@
       "indie rock"
     ],
     "display": "Radio Supernova",
-    "eventIds": [
-      137
-    ],
     "mbid": "78328af3-4af9-435f-90be-a8b24610e445",
     "links": {
       "bandcamp": "https://radiosupernova.bandcamp.com/",
       "spotify": "https://open.spotify.com/artist/7qQvJxz9c9UhruJdxMSdtx",
       "facebook": "https://www.facebook.com/mansegaze"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      137
+    ]
   },
   "Radiopuhelimet": {
     "genres": [
@@ -5192,9 +5262,6 @@
       "heavy metal"
     ],
     "display": "Raskasta Joulua",
-    "eventIds": [
-      186
-    ],
     "mbid": "79bb3aa2-48db-4acb-8d91-efeae08a3287",
     "links": {
       "discogs": "https://www.discogs.com/artist/7527074",
@@ -5209,20 +5276,23 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Raskasta_Joulua",
       "facebook": "https://www.facebook.com/raskastajoulua"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      186
+    ]
   },
   "Raswaa koneeseen vol. 2!": {
     "genres": [],
     "display": "Raswaa koneeseen vol. 2!",
-    "eventIds": [
-      130,
-      131
-    ],
     "mbid": "189650bb-79b4-410e-ae64-dfeb361d952c",
     "links": {
       "facebook": "https://www.facebook.com/raswaakoneeseen"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      130,
+      131
+    ]
   },
   "Riistetyt": {
     "genres": [
@@ -5251,9 +5321,6 @@
       "metalcore"
     ],
     "display": "Rise to Fall",
-    "eventIds": [
-      21
-    ],
     "mbid": "b7ab4cda-a738-487c-964f-815b10175109",
     "links": {
       "bandcamp": "https://risetofall.bandcamp.com/",
@@ -5269,7 +5336,10 @@
       "x": "https://twitter.com/_rise_to_fall_",
       "facebook": "https://www.facebook.com/pages/Rise-to-Fall/52692111603"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      21
+    ]
   },
   "ROB COFFINSHAKER": {
     "genres": [
@@ -5294,9 +5364,6 @@
       "soul"
     ],
     "display": "Robert Finley",
-    "eventIds": [
-      71
-    ],
     "mbid": "30c56507-1f30-4d60-b056-66d432e472de",
     "links": {
       "bandcamp": "https://robertfinley.bandcamp.com/",
@@ -5310,7 +5377,10 @@
       "x": "https://twitter.com/therobertfinley",
       "songkick": "https://www.songkick.com/artists/9528754"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      71
+    ]
   },
   "Rock Siltanen Group": {
     "genres": [
@@ -5394,9 +5464,6 @@
       "pop"
     ],
     "display": "Ruusut",
-    "eventIds": [
-      14
-    ],
     "mbid": "5d3ae248-fd34-4caf-b6a6-e0bba5be6488",
     "links": {
       "discogs": "https://www.discogs.com/artist/6675083",
@@ -5411,7 +5478,10 @@
       "x": "https://twitter.com/ruusut555",
       "facebook": "https://www.facebook.com/ruusut555"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      14
+    ]
   },
   "Räjäyttäjät": {
     "genres": [
@@ -5605,9 +5675,6 @@
       "post-hardcore"
     ],
     "display": "Siamese",
-    "eventIds": [
-      79
-    ],
     "mbid": "4d4760b1-f4de-4792-b63d-895e3f8163ad",
     "links": {
       "bandcamp": "https://siamese.bandcamp.com/",
@@ -5629,7 +5696,10 @@
       "tiktok": "https://www.tiktok.com/@siamese_band",
       "songkick": "https://www.songkick.com/artists/3961361"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      79
+    ]
   },
   "Sibyl Vane": {
     "genres": [
@@ -5669,9 +5739,6 @@
       "brutal deathcore"
     ],
     "display": "Signs of the Swarm",
-    "eventIds": [
-      223
-    ],
     "mbid": "cdeefae7-b8e2-4972-8730-4611013837de",
     "links": {
       "bandcamp": "https://signsoftheswarm.bandcamp.com/",
@@ -5695,16 +5762,16 @@
       "tiktok": "https://www.tiktok.com/@signsoftheswarmofficial",
       "songkick": "https://www.songkick.com/artists/8769199"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      223
+    ]
   },
   "Silence The Echo": {
     "genres": [
       "metalcore"
     ],
     "display": "Silence the Echo",
-    "eventIds": [
-      49
-    ],
     "mbid": "95b3842d-3cd9-42b6-8d44-739683fe7b5a",
     "links": {
       "spotify": "https://open.spotify.com/artist/2EuebfbkzYI5uKw6CfMpyT",
@@ -5713,21 +5780,24 @@
       "tidal": "https://tidal.com/artist/52020527",
       "youtube": "https://www.youtube.com/channel/UCzZlxR_p9t3WVkZRV3H1fvw"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      49
+    ]
   },
   "Sir Elwood Duo": {
     "genres": [],
     "display": "Sir Elwood Duo",
-    "eventIds": [
-      169
-    ],
     "mbid": "306ca435-5fbe-402d-9a76-24f22323ce15",
     "links": {
       "homepage": "http://www.sirelwood.net/",
       "wikidata": "https://www.wikidata.org/wiki/Q137872",
       "wikipedia": "https://en.wikipedia.org/wiki/Sir_Elwoodin_hiljaiset_v%C3%A4rit"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      169
+    ]
   },
   "Sisar": {
     "genres": [
@@ -5736,12 +5806,12 @@
       "doomgaze"
     ],
     "display": "Sisar",
-    "eventIds": [
-      108
-    ],
     "mbid": null,
     "links": {},
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      108
+    ]
   },
   "Skyjoggers": {
     "genres": [
@@ -5789,7 +5859,8 @@
       "apple": "https://music.apple.com/be/artist/1235181300",
       "tidal": "https://tidal.com/artist/8757741",
       "wikidata": "https://www.wikidata.org/wiki/Q122850417",
-      "youtube": "https://www.youtube.com/channel/UC24RZLzqN8LpkcjMIxme4Xg"
+      "youtube": "https://www.youtube.com/channel/UC24RZLzqN8LpkcjMIxme4Xg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slow_Crush"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -5880,9 +5951,6 @@
       "alternative rock"
     ],
     "display": "St. Aurora",
-    "eventIds": [
-      30
-    ],
     "mbid": "89f5d157-a30f-4603-81dc-cd9c06189445",
     "links": {
       "spotify": "https://open.spotify.com/artist/3XNz0XuBEJMMnMIrGoYbRY",
@@ -5893,7 +5961,10 @@
       "youtube": "https://www.youtube.com/channel/UCP5IclHbdob5T7w0bHLKoFQ",
       "facebook": "https://www.facebook.com/saintauroraband"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      30
+    ]
   },
   "Stam1na": {
     "genres": [
@@ -5955,9 +6026,6 @@
       "rap"
     ],
     "display": "Stepa",
-    "eventIds": [
-      163
-    ],
     "mbid": "9991917b-7938-4b5d-b588-89753966508d",
     "links": {
       "discogs": "https://www.discogs.com/artist/793283",
@@ -5968,7 +6036,10 @@
       "wikipedia": "https://fi.wikipedia.org/wiki/Stepa",
       "rateYourMusic": "https://rateyourmusic.com/artist/stepa_f1"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      163
+    ]
   },
   "Stig": {
     "genres": [
@@ -6028,9 +6099,6 @@
       "heavy metal"
     ],
     "display": "Stratovarius",
-    "eventIds": [
-      227
-    ],
     "mbid": "c3d6fdd5-67c5-453e-87e3-d17a00a52879",
     "links": {
       "discogs": "https://www.discogs.com/artist/324356",
@@ -6053,7 +6121,10 @@
       "facebook": "https://www.facebook.com/stratovarius",
       "songkick": "https://www.songkick.com/artists/15275"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      227
+    ]
   },
   "Striker": {
     "genres": [
@@ -6337,13 +6408,13 @@
       "female fronted metal"
     ],
     "display": "Tarja Turunen",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-11-19",
     "eventIds": [
       64,
       227
-    ],
-    "mbid": null,
-    "links": {},
-    "fetched": "2026-11-19"
+    ]
   },
   "The 69 Eyes": {
     "genres": [
@@ -6351,9 +6422,6 @@
       "gothic metal"
     ],
     "display": "The 69 Eyes",
-    "eventIds": [
-      227
-    ],
     "mbid": "ba1384a7-8b0e-4ea6-bf0c-f1ec17a06d14",
     "links": {
       "discogs": "https://www.discogs.com/artist/177625",
@@ -6372,7 +6440,10 @@
       "facebook": "https://www.facebook.com/the69eyes",
       "songkick": "https://www.songkick.com/artists/200745"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      227
+    ]
   },
   "The Beat From Palookaville": {
     "genres": [
@@ -6409,9 +6480,6 @@
       "death metal"
     ],
     "display": "The Halo Effect",
-    "eventIds": [
-      72
-    ],
     "mbid": "4e6e78c6-160f-4e2b-8b25-3227a4ec677f",
     "links": {
       "bandcamp": "https://thehaloeffectse.bandcamp.com/",
@@ -6435,7 +6503,10 @@
       "facebook": "https://www.facebook.com/thehaloeffectse",
       "songkick": "https://www.songkick.com/artists/227670"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      72
+    ]
   },
   "The Mystic Revelation of Teppo Repo": {
     "genres": [
@@ -6460,9 +6531,6 @@
       "art rock"
     ],
     "display": "The Pineapple Thief",
-    "eventIds": [
-      23
-    ],
     "mbid": "e8f55abb-a6d5-4e5f-81b4-14f9cc320519",
     "links": {
       "discogs": "https://www.discogs.com/artist/1158584",
@@ -6484,7 +6552,10 @@
       "facebook": "https://www.facebook.com/thepineapplethief",
       "songkick": "https://www.songkick.com/artists/335046"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      23
+    ]
   },
   "Throat": {
     "genres": [
@@ -6515,9 +6586,6 @@
       "melodic metal"
     ],
     "display": "Timo Kotipelto",
-    "eventIds": [
-      50
-    ],
     "mbid": "fec82413-8cb6-4b7d-8986-33e91f2066fc",
     "links": {
       "discogs": "https://www.discogs.com/artist/329142",
@@ -6531,7 +6599,10 @@
       "wikipedia": "https://en.wikipedia.org/wiki/Timo_Kotipelto",
       "facebook": "https://www.facebook.com/officialkotipelto"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      50
+    ]
   },
   "Tinyhawk & Bizzarro": {
     "genres": [
@@ -6713,9 +6784,6 @@
       "metal"
     ],
     "display": "Turmion Kätilöt",
-    "eventIds": [
-      59
-    ],
     "mbid": "10b7cfe3-a99b-49b3-91ed-b0efb7b32371",
     "links": {
       "discogs": "https://www.discogs.com/artist/339414",
@@ -6733,7 +6801,10 @@
       "facebook": "https://www.facebook.com/turmionkatilot",
       "songkick": "https://www.songkick.com/artists/944060"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      59
+    ]
   },
   "U.D.O": {
     "genres": [
@@ -6761,7 +6832,8 @@
       "apple": "https://music.apple.com/de/artist/530051897",
       "tidal": "https://tidal.com/artist/2567",
       "wikidata": "https://www.wikidata.org/wiki/Q277352",
-      "youtube": "https://www.youtube.com/channel/UCdqWEuyMXDLBd13Xbgm68Tw"
+      "youtube": "https://www.youtube.com/channel/UCdqWEuyMXDLBd13Xbgm68Tw",
+      "wikipedia": "https://en.wikipedia.org/wiki/U.D.O."
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -6924,6 +6996,34 @@
       112
     ]
   },
+  "Vesala": {
+    "genres": [
+      "finnish pop",
+      "pop"
+    ],
+    "display": "Vesala",
+    "mbid": "15507f7d-3210-45a5-90bb-b5bd9fac27b9",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4750907",
+      "spotify": "https://open.spotify.com/artist/0ge5v4dBR9hnYhzEkproFC",
+      "deezer": "https://www.deezer.com/artist/8570962",
+      "homepage": "http://www.vesala.la/",
+      "instagram": "https://www.instagram.com/vesalaofficial/",
+      "apple": "https://music.apple.com/fi/artist/1049803181",
+      "tidal": "https://tidal.com/artist/4015880",
+      "wikidata": "https://www.wikidata.org/wiki/Q1050947",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paula_Vesala",
+      "lastfm": "https://www.last.fm/music/+noredirect/Vesala",
+      "genius": "https://genius.com/artists/Vesala",
+      "rateYourMusic": "https://rateyourmusic.com/artist/paula-vesala",
+      "x": "https://twitter.com/paulavesala",
+      "facebook": "https://www.facebook.com/100044251548300"
+    },
+    "fetched": "2026-11-23",
+    "eventIds": [
+      273
+    ]
+  },
   "Vesta": {
     "genres": [
       "pop",
@@ -6947,9 +7047,6 @@
       "pop"
     ],
     "display": "Vesterinen yhtyeineen",
-    "eventIds": [
-      76
-    ],
     "mbid": "b91290c6-5677-4d53-9c32-5b00a634fb73",
     "links": {
       "discogs": "https://www.discogs.com/artist/1790234",
@@ -6963,7 +7060,10 @@
       "facebook": "https://www.facebook.com/VesterinenYhtyeineen",
       "songkick": "https://www.songkick.com/artists/2593716"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      76
+    ]
   },
   "Ville Ahonen": {
     "genres": [],
@@ -7038,9 +7138,6 @@
       "rock"
     ],
     "display": "Von Hertzen Brothers",
-    "eventIds": [
-      58
-    ],
     "mbid": "298c6d13-4757-437d-a3a6-07d0b3255e5b",
     "links": {
       "discogs": "https://www.discogs.com/artist/395648",
@@ -7062,7 +7159,10 @@
       "facebook": "https://www.facebook.com/vonhertzenbrothersofficial",
       "songkick": "https://www.songkick.com/artists/489396"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      58
+    ]
   },
   "Vulkan": {
     "genres": [
@@ -7108,7 +7208,8 @@
       "instagram": "https://www.instagram.com/welostthesea/",
       "tidal": "https://tidal.com/artist/5893814",
       "wikidata": "https://www.wikidata.org/wiki/Q50082918",
-      "youtube": "https://www.youtube.com/channel/UCcFnz2KuNSlIcRAgRgu7SgQ"
+      "youtube": "https://www.youtube.com/channel/UCcFnz2KuNSlIcRAgRgu7SgQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/We_Lost_the_Sea"
     },
     "fetched": "2026-12-01",
     "eventIds": [
@@ -7169,9 +7270,6 @@
       "brutal deathcore"
     ],
     "display": "Whitechapel",
-    "eventIds": [
-      13
-    ],
     "mbid": "56ba013c-610e-4d9b-98ed-c2ccff977a9e",
     "links": {
       "bandcamp": "https://whitechapelmetal.bandcamp.com/",
@@ -7196,7 +7294,10 @@
       "tiktok": "https://www.tiktok.com/@whitechapelmusic",
       "songkick": "https://www.songkick.com/artists/93920"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      13
+    ]
   },
   "Witchcraft": {
     "genres": [
@@ -7218,16 +7319,16 @@
   "Wolfmen": {
     "genres": [],
     "display": "Wolfmen",
-    "eventIds": [
-      100
-    ],
     "mbid": "99b1597f-f042-4001-95a9-45a85c1a7475",
     "links": {
       "discogs": "https://www.discogs.com/artist/842068",
       "wikidata": "https://www.wikidata.org/wiki/Q5489477",
       "wikipedia": "https://fi.wikipedia.org/wiki/Wolfmen"
     },
-    "fetched": "2026-11-20"
+    "fetched": "2026-11-20",
+    "eventIds": [
+      100
+    ]
   },
   "WOLFRAM": {
     "genres": [
@@ -7250,9 +7351,6 @@
       "post-rock"
     ],
     "display": "Wyatt E.",
-    "eventIds": [
-      101
-    ],
     "mbid": "3432cfdf-9d9a-4e0f-b561-2e6882db84da",
     "links": {
       "bandcamp": "https://wyattdoom.bandcamp.com/",
@@ -7269,7 +7367,10 @@
       "facebook": "https://www.facebook.com/Wyattdoom",
       "songkick": "https://www.songkick.com/artists/8814644"
     },
-    "fetched": "2026-11-19"
+    "fetched": "2026-11-19",
+    "eventIds": [
+      101
+    ]
   },
   "Ylva Haru": {
     "genres": [
