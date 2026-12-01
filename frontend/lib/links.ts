@@ -18,6 +18,7 @@ export const VENUE_LINKS: Record<string, string> = {
   "Ratina (Blockfest)": "https://blockfest.fi/",
   "Kuusisaari (Qstock)": "https://qstock.fi/",
   "Suvilahti (Flow Festival)": "https://www.flowfestival.com/en/",
+  "Suvilahti (Jytäkesä Go-Go)": "https://jytakesagogo.com/",
   "Teurastamo (Teurastamo Festivaali)": "https://teurastamofestivaali.fi/",
   "Nordis (Hellsinki Metal Festival)": "https://hellsinkimetalfestival.fi/",
   Korjaamo: "https://korjaamo.fi/tapahtumat/",

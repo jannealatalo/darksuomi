@@ -77,9 +77,13 @@ FESTIVALS: list[dict] = [
 
     # Read from their own sites.
     {"key": "steelfest", "name": "Steelfest", "city": "Hyvinkää", "place": "Villatehdas",
-     "site": "https://steelfest.fi/pages/steelfest-2027", "instagram": "steelfestofficial"},
+     "site": "https://steelfest.fi/pages/steelfest-2027", "instagram": "steelfestofficial",
+     # One text block of paragraphs: band names in capitals, set notes in
+     # normal case, then the visitor info from "AT THE FESTIVAL" on.
+     "caps_lines": ("https://steelfest.fi/pages/steelfest-2027", "div.x-rte p", "AT THE FESTIVAL")},
     {"key": "nummirock", "name": "Nummirock", "city": "Kauhajoki", "place": "Nummijärvi",
-     "site": "https://nummirock.fi/", "instagram": "nummirock"},
+     "site": "https://nummirock.fi/", "instagram": "nummirock",
+     "acts": ("https://nummirock.fi/", "ul.bandilogot_container_img li img[alt]")},
     {"key": "provinssi", "name": "Provinssi", "city": "Seinäjoki", "place": "Törnävä",
      "site": "https://www.provinssi.fi/", "instagram": "provinssi",
      "acts": ("https://www.provinssi.fi/", ".artist-card__title")},
@@ -108,7 +112,26 @@ FESTIVALS: list[dict] = [
      "site": "https://kuopiorock.fi/", "instagram": "kuopiorock",
      "acts": ("https://kuopiorock.fi/ohjelma/", ".artist-title h3")},
     {"key": "kaaos", "name": "Kaaos Festival", "city": "Vaasa", "place": "Vaskiluoto",
-     "site": "https://kaaosfestival.fi/", "instagram": "kaaosfestival"},
+     "site": "https://kaaosfestival.fi/", "instagram": "kaaosfestival",
+     # The site shows the acts only as logo images, so the line-up is typed in
+     # from the announcements (13 of 20 by 27.10.2026). The nightly run warns
+     # when the site's logo count no longer matches, i.e. new acts are out.
+     "known_acts": ["Tarja", "Soilwork", "Blaze Bayley", "Marko Hietala", "Old Man's Child",
+                    "Scar Symmetry", "Smash Into Pieces", "The Unguided", "Fimbul Winter",
+                    "Black Spikes", "Zero Nine", "Lillmåns", "Numento"],
+     "logos": r"/uploads/\d{4}/\d{2}/logo-[a-z][a-z0-9]*"},
+    {"key": "jytakesa", "name": "Jytäkesä Go-Go", "city": "Helsinki", "place": "Suvilahti",
+     "site": "https://jytakesagogo.com/", "instagram": "jytakesagogo", "store": None,
+     "venue": "Suvilahti (Jytäkesä Go-Go)", "dates": ("2027-07-30", "2027-07-31"),
+     "tickets": "https://www.tiketti.fi/jytakesa-go-go-2027-suvilahti-helsinki-lippuja/119733",
+     # The artist page lags behind the news (8 of the 19 acts on 1.12.2026),
+     # so the announced acts are typed in and the site's are added on top.
+     "acts": ("https://jytakesagogo.com/artistit/", "img[alt*=artistiprofiilikuva]"),
+     "known_acts": ["Tehosekoitin", "The Hellacopters (SE)", "Antti Autio",
+                    "The Good The Bad and The Zugly (NO)", "The Courettes (DK)", "Death Hawks",
+                    "Havukruunu", "Tinyhawk & Bizzarro", "Joku Iiris", "Black Magic Six",
+                    "Anal Thunder", "Notkea Rotta Allstars", "Jonna Tervomaa", "Eläkeläiset",
+                    "Aavikko", "Amuri", "Kohti Tuhoa", "BaBa ZuLa (TR)"]},
     {"key": "kaivopuistoblues", "name": "Kaivopuisto Blues", "city": "Helsinki",
      "place": "Kaivopuisto", "site": "https://kaivopuistoblues.fi/",
      "instagram": "kaivopuistoblues", "store": None, "venue": "Kaivopuisto (Kaivopuisto Blues)",
@@ -139,7 +162,10 @@ def soup(url: str) -> BeautifulSoup:
 
 
 def text(el) -> str:
-    return " ".join(el.get_text(" ").split())
+    # A logo image counts by its alt text (Nummirock's band logos).
+    raw = el.get("alt", "") if el.name == "img" else el.get_text(" ")
+    raw = re.sub(r",\s*\S+\s+artistiprofiilikuva\.?\s*$", "", raw)  # Jytäkesä's alt texts
+    return " ".join(raw.split())
 
 
 def site_dates(page: BeautifulSoup) -> list[date] | None:
@@ -213,6 +239,26 @@ def scrape(fest: dict) -> dict | None:
             if day and found:
                 by_day[day.isoformat()] = found
             acts += [a for a in found if a not in acts]
+    elif "caps_lines" in fest:
+        url, selector, stop = fest["caps_lines"]
+        lines = []
+        for el in soup(url).select(selector):
+            line = text(el)
+            if line.startswith(stop):
+                break
+            if line and line == line.upper() and '"' not in line and not line.startswith("STEELFEST"):
+                lines.append(el)
+        acts = names(lines)
+    if "known_acts" in fest:
+        # Acts from the announcements first, then any the site has on top.
+        bare = lambda a: re.sub(r"\s*\([A-Z]{2,3}\)$", "", a).casefold()  # "X (DK)" = "X"
+        known = {bare(a) for a in fest["known_acts"]}
+        acts = list(fest["known_acts"]) + [a for a in acts if bare(a) not in known]
+        if "logos" in fest:
+            seen = set(re.findall(fest["logos"], str(soup(fest["site"]))))
+            if len(seen) != len(fest["known_acts"]):
+                print(f"  ! {fest['name']}: the site has {len(seen)} act logos but known_acts has "
+                      f"{len(fest['known_acts'])} – update the list in festivals.py")
     return {"days": [d.isoformat() for d in days], "acts": acts,
             "byDay": by_day if by_day and all(by_day.get(d.isoformat()) for d in days) else None}
 

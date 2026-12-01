@@ -4,4 +4,6 @@ export const SITE_URL = "https://www.darksuomi.fi";
 /** Where people can reach us (footer, privacy page, "nothing found"). */
 export const CONTACT_EMAIL = "jamesturhapuro@gmail.com";
 export const INSTAGRAM_URL = "https://www.instagram.com/darksuomievents/";
+/** The DarkSuomi Spotify profile (playlists and recommended bands). */
+export const SPOTIFY_URL = "https://open.spotify.com/user/31vmaj6xh2psoxsxfuackpxjhmce";
 export const DISCORD_INVITE = "https://discord.gg/HyUWk9JCqH";

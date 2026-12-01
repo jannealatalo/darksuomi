@@ -64,6 +64,7 @@ VENUE_INSTAGRAM = {
     "G Livelab": "glivelabhelsinki", "Tiivistämö": "tiivistamo",
     "Suvilahti (Tuska)": "tuskafestival",
     "Suvilahti (Flow Festival)": "flowfestivalhelsinki",
+    "Suvilahti (Jytäkesä Go-Go)": "jytakesagogo",
     "Kaivopuisto (Kaivopuisto Blues)": "kaivopuistoblues",
     "Teurastamo (Teurastamo Festivaali)": "teurastamofestivaali", "Tulisuudelma": "tulisuudelma",
     "Nordis (Hellsinki Metal Festival)": "hellsinkimetalfestival", "Ääniwalli": "aaniwalli",

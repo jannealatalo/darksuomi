@@ -31,6 +31,7 @@ import { useRotating } from "../lib/useRotating";
 import { InstallButton } from "./AppShell";
 import { CITIES, HIDDEN_CITIES, cityInfo, type CityKey } from "../lib/cities";
 import { matchesSearch } from "../lib/search";
+import { INSTAGRAM_URL, SPOTIFY_URL } from "../lib/site";
 import NoHits from "./NoHits";
 import SearchBox from "./SearchBox";
 import NoCookies from "./NoCookies";
@@ -290,6 +291,14 @@ export default function GigCalendar({
                   Subscribe to daily updates
                 </Link>
                 <InstallButton className={NAV_BUTTON} />
+                <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={NAV_BUTTON}
+                  title="Dark Suomi on Instagram: the week's gigs every Monday">
+                  Instagram ↗
+                </a>
+                <a href={SPOTIFY_URL} target="_blank" rel="noopener noreferrer" className={NAV_BUTTON}
+                  title="Dark Suomi on Spotify: setlist and Weedian playlists">
+                  Spotify ↗
+                </a>
               </span>
               <span className="flex flex-wrap items-center gap-1.5 mt-2 text-xs">
                 <span className="text-gray-500 mr-0.5">City:</span>
