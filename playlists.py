@@ -236,8 +236,8 @@ def main() -> int:
                                  event["venue"], when)
             description = (
                 f"Expected setlist for {event['artist']} at {event['venue']}, "
-                f"{event['city']} on {when}, based on recent setlist.fm setlists. "
-                f"Updated nightly by darksuomi.fi"
+                f"{event['city']} on {when}, based on recent setlist.fm setlists, "
+                f"refreshed weekly by darksuomi.fi"
             )[:300]
             digest = hashlib.sha1(("\n".join(uris) + name + description).encode()).hexdigest()
 
