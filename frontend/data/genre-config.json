@@ -369,6 +369,14 @@
       ],
       "mbid": "36bceadf-9a98-4f1c-b730-3edebb02e774",
       "note": "UK doom band, not the German audio drama"
+    },
+    "ARES": {
+      "genres": [
+        "rap",
+        "hip hop",
+        "suomirap"
+      ],
+      "note": "Finnish rapper (Emma 2026 rap and newcomer); Last.fm mixed in a melodic death metal band of the same name"
     }
   },
   "genreFilters": [
