@@ -29,7 +29,8 @@ export default function BandDirectory({ bands }: { bands: Band[] }) {
           b.genres.some((g) => g.includes(q)) ||
           [...b.gigs, ...(b.lastGig ? [b.lastGig] : [])].some((g) =>
             g.cityName.toLocaleLowerCase("fi").includes(q)
-          )
+          ) ||
+          b.festivals.some((f) => `${f.name} ${f.city}`.toLocaleLowerCase("fi").includes(q))
       )
     : bands;
 
@@ -110,7 +111,7 @@ function BandRow({ band }: { band: Band }) {
             </Link>
           </span>
         ))}
-        {band.gigs.length === 0 && band.lastGig && (
+        {band.gigs.length === 0 && band.lastGig && band.festivals.every((f) => f.past) && (
           <span className="text-gray-500">
             Last gig {shortDate(band.lastGig.date)}
             {band.lastGig.date.slice(0, 4)}{" "}
@@ -119,6 +120,22 @@ function BandRow({ band }: { band: Band }) {
           </span>
         )}
       </p>
+
+      {band.festivals.length > 0 && (
+        <p className="text-sm text-gray-300">
+          {band.festivals.map((f, i) => (
+            <span key={f.key}>
+              {i > 0 && <span className="text-gray-600"> · </span>}
+              <Link href={`/festivals#${f.key}`} className={f.past ? "text-gray-500 hover:text-gray-300" : "hover:text-white"}>
+                {f.past ? "Played " : "🎪 "}
+                <span className={f.past ? "" : "font-semibold text-amber-200"}>{f.name}</span>{" "}
+                {f.when}
+                {f.city !== "Helsinki" && <span className="text-gray-400">, {f.city}</span>}
+              </Link>
+            </span>
+          ))}
+        </p>
+      )}
 
       {band.release && (
         <p className="text-sm text-gray-300">

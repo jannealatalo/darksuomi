@@ -18,9 +18,15 @@ export type Festival = {
   note?: string | null;
   /** When the line-up last changed (ISO date). */
   lineupChanged: string;
+  /** Over: shown under "Already happened" until the next edition is out. */
+  past?: boolean;
 };
 
-export const FESTIVALS = (data as { updated: string; festivals: Festival[] }).festivals;
+const ALL = (data as { updated: string; festivals: Festival[] }).festivals;
+/** Coming up, in date order. */
+export const FESTIVALS = ALL.filter((f) => !f.past);
+/** Already over, most recent first. */
+export const PAST_FESTIVALS = ALL.filter((f) => f.past).reverse();
 export const FESTIVALS_UPDATED = (data as { updated: string }).updated;
 
 const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];

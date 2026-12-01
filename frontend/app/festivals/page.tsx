@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
-  FESTIVALS, FESTIVALS_UPDATED, type Festival, dayLabel, festivalDates, festivalsByMonth, fiDate,
+  FESTIVALS, FESTIVALS_UPDATED, PAST_FESTIVALS, type Festival, dayLabel, festivalDates,
+  festivalsByMonth, fiDate,
 } from "../../lib/festivals";
 import { CONTACT_EMAIL, DISCORD_INVITE, INSTAGRAM_URL } from "../../lib/site";
 import SiteFooter from "../SiteFooter";
@@ -39,14 +40,16 @@ function Lineup({ f }: { f: Festival }) {
 
 function FestivalCard({ f }: { f: Festival }) {
   return (
-    <li id={f.key} className="fest-card scroll-mt-4 rounded-xl p-4 space-y-3">
+    <li id={f.key} className={`fest-card scroll-mt-4 rounded-xl p-4 space-y-3${f.past ? " fest-past" : ""}`}>
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h3 className="text-xl font-bold text-gray-100">{f.name}</h3>
         <span className="fest-colour text-sm font-semibold tabular-nums">{festivalDates(f.days)}</span>
       </div>
       <p className="text-sm text-gray-400">
         {f.city} · {f.place}
-        {f.acts.length > 0 && <span className="text-gray-600"> · {f.acts.length} acts so far</span>}
+        {f.acts.length > 0 && (
+          <span className="text-gray-600"> · {f.acts.length} {f.past ? "acts" : "acts so far"}</span>
+        )}
       </p>
       <Lineup f={f} />
       {f.note && <p className="text-xs text-gray-500">{f.note}</p>}
@@ -60,7 +63,9 @@ function FestivalCard({ f }: { f: Festival }) {
             Instagram ↗
           </a>
         )}
-        <span className="text-gray-600 text-xs self-center">line-up updated {fiDate(f.lineupChanged)}</span>
+        {!f.past && (
+          <span className="text-gray-600 text-xs self-center">line-up updated {fiDate(f.lineupChanged)}</span>
+        )}
       </p>
     </li>
   );
@@ -115,6 +120,21 @@ export default function FestivalsPage() {
             </ul>
           </section>
         ))}
+        {PAST_FESTIVALS.length > 0 && (
+          <details className="mb-10" style={{ "--fest-colour": "#9ca3af" } as React.CSSProperties}>
+            <summary className="cursor-pointer text-sm font-black tracking-[0.25em] uppercase text-gray-400 hover:text-gray-200 mb-3">
+              Already happened ({PAST_FESTIVALS.length})
+            </summary>
+            <p className="text-sm text-gray-400 mb-4">
+              Who played, until each festival announces its next edition. Setlists from the
+              Helsinki, Tampere, Turku and Oulu ones are under{" "}
+              <Link href="/past" className={LINK}>Past gigs &amp; setlists</Link>.
+            </p>
+            <ul className="space-y-4">
+              {PAST_FESTIVALS.map((f) => <FestivalCard key={f.key} f={f} />)}
+            </ul>
+          </details>
+        )}
         <SiteFooter />
       </div>
     </main>

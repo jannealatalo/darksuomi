@@ -658,12 +658,39 @@ def is_generic_christmas_show(event: dict, config: dict) -> bool:
     return (bool(CHRISTMAS_TITLE.search(title)) and not CHRISTMAS_COMEDY_TITLE.search(title)
             and "stand-up" not in genres and not shown_by_default(genres, config))
 
+def tag_festivals(refresh: bool = False) -> int:
+    """Each /festivals act through the same lookup as a gig's bands, so the
+    festival's "artists" are the names the band directory knows them by
+    (bands.py lists those that Last.fm or MusicBrainz recognise)."""
+    path = DATA_DIR / "festivals.json"
+    data = load_json(path, {"festivals": []})
+    cache = load_json(CACHE_FILE, {})
+    overrides = load_json(CONFIG_FILE, {}).get("artistOverrides", {})
+    for fest in data["festivals"]:
+        artists: list[str] = []
+        for act in fest.get("acts", []):
+            names, _tags = gig_tags(act, cache, overrides, refresh)
+            artists += [n for n in names if n not in artists]
+        fest["artists"] = artists
+    save_json(CACHE_FILE, dict(sorted(cache.items(), key=lambda kv: kv[0].casefold())))
+    save_json(path, data)
+    known = sum(1 for f in data["festivals"] for n in f["artists"]
+                if cache.get(n, {}).get("source") in ("lastfm", "musicbrainz"))
+    print(f"✓ Festival acts looked up: {known} known to Last.fm / MusicBrainz")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--refresh", action="store_true", help="re-fetch all artists")
     parser.add_argument("--report", action="store_true", help="print genre counts and exit")
     parser.add_argument("--city", help="tampere / oulu / turku: that site's events.json")
+    parser.add_argument("--festivals", action="store_true",
+                        help="look up /festivals acts (for the band directory) and exit")
     args = parser.parse_args()
+
+    if args.festivals:
+        return tag_festivals(args.refresh)
 
     from eventstore import events_file
     events_path = events_file(args.city)

@@ -2,6 +2,8 @@ import bandData from "../data/bands.json";
 import ouluBandData from "../data/oulu/bands.json";
 import tampereBandData from "../data/tampere/bands.json";
 import turkuBandData from "../data/turku/bands.json";
+import festivalBandData from "../data/festival-bands.json";
+import { FESTIVALS, PAST_FESTIVALS, festivalDates } from "./festivals";
 import type { CityKey } from "./cities";
 import { CITIES } from "./cities";
 import { getAllEvents, getEvents } from "./events";
@@ -15,6 +17,8 @@ type BandEntry = {
   display?: string;
   genres?: string[];
   eventIds?: number[];
+  /** festival-bands.json: the /festivals keys the band plays at. */
+  festivals?: string[];
   links?: Partial<Record<LinkKind, string>>;
 };
 
@@ -29,6 +33,11 @@ const BANDS_BY_CITY: Record<CityKey, Record<string, BandEntry>> = {
 /** The one band directory, for every city. */
 export const BANDS_PATH = "/bands";
 
+/** A festival on /festivals the band plays (or played) at. */
+export type BandFestival = {
+  key: string; name: string; city: string; when: string; past: boolean; days: string[];
+};
+
 /** An upcoming gig in the directory, with its city's gig list. */
 export type BandGig = Event & { gigsPath: string; cityName: string };
 
@@ -39,6 +48,8 @@ export type Band = {
   gigs: BandGig[];
   /** The latest past gig, shown when there are no upcoming ones. */
   lastGig?: BandGig;
+  /** Festivals on /festivals, coming up first. */
+  festivals: BandFestival[];
   /** Newest album/EP from the release radar (recent or announced). */
   release?: { title: string; type: string; date: string; url?: string; upcoming: boolean };
 };
@@ -87,7 +98,7 @@ export function getBands(): Band[] {
       const slug = bandSlug(name);
       const known = bands.get(slug);
       if (!known) {
-        bands.set(slug, { name, genres: b.genres ?? [], links: { ...b.links }, gigs, lastGig });
+        bands.set(slug, { name, genres: b.genres ?? [], links: { ...b.links }, gigs, lastGig, festivals: [] });
         continue;
       }
       if (lastGig && (!known.lastGig || lastGig.date > known.lastGig.date)) known.lastGig = lastGig;
@@ -96,6 +107,37 @@ export function getBands(): Band[] {
       const ids = new Set(known.gigs.map((g) => `${g.gigsPath}${g.id}`));
       known.gigs.push(...gigs.filter((g) => !ids.has(`${g.gigsPath}${g.id}`)));
     }
+  }
+  // Festival line-ups: bands from Steelfest, Provinssi… that have no gig in
+  // the city lists get an entry of their own.
+  const festivalsByKey = new Map([...FESTIVALS, ...PAST_FESTIVALS].map((f) => [f.key, f]));
+  for (const [key, b] of Object.entries(festivalBandData as Record<string, BandEntry>)) {
+    const festivals = (b.festivals ?? [])
+      .map((k) => festivalsByKey.get(k))
+      .filter((f) => f !== undefined)
+      .map((f) => ({
+        key: f.key, name: f.name, city: f.city, when: festivalDates(f.days), past: Boolean(f.past), days: f.days,
+      }))
+      .sort((x, y) => Number(x.past) - Number(y.past));
+    if (festivals.length === 0) continue;
+    const name = b.display || key;
+    const slug = bandSlug(name);
+    const known = bands.get(slug);
+    if (!known) {
+      bands.set(slug, { name, genres: b.genres ?? [], links: { ...b.links }, gigs: [], festivals });
+      continue;
+    }
+    known.links = { ...b.links, ...known.links };
+    if (known.genres.length === 0) known.genres = b.genres ?? [];
+    // A festival day already in a city gig list (Tuska, Hellsinki…) is shown
+    // as that gig; the festival line would only repeat it.
+    const asGig = (f: BandFestival) =>
+      [...known.gigs, ...(known.lastGig ? [known.lastGig] : [])].some(
+        (g) => g.cityName === f.city && f.days.includes(g.date.slice(0, 10))
+      );
+    known.festivals.push(
+      ...festivals.filter((f) => !asGig(f) && !known.festivals.some((k) => k.key === f.key))
+    );
   }
   const releases = latestReleaseByBand();
   return [...bands.values()]

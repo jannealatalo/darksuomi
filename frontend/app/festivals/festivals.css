@@ -62,6 +62,7 @@
   border-left: 4px solid var(--fest-colour);
   backdrop-filter: blur(4px);
 }
+.festival-page .fest-past { opacity: 0.7; }
 .festival-page .fest-colour { color: var(--fest-colour); }
 .festival-page .fest-chip {
   border: 1px solid rgba(255, 255, 255, 0.15);

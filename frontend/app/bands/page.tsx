@@ -31,8 +31,9 @@ export default function BandsPage() {
         <header className="mb-4 space-y-1">
           <h1 className="text-3xl font-bold text-gray-100">Bands</h1>
           <p className="text-sm text-gray-400">
-            {bands.length} bands that have gigs in Helsinki, Espoo, Tampere, Oulu and Turku, with
-            their upcoming gigs (or, when there are none, their latest one). Links
+            {bands.length} bands that have gigs in Helsinki, Espoo, Tampere, Oulu and Turku or
+            play a <Link href="/festivals" className="text-purple-400 hover:text-purple-300">festival</Link> in
+            Finland, with their upcoming gigs (or, when there are none, their latest one). Links
             come from MusicBrainz and Spotify; where none is known, a search link is shown
             instead.
           </p>

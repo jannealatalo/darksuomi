@@ -11,6 +11,8 @@ exact-name artist search in the Dark Suomi Spotify app fills it in (capped
 per run, shares that app's limit with playlists.py). Links that are still
 missing are shown on the site as search links instead.
 
+Bands on /festivals are in it too (frontend/data/festival-bands.json, with
+the festivals' keys): genres.py --festivals has looked their names up.
 Comedy, DJ and "entertainment" bills, and names nobody recognises, are left
 out. Results: frontend/data/bands.json for Helsinki and
 frontend/data/<city>/bands.json for the city sites (Tampere, Oulu, Turku). One run
@@ -41,6 +43,10 @@ DATA_DIR = ROOT / "frontend" / "data"
 ARTISTS_FILE = DATA_DIR / "artists.json"
 CONFIG_FILE = DATA_DIR / "genre-config.json"
 CITY_KEYS = ("helsinki", "tampere", "oulu", "turku")
+# /festivals acts get directory entries too (with the festival's key instead
+# of gig ids), so the bands of Steelfest or Provinssi are in the directory.
+FESTIVALS_FILE = DATA_DIR / "festivals.json"
+FESTIVAL_BANDS_FILE = DATA_DIR / "festival-bands.json"
 
 
 def bands_file(city: str) -> Path:
@@ -244,6 +250,11 @@ class _CaseInsensitive(dict):
         return self._folded.get(name.casefold(), default)
 
 
+def strip(entry: dict) -> dict:
+    """A band's looked-up data without the per-file gig ids / festival keys."""
+    return {k: v for k, v in entry.items() if k not in ("eventIds", "festivals")}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--refresh", action="store_true", help="re-check every band")
@@ -267,6 +278,15 @@ def main() -> int:
         wanted_by_city[city] = city_wanted
         old_by_city[city] = load_json(bands_file(city), {})
 
+    # Festival acts: genres.py --festivals put the looked-up names in "artists".
+    festival_wanted: dict[str, list[str]] = {}
+    for fest in load_json(FESTIVALS_FILE, {}).get("festivals", []):
+        for name in fest.get("artists") or []:
+            known = genre_cache.get(name, {}).get("source") in ("lastfm", "musicbrainz")
+            if known or name in overrides:
+                festival_wanted.setdefault(name, []).append(fest["key"])
+    old_by_city["festivals"] = load_json(FESTIVAL_BANDS_FILE, {})
+
     # Look each band up once: the freshest earlier result from any city.
     old: dict[str, dict] = {}
     for city_old in old_by_city.values():
@@ -274,7 +294,7 @@ def main() -> int:
             if entry.get("fetched", "") > old.get(name, {}).get("fetched", ""):
                 old[name] = entry
     wanted: dict[str, list[int]] = {}
-    for city_wanted in wanted_by_city.values():
+    for city_wanted in [*wanted_by_city.values(), festival_wanted]:
         for name in city_wanted:
             wanted.setdefault(name, [])
 
@@ -336,12 +356,16 @@ def main() -> int:
             print(f"  ! Wikipedia lookup failed: {e}")
         # Each city's file: its own bands, with its own gig ids.
         for city, city_wanted in wanted_by_city.items():
-            city_bands = {name: {**bands[name], "eventIds": sorted(set(ids))}
+            city_bands = {name: {**strip(bands[name]), "eventIds": sorted(set(ids))}
                           for name, ids in city_wanted.items() if name in bands}
             path = bands_file(city)
             path.parent.mkdir(parents=True, exist_ok=True)
             save_json(path, dict(sorted(city_bands.items(), key=lambda kv: kv[0].casefold())))
             print(f"  {city}: {len(city_bands)} bands")
+        fest_bands = {name: {**strip(bands[name]), "festivals": sorted(set(keys))}
+                      for name, keys in festival_wanted.items() if name in bands}
+        save_json(FESTIVAL_BANDS_FILE, dict(sorted(fest_bands.items(), key=lambda kv: kv[0].casefold())))
+        print(f"  festivals: {len(fest_bands)} bands")
 
     with_links = sum(1 for b in bands.values() if b.get("links"))
     print(f"✓ {len(bands)} bands ({with_links} with links), {looked_up} looked up, "

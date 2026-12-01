@@ -240,6 +240,14 @@ jobs:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
         run: python genres.py
 
+      - name: Look up festival acts (band directory)
+        # The /festivals line-ups through the same artist lookup as gigs;
+        # bands.py below lists the ones it recognises in the directory.
+        continue-on-error: true
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+        run: python genres.py --festivals
+
       - name: Stand-up shows for Itse Keksityt Vitsit (/standup)
         # Comedy from the venue scrapes above, Korjaamo's stand-up category
         # and the Helsinki/Espoo event APIs -> data/standup/events.json.

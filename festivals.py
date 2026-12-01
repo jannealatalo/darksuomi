@@ -16,8 +16,9 @@ how to read its dates and line-up. Two kinds:
     days into that city's gig list, like the festivals with their own scraper.
     A site that doesn't list acts yet still shows with its dates and links.
 
-A festival whose dates are past is dropped from the page; one whose site
-fails keeps its last known entry. The exit code is 1 when any site failed
+A festival that is over stays on the page under "Already happened" (with
+"past": true) until its next edition has dates, or for PAST_KEPT_DAYS at most;
+one whose site fails keeps its last known entry. The exit code is 1 when any site failed
 (the nightly health report lists it), after saving the rest.
 
 Usage:
@@ -395,6 +396,18 @@ def gig_days(fest: dict, found: dict) -> list[dict]:
     return out
 
 
+PAST_KEPT_DAYS = 330  # a finished festival stays at most this long (next one's usually out)
+
+
+def recently_over(fest: dict, today: str) -> bool:
+    """Ended, but recently enough to show under "Already happened" (and with
+    a line-up to show: SaariHelvetti's site still has 2026's bare dates)."""
+    if not fest.get("days") or not fest.get("acts") or fest["days"][-1] >= today:
+        return False
+    ended = date.fromisoformat(fest["days"][-1])
+    return (date.fromisoformat(today) - ended).days <= PAST_KEPT_DAYS
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--only", help="one festival key, for testing (saves nothing)")
@@ -414,13 +427,19 @@ def main() -> int:
             print(f"✗ {fest['name']}: {e}")
             failed.append(fest["name"])
             prev = old.get(fest["key"])
-            if prev and prev["days"][-1] >= today:
-                out.append(prev)  # keep the last known entry
-            continue
-        if not found or found["days"][-1] < today:
-            print(f"- {fest['name']}: no upcoming dates on the site yet")
+            if prev and (prev["days"][-1] >= today or recently_over(prev, today)):
+                out.append(prev | {"past": prev["days"][-1] < today})  # the last known entry
             continue
         prev = old.get(fest["key"], {})
+        if not found and recently_over(prev, today):
+            # Over, and the site (or gig list) no longer has it: the last
+            # edition stays under "Already happened" until the next one's out.
+            out.append(prev | {"past": True})
+            print(f"- {fest['name']}: over, kept under Already happened")
+            continue
+        if not found or (found["days"][-1] < today and not recently_over(found, today)):
+            print(f"- {fest['name']}: no upcoming dates on the site yet")
+            continue
         entry = {
             "key": fest["key"], "name": fest["name"], "city": fest["city"],
             "place": fest["place"], "days": found["days"], "acts": found["acts"],
@@ -430,12 +449,14 @@ def main() -> int:
             "note": found.get("note") or fest.get("note"),
             "lineupChanged": (prev.get("lineupChanged") if prev.get("acts") == found["acts"]
                               and prev.get("byDay") == found["byDay"] else today),
+            # The site still shows the edition that just ended.
+            "past": found["days"][-1] < today,
         }
         out.append(entry)
         split = "per day" if found["byDay"] else "no day split"
         print(f"✓ {fest['name']} {found['days'][0]}–{found['days'][-1][5:]}: "
-              f"{len(found['acts'])} acts ({split})")
-        if "venue" in fest and found["acts"] and not args.only:
+              f"{len(found['acts'])} acts ({split})" + (" – over" if entry["past"] else ""))
+        if "venue" in fest and found["acts"] and not entry["past"] and not args.only:
             events = load_events(fest.get("store"))
             added = merge(gig_days(fest, found), events)
             save_events(events, fest.get("store"))
