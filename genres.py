@@ -619,7 +619,11 @@ def pick_genres(event: dict, artist_tags: list[str]) -> list[str]:
       3. the venue's own category for this gig (venueGenres)
       4. a DJ/disco title (checked late: band gigs often have DJs after)
       5. the venue's general default (venueDefault, e.g. a rock bar)
+    A scraper's fixedGenres beat all of these (Flow Festival is listed by
+    default, whatever its mostly pop acts' tags say).
     """
+    if event.get("fixedGenres"):  # set by a scraper to keep a festival shown
+        return list(event["fixedGenres"])
     venue_cats = event.get("venueGenres") or []
     title = event["artist"]
     if "dj" in venue_cats:

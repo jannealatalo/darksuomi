@@ -34,7 +34,8 @@ def events_file(city: str | None = None) -> Path:
 # Fields a venue scraper may refresh on an already-known gig.
 REFRESHED_FIELDS = ("date", "ticketUrl", "eventUrl", "venue", "venueGenres",
                     "venueDefault", "price",
-                    "doors", "starts", "age", "schedule", "detailsFetched", "note")
+                    "doors", "starts", "age", "schedule", "detailsFetched", "note",
+                    "fixedGenres")
 
 
 # Hand-made line-ups for gigs whose listing gives only an event name and

@@ -10,7 +10,8 @@ split is out, every act sits in one section with id -1; each festival day
 then becomes one gig titled "Flow Festival 2027: Act, Act, ..." listing every
 act, with a note saying so. When sections with other ids appear, the scraper
 says so in the log: the day split needs a code change once its format is
-known (as for Ankea Festival).
+known (as for Ankea Festival). The gigs carry fixedGenres, so they're
+shown by default whatever the acts' tags say.
 
 Two page fetches a night.
 
@@ -102,6 +103,9 @@ def main() -> int:
         "ticketUrl": TICKETS,
         "eventUrl": f"{SITE}#{day.isoformat()}",
         "note": NOTE,
+        # Listed by default on request, though the acts are mostly pop and
+        # electronic ("indie" is a core genre, see genres.pick_genres()).
+        "fixedGenres": ["indie", "electronic", "pop"],
     } for day in days]
     events = load_events()
     added = merge(scraped, events)
