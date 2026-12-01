@@ -31,6 +31,10 @@ on:
       start:
         description: "First day, YYYY-MM-DD (empty = today)"
         required: false
+      scheduled:
+        description: "Behave like the scheduled run (set by the QStash schedule; mode is then ignored)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -48,7 +52,7 @@ jobs:
     timeout-minutes: 20
     env:
       INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-      MODE: ${{ github.event_name == 'schedule' && (vars.INSTAGRAM_AUTOPOST == 'true' && 'post' || 'draft') || inputs.mode }}
+      MODE: ${{ (github.event_name == 'schedule' || inputs.scheduled) && (vars.INSTAGRAM_AUTOPOST == 'true' && 'post' || 'draft') || inputs.mode }}
       START: ${{ inputs.start }}
     steps:
       - uses: actions/checkout@v5
@@ -61,7 +65,7 @@ jobs:
 
       - name: Already posted this week?
         id: already
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.scheduled
         run: |
           if python3 -c "import json,sys; sys.exit(0 if sys.argv[1] in json.load(open('instagram/posted.json')) else 1)" "$(date +%F)" 2>/dev/null; then
             echo "This week is already posted; the backup run has nothing to do."
