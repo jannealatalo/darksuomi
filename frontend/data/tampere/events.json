@@ -4447,6 +4447,33 @@
     ]
   },
   {
+    "artist": "Ilta Eteläpuistossa 2027: Battle Beast, Doom Unit",
+    "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+    "city": "Tampere",
+    "date": "2027-07-08T00:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
+    "eventUrl": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/#2027-07-08",
+    "id": 275
+  },
+  {
+    "artist": "Ilta Eteläpuistossa 2027: Vesterinen Yhtyeineen, Väyliö's Ultimate Jukebox",
+    "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+    "city": "Tampere",
+    "date": "2027-07-09T00:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
+    "eventUrl": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/#2027-07-09",
+    "id": 276
+  },
+  {
+    "artist": "Ilta Eteläpuistossa 2027: J. Karjalainen",
+    "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+    "city": "Tampere",
+    "date": "2027-07-10T00:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
+    "eventUrl": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/#2027-07-10",
+    "id": 277
+  },
+  {
     "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
     "venue": "Tammerfest",
     "city": "Tampere",

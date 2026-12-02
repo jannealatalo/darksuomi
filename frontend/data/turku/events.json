@@ -2236,6 +2236,33 @@
     ]
   },
   {
+    "artist": "Down by the Laituri (DBTL) 2027: Robin Packalen, Bess, Juha Tapio, Ahti, Neon 2, Minttu",
+    "venue": "Tuomiokirkkotori (DBTL)",
+    "city": "Turku",
+    "date": "2027-07-29T00:00:00",
+    "ticketUrl": "https://www.ticketmaster.fi/dbtl",
+    "eventUrl": "https://dbtl.fi/#2027-07-29",
+    "id": 125
+  },
+  {
+    "artist": "Down by the Laituri (DBTL) 2027: Kaija Koo, Portion Boys, Suurlähettiläät, Komiat, Viivi, Sara Bee, Aliisa Syrjä, Eini",
+    "venue": "Tuomiokirkkotori (DBTL)",
+    "city": "Turku",
+    "date": "2027-07-30T00:00:00",
+    "ticketUrl": "https://www.ticketmaster.fi/dbtl",
+    "eventUrl": "https://dbtl.fi/#2027-07-30",
+    "id": 126
+  },
+  {
+    "artist": "Down by the Laituri (DBTL) 2027: Vesterinen Yhtyeineen, KAJ, Elastinen, Ricky Tick Big Band & Julkinen Sana, Happoradio, Kaukua, Evelina, Dog Hustlers",
+    "venue": "Tuomiokirkkotori (DBTL)",
+    "city": "Turku",
+    "date": "2027-07-31T00:00:00",
+    "ticketUrl": "https://www.ticketmaster.fi/dbtl",
+    "eventUrl": "https://dbtl.fi/#2027-07-31",
+    "id": 127
+  },
+  {
     "artist": "POHJOLA HEAVY JAZZ GROUP",
     "venue": "Logomo",
     "city": "Turku",

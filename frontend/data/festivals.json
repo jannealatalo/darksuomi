@@ -419,25 +419,25 @@
         "2027-07-03"
       ],
       "acts": [
-        "Efka Crush",
-        "Bullet For My Valentine",
-        "VIIVI",
-        "Children of Bodom",
-        "Huora",
-        "JVG",
-        "I Prevail",
-        "Beast In Black",
-        "Blind Channel",
-        "Joker Out",
-        "Zen Café",
+        "helmi marleena",
         "LÄHIÖBOTOX",
         "MELO",
-        "OLGA",
-        "SPEED",
-        "Mirella",
-        "Hevisaurus",
+        "Children of Bodom",
+        "JVG",
         "EMNW",
-        "helmi marleena"
+        "Mirella",
+        "Bullet For My Valentine",
+        "Blind Channel",
+        "Zen Café",
+        "Efka Crush",
+        "I Prevail",
+        "Beast In Black",
+        "VIIVI",
+        "Joker Out",
+        "Hevisaurus",
+        "Huora",
+        "SPEED",
+        "OLGA"
       ],
       "byDay": null,
       "site": "https://www.provinssi.fi/",
@@ -583,6 +583,43 @@
         "Cenobia",
         "SUN"
       ]
+    },
+    {
+      "key": "iltaetelapuistossa",
+      "name": "Ilta Eteläpuistossa",
+      "city": "Tampere",
+      "place": "Eteläpuisto",
+      "days": [
+        "2027-07-08",
+        "2027-07-09",
+        "2027-07-10"
+      ],
+      "acts": [
+        "Battle Beast",
+        "Doom Unit",
+        "Vesterinen Yhtyeineen",
+        "Väyliö's Ultimate Jukebox",
+        "J. Karjalainen"
+      ],
+      "byDay": {
+        "2027-07-08": [
+          "Battle Beast",
+          "Doom Unit"
+        ],
+        "2027-07-09": [
+          "Vesterinen Yhtyeineen",
+          "Väyliö's Ultimate Jukebox"
+        ],
+        "2027-07-10": [
+          "J. Karjalainen"
+        ]
+      },
+      "site": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/",
+      "tickets": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
+      "instagram": "propromotionoy",
+      "note": "Three evening concerts in the park, doors 18:00, ends 22:00. K18.",
+      "lineupChanged": "2026-12-02",
+      "past": false
     },
     {
       "key": "ruisrock",
@@ -738,6 +775,23 @@
       "lineupChanged": "2026-12-01",
       "past": false,
       "artists": []
+    },
+    {
+      "key": "ruossirock",
+      "name": "Ruossirock",
+      "city": "Ruovesi",
+      "place": "Vinhan kirjakauppa, garden stage",
+      "days": [
+        "2027-07-10"
+      ],
+      "acts": [],
+      "byDay": null,
+      "site": "https://vinhankirjakauppa.fi/tapahtuma/ruossirock/",
+      "tickets": null,
+      "instagram": "vinhan_kirjakauppa_oy",
+      "note": "A summer festival of tribute bands, 16–22 on the Saturday of the Noitakäräjät week. Line-up out in spring 2027.",
+      "lineupChanged": "2026-12-02",
+      "past": false
     },
     {
       "key": "porijazz",
@@ -907,6 +961,72 @@
       ]
     },
     {
+      "key": "karjurock",
+      "name": "Karjurock",
+      "city": "Uusikaupunki",
+      "place": "Lokalahti, Nopperla",
+      "days": [
+        "2027-07-23",
+        "2027-07-24"
+      ],
+      "acts": [
+        "Mustasch (SWE)",
+        "Sleepy Sleepers",
+        "Komiat",
+        "Mouhous",
+        "Happoradio",
+        "Petri Nygård",
+        "Dingo",
+        "Yölintu",
+        "Virve Rosti, Freeman & Menneisyyden Vangit",
+        "Kake Randelin",
+        "Frederik",
+        "Pasi ja Anssi",
+        "Tauski",
+        "Poju",
+        "Janne Hurme",
+        "Luuvitonen & Sumu Bid Band",
+        "Katariina Juselius",
+        "Puolikuu",
+        "Keiski & ENO",
+        "Eve",
+        "Ani"
+      ],
+      "byDay": {
+        "2027-07-24": [
+          "Mustasch (SWE)",
+          "Komiat",
+          "Happoradio",
+          "Dingo",
+          "Yölintu",
+          "Virve Rosti, Freeman & Menneisyyden Vangit",
+          "Tauski",
+          "Poju",
+          "Katariina Juselius",
+          "Puolikuu",
+          "Eve"
+        ],
+        "2027-07-23": [
+          "Sleepy Sleepers",
+          "Mouhous",
+          "Petri Nygård",
+          "Kake Randelin",
+          "Frederik",
+          "Pasi ja Anssi",
+          "Janne Hurme",
+          "Luuvitonen & Sumu Bid Band",
+          "Keiski & ENO",
+          "Ani"
+        ]
+      },
+      "site": "https://karjurock.fi/",
+      "tickets": "https://www.ticketmaster.fi/karjurock",
+      "instagram": "karjurockfestivaali",
+      "note": "\"The world's toughest countryside festival\" – its 20th year.",
+      "lineupChanged": "2026-12-02",
+      "past": false
+    },
+    {
       "key": "mellakka",
       "name": "Mellakka Festival",
       "city": "Hämeenlinna",
@@ -1020,6 +1140,78 @@
         "Huora",
         "Zeke"
       ]
+    },
+    {
+      "key": "dbtl",
+      "name": "Down by the Laituri (DBTL)",
+      "city": "Turku",
+      "place": "Tuomiokirkkotori & Brahenpuisto",
+      "days": [
+        "2027-07-29",
+        "2027-07-30",
+        "2027-07-31"
+      ],
+      "acts": [
+        "Kaija Koo",
+        "Portion Boys",
+        "Vesterinen Yhtyeineen",
+        "KAJ",
+        "Suurlähettiläät",
+        "Robin Packalen",
+        "Bess",
+        "Juha Tapio",
+        "Komiat",
+        "Elastinen",
+        "Ricky Tick Big Band & Julkinen Sana",
+        "Happoradio",
+        "Viivi",
+        "Benjamin",
+        "Ahti",
+        "Neon 2",
+        "Kaukua",
+        "Sara Bee",
+        "Evelina",
+        "Minttu",
+        "Aliisa Syrjä",
+        "Eini",
+        "Dog Hustlers"
+      ],
+      "byDay": {
+        "2027-07-30": [
+          "Kaija Koo",
+          "Portion Boys",
+          "Suurlähettiläät",
+          "Komiat",
+          "Viivi",
+          "Sara Bee",
+          "Aliisa Syrjä",
+          "Eini"
+        ],
+        "2027-07-31": [
+          "Vesterinen Yhtyeineen",
+          "KAJ",
+          "Elastinen",
+          "Ricky Tick Big Band & Julkinen Sana",
+          "Happoradio",
+          "Kaukua",
+          "Evelina",
+          "Dog Hustlers"
+        ],
+        "2027-07-29": [
+          "Robin Packalen",
+          "Bess",
+          "Juha Tapio",
+          "Ahti",
+          "Neon 2",
+          "Minttu"
+        ]
+      },
+      "site": "https://dbtl.fi/",
+      "tickets": "https://www.ticketmaster.fi/dbtl",
+      "instagram": "downbythelaituri",
+      "note": "Turku's city festival turns 40; one more act still to come for each day.",
+      "lineupChanged": "2026-12-02",
+      "past": false
     },
     {
       "key": "kuopiorock",
@@ -1369,6 +1561,24 @@
         "Tehosekoitin",
         "Turmion Kätilöt"
       ]
+    },
+    {
+      "key": "balticmetalstorm",
+      "name": "Baltic Metal Storm",
+      "city": "Turku",
+      "place": "Linnanpuisto",
+      "days": [
+        "2027-08-06",
+        "2027-08-07"
+      ],
+      "acts": [],
+      "byDay": null,
+      "site": "https://balticmetalstorm.fi/",
+      "tickets": "https://www.ticketmaster.fi/balticmetalstorm",
+      "instagram": "balticmetalstorm",
+      "note": "Metal and rock in Turku's Linnanpuisto, its second year.",
+      "lineupChanged": "2026-12-02",
+      "past": false
     },
     {
       "key": "hellsinki",

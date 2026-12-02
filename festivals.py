@@ -193,6 +193,44 @@ FESTIVALS: list[dict] = [
      "dates": ("2027-05-21", "2027-05-22"),
      "acts": ("https://www.sonicrites.com/", 'a[href^="/program/"]:not([href="/program/"])'),
      "note": "Doom, sludge, post-metal, industrial and darker alternative rock."},
+    {"key": "karjurock", "name": "Karjurock", "city": "Uusikaupunki", "place": "Lokalahti, Nopperla",
+     "site": "https://karjurock.fi/", "instagram": "karjurockfestivaali",
+     "tickets": "https://www.ticketmaster.fi/karjurock",
+     "day_cards": ("https://karjurock.fi/", "div.js-filterable.artist", ".hidden_info h2", ".hidden_info .date"),
+     "note": "\"The world's toughest countryside festival\" – its 20th year."},
+    {"key": "ruossirock", "name": "Ruossirock", "city": "Ruovesi", "place": "Vinhan kirjakauppa, garden stage",
+     "site": "https://vinhankirjakauppa.fi/tapahtuma/ruossirock/", "instagram": "vinhan_kirjakauppa_oy",
+     # The bookshop's event page gives the day only; the bands come out in
+     # spring 2027. Then add "acts" (or "known_acts") here.
+     "dates": ("2027-07-10", "2027-07-10"),
+     "note": "A summer festival of tribute bands, 16–22 on the Saturday of the Noitakäräjät week. "
+             "Line-up out in spring 2027."},
+    {"key": "dbtl", "name": "Down by the Laituri (DBTL)", "city": "Turku",
+     "place": "Tuomiokirkkotori & Brahenpuisto", "site": "https://dbtl.fi/",
+     "instagram": "downbythelaituri", "tickets": "https://www.ticketmaster.fi/dbtl",
+     "store": "turku", "venue": "Tuomiokirkkotori (DBTL)",
+     # Same site template as Karjurock (same organiser).
+     "day_cards": ("https://dbtl.fi/", "div.js-filterable.artist", ".hidden_info h2", ".hidden_info .date"),
+     "note": "Turku's city festival turns 40; one more act still to come for each day."},
+    {"key": "balticmetalstorm", "name": "Baltic Metal Storm", "city": "Turku", "place": "Linnanpuisto",
+     "site": "https://balticmetalstorm.fi/", "instagram": "balticmetalstorm",
+     "tickets": "https://www.ticketmaster.fi/balticmetalstorm",
+     "store": "turku", "venue": "Linnanpuisto (Baltic Metal Storm)",
+     # Same site template as Karjurock and DBTL (United Festivals). It took
+     # over from SmugglerRok (Lieto), which ended in 2026.
+     "day_cards": ("https://balticmetalstorm.fi/", "div.js-filterable.artist", ".hidden_info h2",
+                   ".hidden_info .date"),
+     "note": "Metal and rock in Turku's Linnanpuisto, its second year."},
+    {"key": "iltaetelapuistossa", "name": "Ilta Eteläpuistossa", "city": "Tampere",
+     "place": "Eteläpuisto", "site": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/",
+     "instagram": "propromotionoy", "tickets": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
+     "store": "tampere", "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+     # No site of its own: the line-up is from ProPromotion's release (2.12.2026).
+     "dates": ("2027-07-08", "2027-07-10"),
+     "known_days": {"2027-07-08": ["Battle Beast", "Doom Unit"],
+                    "2027-07-09": ["Vesterinen Yhtyeineen", "Väyliö's Ultimate Jukebox"],
+                    "2027-07-10": ["J. Karjalainen"]},
+     "note": "Three evening concerts in the park, doors 18:00, ends 22:00. K18."},
     {"key": "qstock", "name": "Qstock", "city": "Oulu", "place": "Kuusisaari",
      "site": "https://qstock.fi/", "instagram": "qstock_festival", "store": "oulu",
      "venue": "Kuusisaari (Qstock)", "acts": ("https://qstock.fi/ohjelma/", ".programme-2027__grid a")},
@@ -245,7 +283,8 @@ def site_dates(page: BeautifulSoup) -> list[date] | None:
 COUNTRY = re.compile(r"\s+(US|UK|SE|FI|DK|NO|DE|IS|EE|FR|NL|BE|IT|ES|PL|CA|AU|NZ|JP|IE|AT|CH)$")
 
 
-FILLER = re.compile(r"\W*(lisää tulossa|monta muuta|more to come|and many more)\W*$", re.I)
+FILLER = re.compile(r"\W*(lisää tulossa|monta muuta|more to come|and many more"
+                    r"|myöhemmin julkaistava esiintyjä)\W*$", re.I)
 
 
 def names(elements) -> list[str]:
@@ -290,6 +329,17 @@ def scrape(fest: dict) -> dict | None:
             found = names(sec.select(selector))
             if day and found:
                 by_day.setdefault(day.isoformat(), []).extend(found)
+            acts += [a for a in found if a not in acts]
+    elif "day_cards" in fest:
+        # One card per act holding its name and its day (Karjurock).
+        url, card_sel, name_sel, day_sel = fest["day_cards"]
+        for card in soup(url).select(card_sel):
+            found = names(card.select(name_sel)[:1])
+            label = card.select_one(day_sel)
+            day = day_of(text(label), days) if label else None
+            if day and found:  # the page has every card twice
+                listed = by_day.setdefault(day.isoformat(), [])
+                listed += [a for a in found if a not in listed]
             acts += [a for a in found if a not in acts]
     elif "day_headings" in fest:
         # One page: a weekday heading, then that day's acts (Saimaa Punk).
@@ -352,6 +402,12 @@ def scrape(fest: dict) -> dict | None:
             if line and line == line.upper() and '"' not in line and not line.startswith("STEELFEST"):
                 lines.append(el)
         acts = names(lines)
+    if "known_days" in fest:
+        # A line-up per day typed in from the announcement, for events with
+        # no page to read (Ilta Eteläpuistossa: a promoter's press release).
+        for day, day_acts in fest["known_days"].items():
+            by_day[day] = list(day_acts)
+            acts += [a for a in day_acts if a not in acts]
     if "known_acts" in fest:
         # Acts from the announcements first, then any the site has on top.
         bare = lambda a: re.sub(r"\s*\([A-Z]{2,3}\)$", "", a).casefold()  # "X (DK)" = "X"
