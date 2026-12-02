@@ -244,6 +244,18 @@ FESTIVALS: list[dict] = [
                     "2027-07-09": ["Vesterinen Yhtyeineen", "Väyliö's Ultimate Jukebox"],
                     "2027-07-10": ["J. Karjalainen"]},
      "note": "Three evening concerts in the park, doors 18:00, ends 22:00. K18."},
+    {"key": "humppa", "name": "Lappeenrannan Humppafestivaalit", "city": "Lappeenranta",
+     "place": "Linnoitus (the fortress)",
+     "site": "https://saipa.fi/fi-fi/article/uutiset/humppafestivaalit-lappeenrantaan-heinakuussa-2027/9556/",
+     "instagram": "lappeenrannanhumppafestivaali",
+     # Real, but on the page as a joke (user's wish, 2.12.2026): no acts read
+     # on purpose, no "venue" so never in a gig list. Dates from SaiPa's news
+     # (23.11.2026); no site of its own yet.
+     "dates": ("2027-07-01", "2027-07-03"),
+     "note": "For when you want something totally different: three days of humppa, a dance "
+             "camp and dance-band evenings in the fortress tent. Bands confirmed: YOU (FI) – "
+             "humppa dance lessons are included, so no excuses. And, no blast beats, just "
+             "oom-pah – so leave the corpse paint at home. 🪗"},
     {"key": "qstock", "name": "Qstock", "city": "Oulu", "place": "Kuusisaari",
      "site": "https://qstock.fi/", "instagram": "qstock_festival", "store": "oulu",
      "venue": "Kuusisaari (Qstock)", "acts": ("https://qstock.fi/ohjelma/", ".programme-2027__grid a")},

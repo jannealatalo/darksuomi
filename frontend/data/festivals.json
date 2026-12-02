@@ -439,6 +439,25 @@
       ]
     },
     {
+      "key": "humppa",
+      "name": "Lappeenrannan Humppafestivaalit",
+      "city": "Lappeenranta",
+      "place": "Linnoitus (the fortress)",
+      "days": [
+        "2027-07-01",
+        "2027-07-02",
+        "2027-07-03"
+      ],
+      "acts": [],
+      "byDay": null,
+      "site": "https://saipa.fi/fi-fi/article/uutiset/humppafestivaalit-lappeenrantaan-heinakuussa-2027/9556/",
+      "tickets": null,
+      "instagram": "lappeenrannanhumppafestivaali",
+      "note": "For when you want something totally different: three days of humppa, a dance camp and dance-band evenings in the fortress tent. Bands confirmed: YOU (FI) – humppa dance lessons are included, so no excuses. And, no blast beats, just oom-pah – so leave the corpse paint at home. 🪗",
+      "lineupChanged": "2026-12-02",
+      "past": false
+    },
+    {
       "key": "provinssi",
       "name": "Provinssi",
       "city": "Seinäjoki",
