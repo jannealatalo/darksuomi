@@ -102,6 +102,36 @@
       ]
     },
     {
+      "key": "turkusaatanalle",
+      "name": "Turku Saatanalle XIV",
+      "city": "Turku",
+      "place": "Fuusio",
+      "days": [
+        "2027-03-05",
+        "2027-03-06"
+      ],
+      "acts": [
+        "GJALLAR – A Tribute to Falkenbach (DE)",
+        "SARGEIST",
+        "WARMOON LORD",
+        "ORDER OF NOSFERAT (DE/FI)",
+        "WORMPHLEGM",
+        "OLD SORCERY",
+        "EPÄKRISTUS",
+        "STORMPYRE",
+        "VITRIOLIC",
+        "DØDMOON",
+        "KERZENLICHT"
+      ],
+      "byDay": null,
+      "site": "https://www.metallihelvetti.net/",
+      "tickets": null,
+      "instagram": null,
+      "note": "Black metal, two days. One more band to be announced. 2-day ticket 73,50 € (70 € with a Fuusio member card), K18.",
+      "lineupChanged": "2026-12-02",
+      "past": false
+    },
+    {
       "key": "steelfest",
       "name": "Steelfest",
       "city": "Hyvinkää",
@@ -1072,6 +1102,48 @@
         "uu$er",
         "DW"
       ]
+    },
+    {
+      "key": "pieksfest",
+      "name": "PieksFest",
+      "city": "Pieksämäki",
+      "place": "Poleenin puisto",
+      "days": [
+        "2027-07-23",
+        "2027-07-24"
+      ],
+      "acts": [
+        "Arttu Wiskari",
+        "Roope Salminen & Koirat",
+        "Evelina",
+        "Pete Parkkonen",
+        "Sara Bee",
+        "Senya",
+        "Portion Boys",
+        "Michael Monroe",
+        "Mansesteri"
+      ],
+      "byDay": {
+        "2027-07-23": [
+          "Arttu Wiskari",
+          "Roope Salminen & Koirat",
+          "Evelina"
+        ],
+        "2027-07-24": [
+          "Pete Parkkonen",
+          "Sara Bee",
+          "Senya",
+          "Portion Boys",
+          "Michael Monroe",
+          "Mansesteri"
+        ]
+      },
+      "site": "https://pieksfest.fi/",
+      "tickets": null,
+      "instagram": "pieksfest",
+      "note": null,
+      "lineupChanged": "2026-12-02",
+      "past": false
     },
     {
       "key": "saimaapunk",

@@ -212,6 +212,19 @@ FESTIVALS: list[dict] = [
      # Same site template as Karjurock (same organiser).
      "day_cards": ("https://dbtl.fi/", "div.js-filterable.artist", ".hidden_info h2", ".hidden_info .date"),
      "note": "Turku's city festival turns 40; one more act still to come for each day."},
+    {"key": "turkusaatanalle", "name": "Turku Saatanalle XIV", "city": "Turku", "place": "Fuusio",
+     "site": "https://www.metallihelvetti.net/",
+     # The organiser's front page: "March 5.-6.2027", then one linked <h3>
+     # per band. No "venue": the Fuusio scraper puts the gig in Turku's list
+     # itself once it's within its ~4 weeks.
+     "dates": ("2027-03-05", "2027-03-06"),
+     "acts": ("https://www.metallihelvetti.net/", "h3:has(a)"),
+     "note": "Black metal, two days. One more band to be announced. 2-day ticket 73,50 € "
+             "(70 € with a Fuusio member card), K18."},
+    {"key": "pieksfest", "name": "PieksFest", "city": "Pieksämäki", "place": "Poleenin puisto",
+     "site": "https://pieksfest.fi/", "instagram": "pieksfest",
+     "dates": ("2027-07-23", "2027-07-24"),  # the site writes "23.7.-24.7.2027"
+     "day_headings": ("https://pieksfest.fi/artistit/", "h2", ".perusfontti p")},
     {"key": "balticmetalstorm", "name": "Baltic Metal Storm", "city": "Turku", "place": "Linnanpuisto",
      "site": "https://balticmetalstorm.fi/", "instagram": "balticmetalstorm",
      "tickets": "https://www.ticketmaster.fi/balticmetalstorm",
@@ -351,9 +364,9 @@ def scrape(fest: dict) -> dict | None:
                 day = day_of(text(el), days)
                 continue
             found = names([el])
-            if day and found:
+            if day and found:  # not the footer after the last day (PieksFest)
                 by_day.setdefault(day.isoformat(), []).extend(found)
-            acts += [a for a in found if a not in acts]
+                acts += [a for a in found if a not in acts]
     elif "timetable" in fest:
         # A plain-text running order: "Perjantai 15.1.2027", then "22:45 BAND"
         # lines (Madness and Death Fest's Biletti page).
