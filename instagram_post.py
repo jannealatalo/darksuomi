@@ -23,6 +23,7 @@ Usage:
   python instagram_post.py --check            # does the token work?
   python instagram_post.py --post             # build, then publish (pushed first!)
   python instagram_post.py --post --no-build  # publish the already built folder
+  python instagram_post.py --post --folder festivals-2027  # a ready-made one-off post
 """
 
 import argparse
@@ -619,6 +620,8 @@ def main() -> int:
     p.add_argument("--check", action="store_true", help="only check the token and account")
     p.add_argument("--post", action="store_true", help="publish to Instagram")
     p.add_argument("--no-build", action="store_true", help="publish the folder built earlier")
+    p.add_argument("--folder", help="a ready-made post in instagram/<FOLDER>/ (1.jpg, 2.jpg... "
+                   "and caption.txt), e.g. a one-off festival post; nothing is built")
     p.add_argument("--tag-test", action="store_true",
                    help="find how many band tags a carousel takes; publishes nothing")
     args = p.parse_args()
@@ -641,8 +644,8 @@ def main() -> int:
         return 0
 
     start = args.start or datetime.now().date()
-    folder = OUT_DIR / start.isoformat()
-    if not args.no_build:
+    folder = OUT_DIR / (args.folder or start.isoformat())
+    if not args.no_build and not args.folder:
         folder = build(start)
         if folder is None:
             return 0

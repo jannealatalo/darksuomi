@@ -31,6 +31,9 @@ on:
       start:
         description: "First day, YYYY-MM-DD (empty = today)"
         required: false
+      folder:
+        description: "Post a ready-made one-off post from instagram/<folder>/ (1.jpg, 2.jpg... + caption.txt) instead of the week's gigs; use with mode post"
+        required: false
       scheduled:
         description: "Behave like the scheduled run (set by the QStash schedule; mode is then ignored)"
         type: boolean
@@ -54,6 +57,7 @@ jobs:
       INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
       MODE: ${{ (github.event_name == 'schedule' || inputs.scheduled) && (vars.INSTAGRAM_AUTOPOST == 'true' && 'post' || 'draft') || inputs.mode }}
       START: ${{ inputs.start }}
+      FOLDER: ${{ inputs.folder }}
     steps:
       - uses: actions/checkout@v5
 
@@ -85,7 +89,7 @@ jobs:
         run: python instagram_post.py --check
 
       - name: Draw the pictures
-        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest'
+        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest' && env.FOLDER == ''
         id: build
         run: |
           start="${START:-$(date +%F)}"
@@ -94,7 +98,7 @@ jobs:
 
       - name: Commit the pictures
         # Instagram fetches them from GitHub, so they must be pushed first.
-        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest'
+        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest' && env.FOLDER == ''
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -110,7 +114,7 @@ jobs:
           fi
 
       - name: Show them in the summary
-        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest'
+        if: steps.already.outputs.done != 'true' && env.MODE != 'check' && env.MODE != 'tagtest' && env.FOLDER == ''
         run: |
           dir="instagram/${{ steps.build.outputs.start }}"
           [ -d "$dir" ] || { echo "No gigs this week, nothing drawn." >> "$GITHUB_STEP_SUMMARY"; exit 0; }
@@ -142,15 +146,20 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post to Instagram
-        if: steps.already.outputs.done != 'true' && env.MODE == 'post'
+        if: steps.already.outputs.done != 'true' && env.MODE == 'post' && env.FOLDER == ''
         run: python instagram_post.py --post --no-build --start "${{ steps.build.outputs.start }}"
+
+      - name: Post the one-off folder
+        # Its pictures are already committed in instagram/<folder>/.
+        if: env.MODE == 'post' && env.FOLDER != ''
+        run: python instagram_post.py --post --folder "$FOLDER"
 
       - name: Record the post
         # instagram/posted.json keeps the backup run from posting the week again.
         if: steps.already.outputs.done != 'true' && env.MODE == 'post'
         run: |
           git add instagram/posted.json
-          git commit -m "Instagram posted ${{ steps.build.outputs.start }}"
+          git commit -m "Instagram posted ${FOLDER:-${{ steps.build.outputs.start }}}"
           for i in 1 2 3; do
             git pull --rebase && git push && break
             sleep 10
