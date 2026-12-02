@@ -185,6 +185,14 @@ FESTIVALS: list[dict] = [
      "instagram": "kaivopuistoblues", "store": None, "venue": "Kaivopuisto (Kaivopuisto Blues)",
      "day_pages": (["https://kaivopuistoblues.fi/ohjelma/perjantai/",
                     "https://kaivopuistoblues.fi/ohjelma/lauantai/"], "h2.artist-name")},
+    {"key": "sonicrites", "name": "Sonic Rites", "city": "Helsinki", "place": "Ääniwalli",
+     "site": "https://www.sonicrites.com/", "instagram": "sonicritesfestival", "store": None,
+     "venue": "Ääniwalli (Sonic Rites)", "tickets": "https://events.liveto.io/events/sonic-rites-2027",
+     # The site writes the dates in English ("21-22 of May, 2027"), so they are
+     # fixed here; the acts are the menu's links to each band's page.
+     "dates": ("2027-05-21", "2027-05-22"),
+     "acts": ("https://www.sonicrites.com/", 'a[href^="/program/"]:not([href="/program/"])'),
+     "note": "Doom, sludge, post-metal, industrial and darker alternative rock."},
     {"key": "qstock", "name": "Qstock", "city": "Oulu", "place": "Kuusisaari",
      "site": "https://qstock.fi/", "instagram": "qstock_festival", "store": "oulu",
      "venue": "Kuusisaari (Qstock)", "acts": ("https://qstock.fi/ohjelma/", ".programme-2027__grid a")},
