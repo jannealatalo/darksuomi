@@ -50,6 +50,44 @@ WEEKDAYS = {"maanantai": 0, "tiistai": 1, "keskiviikko": 2, "torstai": 3, "perja
 NOTE = ("Day split not announced yet: every announced act is listed on every "
         "day until the festival says who plays which day.")
 
+# Facebook pages (the part after facebook.com/), from the links on each
+# festival's own site (2.12.2026). Not found: Madness and Death, Turku
+# Saatanalle, Harsh Ways, Pirtinvirta, the Humppafestivaali.
+FACEBOOK: dict[str, str] = {
+    "kadotus": "lutakkoclub",
+    "steelfest": "steelfestopenair",
+    "sonicrites": "sonicritesfestival",
+    "teurastamo": "teurastamofestivaali",
+    "ankea": "ankeafestival",
+    "nummirock": "Nummirock",
+    "provinssi": "Provinssifestival",
+    "tuska": "TuskaFestival",
+    "iltaetelapuistossa": "propromotion",
+    "ruisrock": "ruisrock",
+    "wanaja": "WanajaFestival",
+    "puska": "PuskaMetalFestival",
+    "ruossirock": "profile.php?id=100087412902807",
+    "porijazz": "porijazz",
+    "darkriver": "kymidarkriver",
+    "ilosaarirock": "ilosaarirock",
+    "johnsmith": "johnsmithrockfestival",
+    "tammerfest": "Tammerfest",
+    "karjurock": "karjurockfestivaali",
+    "mellakka": "mellakkafestival",
+    "pieksfest": "profile.php?id=61583809937745",
+    "saimaapunk": "p/Saimaa-Punk-Festivaali-61569460679332",
+    "dbtl": "downbythelaituri",
+    "kuopiorock": "Kuopiorock",
+    "jytakesa": "jytakesagogo",
+    "kaaos": "profile.php?id=61568190320103",
+    "kaivopuistoblues": "p/Kaivopuisto-Blues-61581977034919",
+    "qstock": "Qstock",
+    "balticmetalstorm": "balticmetalstorm",
+    "hellsinki": "hellsinkimetalfestival",
+    "flow": "FlowFestival",
+    "blockfest": "Blockfest",
+}
+
 # key, name, city shown on the page, place, site, tickets, instagram, then
 # how to read it. "store": the city gig list the festival days also go to
 # (None = Helsinki), only for festivals inside darksuomi's cities.
@@ -535,6 +573,8 @@ def main() -> int:
             "byDay": found["byDay"], "site": fest["site"],
             "tickets": found.get("tickets") or fest.get("tickets"),
             "instagram": fest.get("instagram"),
+            "facebook": (f"https://www.facebook.com/{FACEBOOK[fest['key']]}"
+                         if fest["key"] in FACEBOOK else None),
             "note": found.get("note") or fest.get("note"),
             "lineupChanged": (prev.get("lineupChanged") if prev.get("acts") == found["acts"]
                               and prev.get("byDay") == found["byDay"] else today),

@@ -15,6 +15,7 @@ export type Festival = {
   site: string;
   tickets: string | null;
   instagram: string | null;
+  facebook?: string | null;
   note?: string | null;
   /** When the line-up last changed (ISO date). */
   lineupChanged: string;

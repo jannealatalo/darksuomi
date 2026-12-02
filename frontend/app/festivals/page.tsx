@@ -63,6 +63,11 @@ function FestivalCard({ f }: { f: Festival }) {
             Instagram ↗
           </a>
         )}
+        {f.facebook && (
+          <a href={f.facebook} target="_blank" rel="noopener noreferrer" className={LINK}>
+            Facebook ↗
+          </a>
+        )}
         {!f.past && (
           <span className="text-gray-600 text-xs self-center">line-up updated {fiDate(f.lineupChanged)}</span>
         )}
