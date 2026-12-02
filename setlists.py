@@ -306,12 +306,18 @@ def main() -> int:
     events_by_city = {None: load_events(), **{c: load_events(c) for c in CITIES}}
     events = [e for city_events in events_by_city.values() for e in city_events]
     genre_cache = load_json(ARTISTS_FILE, {})
-    overrides = load_json(GENRE_CONFIG_FILE, {}).get("artistOverrides", {})
+    config = load_json(GENRE_CONFIG_FILE, {})
+    overrides = config.get("artistOverrides", {})
+    # Hand-checked: these are the touring bands, not Finnish namesakes, so
+    # the "no shows in Finland" namesake guard must not drop them
+    # ("Mastodon" billed without a country code). Name -> MusicBrainz ID.
+    setlist_artists = config.get("setlistArtists", {})
 
     def mbid_of(name: str) -> str | None:
         # A hand-checked MusicBrainz ID wins: "M" is Minja Koski, not the
         # French -M- that a name search finds.
-        return overrides.get(name, {}).get("mbid") or genre_cache.get(name, {}).get("mbid")
+        return (overrides.get(name, {}).get("mbid") or setlist_artists.get(name)
+                or genre_cache.get(name, {}).get("mbid"))
 
     cache = load_json(SETLISTS_FILE, {})
     stale_before = (date.today() - timedelta(days=CACHE_DAYS)).isoformat()
@@ -337,8 +343,11 @@ def main() -> int:
            if args.refresh or n not in cache
            or cache[n].get("fetched", "") < stale_before
            or (overrides.get(n, {}).get("mbid")
-               and cache[n].get("mbid") not in (None, overrides[n]["mbid"]))]
-    due.sort(key=lambda n: cache.get(n, {}).get("fetched", ""))
+               and cache[n].get("mbid") not in (None, overrides[n]["mbid"]))
+           or (n in setlist_artists and cache[n].get("status") == "no-finnish-shows")]
+    # Bands just added to setlistArtists go first: they lost their setlist.
+    due.sort(key=lambda n: (cache.get(n, {}).get("status") != "no-finnish-shows"
+                            or n not in setlist_artists, cache.get(n, {}).get("fetched", "")))
     if len(due) > args.max:
         print(f"  {len(due)} artists due, fetching {args.max} this run")
         due = due[:args.max]
