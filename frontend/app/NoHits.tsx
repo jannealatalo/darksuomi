@@ -1,4 +1,4 @@
-import { CONTACT_EMAIL, DISCORD_INVITE, INSTAGRAM_URL } from "../lib/site";
+import { CONTACT_EMAIL, DISCORD_INVITE, FACEBOOK_URL, INSTAGRAM_URL } from "../lib/site";
 
 const link = "text-purple-400 hover:text-purple-300";
 
@@ -14,6 +14,10 @@ export default function NoHits() {
       ,{" "}
       <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={link}>
         Instagram
+      </a>
+      ,{" "}
+      <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" className={link}>
+        Facebook
       </a>{" "}
       or good ol&apos;{" "}
       <a href={`mailto:${CONTACT_EMAIL}`} className={link}>

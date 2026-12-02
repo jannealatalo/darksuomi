@@ -20,16 +20,15 @@ from datetime import date
 
 import requests
 
-from eventstore import load_events, merge, save_events
+from eventstore import load_events, merge, save_events, unwrap_url
 
 API = "https://barloose.com/wp-json/tribe/events/v1/events"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; event-calendar-bot/1.0)"}
 VENUE = "Bar Loose"
 CITY = "Helsinki"
 MAX_PAGES = 10
-TICKET_LINK = re.compile(
-    r'href="(https?://[^"]*(?:tiketti\.fi|lippu\.fi|ticketmaster|holvi|eventbrite|kide\.app)[^"]*)"',
-    re.I)
+TICKET_HOST = re.compile(
+    r"^https?://[^/?#]*(?:tiketti\.fi|lippu\.fi|ticketmaster|holvi|eventbrite|kide\.app)", re.I)
 
 
 def fetch_upcoming() -> list[dict]:
@@ -49,7 +48,11 @@ def fetch_upcoming() -> list[dict]:
                 hour = minute = 0
             elif hour < 12:
                 hour += 12  # "07:30" at a bar is 19:30
-            tickets = TICKET_LINK.findall(item.get("description", ""))
+            # Unwrap Outlook Safe Links first: their tracking part can say
+            # "tiketti" although the link goes to a band's Facebook page.
+            links = [unwrap_url(html.unescape(u)) for u in
+                     re.findall(r'href="([^"]+)"', item.get("description", ""))]
+            tickets = [u for u in links if TICKET_HOST.search(u)]
             cost = html.unescape(item.get("cost") or "").strip()
             event = {
                 "artist": " ".join(html.unescape(item["title"]).split()),
@@ -57,7 +60,7 @@ def fetch_upcoming() -> list[dict]:
                 "city": CITY,
                 "date": f"{details['year']}-{details['month']}-{details['day']}"
                         f"T{hour:02d}:{minute:02d}:00",
-                "ticketUrl": html.unescape(tickets[0]) if tickets else item["url"],
+                "ticketUrl": tickets[0] if tickets else item["url"],
                 "eventUrl": item["url"],
                 # A rock bar: untagged gigs default to rock (genres.py
                 # recognises DJ and comedy nights from the title first).

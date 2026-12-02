@@ -16,6 +16,7 @@ and setlists only go through CITIES, so they leave them out.
 import json
 import re
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 DATA_DIR = Path(__file__).resolve().parent / "frontend" / "data"
 EVENTS_FILE = DATA_DIR / "events.json"
@@ -60,7 +61,31 @@ def load_events(city: str | None = None) -> list[dict]:
         return json.load(f)
 
 
+def unwrap_url(url: str) -> str:
+    """The real address inside an Outlook "Safe Links" wrapper
+    (https://eur05.safelinks.protection.outlook.com/?url=https%3A%2F%2F...),
+    which venue staff paste in when they copy a link from their email.
+    Any other address is returned as it is."""
+    try:
+        parts = urlsplit(url)
+    except ValueError:
+        return url
+    if (parts.hostname or "").endswith("safelinks.protection.outlook.com"):
+        inner = parse_qs(parts.query).get("url")
+        if inner:
+            return unwrap_url(inner[0])
+    return url
+
+
+def unwrap_links(event: dict) -> None:
+    for field in ("ticketUrl", "eventUrl"):
+        if isinstance(event.get(field), str):
+            event[field] = unwrap_url(event[field])
+
+
 def save_events(events: list[dict], city: str | None = None) -> None:
+    for event in events:
+        unwrap_links(event)
     events.sort(key=lambda e: e["date"])
     path = events_file(city)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -139,6 +164,7 @@ def merge(scraped: list[dict], events: list[dict]) -> int:
     overrides = lineup_overrides()
     added = 0
     for event in scraped:
+        unwrap_links(event)
         # Keyed by the gig's own page, or its ticket link when it has no page (Tavastia).
         key = next((event.get(k) for k in ("eventUrl", "ticketUrl") if event.get(k) in overrides), None)
         if key:

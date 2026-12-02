@@ -4,7 +4,7 @@ import {
   FESTIVALS, FESTIVALS_UPDATED, PAST_FESTIVALS, type Festival, dayLabel, festivalDates,
   festivalsByMonth, fiDate,
 } from "../../lib/festivals";
-import { CONTACT_EMAIL, DISCORD_INVITE, INSTAGRAM_URL } from "../../lib/site";
+import { CONTACT_EMAIL, DISCORD_INVITE, FACEBOOK_URL, INSTAGRAM_URL } from "../../lib/site";
 import SiteFooter from "../SiteFooter";
 import FestivalPunchline from "./FestivalPunchline";
 import "./festivals.css";
@@ -102,7 +102,8 @@ export default function FestivalsPage() {
             <p className="text-sm text-amber-200">
               Missing a festival? Send us a note via{" "}
               <a href={DISCORD_INVITE} target="_blank" rel="noopener noreferrer" className={LINK}>Discord</a>,{" "}
-              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={LINK}>Instagram</a> or{" "}
+              <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className={LINK}>Instagram</a>,{" "}
+              <a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer" className={LINK}>Facebook</a> or{" "}
               <a href={`mailto:${CONTACT_EMAIL}`} className={LINK}>email</a>.
             </p>
           </div>
