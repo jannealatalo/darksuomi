@@ -6735,6 +6735,15 @@
     ]
   },
   {
+    "artist": "Silmien Takana: VIRTA – Yhdessä",
+    "venue": "G Livelab",
+    "city": "Helsinki",
+    "date": "2027-01-16T20:00:00",
+    "ticketUrl": "https://glivelab.fi/events/silmien-takana-virta-yhdessa-6aa903b0b7a25a2b008f4cd9/",
+    "eventUrl": "https://glivelab.fi/events/silmien-takana-virta-yhdessa-6aa903b0b7a25a2b008f4cd9/",
+    "id": 780
+  },
+  {
     "artist": "Lords of the Sound – The Music of Hans Zimmer",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
@@ -9161,6 +9170,15 @@
     "detailsFetched": "2026-11-29"
   },
   {
+    "artist": "Silmien Takana: Herra Ylppö – Omaehtoisuus",
+    "venue": "G Livelab",
+    "city": "Helsinki",
+    "date": "2027-02-26T20:00:00",
+    "ticketUrl": "https://glivelab.fi/events/silmien-takana-herra-ylppo-omaehtoisuus-6aa90482b7a25a2b008f62cc/",
+    "eventUrl": "https://glivelab.fi/events/silmien-takana-herra-ylppo-omaehtoisuus-6aa90482b7a25a2b008f62cc/",
+    "id": 781
+  },
+  {
     "artist": "Dingo",
     "venue": "Tulisuudelma",
     "city": "Vantaa",
@@ -10773,6 +10791,15 @@
     "detailsFetched": "2026-11-29"
   },
   {
+    "artist": "Silmien Takana: Erja Lyytinen – Kitaristi-idolit",
+    "venue": "G Livelab",
+    "city": "Helsinki",
+    "date": "2027-03-20T20:00:00",
+    "ticketUrl": "https://glivelab.fi/events/silmien-takana-erja-lyytinen-kitaristi-idolit-6aa9077db7a25a2b008f98cb/",
+    "eventUrl": "https://glivelab.fi/events/silmien-takana-erja-lyytinen-kitaristi-idolit-6aa9077db7a25a2b008f98cb/",
+    "id": 782
+  },
+  {
     "artist": "KAJ på Kulturhuset 21.3.2027",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
@@ -11669,6 +11696,15 @@
       "electropop",
       "art pop"
     ]
+  },
+  {
+    "artist": "Silmien Takana: Lyyti – Runous",
+    "venue": "G Livelab",
+    "city": "Helsinki",
+    "date": "2027-04-16T20:00:00",
+    "ticketUrl": "https://glivelab.fi/events/silmien-takana-lyyti-runous-6adf4b65ad633bb0ea4be29d/",
+    "eventUrl": "https://glivelab.fi/events/silmien-takana-lyyti-runous-6adf4b65ad633bb0ea4be29d/",
+    "id": 783
   },
   {
     "artist": "Maustetytöt: MT Unplugged",

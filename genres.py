@@ -527,6 +527,15 @@ def gig_tags(title: str, cache: dict, overrides: dict,
         head = {"name": m.group(1).strip(), "country": None}
         if head["name"] != resolved[0][1][0] and _known(head["name"], cache, overrides, refresh):
             resolved[0] = (head, resolve_artist(head, cache, overrides, refresh))
+    # The other way round: "Silmien Takana: Herra Ylppö – Omaehtoisuus" kept
+    # the show's name before the colon. When that's no known artist, the act
+    # after the colon is (its own " – album" dropped as usual).
+    m = re.match(r"^[^:,]+:\s*(.+)$", title)
+    if (m and len(resolved) == 1
+            and _known(resolved[0][0]["name"], cache, overrides) is False):
+        after = parse_title(m.group(1))
+        if after and _known(after[0]["name"], cache, overrides, refresh):
+            resolved = [(act, resolve_artist(act, cache, overrides, refresh)) for act in after]
     artists, tags = [], []
     for _act, (name, act_tags) in resolved:
         artists.append(name)

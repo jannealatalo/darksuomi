@@ -4286,6 +4286,14 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Defunensemble": {
+    "source": "musicbrainz",
+    "matchedName": "Defunensemble",
+    "mbid": "c71f26ec-c7d4-4c5e-aa77-6ad9069e6420",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-12-02"
+  },
   "Dehumanisaatio": {
     "source": "lastfm",
     "matchedName": "Dehumanisaatio",
@@ -6420,6 +6428,11 @@
       "metalcore"
     ],
     "fetched": "2026-11-19"
+  },
+  "Foxtet": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-02"
   },
   "Franco Escamilla": {
     "source": "musicbrainz",
@@ -11764,6 +11777,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Lyyti": {
+    "source": "lastfm",
+    "matchedName": "Lyyti",
+    "tags": [
+      "singer-songwriter",
+      "dream pop"
+    ],
+    "fetched": "2026-12-02"
   },
   "Lähiöbotox": {
     "source": "lastfm",
@@ -22218,6 +22240,17 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-25"
+  },
+  "VIRTA": {
+    "source": "lastfm",
+    "matchedName": "Virta",
+    "tags": [
+      "jazz",
+      "folk",
+      "post-rock",
+      "experimental"
+    ],
+    "fetched": "2026-12-02"
   },
   "Virve Rosti": {
     "source": "lastfm",
