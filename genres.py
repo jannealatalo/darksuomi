@@ -338,7 +338,14 @@ def lastfm_lookup(name: str) -> dict | None:
         headers={"User-Agent": USER_AGENT},
         timeout=20,
     )
-    resp.raise_for_status()
+    if not resp.ok:
+        # Last.fm says why in the body ("Invalid API key", "Suspended API
+        # key", rate limit...): put that in the log, not just "403".
+        try:
+            why = resp.json().get("message", "")
+        except ValueError:
+            why = ""
+        raise requests.HTTPError(f"Last.fm {resp.status_code}: {why or resp.reason}", response=resp)
     data = resp.json()
     if "error" in data:
         return None
