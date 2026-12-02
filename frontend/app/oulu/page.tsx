@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { withBandInfo } from "../../lib/bands";
-import { getEvents } from "../../lib/events";
+import { cityGigCounts, getEvents } from "../../lib/events";
 import GigCalendar from "../GigCalendar";
 import GigJsonLd from "../GigJsonLd";
 
@@ -15,7 +15,7 @@ export default function OuluPage() {
   return (
     <>
       <GigJsonLd events={events} city="oulu" />
-      <GigCalendar events={withBandInfo(events, "oulu")} city="oulu" />
+      <GigCalendar events={withBandInfo(events, "oulu")} city="oulu" cityCounts={cityGigCounts()} />
     </>
   );
 }

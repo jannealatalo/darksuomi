@@ -101,6 +101,22 @@ export function getEvents(city: CityKey = "helsinki"): Event[] {
     .sort((a, b) => a.date.localeCompare(b.date));
 }
 
+/**
+ * Upcoming gigs per city as its page shows them by default (hidden genres
+ * and cancelled gigs left out), for the counts on the city buttons. Counted
+ * at build time, i.e. after each nightly scrape.
+ */
+export function cityGigCounts(): Partial<Record<CityKey, number>> {
+  const counts: Partial<Record<CityKey, number>> = {};
+  for (const key of Object.keys(EVENTS_BY_CITY) as CityKey[]) {
+    if (HIDDEN_CITIES.some((c) => c.key === key)) continue;
+    counts[key] = getEvents(key).filter(
+      (e) => e.status !== "cancelled" && !isExcludedByGenre(e)
+    ).length;
+  }
+  return counts;
+}
+
 /** Every gig of a city, past ones included, in no particular order. */
 export function getAllEvents(city: CityKey): Event[] {
   return EVENTS_BY_CITY[city];

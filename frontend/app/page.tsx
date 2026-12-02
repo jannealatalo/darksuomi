@@ -1,5 +1,5 @@
 import { withBandInfo } from "../lib/bands";
-import { getEvents } from "../lib/events";
+import { cityGigCounts, getEvents } from "../lib/events";
 import GigCalendar from "./GigCalendar";
 import GigJsonLd from "./GigJsonLd";
 
@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <>
       <GigJsonLd events={events} city="helsinki" />
-      <GigCalendar events={withBandInfo(events, "helsinki")} city="helsinki" />
+      <GigCalendar events={withBandInfo(events, "helsinki")} city="helsinki" cityCounts={cityGigCounts()} />
     </>
   );
 }

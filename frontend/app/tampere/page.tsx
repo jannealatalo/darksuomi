@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { withBandInfo } from "../../lib/bands";
-import { getEvents } from "../../lib/events";
+import { cityGigCounts, getEvents } from "../../lib/events";
 import GigCalendar from "../GigCalendar";
 import GigJsonLd from "../GigJsonLd";
 
@@ -15,7 +15,7 @@ export default function TamperePage() {
   return (
     <>
       <GigJsonLd events={events} city="tampere" />
-      <GigCalendar events={withBandInfo(events, "tampere")} city="tampere" />
+      <GigCalendar events={withBandInfo(events, "tampere")} city="tampere" cityCounts={cityGigCounts()} />
     </>
   );
 }

@@ -53,9 +53,12 @@ const CITY_BUTTON_ACTIVE =
 export default function GigCalendar({
   events: allEvents,
   city,
+  cityCounts = {},
 }: {
   events: Event[];
   city: CityKey;
+  /** Upcoming gigs per city (default genres), shown on the city buttons. */
+  cityCounts?: Partial<Record<CityKey, number>>;
 }) {
   // Gigs from today on by the visitor's clock (the list was built at the
   // last scrape, which may have been yesterday).
@@ -314,10 +317,12 @@ export default function GigCalendar({
                   c.key === city ? (
                     <span key={c.key} aria-current="page" className={CITY_BUTTON_ACTIVE}>
                       {c.key === "helsinki" ? "Helsinki & Espoo" : c.name}
+                      <CityCount n={cityCounts[c.key]} />
                     </span>
                   ) : (
                     <Link key={c.key} href={c.path} className={CITY_BUTTON}>
                       {c.key === "helsinki" ? "Helsinki & Espoo" : c.name}
+                      <CityCount n={cityCounts[c.key]} />
                     </Link>
                   )
                 )}
@@ -586,6 +591,16 @@ export default function GigCalendar({
         <SiteFooter />
       </div>
     </main>
+  );
+}
+
+/** "Tampere 42": the city's upcoming gigs on its button. */
+function CityCount({ n }: { n?: number }) {
+  if (n === undefined) return null;
+  return (
+    <span className="ml-1.5 tabular-nums text-gray-400" title={`${n} upcoming gigs`}>
+      {n}
+    </span>
   );
 }
 
