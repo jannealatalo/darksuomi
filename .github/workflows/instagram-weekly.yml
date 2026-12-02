@@ -158,6 +158,9 @@ jobs:
         # instagram/posted.json keeps the backup run from posting the week again.
         if: steps.already.outputs.done != 'true' && env.MODE == 'post'
         run: |
+          # The commit step sets this too, but a one-off folder post skips it.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add instagram/posted.json
           git commit -m "Instagram posted ${FOLDER:-${{ steps.build.outputs.start }}}"
           for i in 1 2 3; do
