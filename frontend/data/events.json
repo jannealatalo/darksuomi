@@ -2438,7 +2438,7 @@
     "starts": "19:00"
   },
   {
-    "artist": "Lavina: Lavina (21:00), Numento (klo 19:30)",
+    "artist": "Lavina + Numento",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2026-12-03T19:00:00",
@@ -2545,7 +2545,7 @@
     ]
   },
   {
-    "artist": "Vacuous + Dome Runner + Throat + Sisar: Vacuous (21:45), Dome Runner (21:00), Throat (klo 20:15), Sisar (klo 19:30)",
+    "artist": "Vacuous + Dome Runner + Throat + Sisar",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2026-12-04T19:00:00",
@@ -2921,7 +2921,7 @@
     ]
   },
   {
-    "artist": "Helsinki Ilman Natseja 10 V: Kukkatalo (klo 22:00), Asla Jo (klo 21:15), Mary Ann Hawkins (20:30), Teini-Pää (klo 19:45), Orvokki (klo 19:00)",
+    "artist": "Helsinki Ilman Natseja 10 V: Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki",
     "venue": "Kuudes Linja",
     "city": "Helsinki",
     "date": "2026-12-05T18:30:00",

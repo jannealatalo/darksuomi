@@ -25559,15 +25559,80 @@
   "Lavina": {
     "mbid": "6fa04ce4-b9f9-40d9-92b9-4fe34e668a74",
     "url": "https://www.setlist.fm/setlists/lavina-33fd60c5.html",
-    "fetched": "2026-11-24",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/lavina/2026/form-space-cluj-napoca-romania-5b70d368.html",
-      "date": "2026-10-31",
-      "venue": "FORM Space",
-      "city": "Cluj-Napoca",
+      "url": "https://www.setlist.fm/setlist/lavina/2026/paradox-music-hall-neukolln-germany-5b70d33c.html",
+      "date": "2026-11-28",
+      "venue": "Paradox Music Hall",
+      "city": "Neukölln",
       "songs": 11
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-05-12",
+    "to": "2026-11-28",
+    "songs": [
+      {
+        "name": "Dynasty",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "In Your Absence",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Id",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "In My Dreams",
+        "encore": false,
+        "cover": "Wig Wam",
+        "playedPct": 53
+      },
+      {
+        "name": "Myopic",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Fall Apart",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "War Pigs",
+        "encore": false,
+        "cover": "Black Sabbath",
+        "playedPct": 47
+      },
+      {
+        "name": "this, too, will pass.",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Kraj mene",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "IRON WILL",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      }
+    ]
   },
   "Leave The Light On": {
     "mbid": "ea88230e-f5f9-4390-bbd5-8b33c06a1abc",

@@ -42,6 +42,8 @@ CONCERT_PREFIX = re.compile(r"^\s*alku\s*i?llan\s+konsertti\s*:\s*", re.I)
 NOTES = re.compile(r"\s*\((?:[^)]*julkkarit[^)]*|[A-Z]{2,3})\)", re.I)
 DOORS = re.compile(r"ovet\s+klo\s+(\d{1,2})(?:[:.](\d{2}))?", re.I)
 EUROS = re.compile(r"(\d+(?:,\d+)?)\s*€")
+# A set time after a band, as the site writes it: "LIVE: Lavina (21:00)".
+SET_TIME = re.compile(r"\s*\(\s*(?:klo\s*)?\d{1,2}[:.]\d{2}\s*\)\s*$", re.I)
 
 
 def event_date(text: str, today: date) -> date | None:
@@ -90,7 +92,7 @@ def parse(page_html: str, today: date) -> list[dict]:
         if not day or day < today:
             continue
         lines = [" ".join(t.split()) for t in info_el.get_text("\n").split("\n") if t.strip()]
-        acts = [re.sub(r"^live\s*:\s*", "", l, flags=re.I).strip()
+        acts = [SET_TIME.sub("", re.sub(r"^live\s*:\s*", "", l, flags=re.I)).strip()
                 for l in lines if re.match(r"live\s*:", l, re.I)]
         if not acts:
             continue  # a DJ club night
