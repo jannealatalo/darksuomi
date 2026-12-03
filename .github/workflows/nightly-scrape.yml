@@ -63,7 +63,7 @@ jobs:
     needs: check
     if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     # Every step's script runs through .github/step.sh, which notes failed
     # steps for the health report at the end (scraper_health.py).
     defaults:

@@ -51,9 +51,14 @@ NOTE = ("Day split not announced yet: every announced act is listed on every "
         "day until the festival says who plays which day.")
 
 # Facebook pages (the part after facebook.com/), from the links on each
-# festival's own site (2.12.2026). Not found: Madness and Death, Turku
-# Saatanalle, Harsh Ways, Pirtinvirta, the Humppafestivaali.
+# festival's own site (2.12.2026). Madness and Death, Turku
+# Saatanalle, Harsh Ways and Pirtinvirta from the user. Not found: the
+# Humppafestivaali.
 FACEBOOK: dict[str, str] = {
+    "turkusaatanalle": "profile.php?id=100064182454054",
+    "harshways": "profile.php?id=100094905880057",
+    "pirtinvirta": "profile.php?id=61573563642905",
+    "madnessanddeath": "profile.php?id=61562835128778",
     "kadotus": "lutakkoclub",
     "steelfest": "steelfestopenair",
     "sonicrites": "sonicritesfestival",
