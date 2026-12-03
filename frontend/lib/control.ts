@@ -47,7 +47,7 @@ export const JOBS: Job[] = [
     crons: ["15 22 * * *", "47 1 * * *"], qstash: "15 0 * * *", workflow: "nightly-scrape.yml", where: "GitHub" },
   { name: "Release radar", what: "MusicBrainz albums & EPs, 6 min per night",
     crons: [], inside: "Nightly scrape", where: "GitHub" },
-  { name: "Instagram weekly post", what: "GIGS THIS WEEK carousel to @darksuomievents",
+  { name: "Instagram & Facebook weekly post", what: "GIGS THIS WEEK carousel to @darksuomievents",
     crons: ["23 7 * * 1", "53 9 * * 1"], qstash: "23 9 * * 1", workflow: "instagram-weekly.yml", where: "GitHub" },
   { name: "Instagram follows", what: "Follows gig bands as @darksuomievents (max 40/day)",
     crons: ["0 12 * * *"], where: "This PC" },
