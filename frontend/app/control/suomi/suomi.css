@@ -1,0 +1,335 @@
+/* Finnish skin: flag blue, a white cross, birch-bark strips on every panel,
+   snow on the blue and a pine forest along the bottom. It sits on top of
+   vice.css, so only the look changes; the layout and the data stay the same. */
+.vice-room.theme-suomi {
+  --display: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+  --body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --panel: rgba(0, 26, 77, 0.84);
+  --cream: #f4f8ff;
+  --dim: #a9c4ee;
+  --phosphor: #ffffff;
+  --phosphor-dim: #7fb0ff;
+  --phosphor-faint: #2a5aa6;
+  --ok: #7ee8a8;
+  --warn: #ffd166;
+  --bad: #ff8a8a;
+  --yellow: #ffffff;
+  --orange: #bcd8ff;
+  --pink: #7fb0ff;
+  --teal: #ffffff;
+  background:
+    radial-gradient(ellipse at 50% -10%, #2a63b8 0%, transparent 55%),
+    linear-gradient(180deg, #003580 0%, #001a4d 70%, #001233 100%);
+  color: var(--cream);
+  font-family: var(--body);
+  text-shadow: none;
+}
+
+/* Snow on the blue */
+.vice-room.theme-suomi::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.6) 1.2px, transparent 1.8px);
+  background-size: 46px 52px;
+  opacity: 0.18;
+}
+
+/* A pine forest along the bottom of the page */
+.vice-room.theme-suomi::after {
+  top: auto;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 110px;
+  transform: none;
+  opacity: 1;
+  z-index: 0;
+  background-color: transparent;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='110' viewBox='0 0 64 110'%3E%3Cpath fill='%23ffffff' fill-opacity='0.16' d='M32 0 L44 26 L38 26 L52 48 L45 48 L60 74 L36 74 L36 98 L28 98 L28 74 L4 74 L19 48 L12 48 L26 26 L20 26 Z'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+  background-size: 64px 110px;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.vice-room.theme-suomi .vice-wrap {
+  padding-bottom: 7rem;
+}
+
+/* Header */
+.theme-suomi .vice-sub {
+  transform: none;
+  font-family: var(--display);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  color: var(--dim);
+}
+.theme-suomi .vice-title {
+  transform: none;
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: 0;
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: #ffffff;
+  filter: none;
+  text-shadow: 0 3px 0 #001a4d, 0 0 22px rgba(127, 176, 255, 0.45);
+}
+.theme-suomi .vice-title::before {
+  content: "✚";
+  display: inline-block;
+  margin-right: 0.22em;
+  font-size: 0.55em;
+  vertical-align: 0.42em;
+  text-shadow: none;
+}
+.theme-suomi .vice-pill {
+  clip-path: none;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  color: #ffffff;
+  padding: 0.4rem 0.85rem;
+}
+.theme-suomi .vice-stars {
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 0.95rem;
+}
+.theme-suomi .vice-star.is-off {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+/* Ticker: a white band with flag-blue text */
+.theme-suomi .vice-ticker {
+  margin-left: 0;
+  margin-right: 0;
+  border: 0;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #003580;
+  text-shadow: none;
+}
+.theme-suomi .vice-ticker-group span {
+  color: #003580;
+}
+.theme-suomi .vice-ticker-group span:first-child {
+  color: #0057c2;
+}
+
+/* Stat tiles */
+.theme-suomi .vice-card {
+  clip-path: none;
+  border: 1px solid rgba(127, 176, 255, 0.35);
+  border-radius: 6px;
+  background: var(--panel);
+  box-shadow: 0 10px 26px rgba(0, 8, 30, 0.4);
+}
+.theme-suomi .vice-card::before {
+  width: 4px;
+  background: #ffffff;
+}
+.theme-suomi .vice-card.is-bad::before {
+  background: var(--bad);
+}
+.theme-suomi .vice-num {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: #ffffff;
+  font-family: var(--display);
+  text-shadow: 0 0 12px rgba(127, 176, 255, 0.5);
+}
+.theme-suomi .vice-card.is-bad .vice-num {
+  color: var(--bad);
+  text-shadow: none;
+}
+.theme-suomi .vice-label {
+  font-family: var(--display);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #bcd8ff;
+}
+
+/* Panels: birch bark along the top, a white title bar like the flag */
+.theme-suomi .vice-section {
+  position: relative;
+  border: 1px solid rgba(127, 176, 255, 0.35);
+  border-radius: 6px;
+  background: var(--panel);
+}
+.theme-suomi .vice-section::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 6px;
+  border-radius: 6px 6px 0 0;
+  background: repeating-linear-gradient(90deg, #14213d 0 7px, #f4f1ea 7px 19px, #14213d 19px 22px, #f4f1ea 22px 30px);
+}
+.theme-suomi .vice-section-title {
+  margin: -1rem -1rem 0.9rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 6px 6px 0 0;
+  background: #ffffff;
+  color: #003580;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-shadow: none;
+}
+.theme-suomi .vice-section-title::before {
+  display: none;
+}
+.theme-suomi .vice-hint,
+.theme-suomi .vice-hint a {
+  font-family: var(--body);
+  text-transform: none;
+  color: #003580;
+}
+.theme-suomi .vice-hint a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Missions */
+.theme-suomi .vice-mission {
+  border: 1px solid rgba(127, 176, 255, 0.2);
+  border-left: 4px solid #7fb0ff;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.04);
+}
+.theme-suomi .vice-mission.is-ok { border-left-color: var(--ok); }
+.theme-suomi .vice-mission.is-bad { border-left-color: var(--bad); }
+.theme-suomi .vice-mission.is-run { border-left-color: #ffffff; }
+.theme-suomi .vice-mission-name {
+  font-family: var(--display);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #ffffff;
+}
+.theme-suomi .vice-chip {
+  font-family: var(--body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 0.08rem 0.55rem;
+}
+.theme-suomi .vice-chip.is-ok { color: var(--ok); }
+.theme-suomi .vice-chip.is-bad { color: var(--bad); }
+.theme-suomi .vice-chip.is-run { color: #ffffff; }
+.theme-suomi .vice-chip.is-idle { color: var(--dim); }
+.theme-suomi .vice-mission-when { color: #bcd8ff; }
+.theme-suomi .vice-mission-detail a { color: #bcd8ff; }
+
+/* Last night */
+.theme-suomi .vice-clear {
+  font-family: var(--display);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ok);
+}
+.theme-suomi .vice-fail {
+  border-bottom: 1px dashed rgba(127, 176, 255, 0.25);
+}
+.theme-suomi .vice-fail-step {
+  font-family: var(--display);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #ffffff;
+}
+.theme-suomi .vice-subhead {
+  font-family: var(--display);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: #bcd8ff;
+}
+
+/* Bars: white for the new finds, red for the failed nights */
+.theme-suomi .vice-bar-shown {
+  background: linear-gradient(180deg, #ffffff, #7fb0ff);
+  box-shadow: 0 0 8px rgba(127, 176, 255, 0.45);
+}
+.theme-suomi .vice-bar-hidden {
+  background: rgba(127, 176, 255, 0.35);
+}
+.theme-suomi .vice-bar-fail {
+  background: var(--bad);
+  box-shadow: 0 0 8px rgba(255, 138, 138, 0.45);
+}
+.theme-suomi .vice-bar-quiet {
+  background: var(--ok);
+}
+.theme-suomi .vice-bar-count {
+  color: #ffffff;
+}
+.theme-suomi .vice-bar-day {
+  color: var(--dim);
+}
+.theme-suomi .vice-swatch.is-shown {
+  background: linear-gradient(180deg, #ffffff, #7fb0ff);
+}
+.theme-suomi .vice-swatch.is-hidden {
+  background: rgba(127, 176, 255, 0.35);
+}
+
+/* Districts and festivals */
+.theme-suomi .vice-district-name {
+  display: inline-block;
+  margin-bottom: 0.45rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid #ffffff;
+  font-family: var(--display);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #ffffff;
+}
+.theme-suomi .vice-venue,
+.theme-suomi .vice-fest {
+  border-bottom-color: rgba(127, 176, 255, 0.2);
+}
+.theme-suomi .vice-venue-name,
+.theme-suomi .vice-fest-link {
+  color: var(--cream);
+}
+.theme-suomi .vice-venue-count,
+.theme-suomi .vice-fest-acts {
+  font-family: var(--display);
+  color: #ffffff;
+}
+.theme-suomi .vice-fest-date {
+  color: var(--dim);
+}
+.theme-suomi .vice-fest-link:hover,
+.theme-suomi .vice-back:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* Footer */
+.theme-suomi .vice-footer {
+  color: var(--dim);
+}
+.theme-suomi .vice-back {
+  font-family: var(--body);
+  font-size: 0.85rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+}
