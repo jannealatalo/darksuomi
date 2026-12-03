@@ -198,10 +198,6 @@
     "status": "artist-not-found",
     "fetched": "2026-11-26"
   },
-  "A Comic Soul": {
-    "status": "artist-not-found",
-    "fetched": "2026-12-02"
-  },
   "A.W. Yrjänä": {
     "status": "artist-not-found",
     "fetched": "2026-11-20"
@@ -681,6 +677,13 @@
       }
     ]
   },
+  "Abnormi": {
+    "mbid": "47f97b95-3902-4691-8e13-45db81cd566e",
+    "url": "https://www.setlist.fm/setlists/abnormi-5bddc3e4.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Adele Sauros Basel Smash": {
     "status": "artist-not-found",
     "fetched": "2026-11-25"
@@ -1103,6 +1106,20 @@
     },
     "status": "too-few-setlists",
     "basedOn": 2
+  },
+  "Aizhan Sultan": {
+    "mbid": "276dd5a2-f0ca-403e-b732-de0227d0c8e6",
+    "url": "https://www.setlist.fm/setlists/aizhan-sultan-5385e34d.html",
+    "fetched": "2026-12-03",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/aizhan-sultan/2026/espan-lava-helsinki-finland-37e89af.html",
+      "date": "2026-08-20",
+      "venue": "Espan lava",
+      "city": "Helsinki",
+      "songs": 1
+    },
+    "status": "too-few-setlists",
+    "basedOn": 1
   },
   "Ajaton Sointu": {
     "status": "artist-not-found",
@@ -4720,6 +4737,10 @@
       }
     ]
   },
+  "Back to the Future 80s Disco!": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Backrooms": {
     "status": "artist-not-found",
     "fetched": "2026-11-29"
@@ -5793,6 +5814,10 @@
     "status": "artist-not-found",
     "fetched": "2026-11-19"
   },
+  "Blue Bear Records": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Blues Pills": {
     "mbid": "5f982ce1-ede9-4949-b0b4-e65dcfae787e",
     "url": "https://www.setlist.fm/setlists/blues-pills-63dfb613.html",
@@ -5992,7 +6017,7 @@
   "Bruce Dickinson": {
     "mbid": "50698127-f6f4-4c0c-8010-db98c21100e1",
     "url": "https://www.setlist.fm/setlists/bruce-dickinson-63d6ba03.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/bruce-dickinson/2025/wiltern-theatre-los-angeles-ca-735b7af9.html",
       "date": "2025-10-05",
@@ -6000,7 +6025,108 @@
       "city": "Los Angeles",
       "songs": 17
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-09-10",
+    "to": "2025-10-05",
+    "songs": [
+      {
+        "name": "Accident of Birth",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Abduction",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Laughing in the Hiding Bush",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Shadow of the Gods",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Chemical Wedding",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Flash of the Blade",
+        "encore": false,
+        "cover": "Iron Maiden",
+        "playedPct": 93
+      },
+      {
+        "name": "Resurrection Men",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Rain on the Graves",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Drum Solo",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Frankenstein",
+        "encore": false,
+        "cover": "The Edgar Winter Group",
+        "playedPct": 80
+      },
+      {
+        "name": "The Alchemist",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Book of Thel",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Road to Hell",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Tears of the Dragon",
+        "encore": true,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Gods of War",
+        "encore": true,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "The Tower",
+        "encore": true,
+        "cover": null,
+        "playedPct": 73
+      }
+    ]
   },
   "Brujeria": {
     "mbid": "53f5c37f-8516-46d4-b66e-bf008cea9433",
@@ -6500,6 +6626,13 @@
       }
     ]
   },
+  "Bullet Trauma": {
+    "mbid": "5b326a23-8a3f-4be2-ba06-361a4186e8fb",
+    "url": "https://www.setlist.fm/setlists/bullet-trauma-13e181f9.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Burning Point": {
     "mbid": "7d3411e7-b580-48e1-bc77-4ed43989af0e",
     "url": "https://www.setlist.fm/setlists/burning-point-6bd6d272.html",
@@ -6687,6 +6820,10 @@
         "playedPct": 87
       }
     ]
+  },
+  "Cave Moss": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Ceaseless Torment": {
     "mbid": "523373d4-2ef0-4b8e-ae37-17cb43ba9ec6",
@@ -7062,6 +7199,10 @@
   "Church of Britney": {
     "status": "artist-not-found",
     "fetched": "2026-11-20"
+  },
+  "Classic Rock Disco": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Classic Rock Show": {
     "mbid": "8f93830f-803a-4389-a244-4aa907452dc1",
@@ -8533,7 +8674,7 @@
   "Danko Jones": {
     "mbid": "ab4721e4-bc37-4bd2-be8c-8f1550152ad6",
     "url": "https://www.setlist.fm/setlists/danko-jones-13d69969.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/danko-jones/2026/the-garage-london-england-1b4881dc.html",
       "date": "2026-11-05",
@@ -8541,7 +8682,126 @@
       "city": "London",
       "songs": 18
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-10-12",
+    "to": "2026-11-05",
+    "songs": [
+      {
+        "name": "What You Need",
+        "encore": false,
+        "cover": null,
+        "playedPct": 40
+      },
+      {
+        "name": "I'm in a Band",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "I Gotta Rock",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Get High?",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Everyday is Saturday Night",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "First Date",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Code of the Road",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Guess Who's Back",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Legs",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Invisible",
+        "encore": false,
+        "cover": null,
+        "playedPct": 40
+      },
+      {
+        "name": "Good Time",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Shake Your City",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Mango Kid",
+        "encore": false,
+        "cover": null,
+        "playedPct": 33
+      },
+      {
+        "name": "You Are My Woman",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "I Love it Louder",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Full of Regret",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Had Enough",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Lovercall",
+        "encore": true,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "My Little RnR",
+        "encore": true,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Dark Divine": {
     "mbid": "ba27e2d0-ca52-4e84-8130-a9ca10d15e74",
@@ -9189,10 +9449,23 @@
       }
     ]
   },
+  "Derailment": {
+    "mbid": "e750840f-4e2f-4179-9200-25e1a2b31fe9",
+    "url": "https://www.setlist.fm/setlists/derailment-7bf92248.html",
+    "fetched": "2026-12-03",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/derailment/2026/the-palace-haddon-heights-nj-437a3703.html",
+      "date": "2026-11-28",
+      "venue": "The Palace",
+      "city": "Haddon Heights",
+      "songs": 12
+    },
+    "status": "no-finnish-shows"
+  },
   "Desperate Measures": {
     "mbid": "73594e60-14bb-4301-9c21-24d27fc30b2f",
     "url": "https://www.setlist.fm/setlists/desperate-measures-3d21d6f.html",
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/desperate-measures/2026/the-garage-london-england-4b7c5f86.html",
       "date": "2026-10-03",
@@ -9200,7 +9473,18 @@
       "city": "London",
       "songs": 1
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 6,
+    "from": "2025-06-28",
+    "to": "2026-10-03",
+    "songs": [
+      {
+        "name": "Thinking of England",
+        "encore": false,
+        "cover": null,
+        "playedPct": 50
+      }
+    ]
   },
   "Despiser": {
     "mbid": "fe245f99-01ab-4270-81d6-1e37c1ce2858",
@@ -9273,10 +9557,6 @@
         "playedPct": 100
       }
     ]
-  },
-  "Destination Hardcore": {
-    "status": "artist-not-found",
-    "fetched": "2026-11-21"
   },
   "Devinity": {
     "mbid": "3176d7f2-6760-4698-9460-b2bff6cdf548",
@@ -10268,6 +10548,10 @@
     "fetched": "2026-11-20",
     "status": "too-few-setlists",
     "basedOn": 0
+  },
+  "EASY The Eagles Tribute Band": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Echolove": {
     "mbid": "3335d29c-7c16-441f-8b1c-798af4519990",
@@ -11482,14 +11766,6 @@
       }
     ]
   },
-  "Erja Lyytinen & Friends": {
-    "status": "split",
-    "parts": [
-      "Erja Lyytinen",
-      "Friends"
-    ],
-    "fetched": "2026-11-26"
-  },
   "Esko Koivuluoma Duo": {
     "status": "artist-not-found",
     "fetched": "2026-11-24"
@@ -12566,10 +12842,6 @@
       }
     ]
   },
-  "FLAME JAZZ": {
-    "status": "artist-not-found",
-    "fetched": "2026-11-27"
-  },
   "Flashy New Years": {
     "status": "artist-not-found",
     "fetched": "2026-12-01"
@@ -13299,6 +13571,10 @@
     "status": "artist-not-found",
     "fetched": "2026-11-26"
   },
+  "friends": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Frigg": {
     "mbid": "498c206d-0fc7-40da-8386-0b59068f8068",
     "url": "https://www.setlist.fm/setlists/frigg-3d7559b.html",
@@ -13399,6 +13675,19 @@
         "playedPct": 67
       }
     ]
+  },
+  "Gag Reflex": {
+    "mbid": "6a96f247-620f-45df-92cf-66f6dfad540c",
+    "url": "https://www.setlist.fm/setlists/gag-reflex-139c61c1.html",
+    "fetched": "2026-12-03",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/gag-reflex/2025/anseo-dublin-ireland-337d44e1.html",
+      "date": "2025-09-13",
+      "venue": "Anseo",
+      "city": "Dublin",
+      "songs": 1
+    },
+    "status": "no-finnish-shows"
   },
   "Garbagemen": {
     "mbid": "d99430f9-da2f-40a3-b992-35667fa4a7c9",
@@ -13971,6 +14260,84 @@
       }
     ]
   },
+  "Good boys": {
+    "mbid": "7e75ae5d-bb2d-49c0-bd23-8282c4879ab8",
+    "url": "https://www.setlist.fm/setlists/good-boys-43e657e7.html",
+    "fetched": "2026-12-02",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/good-boys/2026/pyynikki-tampere-finland-375c503.html",
+      "date": "2026-08-21",
+      "venue": "Pyynikki",
+      "city": "Tampere",
+      "songs": 8
+    },
+    "status": "ok",
+    "basedOn": 5,
+    "from": "2025-05-10",
+    "to": "2026-08-21",
+    "songs": [
+      {
+        "name": "Merenranta",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "2025",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Niinku saakeli",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Pardon",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Jaan posti",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Pössis",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "VIDEO",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "gb-maailma (Neliapilaa oon ettiny)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Takki",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Kannattaa tulla tanssii",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      }
+    ]
+  },
   "Gothic Night": {
     "status": "artist-not-found",
     "fetched": "2026-11-24"
@@ -14461,7 +14828,7 @@
   "Guilt Trip": {
     "mbid": "c5f65f18-ea9d-433b-ba80-cbcd2842dd8c",
     "url": "https://www.setlist.fm/setlists/guilt-trip-43cee3df.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/guilt-trip/2026/alhambra-paris-france-5b74ebb4.html",
       "date": "2026-11-01",
@@ -14469,7 +14836,114 @@
       "city": "Paris",
       "songs": 17
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-08-08",
+    "to": "2026-11-01",
+    "songs": [
+      {
+        "name": "One by One",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Sweet Dreams",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Blood Atonement",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Cut From God",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Eyes Wide Shut",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Fallen/Surrounded",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Angel Eyes",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Severance",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Intermission",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Burn",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Suffer Me",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "No Love Lost",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Guilt Trip",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Tearing Your Life Away",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Davidian",
+        "encore": false,
+        "cover": "Machine Head",
+        "playedPct": 93
+      },
+      {
+        "name": "The Banner of Heaven",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Thin Ice",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Guttural Slug": {
     "mbid": "05f7cd86-fb8b-46ae-88d6-911b12be63ed",
@@ -16109,6 +16583,10 @@
     "fetched": "2026-11-30",
     "status": "too-few-setlists",
     "basedOn": 0
+  },
+  "HEMMA RECORDS x LEPIS": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Henge": {
     "mbid": "47b63ff9-7c33-4747-921b-7410f92adbb2",
@@ -20046,6 +20524,13 @@
       }
     ]
   },
+  "Johanna Juhola": {
+    "mbid": "e9fa1fe5-c109-4137-9ba7-64ecc6e12998",
+    "url": "https://www.setlist.fm/setlists/johanna-juhola-bd57d8e.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "John Curtain": {
     "status": "artist-not-found",
     "fetched": "2026-11-29"
@@ -20801,6 +21286,13 @@
     "status": "too-few-setlists",
     "basedOn": 0
   },
+  "Jumalvauhti": {
+    "mbid": "00a0e697-6578-4b64-8ebb-409538bd777c",
+    "url": "https://www.setlist.fm/setlists/jumalvauhti-33ff90f1.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Jumiset muijat ry": {
     "status": "artist-not-found",
     "fetched": "2026-11-24"
@@ -20823,6 +21315,10 @@
   "Juuso Paason Tulevat Käsitteet": {
     "status": "artist-not-found",
     "fetched": "2026-11-25"
+  },
+  "JWS": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "K-40 Rave": {
     "status": "artist-not-found",
@@ -22291,15 +22787,92 @@
   "Killer": {
     "mbid": "d16a0de2-904d-4eed-9e73-c6de0c609701",
     "url": "https://www.setlist.fm/setlists/killer-4bd75f12.html",
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/killer/2026/havet-trondheim-norway-2b7054b2.html",
-      "date": "2026-11-28",
-      "venue": "Havet",
-      "city": "Trondheim",
+      "url": "https://www.setlist.fm/setlist/killer/2026/on-the-rocks-helsinki-finland-3b7054b4.html",
+      "date": "2026-12-01",
+      "venue": "On the Rocks",
+      "city": "Helsinki",
       "songs": 12
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-10-09",
+    "to": "2026-12-01",
+    "songs": [
+      {
+        "name": "Shock Waves",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Blinded",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Argus Eyes",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Making Magic",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Secret Love / Battle Scars / Bodies and Bones / No Future",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Welcome in the Real World",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Kleptomania",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Back Shooter",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "The Grand Finale",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Laws Are Made to Break",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Wall of Sound",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Ready for Hell",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "KILPI": {
     "mbid": "fc5a82a3-a32e-487e-b670-228e0df546a4",
@@ -23212,6 +23785,13 @@
   "KoKuFa (Konsta": {
     "status": "artist-not-found",
     "fetched": "2026-11-24"
+  },
+  "Kolaus": {
+    "mbid": "b94bae06-5e5f-4bd6-a7bd-b912b68a7847",
+    "url": "https://www.setlist.fm/setlists/kolaus-5bfc6fc4.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
   },
   "Kolmas Nainen": {
     "mbid": "7283c23d-38b8-4522-af24-1651136367aa",
@@ -24183,6 +24763,120 @@
       }
     ]
   },
+  "Kuumaa": {
+    "mbid": "cf9e32d3-940b-4424-9505-148eb60ffb01",
+    "url": "https://www.setlist.fm/setlists/kuumaa-3bc8ccf4.html",
+    "fetched": "2026-12-02",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/kuumaa/2026/veikkaus-arena-helsinki-finland-b4bc5fe.html",
+      "date": "2026-11-28",
+      "venue": "Veikkaus Arena",
+      "city": "Helsinki",
+      "songs": 30
+    },
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-08-07",
+    "to": "2026-11-28",
+    "songs": [
+      {
+        "name": "Kuumaa",
+        "encore": false,
+        "cover": null,
+        "playedPct": 40
+      },
+      {
+        "name": "Tässä on kaikki",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Ihan kohta ohi",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Oo vielä sekunnin mun",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Tarkotin sua",
+        "encore": false,
+        "cover": null,
+        "playedPct": 40
+      },
+      {
+        "name": "Aloittelijat",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Tuun viel himaan",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Hyvänpäiväntutut",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Satama",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Ylivoimainen",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Valoa varten",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Hyvästejä ihanasti",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Anna mulle mitä vaan",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Luotan tulevaan",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Tulipalo",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Tuhoaisti",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      }
+    ]
+  },
   "KUUMAA 10": {
     "status": "artist-not-found",
     "fetched": "2026-11-30"
@@ -24749,6 +25443,10 @@
   "Lauluni aiheet": {
     "status": "artist-not-found",
     "fetched": "2026-11-23"
+  },
+  "Laura Haimila": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "LAURA MOISIO": {
     "mbid": "5243d845-6335-470d-a752-5a2542ba7728",
@@ -26315,6 +27013,10 @@
     },
     "status": "too-few-setlists",
     "basedOn": 1
+  },
+  "Lumira": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "LUPAUS": {
     "mbid": "50ceee88-b839-455b-b90d-56dcc81ea436",
@@ -28518,7 +29220,7 @@
   "Mastodon": {
     "mbid": "bc5e2ad6-0a4a-4d90-b911-e9a7e6861727",
     "url": "https://www.setlist.fm/setlists/mastodon-3d669a7.html",
-    "fetched": "2026-11-26",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/mastodon/2026/texas-motor-speedway-fort-worth-tx-234e2033.html",
       "date": "2026-10-24",
@@ -28526,7 +29228,120 @@
       "city": "Fort Worth",
       "songs": 8
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-10-02",
+    "to": "2026-10-24",
+    "songs": [
+      {
+        "name": "Barbarians Blood",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "March of the Fire Ants",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Crystal Skull",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Black Tongue",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Megalodon",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "In the Ruins",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Your Ghost Again",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "More Than I Could Chew",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Mother Puncher",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Steambreather",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Poisonous Weapons",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Snakes for Dinner",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Curl of the Burl",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Oblivion",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "The Czar",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Sultan's Curse",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Colony of Birchmen",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Blood and Thunder",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Matt Hart": {
     "mbid": "c4cf6593-20bf-495b-a6e2-5000cb3ccda3",
@@ -28655,6 +29470,10 @@
       }
     ]
   },
+  "Megasakki": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Melancholy Mass Helsinki": {
     "status": "artist-not-found",
     "fetched": "2026-11-21"
@@ -28674,6 +29493,132 @@
     "basedOn": 0
   },
   "Melo": {
+    "mbid": "77a98968-16a6-4b86-86a4-76cf0bf35906",
+    "url": "https://www.setlist.fm/setlists/melo-23ca90fb.html",
+    "fetched": "2026-12-02",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/melo/2026/ratinan-stadion-tampere-finland-5b771bb0.html",
+      "date": "2026-08-21",
+      "venue": "Ratinan Stadion",
+      "city": "Tampere",
+      "songs": 18
+    },
+    "status": "ok",
+    "basedOn": 11,
+    "from": "2025-04-05",
+    "to": "2026-08-21",
+    "songs": [
+      {
+        "name": "Mitä Ikin Käykään",
+        "encore": false,
+        "cover": null,
+        "playedPct": 36
+      },
+      {
+        "name": "HAGLÖFS HAMMERTIME",
+        "encore": false,
+        "cover": null,
+        "playedPct": 45
+      },
+      {
+        "name": "Totuus Sattuu",
+        "encore": false,
+        "cover": null,
+        "playedPct": 36
+      },
+      {
+        "name": "Rehellisesti",
+        "encore": false,
+        "cover": null,
+        "playedPct": 82
+      },
+      {
+        "name": "JOHANNES KASTAJA",
+        "encore": false,
+        "cover": null,
+        "playedPct": 55
+      },
+      {
+        "name": "m<3lon maailma",
+        "encore": false,
+        "cover": null,
+        "playedPct": 45
+      },
+      {
+        "name": "BB",
+        "encore": false,
+        "cover": null,
+        "playedPct": 82
+      },
+      {
+        "name": "paperihaavoi",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Emperor Longsleeve",
+        "encore": false,
+        "cover": null,
+        "playedPct": 91
+      },
+      {
+        "name": "Jumala",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Rakkaus Ei Asu Täällä",
+        "encore": false,
+        "cover": null,
+        "playedPct": 82
+      },
+      {
+        "name": "Käännä Se Kovemmal",
+        "encore": false,
+        "cover": null,
+        "playedPct": 64
+      },
+      {
+        "name": "e",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Sä Huudat",
+        "encore": false,
+        "cover": null,
+        "playedPct": 55
+      },
+      {
+        "name": "Crunch Time",
+        "encore": false,
+        "cover": null,
+        "playedPct": 55
+      },
+      {
+        "name": "camouflage",
+        "encore": false,
+        "cover": null,
+        "playedPct": 45
+      },
+      {
+        "name": "Sun Tähden*",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Pitäkää Kii!",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      }
+    ]
+  },
+  "MELO": {
     "mbid": "77a98968-16a6-4b86-86a4-76cf0bf35906",
     "url": "https://www.setlist.fm/setlists/melo-23ca90fb.html",
     "fetched": "2026-12-02",
@@ -28870,7 +29815,7 @@
   "Mental Cruelty": {
     "mbid": "dcd8adcd-ade8-4cf5-871b-ca9eca7b2712",
     "url": "https://www.setlist.fm/setlists/mental-cruelty-4bca43aa.html",
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/mental-cruelty/2026/the-asylum-birmingham-england-73747e6d.html",
       "date": "2026-11-30",
@@ -28878,7 +29823,54 @@
       "city": "Birmingham",
       "songs": 10
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-03-18",
+    "to": "2026-11-30",
+    "songs": [
+      {
+        "name": "Helheim",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "King ov Fire",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Pest",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Forgotten Kings",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Obsessis a Daemonio",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Zwielicht",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Symphony of a Dying Star",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      }
+    ]
   },
   "Meret": {
     "mbid": "7483d4a9-aff2-4fea-9e01-d8a6b61e4f20",
@@ -29900,6 +30892,28 @@
     "status": "too-few-setlists",
     "basedOn": 2
   },
+  "Mira Luoti": {
+    "mbid": "794bf2d0-0ba8-41a8-9dfa-2df30b85d08a",
+    "url": "https://www.setlist.fm/setlists/mira-luoti-2bd604fa.html",
+    "fetched": "2026-12-03",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/mira-luoti/2026/tavastia-helsinki-finland-634c827f.html",
+      "date": "2026-03-12",
+      "venue": "Tavastia",
+      "city": "Helsinki",
+      "songs": 17
+    },
+    "status": "too-few-setlists",
+    "basedOn": 1
+  },
+  "Mira Luoti & Triosis": {
+    "status": "split",
+    "parts": [
+      "Mira Luoti",
+      "Triosis"
+    ],
+    "fetched": "2026-12-03"
+  },
   "Mirkka": {
     "mbid": "e4980760-f865-4638-a966-b93f3a0f391b",
     "url": "https://www.setlist.fm/setlists/mirkka-liimatta-6bfc7afa.html",
@@ -30019,6 +31033,10 @@
     "fetched": "2026-11-20",
     "status": "too-few-setlists",
     "basedOn": 0
+  },
+  "Monikulttuurinen itsenäisyyspäiväjuhla": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Monolord": {
     "mbid": "043225b4-3c61-4aea-8644-9065306d3499",
@@ -30574,6 +31592,10 @@
       }
     ]
   },
+  "Morimus": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Morte Profana": {
     "status": "artist-not-found",
     "fetched": "2026-11-21"
@@ -30849,6 +31871,13 @@
     },
     "status": "too-few-setlists",
     "basedOn": 2
+  },
+  "Mörv": {
+    "mbid": "e8cad0bb-d0d2-4d42-972e-614520d64ace",
+    "url": "https://www.setlist.fm/setlists/morv-5bfb331c.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
   },
   "Möyhy-Veikot": {
     "mbid": "09623164-ba56-4c10-802e-1926be4c59c9",
@@ -31245,6 +32274,18 @@
     "status": "artist-not-found",
     "fetched": "2026-11-26"
   },
+  "New Year Super Banger Disco! DJ John Curtain": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
+  "New Year Super Banger Disco! DJ John Curtain & friends": {
+    "status": "split",
+    "parts": [
+      "New Year Super Banger Disco! DJ John Curtain",
+      "friends"
+    ],
+    "fetched": "2026-12-03"
+  },
   "New Year’s Eve with Shiraz Lane &": {
     "status": "artist-not-found",
     "fetched": "2026-11-19"
@@ -31629,18 +32670,108 @@
     "status": "too-few-setlists",
     "basedOn": 1
   },
+  "Niillas Holmberg": {
+    "mbid": "3d60141a-c877-4024-ac4f-c972df71c753",
+    "url": "https://www.setlist.fm/setlists/niillas-holmberg-6bcb5a8a.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Nile": {
     "mbid": "adc68a50-38ee-456d-927e-715cbf74c0d5",
     "url": "https://www.setlist.fm/setlists/nile-1bd6fdb8.html",
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/nile/2026/fuzz-club-athens-greece-2b7af076.html",
-      "date": "2026-11-29",
-      "venue": "Fuzz Club",
-      "city": "Athens",
-      "songs": 16
+      "url": "https://www.setlist.fm/setlist/nile/2026/browar-warkot-od-poland-737f9231.html",
+      "date": "2026-12-01",
+      "venue": "Browar Warkot",
+      "city": "Łódź",
+      "songs": 14
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-09-28",
+    "to": "2026-12-01",
+    "songs": [
+      {
+        "name": "Stelae of Vultures",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "To Strike With Secret Fang",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Sacrifice Unto Sebek",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "The Black Flame",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Smashing the Antiu",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Kafir!",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Hittite Dung Incantation",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "In the Name of Amun",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Sarcophagus",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Long Shadows of Dread",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Chapter for Not Being Hung Upside Down on a Stake in the Underworld and Made to Eat Feces by the Four Apes",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Naqada II Enter the Golden Age",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Black Seeds of Vengeance",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Nina Kaitaranta": {
     "mbid": "e473be80-fe6e-42cf-b8bd-801f54e945cd",
@@ -32239,6 +33370,13 @@
     "status": "artist-not-found",
     "fetched": "2026-11-20"
   },
+  "Off the Grid": {
+    "mbid": "0cc39d96-ee5f-4d56-9f08-86ac75a423fe",
+    "url": "https://www.setlist.fm/setlists/off-the-grid-63f5f2f7.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Oiro Pena": {
     "mbid": "fa41d642-79ef-48e8-99bb-42164eba2a04",
     "url": "https://www.setlist.fm/setlists/oiro-pena-33fdbc0d.html",
@@ -32455,6 +33593,13 @@
     "mbid": "e6412b51-c7ec-4000-828f-a944653f1fbf",
     "url": "https://www.setlist.fm/setlists/olli-ahvenlahti-new-quintet-33e260a1.html",
     "fetched": "2026-11-23",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
+  "Olli Halonen": {
+    "mbid": "77bb800c-be25-47e2-882a-ae20c343fdf1",
+    "url": "https://www.setlist.fm/setlists/olli-halonen-6be6eeda.html",
+    "fetched": "2026-12-03",
     "status": "too-few-setlists",
     "basedOn": 0
   },
@@ -33346,7 +34491,7 @@
   "Paradise Lost": {
     "mbid": "10bf95b6-30e3-44f1-817f-45762cdc0de0",
     "url": "https://www.setlist.fm/setlists/paradise-lost-7bd68264.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/paradise-lost/2026/milyon-performance-hall-ankara-turkey-737d022d.html",
       "date": "2026-11-16",
@@ -33354,7 +34499,108 @@
       "city": "Ankara",
       "songs": 16
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-09-27",
+    "to": "2026-11-16",
+    "songs": [
+      {
+        "name": "Serpent on the Cross",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "One Second",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "No Hope in Sight",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Gothic",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "As I Die",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Faith Divides Us - Death Unites Us",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "So Much Is Lost",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "The Last Time",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Salvation",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Requiem",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Smalltown Boy",
+        "encore": false,
+        "cover": "Bronski Beat",
+        "playedPct": 93
+      },
+      {
+        "name": "Tyrants Serenade",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Say Just Words",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Embers Fire",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Ghosts",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Silence Like the Grave",
+        "encore": true,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Pardon": {
     "mbid": "93de93bd-777f-451c-a7c1-958c77ec04d5",
@@ -33364,6 +34610,132 @@
     "basedOn": 0
   },
   "Pariisin Kevät": {
+    "mbid": "94c49e49-ce70-4bba-a36b-79047ccb0f73",
+    "url": "https://www.setlist.fm/setlists/pariisin-kevat-73d70aa1.html",
+    "fetched": "2026-12-02",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/pariisin-kevat/2026/tavastia-helsinki-finland-5b4c3b18.html",
+      "date": "2026-05-30",
+      "venue": "Tavastia",
+      "city": "Helsinki",
+      "songs": 19
+    },
+    "status": "ok",
+    "basedOn": 6,
+    "from": "2025-02-28",
+    "to": "2026-05-30",
+    "songs": [
+      {
+        "name": "Fantasiaa",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Tämän kylän poikii",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Haaveet, haaveet",
+        "encore": false,
+        "cover": null,
+        "playedPct": 33
+      },
+      {
+        "name": "Kaikkee ei voi pukee sanoiks",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Pidä must aina kiinni lujaa",
+        "encore": false,
+        "cover": null,
+        "playedPct": 33
+      },
+      {
+        "name": "Imatrankoski",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Tuuli",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Puhu mulle",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Pilvissä",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Meil on välii",
+        "encore": false,
+        "cover": null,
+        "playedPct": 50
+      },
+      {
+        "name": "Ennen oli hevosia",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Sun yö on pian täällä",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Pelon sydän",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Onks se rakkautta",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Kesäyö",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Saari",
+        "encore": false,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Pikku Huopalahti",
+        "encore": true,
+        "cover": null,
+        "playedPct": 83
+      },
+      {
+        "name": "Kevät",
+        "encore": true,
+        "cover": null,
+        "playedPct": 67
+      }
+    ]
+  },
+  "PARIISIN KEVÄT": {
     "mbid": "94c49e49-ce70-4bba-a36b-79047ccb0f73",
     "url": "https://www.setlist.fm/setlists/pariisin-kevat-73d70aa1.html",
     "fetched": "2026-12-02",
@@ -34486,7 +35858,7 @@
   "Pendulum": {
     "mbid": "beff21d3-88c7-4ee0-8b7a-40b6db22c6d7",
     "url": "https://www.setlist.fm/setlists/pendulum-23d6bc6b.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/pendulum/2026/szabadstrand-zamardi-hungary-53762bf9.html",
       "date": "2026-08-22",
@@ -34494,7 +35866,108 @@
       "city": "Zamárdi",
       "songs": 15
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-02-28",
+    "to": "2026-08-22",
+    "songs": [
+      {
+        "name": "Napalm",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Propane Nightmares",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Save the Cat",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Blood Sugar / Voodoo People (Pendulum Remix)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Come Alive",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Granite",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Cannibal",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Colourfast",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Nothing for Free",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "The Island - Pt. I (Dawn)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Silent Spinner",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Halo",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Archangel",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Witchcraft",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Watercolour",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Tarantula",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Penniless": {
     "mbid": "af954ef9-433f-493a-8091-16090c00b327",
@@ -34506,6 +35979,10 @@
   "Pepita Vanni": {
     "status": "artist-not-found",
     "fetched": "2026-11-21"
+  },
+  "Perikunta": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "PERJANTAINA YLÄKERRASSA": {
     "status": "artist-not-found",
@@ -34618,6 +36095,13 @@
     "mbid": "12d83f0f-739c-4382-bebf-9039b29cfc50",
     "url": "https://www.setlist.fm/setlists/petri-kautto-bd3ad12.html",
     "fetched": "2026-11-29",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
+  "Pidot!": {
+    "mbid": "b5ed4469-ece6-4026-94f6-33605c6682d3",
+    "url": "https://www.setlist.fm/setlists/pidot-33c870b9.html",
+    "fetched": "2026-12-03",
     "status": "too-few-setlists",
     "basedOn": 0
   },
@@ -34747,6 +36231,13 @@
     "status": "too-few-setlists",
     "basedOn": 0
   },
+  "Pikku Papun orkesteri": {
+    "mbid": "c4da78af-8382-41a2-818c-64c73f5725ee",
+    "url": "https://www.setlist.fm/setlists/pikku-papun-orkesteri-3bce888c.html",
+    "fetched": "2026-11-26",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Pikku Papun Orkesteri & UMO Helsinki Jazz Orchestra": {
     "status": "split",
     "parts": [
@@ -34776,7 +36267,7 @@
   "Pitbull": {
     "mbid": "d262ea27-3ffe-40f7-b922-85c42d625e67",
     "url": "https://www.setlist.fm/setlists/pitbull-6bd6dab6.html",
-    "fetched": "2026-11-30",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/pitbull/2026/westfalenhalle-dortmund-germany-7b487a48.html",
       "date": "2026-11-16",
@@ -34784,7 +36275,138 @@
       "city": "Dortmund",
       "songs": 20
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-08-22",
+    "to": "2026-11-16",
+    "songs": [
+      {
+        "name": "Don't Stop the Party",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Hey Baby (Drop It to the Floor)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Hotel Room Service",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "I Feel Good",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "International Love",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Suave",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "The Anthem",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Rain Over Me",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Culo",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "I Know You Want Me (Calle Ocho)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "On the Floor",
+        "encore": false,
+        "cover": "Jennifer Lopez",
+        "playedPct": 87
+      },
+      {
+        "name": "I Like It",
+        "encore": false,
+        "cover": "Enrique Iglesias",
+        "playedPct": 80
+      },
+      {
+        "name": "DJ Got Us Fallin' in Love",
+        "encore": false,
+        "cover": "Usher",
+        "playedPct": 93
+      },
+      {
+        "name": "Feel This Moment",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Gasolina Remix",
+        "encore": false,
+        "cover": "Daddy Yankee feat. Lil Jon, Pitbull & N.O.R.E.",
+        "playedPct": 47
+      },
+      {
+        "name": "JUMPIN",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Damn I Love Miami",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Timber",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Time of Our Lives",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Fireball",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Give Me Everything",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      }
+    ]
   },
   "Pixel Pulse K-pop Show -S": {
     "status": "artist-not-found",
@@ -35642,15 +37264,62 @@
   "Psychonaut": {
     "mbid": "55e84562-e29b-4967-8d2b-a7fff673cd1e",
     "url": "https://www.setlist.fm/setlists/psychonaut-1bcc7508.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/psychonaut/2026/zuiderpark-rotterdam-netherlands-2b7350ea.html",
-      "date": "2026-09-12",
-      "venue": "Zuiderpark",
-      "city": "Rotterdam",
+      "url": "https://www.setlist.fm/setlist/psychonaut/2026/vintage-industrial-bar-zagreb-croatia-337cfc05.html",
+      "date": "2026-11-29",
+      "venue": "Vintage Industrial Bar",
+      "city": "Zagreb",
       "songs": 7
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-06-13",
+    "to": "2026-11-29",
+    "songs": [
+      {
+        "name": "Endless Currents",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "All Your Gods Have Gone",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "All I Saw as a Huge Monkey",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "And You Came With Searing Light",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "The Fall of Consciousness",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "You Are the Sky…",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "…Everything Else Is Just the Weather",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      }
+    ]
   },
   "Psykentucky": {
     "status": "artist-not-found",
@@ -35867,10 +37536,6 @@
     },
     "status": "too-few-setlists",
     "basedOn": 1
-  },
-  "Queer-festivaali": {
-    "status": "artist-not-found",
-    "fetched": "2026-11-23"
   },
   "R.E.M. For The People": {
     "status": "artist-not-found",
@@ -37202,6 +38867,18 @@
     "status": "too-few-setlists",
     "basedOn": 1
   },
+  "Rockdisko! DJs Mikke": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
+  "Rockdisko! DJs Mikke & Sampsa": {
+    "status": "split",
+    "parts": [
+      "Rockdisko! DJs Mikke",
+      "Sampsa"
+    ],
+    "fetched": "2026-12-03"
+  },
   "Rockin’ Paradox": {
     "mbid": "01f73635-f183-4471-bc9a-39cead795cff",
     "url": "https://www.setlist.fm/setlists/rockin-paradox-13de2935.html",
@@ -37212,7 +38889,7 @@
   "Rod Stewart": {
     "mbid": "a35237a0-4f47-40a6-b6f3-1e786db23402",
     "url": "https://www.setlist.fm/setlists/rod-stewart-3d6bd43.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/rod-stewart/2026/hartford-healthcare-amphitheater-bridgeport-ct-337798a5.html",
       "date": "2026-08-07",
@@ -37220,7 +38897,138 @@
       "city": "Bridgeport",
       "songs": 23
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-05-27",
+    "to": "2026-08-07",
+    "songs": [
+      {
+        "name": "Infatuation",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "It's a Heartache",
+        "encore": false,
+        "cover": "Bonnie Tyler",
+        "playedPct": 87
+      },
+      {
+        "name": "Having a Party",
+        "encore": false,
+        "cover": "Sam Cooke",
+        "playedPct": 60
+      },
+      {
+        "name": "Tonight I'm Yours (Don't Hurt Me)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "The First Cut Is the Deepest",
+        "encore": false,
+        "cover": "Cat Stevens",
+        "playedPct": 93
+      },
+      {
+        "name": "Forever Young",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Some Guys Have All the Luck",
+        "encore": false,
+        "cover": "The Persuaders",
+        "playedPct": 73
+      },
+      {
+        "name": "Tonight's the Night (Gonna Be Alright)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Hot Legs",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Maggie May",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "I'd Rather Go Blind",
+        "encore": false,
+        "cover": "Etta James",
+        "playedPct": 87
+      },
+      {
+        "name": "It Takes Two",
+        "encore": false,
+        "cover": "Kim Weston",
+        "playedPct": 53
+      },
+      {
+        "name": "Young Turks",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "If You Don't Know Me by Now",
+        "encore": false,
+        "cover": "Harold Melvin & The Blue Notes",
+        "playedPct": 53
+      },
+      {
+        "name": "Rhythm of My Heart",
+        "encore": false,
+        "cover": "Marc Jordan",
+        "playedPct": 73
+      },
+      {
+        "name": "Jolene",
+        "encore": false,
+        "cover": "Dolly Parton",
+        "playedPct": 87
+      },
+      {
+        "name": "People Get Ready",
+        "encore": false,
+        "cover": "The Impressions",
+        "playedPct": 87
+      },
+      {
+        "name": "Have I Told You Lately",
+        "encore": false,
+        "cover": "Van Morrison",
+        "playedPct": 87
+      },
+      {
+        "name": "Proud Mary",
+        "encore": false,
+        "cover": "Creedence Clearwater Revival",
+        "playedPct": 87
+      },
+      {
+        "name": "Da Ya Think I'm Sexy?",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Love Train",
+        "encore": true,
+        "cover": "The O’Jays",
+        "playedPct": 87
+      }
+    ]
   },
   "Roger Waters Presents LEGACY": {
     "status": "artist-not-found",
@@ -38002,10 +39810,6 @@
       }
     ]
   },
-  "Saamelaisten kansallispäivä": {
-    "status": "artist-not-found",
-    "fetched": "2026-11-24"
-  },
   "Saara Heikkilä": {
     "status": "artist-not-found",
     "fetched": "2026-11-29"
@@ -38155,6 +39959,66 @@
   "Sado Mode": {
     "status": "artist-not-found",
     "fetched": "2026-11-29"
+  },
+  "Safety Jacket": {
+    "mbid": "0207a587-9f74-49de-be1f-1c41351995ab",
+    "url": "https://www.setlist.fm/setlists/safety-jacket-7be25e48.html",
+    "fetched": "2026-12-03",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/safety-jacket/2026/presuming-ed-brighton-england-5b7a9bc0.html",
+      "date": "2026-11-19",
+      "venue": "Presuming Ed",
+      "city": "Brighton",
+      "songs": 9
+    },
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-10-23",
+    "to": "2026-11-19",
+    "songs": [
+      {
+        "name": "Advent calendar",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Wrong age",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Flowers",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "In the mountains",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Potato flowers",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Blind horses",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Pastry week",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      }
+    ]
   },
   "Saga Mast": {
     "mbid": "545b1a4b-a4bb-430f-85c4-b97174369959",
@@ -38397,6 +40261,10 @@
   "Same Rock": {
     "status": "artist-not-found",
     "fetched": "2026-11-26"
+  },
+  "Sampsa": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Samuli Edelmann": {
     "mbid": "17656e9b-9bb0-4f12-9d7d-ebb44163dd5a",
@@ -38890,7 +40758,7 @@
   "Saxon": {
     "mbid": "bbd80354-597e-4d53-94e4-92b3a7cb8f2c",
     "url": "https://www.setlist.fm/setlists/saxon-73d69eb9.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/saxon/2026/parc-de-villeroy-mennecy-france-3b7400e0.html",
       "date": "2026-09-04",
@@ -38898,7 +40766,96 @@
       "city": "Mennecy",
       "songs": 14
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-07-02",
+    "to": "2026-09-04",
+    "songs": [
+      {
+        "name": "Hell, Fire and Damnation",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Power and the Glory",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Dogs of War",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Sacrifice",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Solid Ball of Rock",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Motorcycle Man",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Heavy Metal Thunder",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Dallas 1 PM",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Strong Arm of the Law",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Denim and Leather",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Wheels of Steel",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "747 (Strangers in the Night)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Crusader",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Princess of the Night",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Scar Symmentry": {
     "status": "artist-not-found",
@@ -39169,20 +41126,115 @@
   "Siamese": {
     "mbid": "4d4760b1-f4de-4792-b63d-895e3f8163ad",
     "url": "https://www.setlist.fm/setlists/siamese-6bdb4282.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/siamese/2026/main-stage-goppingen-germany-53480731.html",
-      "date": "2026-10-31",
-      "venue": "Main Stage",
-      "city": "Göppingen",
-      "songs": 9
+      "url": "https://www.setlist.fm/setlist/siamese/2026/project-house-leeds-england-1b7a11cc.html",
+      "date": "2026-12-01",
+      "venue": "Project House",
+      "city": "Leeds",
+      "songs": 7
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-12-06",
+    "to": "2026-12-01",
+    "songs": [
+      {
+        "name": "Chemistry",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "The Shape of Water",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Vertigo",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Drown",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Predator",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Numb",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Rather Be Lonely",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Dark",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Holy",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Can't Force the Love",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "On Fire",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "This Is Not A Song",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "B.A.N.A.N.A.S.",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Sloboda",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Ocean Bed",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      }
+    ]
   },
   "Sibyl Vane": {
     "mbid": "01286069-92ba-4c74-9148-cd692c2af5e1",
     "url": "https://www.setlist.fm/setlists/sibyl-vane-63de5a57.html",
-    "fetched": "2026-11-25",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/sibyl-vane/2026/strops-jugl-riga-latvia-2b73f87e.html",
       "date": "2026-05-30",
@@ -39190,7 +41242,8 @@
       "city": "Riga",
       "songs": 14
     },
-    "status": "no-finnish-shows"
+    "status": "too-few-setlists",
+    "basedOn": 1
   },
   "Sidi & Hermottomat": {
     "mbid": "804484b4-c770-43c3-8357-29f52deedd5e",
@@ -39815,6 +41868,10 @@
     "status": "too-few-setlists",
     "basedOn": 0
   },
+  "Sofra Trio": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Soft Guys": {
     "status": "artist-not-found",
     "fetched": "2026-11-29"
@@ -40047,10 +42104,18 @@
     "status": "too-few-setlists",
     "basedOn": 0
   },
+  "Soul Gutter": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
+  "Sounds Of Delusion": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Speed": {
     "mbid": "4ccddb42-9be6-46d8-822c-d9974962abec",
     "url": "https://www.setlist.fm/setlists/speed-3bfc98a8.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/speed/2026/powerhouse-parramatta-parramatta-australia-537fbb0d.html",
       "date": "2026-11-13",
@@ -40058,7 +42123,84 @@
       "city": "Parramatta",
       "songs": 12
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-06-14",
+    "to": "2026-11-13",
+    "songs": [
+      {
+        "name": "REAL LIFE LOVE",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "DON'T NEED",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "SHUT IT DOWN",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "AIN'T MY GAME",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "We See U",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "ALL MY ANGELS",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Big Bite",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "One Blood We Bleed",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "KILL CAP",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Not That Nice",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "ONLY FOES...",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "THE FIRST TEST",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Spinors": {
     "mbid": "a289bec2-f8c8-4068-9745-8c2facce53df",
@@ -40281,6 +42423,10 @@
     "fetched": "2026-11-29",
     "status": "too-few-setlists",
     "basedOn": 0
+  },
+  "Sprii.": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
   },
   "Spuget": {
     "status": "artist-not-found",
@@ -40637,10 +42783,14 @@
     ],
     "fetched": "2026-11-27"
   },
+  "STEREOVIZIJA": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "Steve Hackett": {
     "mbid": "f4eb8346-052d-4a5c-8393-cba3aeadb4d9",
     "url": "https://www.setlist.fm/setlists/steve-hackett-43d6b3a3.html",
-    "fetched": "2026-11-26",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/steve-hackett/2026/teatro-brancaccio-rome-italy-2b760432.html",
       "date": "2026-11-17",
@@ -40648,7 +42798,108 @@
       "city": "Rome",
       "songs": 16
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-10-11",
+    "to": "2026-11-17",
+    "songs": [
+      {
+        "name": "The Devil's Cathedral",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Every Day",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "The Sea Inside",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Ace of Wands",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Spectral Mornings",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "The Steppes",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Camino Royale",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Shadow of the Hierophant",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Dancing With the Moonlit Knight",
+        "encore": false,
+        "cover": "Genesis",
+        "playedPct": 53
+      },
+      {
+        "name": "The Cinema Show",
+        "encore": false,
+        "cover": "Genesis",
+        "playedPct": 93
+      },
+      {
+        "name": "Aisle of Plenty",
+        "encore": false,
+        "cover": "Genesis",
+        "playedPct": 93
+      },
+      {
+        "name": "Firth of Fifth",
+        "encore": false,
+        "cover": "Genesis",
+        "playedPct": 100
+      },
+      {
+        "name": "Supper's Ready",
+        "encore": false,
+        "cover": "Genesis",
+        "playedPct": 100
+      },
+      {
+        "name": "Dance on a Volcano",
+        "encore": true,
+        "cover": "Genesis",
+        "playedPct": 100
+      },
+      {
+        "name": "Felix Lehrmann Drum solo",
+        "encore": true,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Los Endos / Slogans / Los Endos",
+        "encore": true,
+        "cover": "Genesis",
+        "playedPct": 67
+      }
+    ]
   },
   "Steve ’n’ Seagulls": {
     "mbid": "c463f1c4-d19f-420f-ac88-a7b5afabeeb9",
@@ -40799,6 +43050,21 @@
         "playedPct": 75
       }
     ]
+  },
+  "Stiletti": {
+    "mbid": "2e308e9a-b3bf-412f-be0f-4f4489bf6222",
+    "url": "https://www.setlist.fm/setlists/stiletti-33fdc48d.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
+  "Stiletti & Xonoring": {
+    "status": "split",
+    "parts": [
+      "Stiletti",
+      "Xonoring"
+    ],
+    "fetched": "2026-12-03"
   },
   "Stinkbird": {
     "mbid": "cdc852a6-5e1c-404e-bc16-441115a9c018",
@@ -40978,7 +43244,7 @@
   "Striker": {
     "mbid": "e2284273-8fef-4fff-bb45-a7df1bff196e",
     "url": "https://www.setlist.fm/setlists/striker-bd2a532.html",
-    "fetched": "2026-11-24",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/striker/2025/sonia-cambridge-ma-43448373.html",
       "date": "2025-09-24",
@@ -40986,7 +43252,60 @@
       "city": "Cambridge",
       "songs": 4
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-02-25",
+    "to": "2025-09-24",
+    "songs": [
+      {
+        "name": "Best of the Best of the Best",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Heart of Lies",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Blood Magic",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Sucks to Suck",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Ready for Anything",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Circle of Evil",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Former Glory",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Phoenix Lights",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      }
+    ]
   },
   "Stuka": {
     "mbid": "f7a396d4-5d26-4fdb-89ad-1294d6739e6a",
@@ -44300,6 +46619,13 @@
     "status": "too-few-setlists",
     "basedOn": 1
   },
+  "The Moontwins": {
+    "mbid": "a935d01d-2065-4a77-bc1f-aa1759e10b27",
+    "url": "https://www.setlist.fm/setlists/the-moontwins-63fafa3b.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "The New Tigers": {
     "mbid": "d7ca3318-7229-4f99-8ddb-bfee0bb08aa0",
     "url": "https://www.setlist.fm/setlists/the-new-tigers-43d07f27.html",
@@ -46550,6 +48876,13 @@
     "status": "artist-not-found",
     "fetched": "2026-11-24"
   },
+  "Triosis": {
+    "mbid": "3548ba5f-5cb3-4e1c-8e55-0f3624d70a23",
+    "url": "https://www.setlist.fm/setlists/triosis-13e41139.html",
+    "fetched": "2026-12-03",
+    "status": "too-few-setlists",
+    "basedOn": 0
+  },
   "Tukkanuotta": {
     "mbid": "5d6a18c3-5fac-4e24-b434-8a61ea969392",
     "url": "https://www.setlist.fm/setlists/tukkanuotta-7bd3a260.html",
@@ -47116,15 +49449,68 @@
   "TÝR": {
     "mbid": "50fc4742-1389-45a0-8c6f-6a5159ae20c2",
     "url": "https://www.setlist.fm/setlists/tyr-3bd4a4fc.html",
-    "fetched": "2026-11-21",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/tyr/2026/pool-deck-miami-fl-234a40df.html",
-      "date": "2026-02-01",
-      "venue": "Pool Deck",
-      "city": "Miami",
-      "songs": 8
+      "url": "https://www.setlist.fm/setlist/tyr/2026/eventhalle-airport-obertraubling-germany-4b7297d2.html",
+      "date": "2026-11-27",
+      "venue": "Eventhalle Airport",
+      "city": "Obertraubling",
+      "songs": 15
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-02-14",
+    "to": "2026-11-27",
+    "songs": [
+      {
+        "name": "By the Sword in My Hand",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Ragnars Kvæði",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "By the Light of the Northern Star",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Hammered",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Hail to the Hammer",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Blood of Heroes",
+        "encore": false,
+        "cover": null,
+        "playedPct": 73
+      },
+      {
+        "name": "Dragons Never Die",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Hold the Heathen Hammer High",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      }
+    ]
   },
   "U.D.O": {
     "mbid": "3fef3bbc-53eb-46f8-8679-980d0c943c34",
@@ -49215,6 +51601,20 @@
     "status": "artist-not-found",
     "fetched": "2026-11-25"
   },
+  "VIRTA": {
+    "mbid": "93a534da-7c38-4f38-8d21-be06b24d2e0a",
+    "url": "https://www.setlist.fm/setlists/virta-4bdc2f7a.html",
+    "fetched": "2026-12-03",
+    "latest": {
+      "url": "https://www.setlist.fm/setlist/virta/2025/g-livelab-helsinki-finland-735baecd.html",
+      "date": "2025-02-22",
+      "venue": "G Livelab",
+      "city": "Helsinki",
+      "songs": 13
+    },
+    "status": "too-few-setlists",
+    "basedOn": 1
+  },
   "Virve Rosti": {
     "mbid": "91e5bd26-4725-4524-b1f5-68d944672128",
     "url": "https://www.setlist.fm/setlists/virve-rosti-43d67f4b.html",
@@ -50035,15 +52435,110 @@
   "Whitechapel": {
     "mbid": "56ba013c-610e-4d9b-98ed-c2ccff977a9e",
     "url": "https://www.setlist.fm/setlists/whitechapel-23d6fcf7.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-03",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/whitechapel/2026/roxian-theatre-presented-by-citizens-mckees-rocks-pa-337fe499.html",
-      "date": "2026-11-17",
-      "venue": "Roxian Theatre Presented By Citizens",
-      "city": "McKees Rocks",
-      "songs": 16
+      "url": "https://www.setlist.fm/setlist/whitechapel/2026/fillmore-minneapolis-minneapolis-mn-437fe777.html",
+      "date": "2026-11-29",
+      "venue": "Fillmore Minneapolis",
+      "city": "Minneapolis",
+      "songs": 15
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-10-23",
+    "to": "2026-11-29",
+    "songs": [
+      {
+        "name": "The Saw Is the Law",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Hymns in Dissonance",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "A Bloodsoaked Symphony",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Elitist Ones",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Murder Sermon",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Possession",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "This Is Exile",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "When a Demon Defiles a Witch",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Hickory Creek",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Let Me Burn",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "I, Dementia",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "A Visceral Retch",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Alone in the Morgue",
+        "encore": true,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Vicer Exciser",
+        "encore": true,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "The Somatic Defilement",
+        "encore": true,
+        "cover": null,
+        "playedPct": 100
+      }
+    ]
   },
   "Widows": {
     "mbid": "73d61ef2-3ee6-4184-8deb-2ed4cb5f6743",
@@ -50534,6 +53029,10 @@
       }
     ]
   },
+  "Xonoring": {
+    "status": "artist-not-found",
+    "fetched": "2026-12-03"
+  },
   "yhteisö ja nähdyksi tuleminen": {
     "status": "artist-not-found",
     "fetched": "2026-11-23"
@@ -50984,7 +53483,7 @@
   "ZERA": {
     "mbid": "4d259835-913f-4efb-8af4-614b44baf01e",
     "url": "https://www.setlist.fm/setlists/zera-53e713dd.html",
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/zera/2026/live-music-club-padoma-kobe-japan-637da663.html",
       "date": "2026-10-13",
@@ -50992,7 +53491,126 @@
       "city": "Kobe",
       "songs": 19
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 7,
+    "from": "2026-05-29",
+    "to": "2026-10-13",
+    "songs": [
+      {
+        "name": "Psychedelic  Koukyoukyoku",
+        "encore": false,
+        "cover": null,
+        "playedPct": 86
+      },
+      {
+        "name": "Desire",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "TRICKSTER",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "Dogra magra",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "KIRAI",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Reaper",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "Romanglass",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "VANITY",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Under Glitter",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "Marionette parade",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "Strange milk",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Kairai",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "Scum",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Yummy",
+        "encore": false,
+        "cover": null,
+        "playedPct": 86
+      },
+      {
+        "name": "Beautiful Mistake",
+        "encore": false,
+        "cover": null,
+        "playedPct": 86
+      },
+      {
+        "name": "MURDER OF CROWS",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Majrus",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Kakumei no Masquerade",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      },
+      {
+        "name": "Kuro Yori mo Kurai Kuro",
+        "encore": false,
+        "cover": null,
+        "playedPct": 43
+      }
+    ]
   },
   "Zero Nine": {
     "mbid": "bd4d408c-11ad-44a9-8739-7057c59a0e8c",

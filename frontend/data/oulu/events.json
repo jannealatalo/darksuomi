@@ -589,14 +589,10 @@
     ],
     "id": 62,
     "artists": [
-      "Erja Lyytinen & Friends"
+      "Blue Christmas"
     ],
     "genres": [
-      "blues",
-      "blues rock",
-      "indie",
-      "indie pop",
-      "pop"
+      "rock"
     ]
   },
   {
@@ -1036,7 +1032,10 @@
       "Good boys",
       "AB"
     ],
-    "genres": []
+    "genres": [
+      "hip hop",
+      "rap"
+    ]
   },
   {
     "artist": "Uniklubi",
@@ -1382,7 +1381,9 @@
     "artists": [
       "Kuumaa"
     ],
-    "genres": []
+    "genres": [
+      "pop"
+    ]
   },
   {
     "artist": "HUORA + LÄHIÖBOTOX + Saa Kiljua",
@@ -1432,7 +1433,36 @@
     "artists": [
       "Kuumaa"
     ],
-    "genres": []
+    "genres": [
+      "pop"
+    ]
+  },
+  {
+    "artist": "Pariisin Kevät",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-03-25T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/pariisin-kevat/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/pariisin-kevat/",
+    "price": "34,90 € │ VIP 49,90 €",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "Pariisin Kevät"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 89,
+    "artists": [
+      "Pariisin Kevät"
+    ],
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
+    ]
   },
   {
     "artist": "louna0nline: starseed album tour",
@@ -1661,6 +1691,24 @@
     ]
   },
   {
+    "artist": "Litku Klemetti",
+    "venue": "45 Special",
+    "city": "Oulu",
+    "date": "2027-04-24T20:00:00",
+    "doors": "20:00",
+    "ticketUrl": "https://45special.gapp.fi/event/6b0ec85073be8065f6406082",
+    "eventUrl": "https://45special.gapp.fi/event/6b0ec85073be8065f6406082",
+    "price": "27,5€ / 30€",
+    "id": 87,
+    "artists": [
+      "Litku Klemetti"
+    ],
+    "genres": [
+      "indie",
+      "lo-fi"
+    ]
+  },
+  {
     "artist": "Stepa & UMO Helsinki Jazz Orchestra",
     "venue": "Tarkastamo",
     "city": "Oulu",
@@ -1735,6 +1783,26 @@
     "genres": [
       "suomirock",
       "rock",
+      "pop"
+    ]
+  },
+  {
+    "artist": "Happoradio",
+    "venue": "Tullisali",
+    "city": "Oulu",
+    "date": "2027-05-08T18:00:00",
+    "ticketUrl": "https://www.ticketmaster.fi/event/1689393193",
+    "eventUrl": "https://www.tullisali.fi/tapahtumat/happoradio/",
+    "doors": "18:00",
+    "price": "alk. 42,90 €",
+    "age": "K-18",
+    "id": 90,
+    "artists": [
+      "Happoradio"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
       "pop"
     ]
   },

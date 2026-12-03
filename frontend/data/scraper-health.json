@@ -12,24 +12,24 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Dubrovnik": {
-    "maxId": 437,
-    "lastNew": "2026-11-30"
+    "maxId": 812,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Espoon kulttuurikeskus": {
-    "maxId": 777,
-    "lastNew": "2026-12-02"
+    "maxId": 857,
+    "lastNew": "2026-12-03"
   },
   "helsinki/G Livelab": {
-    "maxId": 696,
-    "lastNew": "2026-11-30"
+    "maxId": 783,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Helsingin Jäähalli": {
     "maxId": 724,
     "lastNew": "2026-12-01"
   },
   "helsinki/KULT": {
-    "maxId": 760,
-    "lastNew": "2026-12-02"
+    "maxId": 802,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Kaivopuisto (Kaivopuisto Blues)": {
     "maxId": 747,
@@ -40,8 +40,8 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Korjaamo": {
-    "maxId": 767,
-    "lastNew": "2026-12-02"
+    "maxId": 811,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Krapin Paja": {
     "maxId": 666,
@@ -52,12 +52,12 @@
     "lastNew": "2026-12-02"
   },
   "helsinki/Kuudes Linja": {
-    "maxId": 602,
-    "lastNew": "2026-11-30"
+    "maxId": 813,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Lepakkomies": {
-    "maxId": 593,
-    "lastNew": "2026-11-30"
+    "maxId": 801,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Myyrmäkihalli": {
     "maxId": 579,
@@ -72,20 +72,20 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/On the Rocks": {
-    "maxId": 757,
-    "lastNew": "2026-12-02"
+    "maxId": 793,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Savoy-teatteri": {
     "maxId": 577,
     "lastNew": "2026-11-30"
   },
   "helsinki/Sellosali": {
-    "maxId": 733,
-    "lastNew": "2026-12-01"
+    "maxId": 850,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Semifinal": {
-    "maxId": 754,
-    "lastNew": "2026-12-02"
+    "maxId": 787,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Suvilahti (Flow Festival)": {
     "maxId": 745,
@@ -100,16 +100,16 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/Tavastia Klubi": {
-    "maxId": 753,
-    "lastNew": "2026-12-02"
+    "maxId": 786,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Teurastamo (Teurastamo Festivaali)": {
     "maxId": 742,
     "lastNew": "2026-12-02"
   },
   "helsinki/Tiivistämö": {
-    "maxId": 723,
-    "lastNew": "2026-12-01"
+    "maxId": 807,
+    "lastNew": "2026-12-03"
   },
   "helsinki/Tulisuudelma": {
     "maxId": 718,
@@ -123,9 +123,13 @@
     "maxId": 729,
     "lastNew": "2026-12-01"
   },
+  "helsinki/Ääniwalli (Sonic Rites)": {
+    "maxId": 779,
+    "lastNew": "2026-12-03"
+  },
   "oulu/45 Special": {
-    "maxId": 77,
-    "lastNew": "2026-11-30"
+    "maxId": 87,
+    "lastNew": "2026-12-03"
   },
   "oulu/Hevimesta": {
     "maxId": 76,
@@ -148,8 +152,8 @@
     "lastNew": "2026-11-30"
   },
   "oulu/Tarkastamo": {
-    "maxId": 86,
-    "lastNew": "2026-12-02"
+    "maxId": 89,
+    "lastNew": "2026-12-03"
   },
   "oulu/Toppila Klubi": {
     "maxId": 35,
@@ -160,8 +164,8 @@
     "lastNew": "2026-11-30"
   },
   "oulu/Tullisali": {
-    "maxId": 26,
-    "lastNew": "2026-11-30"
+    "maxId": 90,
+    "lastNew": "2026-12-03"
   },
   "tampere/Alanya Bar": {
     "maxId": 232,
@@ -170,6 +174,10 @@
   "tampere/Bar Kotelo": {
     "maxId": 200,
     "lastNew": "2026-11-30"
+  },
+  "tampere/Eteläpuisto (Ilta Eteläpuistossa)": {
+    "maxId": 277,
+    "lastNew": "2026-12-03"
   },
   "tampere/F54": {
     "maxId": 223,
@@ -200,8 +208,8 @@
     "lastNew": "2026-12-02"
   },
   "tampere/Tavara-asema": {
-    "maxId": 228,
-    "lastNew": "2026-11-30"
+    "maxId": 281,
+    "lastNew": "2026-12-03"
   },
   "tampere/Tullikamarin Klubi": {
     "maxId": 274,
@@ -236,8 +244,8 @@
     "lastNew": "2026-11-30"
   },
   "turku/Logomo": {
-    "maxId": 124,
-    "lastNew": "2026-12-02"
+    "maxId": 129,
+    "lastNew": "2026-12-03"
   },
   "turku/Musiikkitalo Fuuga": {
     "maxId": 114,
@@ -246,5 +254,9 @@
   "turku/Ruissalo (Ruisrock)": {
     "maxId": 120,
     "lastNew": "2026-12-02"
+  },
+  "turku/Tuomiokirkkotori (DBTL)": {
+    "maxId": 127,
+    "lastNew": "2026-12-03"
   }
 }

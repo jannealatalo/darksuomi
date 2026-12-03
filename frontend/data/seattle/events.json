@@ -1502,7 +1502,7 @@
     ]
   },
   {
-    "artist": "Deep Fat Fried Podcast",
+    "artist": "Deep Fat Fried Podcast, GoatVsFish",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2026-12-04T19:00:00",
@@ -1513,7 +1513,8 @@
     "price": "$112.42",
     "id": 185,
     "artists": [
-      "Deep Fat Fried Podcast"
+      "Deep Fat Fried Podcast",
+      "GoatVsFish"
     ],
     "genres": []
   },
@@ -1614,7 +1615,7 @@
     ]
   },
   {
-    "artist": "BOLO THE DJ",
+    "artist": "BOLO THE DJ, Leah York, Desejo B2B Kusco",
     "venue": "Showbox",
     "city": "Seattle",
     "date": "2026-12-04T21:00:00",
@@ -1623,7 +1624,9 @@
     "doors": "21:00",
     "id": 16,
     "artists": [
-      "BOLO THE DJ"
+      "BOLO THE DJ",
+      "Leah York",
+      "Desejo B2B Kusco"
     ],
     "genres": [
       "house",
@@ -1634,7 +1637,7 @@
     ]
   },
   {
-    "artist": "Under The Mistletoe - Justin Bieber Dance Party!",
+    "artist": "Under The Mistletoe - Justin Bieber Dance Party!, LilyG",
     "venue": "Neumos",
     "city": "Seattle",
     "date": "2026-12-04T22:00:00",
@@ -1644,7 +1647,8 @@
     "age": "21+",
     "id": 26,
     "artists": [
-      "Under The Mistletoe"
+      "Under The Mistletoe",
+      "LilyG"
     ],
     "genres": []
   },
@@ -1700,10 +1704,12 @@
     "doors": "22:00",
     "id": 411,
     "artists": [
-      "AFTERLIFE AFTERPARTY"
+      "FROST CHILDREN"
     ],
     "genres": [
-      "dj night"
+      "hyperpop",
+      "electropop",
+      "indie pop"
     ]
   },
   {
@@ -2008,7 +2014,7 @@
     ]
   },
   {
-    "artist": "MILKSHAKE (2000’s Club & Pop Hits!)",
+    "artist": "MILKSHAKE (2000's Club & Pop Hits!)",
     "venue": "Chop Suey",
     "city": "Seattle",
     "date": "2026-12-05T21:00:00",
@@ -2408,7 +2414,7 @@
     ]
   },
   {
-    "artist": "The Dread Crew of Oddwood",
+    "artist": "The Dread Crew of Oddwood, Kings and Queens of King County, Crooked Notes",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2026-12-08T19:00:00",
@@ -2419,7 +2425,9 @@
     "price": "$27.11",
     "id": 186,
     "artists": [
-      "The Dread Crew of Oddwood"
+      "The Dread Crew of Oddwood",
+      "Kings and Queens of King County",
+      "Crooked Notes"
     ],
     "genres": [
       "folk rock",
@@ -2585,6 +2593,34 @@
       "old school industrial",
       "experimental",
       "industrial"
+    ]
+  },
+  {
+    "artist": "The Gila Monster Tour, Dela Preme, Full Speed Family, Black Cat Bill, Big Steele, C. Leach, DJ HMD, DJ Da Iceman, Emmitt Dupree, Lize, Ma$termind, Mateo Haze, Tra3 Donezz",
+    "venue": "The Funhouse",
+    "city": "Seattle",
+    "date": "2026-12-09T19:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/the-gila-monster-tour-09-dec",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/the-gila-monster-tour-09-dec",
+    "doors": "19:00",
+    "age": "21+",
+    "price": "$14.48",
+    "id": 640,
+    "artists": [
+      "The Gila Monster",
+      "Dela Preme",
+      "Full Speed Family",
+      "Black Cat Bill",
+      "Big Steele",
+      "C. Leach",
+      "Emmitt Dupree",
+      "Lize",
+      "Ma$termind",
+      "Mateo Haze",
+      "Tra3 Donezz"
+    ],
+    "genres": [
+      "dj night"
     ]
   },
   {
@@ -3040,6 +3076,37 @@
     ]
   },
   {
+    "artist": "THEE BAILE",
+    "venue": "Cherry",
+    "city": "Seattle",
+    "date": "2026-12-11T22:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/11/thee-baile",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/11/thee-baile",
+    "doors": "22:00",
+    "id": 642,
+    "artists": [
+      "THEE BAILE"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "PLUS ONE: N SO + DJ ZEN + SISTERGOLDDUST",
+    "venue": "Timbre Room",
+    "city": "Seattle",
+    "date": "2026-12-11T22:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/11/plus-one-n-so-dj-zen-sistergolddust",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/11/plus-one-n-so-dj-zen-sistergolddust",
+    "doors": "22:00",
+    "id": 643,
+    "artists": [
+      "N SO",
+      "SISTERGOLDDUST"
+    ],
+    "genres": [
+      "dj night"
+    ]
+  },
+  {
     "artist": "SHREK RAVE",
     "venue": "The Crocodile",
     "city": "Seattle",
@@ -3356,18 +3423,34 @@
     ]
   },
   {
-    "artist": "NEO4IC TAKEOVER: [IVY] x Blossom x Oliverse",
+    "artist": "NEO4IC TAKEOVER: [IVY] x Blossom x Kumarion",
     "venue": "Substation",
     "city": "Seattle",
     "date": "2026-12-12T22:00:00",
-    "ticketUrl": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-oliverse-tickets-1987553851072",
-    "eventUrl": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-oliverse-tickets-1987553851072",
+    "ticketUrl": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-kumarion-tickets-1987553851072",
+    "eventUrl": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-kumarion-tickets-1987553851072",
     "doors": "22:00",
     "id": 419,
     "artists": [
       "NEO4IC TAKEOVER"
     ],
     "genres": []
+  },
+  {
+    "artist": "DISCO DUST: All Vinyl Night Feat. Luxxury",
+    "venue": "Cherry",
+    "city": "Seattle",
+    "date": "2026-12-12T22:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/12/disco-dust-all-vinyl-disco-night",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/12/disco-dust-all-vinyl-disco-night",
+    "doors": "22:00",
+    "id": 644,
+    "artists": [
+      "DISCO DUST"
+    ],
+    "genres": [
+      "dj night"
+    ]
   },
   {
     "artist": "SCHOOL OF ROCK: Season Preview",
@@ -3599,7 +3682,13 @@
       "HUNNY",
       "Broadside"
     ],
-    "genres": []
+    "genres": [
+      "indie rock",
+      "indie pop",
+      "post-punk",
+      "pop punk",
+      "post-hardcore"
+    ]
   },
   {
     "artist": "Mikey Flores, Kataniica",
@@ -3617,7 +3706,7 @@
     "genres": []
   },
   {
-    "artist": "Swervedriver, Love Battery",
+    "artist": "Swervedriver, Waves Crashing",
     "venue": "Neumos",
     "city": "Seattle",
     "date": "2026-12-16T19:00:00",
@@ -3628,15 +3717,16 @@
     "id": 553,
     "artists": [
       "Swervedriver",
-      "Love Battery"
+      "Waves Crashing"
     ],
     "genres": [
       "shoegaze",
       "indie rock",
       "alternative",
-      "grunge",
+      "alt rock",
       "alternative rock",
-      "seattle"
+      "seattle",
+      "dreampop"
     ]
   },
   {
@@ -3947,6 +4037,23 @@
     ],
     "genres": [
       "stand up comedy"
+    ]
+  },
+  {
+    "artist": "JUNHEE",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2026-12-18T19:00:00",
+    "ticketUrl": "https://www.axs.com/events/1690260/junhee-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1690260",
+    "doors": "19:00",
+    "id": 632,
+    "artists": [
+      "JUNHEE"
+    ],
+    "genres": [
+      "r&b",
+      "ace"
     ]
   },
   {
@@ -4319,6 +4426,20 @@
       "melodic hardcore",
       "hardcore"
     ]
+  },
+  {
+    "artist": "Sazón Seattle 3 Year Anniversary",
+    "venue": "Cherry",
+    "city": "Seattle",
+    "date": "2026-12-19T22:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/21/sazon-seattle-3-year-anniversay",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/21/sazon-seattle-3-year-anniversay",
+    "doors": "22:00",
+    "id": 645,
+    "artists": [
+      "Sazón Seattle 3 Year Anniversary"
+    ],
+    "genres": []
   },
   {
     "artist": "Jingle All The Gay",
@@ -4858,6 +4979,29 @@
     "genres": []
   },
   {
+    "artist": "Muñeca, Miscomings, Toxic Tears",
+    "venue": "Chop Suey",
+    "city": "Seattle",
+    "date": "2027-01-06T19:00:00",
+    "ticketUrl": "https://www.ticketweb.com/event/mueca-miscomings-toxic-tears-chop-suey-tickets/15085053?REFID=clientsitewp",
+    "eventUrl": "https://chopsuey.com/tm-event/muneca-miscomings-toxic-tears/",
+    "doors": "19:00",
+    "id": 657,
+    "artists": [
+      "Muñeca",
+      "Miscomings",
+      "Toxic Tears"
+    ],
+    "genres": [
+      "sludge",
+      "grunge",
+      "noise rock",
+      "mexico",
+      "sludge metal",
+      "experimental"
+    ]
+  },
+  {
     "artist": "palettes, Zailee Haze + waltzerr",
     "venue": "Barboza",
     "city": "Seattle",
@@ -5027,6 +5171,32 @@
     "genres": []
   },
   {
+    "artist": "SCHOOL OF ROCK - Rock 101, House Band, & Grunge",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-01-09T12:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-rock-101-house-band-grunge-09-jan",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-rock-101-house-band-grunge-09-jan",
+    "doors": "12:00",
+    "id": 635,
+    "artists": [
+      "SCHOOL OF ROCK",
+      "House Band",
+      "& Grunge"
+    ],
+    "genres": [
+      "hard rock",
+      "soundtrack",
+      "rock",
+      "stand-up",
+      "psychedelic rock",
+      "psychedelic",
+      "experimental",
+      "jam",
+      "jam band"
+    ]
+  },
+  {
     "artist": "School of Rock – The Beatles",
     "venue": "Chop Suey",
     "city": "Seattle",
@@ -5146,6 +5316,21 @@
     "id": 292,
     "artists": [
       "Silent Movie Mondays"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Collide-O-Scope- 17th Anniversary Celebration!",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-01-11T19:00:00",
+    "ticketUrl": "https://www.ticketweb.com/event/clock-out-lounge-presents-collide-clock-out-lounge-tickets/15085523?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/clock-out-lounge-presents-collide-o-scope-17th-anniversary-celebration/",
+    "doors": "19:00",
+    "price": "$30.84",
+    "id": 664,
+    "artists": [
+      "Collide-O-Scope- 17th Anniversary Celebration!"
     ],
     "genres": []
   },
@@ -5616,7 +5801,9 @@
     "artists": [
       "The Frim"
     ],
-    "genres": []
+    "genres": [
+      "dubstep"
+    ]
   },
   {
     "artist": "Indie Rock (all ages)",
@@ -5717,9 +5904,15 @@
     "price": "$20.03",
     "id": 526,
     "artists": [
-      "School of Rock West Seattle Performs"
+      "My Chemical Romance"
     ],
-    "genres": []
+    "genres": [
+      "rock",
+      "alternative",
+      "punk rock",
+      "emo",
+      "punk"
+    ]
   },
   {
     "artist": "School of Rock West Seattle Performs: Radiohead (all ages)",
@@ -5732,9 +5925,14 @@
     "price": "$20.03",
     "id": 527,
     "artists": [
-      "School of Rock West Seattle Performs"
+      "Radiohead"
     ],
-    "genres": []
+    "genres": [
+      "rock",
+      "alternative",
+      "alternative rock",
+      "indie"
+    ]
   },
   {
     "artist": "K-Pop Superstars Live",
@@ -5933,6 +6131,26 @@
     ]
   },
   {
+    "artist": "Alien Ant Farm",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-01-29T18:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/alien-ant-farm-tickets-2005719779854",
+    "eventUrl": "https://www.eventbrite.com/e/alien-ant-farm-tickets-2005719779854",
+    "doors": "18:00",
+    "id": 652,
+    "artists": [
+      "Alien Ant Farm"
+    ],
+    "genres": [
+      "alternative rock",
+      "rock",
+      "alternative",
+      "punk rock",
+      "punk"
+    ]
+  },
+  {
     "artist": "Burton C. Bell, 96 Bitter Beings, Witches Ride",
     "venue": "El Corazón",
     "city": "Seattle",
@@ -6024,7 +6242,13 @@
     "artists": [
       "Mark Lanegan"
     ],
-    "genres": []
+    "genres": [
+      "singer-songwriter",
+      "rock",
+      "grunge",
+      "blues",
+      "alternative"
+    ]
   },
   {
     "artist": "RAY LAU",
@@ -6193,6 +6417,26 @@
     "artists": [
       "Nat & Alex Wolff"
     ],
+    "genres": [
+      "pop",
+      "rock",
+      "indie"
+    ]
+  },
+  {
+    "artist": "all ages Titanic Trivia Night, Raised by TV Presents: Trivia Night",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-02-01T17:30:00",
+    "ticketUrl": "https://www.ticketweb.com/event/raised-by-tv-presents-all-clock-out-lounge-tickets/15085873?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/raised-by-tv-presents-all-ages-titanic-trivia-night/",
+    "doors": "17:30",
+    "price": "$11.82",
+    "id": 665,
+    "artists": [
+      "all ages Titanic Trivia Night",
+      "Raised by TV"
+    ],
     "genres": []
   },
   {
@@ -6358,6 +6602,22 @@
       "piano",
       "contemporary classical"
     ]
+  },
+  {
+    "artist": "all ages Parks and Rec Trivia Night, Raised by TV Presents: Trivia Night",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-02-07T17:00:00",
+    "ticketUrl": "https://www.ticketweb.com/event/raised-by-tv-presents-all-clock-out-lounge-tickets/15085883?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/raised-by-tv-presents-all-ages-parks-and-rec-trivia-night/",
+    "doors": "17:00",
+    "price": "$11.82",
+    "id": 666,
+    "artists": [
+      "all ages Parks and Rec Trivia Night",
+      "Raised by TV"
+    ],
+    "genres": []
   },
   {
     "artist": "Haunt me",
@@ -6596,6 +6856,38 @@
       "brostep",
       "edm"
     ]
+  },
+  {
+    "artist": "all ages Heated Rivalry Trivia Night, Raised by TV Presents: Trivia Night",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-02-15T17:30:00",
+    "ticketUrl": "https://www.ticketweb.com/event/raised-by-tv-presents-all-clock-out-lounge-tickets/15085853?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/raised-by-tv-presents-all-ages-heated-rivalry-trivia-night/",
+    "doors": "17:30",
+    "price": "$11.82",
+    "id": 667,
+    "artists": [
+      "all ages Heated Rivalry Trivia Night",
+      "Raised by TV"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "all ages Heated Rivalry Trivia Night, Raised by TV Presents: Trivia Night",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-02-16T17:30:00",
+    "ticketUrl": "https://www.ticketweb.com/event/raised-by-tv-presents-all-clock-out-lounge-tickets/15085903?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/raised-by-tv-presents-all-ages-heated-rivalry-trivia-night-2/",
+    "doors": "17:30",
+    "price": "$11.82",
+    "id": 668,
+    "artists": [
+      "all ages Heated Rivalry Trivia Night",
+      "Raised by TV"
+    ],
+    "genres": []
   },
   {
     "artist": "Beyond Creation, Decrepit Birth, Vulvodynia, THE DEVILS OF LOUDUN",
@@ -6863,6 +7155,22 @@
     ]
   },
   {
+    "artist": "all ages Spongebob Trivia Night, Raised by TV Presents: Trivia Night",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-02-21T17:00:00",
+    "ticketUrl": "https://www.ticketweb.com/event/raised-by-tv-presents-all-clock-out-lounge-tickets/15085943?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/raised-by-tv-presents-all-ages-spongebob-trivia-night/",
+    "doors": "17:00",
+    "price": "$11.82",
+    "id": 669,
+    "artists": [
+      "all ages Spongebob Trivia Night",
+      "Raised by TV"
+    ],
+    "genres": []
+  },
+  {
     "artist": "The Bald and the Beautiful",
     "venue": "Paramount Theatre",
     "city": "Seattle",
@@ -6891,6 +7199,22 @@
     "genres": []
   },
   {
+    "artist": "all ages 30 Rock Trivia Night, Raised by TV Presents: Trivia Night",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-02-22T17:30:00",
+    "ticketUrl": "https://www.ticketweb.com/event/raised-by-tv-presents-all-clock-out-lounge-tickets/15085953?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/raised-by-tv-presents-all-ages-30-rock-trivia-night/",
+    "doors": "17:30",
+    "price": "$11.82",
+    "id": 670,
+    "artists": [
+      "all ages 30 Rock Trivia Night",
+      "Raised by TV"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Sesame Street Live",
     "venue": "Moore Theatre",
     "city": "Seattle",
@@ -6905,7 +7229,7 @@
     "genres": []
   },
   {
-    "artist": "Codefendants, Jakob Nowell and THE CASTLE",
+    "artist": "Codefendants, Jakob Nowell and THE CASTLE, Visitor Coach",
     "venue": "El Corazón",
     "city": "Seattle",
     "date": "2027-02-24T19:00:00",
@@ -6917,13 +7241,16 @@
     "id": 164,
     "artists": [
       "Codefendants",
-      "Jakob Nowell and THE CASTLE"
+      "Jakob Nowell and THE CASTLE",
+      "Visitor Coach"
     ],
     "genres": [
       "punk",
       "punk rock",
       "rap",
-      "rap rock"
+      "rap rock",
+      "grunge",
+      "rock"
     ]
   },
   {
@@ -7044,6 +7371,20 @@
     ]
   },
   {
+    "artist": "Yacht House @ Substation",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-02-27T15:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/party-pupils-presents-yacht-house-substation-tickets-2005723256252",
+    "eventUrl": "https://www.eventbrite.com/e/party-pupils-presents-yacht-house-substation-tickets-2005723256252",
+    "doors": "15:00",
+    "id": 653,
+    "artists": [
+      "Yacht House @ Substation"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Marian Hill ACT TWO: THE TOUR",
     "venue": "The Crocodile",
     "city": "Seattle",
@@ -7053,9 +7394,13 @@
     "doors": "18:00",
     "id": 115,
     "artists": [
-      "Marian Hill ACT TWO"
+      "THE"
     ],
-    "genres": []
+    "genres": [
+      "post-punk",
+      "grindcore",
+      "solomusika-post punk"
+    ]
   },
   {
     "artist": "Dustin Nickerson",
@@ -7297,7 +7642,11 @@
     "artists": [
       "Brothel in Belize"
     ],
-    "genres": []
+    "genres": [
+      "canada",
+      "electronic",
+      "witch house"
+    ]
   },
   {
     "artist": "MC4D",
@@ -7369,6 +7718,23 @@
     ]
   },
   {
+    "artist": "BEACH WEATHER - NEW AESTHETIC TOUR",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-03-07T20:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/beach-weather-new-aesthetic-tour-07-mar",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/beach-weather-new-aesthetic-tour-07-mar",
+    "doors": "20:00",
+    "id": 636,
+    "artists": [
+      "BEACH WEATHER"
+    ],
+    "genres": [
+      "indie",
+      "indie rock"
+    ]
+  },
+  {
     "artist": "RAYLAND BAXTER: The True Violet Tour",
     "venue": "The Crocodile",
     "city": "Seattle",
@@ -7403,6 +7769,24 @@
       "hyperpop",
       "electropop",
       "electroclash"
+    ]
+  },
+  {
+    "artist": "Extermination Dismemberment",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-03-09T18:30:00",
+    "ticketUrl": "https://www.eventbrite.com/e/extermination-dismemberment-tickets-2005645243915",
+    "eventUrl": "https://www.eventbrite.com/e/extermination-dismemberment-tickets-2005645243915",
+    "doors": "18:30",
+    "id": 654,
+    "artists": [
+      "Extermination Dismemberment"
+    ],
+    "genres": [
+      "brutal death metal",
+      "slamming brutal death metal",
+      "death metal"
     ]
   },
   {
@@ -7671,7 +8055,7 @@
     "genres": []
   },
   {
-    "artist": "Nile, Coroner, Syn Absence",
+    "artist": "Nile, Coroner, Slackjaw, Syn Absence",
     "venue": "El Corazón",
     "city": "Seattle",
     "date": "2027-03-14T18:00:00",
@@ -7684,6 +8068,7 @@
     "artists": [
       "Nile",
       "Coroner",
+      "Slackjaw",
       "Syn Absence"
     ],
     "genres": [
@@ -7694,6 +8079,9 @@
       "technical thrash metal",
       "progressive thrash metal",
       "progressive metal",
+      "groove metal",
+      "crust",
+      "neocrust",
       "melodic death metal"
     ]
   },
@@ -7815,6 +8203,23 @@
     "genres": []
   },
   {
+    "artist": "Helen",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-03-19T18:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/helen-tickets-2005304032342",
+    "eventUrl": "https://www.eventbrite.com/e/helen-tickets-2005304032342",
+    "doors": "18:00",
+    "id": 655,
+    "artists": [
+      "Helen"
+    ],
+    "genres": [
+      "shoegaze",
+      "dream pop"
+    ]
+  },
+  {
     "artist": "Rising Appalachia",
     "venue": "Neptune Theatre",
     "city": "Seattle",
@@ -7851,6 +8256,34 @@
     ]
   },
   {
+    "artist": "Brian Henson’s Puppet Up",
+    "venue": "Moore Theatre",
+    "city": "Seattle",
+    "date": "2027-03-20T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/brian-hensons-puppet-up/",
+    "eventUrl": "https://www.stgpresents.org/events/brian-hensons-puppet-up/",
+    "doors": "20:00",
+    "id": 651,
+    "artists": [
+      "Brian Henson’s Puppet Up"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "AFROBEATS TO THE WORLD",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-03-20T22:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/afrobeats-to-the-world-20-mar",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/afrobeats-to-the-world-20-mar",
+    "doors": "22:00",
+    "id": 637,
+    "artists": [
+      "AFROBEATS TO THE WORLD"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Akira Yamaoka",
     "venue": "Moore Theatre",
     "city": "Seattle",
@@ -7880,7 +8313,12 @@
     "artists": [
       "Forrest Nolan"
     ],
-    "genres": []
+    "genres": [
+      "indie pop",
+      "pop",
+      "singer-songwriter",
+      "indie rock"
+    ]
   },
   {
     "artist": "Yoke Lore",
@@ -7894,7 +8332,9 @@
     "artists": [
       "Yoke Lore"
     ],
-    "genres": []
+    "genres": [
+      "indie pop"
+    ]
   },
   {
     "artist": "JOHNNIE GUILBERT",
@@ -8148,6 +8588,26 @@
       "black metal",
       "dark ambient",
       "finnish black metal"
+    ]
+  },
+  {
+    "artist": "Forever Grey",
+    "venue": "The Funhouse",
+    "city": "Seattle",
+    "date": "2027-03-26T19:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/forever-grey-26-mar",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/forever-grey-26-mar",
+    "doors": "19:00",
+    "age": "21+",
+    "price": "$27.11",
+    "id": 641,
+    "artists": [
+      "Forever Grey"
+    ],
+    "genres": [
+      "post-punk",
+      "darkwave",
+      "coldwave"
     ]
   },
   {
@@ -8927,7 +9387,32 @@
     "artists": [
       "President"
     ],
-    "genres": []
+    "genres": [
+      "metalcore",
+      "alternative metal",
+      "hardcore"
+    ]
+  },
+  {
+    "artist": "Shayfer James - Distress Call, Andromeda Tour 2027 with Special Guest Candi Carpenter",
+    "venue": "Bottlerocket Social Hall Seattle",
+    "city": "Seattle",
+    "date": "2027-04-19T19:30:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/shayfer-james-19-apr",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/shayfer-james-19-apr",
+    "doors": "19:30",
+    "id": 638,
+    "artists": [
+      "Shayfer James",
+      "Andromeda"
+    ],
+    "genres": [
+      "singer-songwriter",
+      "indie",
+      "piano",
+      "progressive metal",
+      "progressive rock"
+    ]
   },
   {
     "artist": "Elder",
@@ -9508,9 +9993,16 @@
     "doors": "20:00",
     "id": 142,
     "artists": [
-      "ALASKA THUNDERF*CK"
+      "The Revolution"
     ],
-    "genres": []
+    "genres": [
+      "latin",
+      "dub",
+      "house",
+      "dance",
+      "electronica",
+      "synthpop"
+    ]
   },
   {
     "artist": "Racing Mount Pleasant",
@@ -9562,7 +10054,16 @@
       "Æther Realm",
       "Lords of the Trident"
     ],
-    "genres": []
+    "genres": [
+      "sympho metal",
+      "melodic death metal",
+      "folk metal",
+      "viking metal",
+      "heavy metal",
+      "barbarian",
+      "overthetop",
+      "scenery channel"
+    ]
   },
   {
     "artist": "Jhené Aiko",
@@ -9636,6 +10137,24 @@
       "instrumental",
       "jazz fusion",
       "nu jazz"
+    ]
+  },
+  {
+    "artist": "MELDROP",
+    "venue": "Bottlerocket Social Hall Seattle",
+    "city": "Seattle",
+    "date": "2027-05-15T18:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/meldrop-15-may",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/meldrop-15-may",
+    "doors": "18:00",
+    "id": 639,
+    "artists": [
+      "MELDROP"
+    ],
+    "genres": [
+      "indie rock",
+      "jazz rock",
+      "united states"
     ]
   },
   {
@@ -10213,9 +10732,11 @@
     "doors": "19:00",
     "id": 629,
     "artists": [
-      "Adam Ray and Andrew Santino"
+      "STEPDADS"
     ],
-    "genres": []
+    "genres": [
+      "livims"
+    ]
   },
   {
     "artist": "Bianca Del Rio",
@@ -10266,6 +10787,26 @@
       "DANCE This"
     ],
     "genres": []
+  },
+  {
+    "artist": "Slayyyter",
+    "venue": "WaMu Theater",
+    "city": "Seattle",
+    "date": "2027-07-10T20:00:00",
+    "ticketUrl": "https://www.lumenfield.com/events/slayyyter-2027",
+    "eventUrl": "https://www.lumenfield.com/events/slayyyter-2027",
+    "doors": "20:00",
+    "id": 647,
+    "artists": [
+      "Slayyyter"
+    ],
+    "genres": [
+      "hyperpop",
+      "pop",
+      "electropop",
+      "electronic",
+      "bubblegum bass"
+    ]
   },
   {
     "artist": "Lizzy McAlpine",
@@ -10492,7 +11033,12 @@
     "artists": [
       "Small Town Murder"
     ],
-    "genres": []
+    "genres": [
+      "deathcore",
+      "grindcore",
+      "mathcore",
+      "experimental"
+    ]
   },
   {
     "artist": "Jimmy Carr",
@@ -10522,8 +11068,13 @@
     "doors": "20:00",
     "id": 453,
     "artists": [
-      "POSTPONED"
+      "Safety Trance"
     ],
-    "genres": []
+    "genres": [
+      "neoperreo",
+      "venezuela",
+      "deconstructed club",
+      "electronic"
+    ]
   }
 ]

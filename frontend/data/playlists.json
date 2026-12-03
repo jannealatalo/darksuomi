@@ -50,8 +50,8 @@
   "https://helsinginjaahalli.fi/events/bullet-for-my-valentine": {
     "id": "6ZVCpakKqW9lFeLBlaJSKj",
     "url": "https://open.spotify.com/playlist/6ZVCpakKqW9lFeLBlaJSKj",
-    "hash": "b18eab32826310345be3b2f32e32c2cc4a75d330",
-    "tracks": 20
+    "hash": "8f618d1ff17cca43c6c0419a0937210e1f9891e2",
+    "tracks": 35
   },
   "https://helsinginjaahalli.fi/events/hollywood-undead": {
     "id": "3la75nCKeHVQP9CZ3lnZ05",
@@ -176,7 +176,7 @@
   "https://tapahtumat.hel.fi/fi/events/helsinki:agq2zhxoya": {
     "id": "0CGxmeRvoiOVLekI4THbHV",
     "url": "https://open.spotify.com/playlist/0CGxmeRvoiOVLekI4THbHV",
-    "hash": "5568811855d7cff54fdcf13b240f27b0d40581b4",
+    "hash": "3fa7cf936032ad3ad969567a6547874ed271169f",
     "tracks": 17
   },
   "https://tapahtumat.hel.fi/fi/events/helsinki:agrczrc33u": {
@@ -299,6 +299,12 @@
     "hash": "1d1926480465ab4591be2cf5162d13308ed53c4d",
     "tracks": 6
   },
+  "https://tavastiaklubi.fi/events/2027-02-24/dynazty-swe/121969/": {
+    "id": "5YzXnDu5NfP90lh6VGhcqf",
+    "url": "https://open.spotify.com/playlist/5YzXnDu5NfP90lh6VGhcqf",
+    "hash": "d7a54477ec41160802fa7e7e02e5c6d83701f610",
+    "tracks": 12
+  },
   "https://www.dubrovnik.fi/keikat/maustetytot/": {
     "id": "1fPJM2YAhKV2uApk1KwiD4",
     "url": "https://open.spotify.com/playlist/1fPJM2YAhKV2uApk1KwiD4",
@@ -335,6 +341,12 @@
     "hash": "bffdc6209aedc340a55a47a22bb8b29cb3d46b4f",
     "tracks": 13
   },
+  "https://www.lippu.fi/artist/risto/risto-nicholas-francett-4291633/": {
+    "id": "0V8WNWGAryxHMcRogaHF3s",
+    "url": "https://open.spotify.com/playlist/0V8WNWGAryxHMcRogaHF3s",
+    "hash": "b4e3e57ce26a11a986b5d5a5097070c1132a6ba2",
+    "tracks": 13
+  },
   "https://www.lippu.fi/artist/stam1na/stam1na-dirty-years-2026-kiertue-4226888/": {
     "id": "7hHsyyOiQrOhe5EpM38mE9",
     "url": "https://open.spotify.com/playlist/7hHsyyOiQrOhe5EpM38mE9",
@@ -344,8 +356,8 @@
   "https://www.lippu.fi/artist/tulisuudelma/": {
     "id": "4FLKyiF8J6bWLNnIbOR6FW",
     "url": "https://open.spotify.com/playlist/4FLKyiF8J6bWLNnIbOR6FW",
-    "hash": "98213b61d5671742baa6e918ebb5e4e2a8572bd8",
-    "tracks": 22
+    "hash": "384b00350a49130970893645ed5a2c60c3f3778c",
+    "tracks": 14
   },
   "https://www.lippu.fi/artist/vermilia/vermilia-noiduin-4274188/": {
     "id": "6pS4Sm1WJnJjOwIIDzfoNO",
@@ -410,7 +422,7 @@
   "https://www.lippu.fi/event/madmans-esprit-kulttuuritehdas-korjaamo-22290479/?affiliate=ADV&language=fi": {
     "id": "6Uu6kMtuY6SLCqmvThbAk5",
     "url": "https://open.spotify.com/playlist/6Uu6kMtuY6SLCqmvThbAk5",
-    "hash": "2ee7bac44a3c20033f54c251b391282777df5f51",
+    "hash": "bb62c859600ca5284dd05792a92780dc750a68fe",
     "tracks": 10
   },
   "https://www.lippu.fi/event/noora-louhimo-joulun-hetki-sellosali-22136428/": {
@@ -464,7 +476,13 @@
   "https://www.rocks.fi/tapahtumat/the-ocean-ger-psychonaut-bel-pothamus-bel/": {
     "id": "4qSWXkcbkuXM3mtUEpi5UN",
     "url": "https://open.spotify.com/playlist/4qSWXkcbkuXM3mtUEpi5UN",
-    "hash": "67d68ed787f0aae9de8caae8a5dc24eab58b00b1",
+    "hash": "9d0f6510bfe69adb133a821bb4527825acb4ab15",
+    "tracks": 26
+  },
+  "https://www.ticketmaster.fi/event/1590001869": {
+    "id": "0p5s0I9fYPKIdzsgQoWO5s",
+    "url": "https://open.spotify.com/playlist/0p5s0I9fYPKIdzsgQoWO5s",
+    "hash": "a0e8dcd817eb3405ea6d024a8263552ca75271c0",
     "tracks": 19
   },
   "https://www.ticketmaster.fi/event/22187702?brand=fi_livenation": {
@@ -473,11 +491,17 @@
     "hash": "8f9f6f149a6ab20f42c498d33a83a893ebc8a51a",
     "tracks": 15
   },
+  "https://www.ticketmaster.fi/event/386000473": {
+    "id": "0ugGRVoKjOLft0uHTa3LPb",
+    "url": "https://open.spotify.com/playlist/0ugGRVoKjOLft0uHTa3LPb",
+    "hash": "ab1c312c272ca911a166003a13a79fe00a6a523a",
+    "tracks": 8
+  },
   "https://www.ticketmaster.fi/event/mental-cruelty-lippuja/585297311": {
     "id": "0kfAuLFznGFQaTdnIZAxdU",
     "url": "https://open.spotify.com/playlist/0kfAuLFznGFQaTdnIZAxdU",
-    "hash": "b03a7452e9878cc814093d779b1fb86547e33e98",
-    "tracks": 15
+    "hash": "3571f3f5a80b505cbd2d60d9b075c391408073f1",
+    "tracks": 22
   },
   "https://www.ticketmaster.fi/event/raskasta-joulua-lippuja/1003749123?referrer=https%3A%2F%2Fwww.ticketmaster.fi%2Fevent%2Fraskasta-joulua-lippuja%2F1003749123": {
     "id": "4laztFF7O0wUjC0Qura3WQ",
@@ -599,6 +623,18 @@
     "hash": "20af304a445053ece75e9ea6d985bd30fe9bac67",
     "tracks": 10
   },
+  "https://www.tiketti.fi/tapahtuma/120423": {
+    "id": "0Jglza554fBRJsfRsFvrWm",
+    "url": "https://open.spotify.com/playlist/0Jglza554fBRJsfRsFvrWm",
+    "hash": "dd4001eca58a11404590259fa4caf6da2ac2f5c6",
+    "tracks": 26
+  },
+  "https://www.tiketti.fi/tapahtuma/120508": {
+    "id": "1Q5XOfZp6kD8WT5vXLqljn",
+    "url": "https://open.spotify.com/playlist/1Q5XOfZp6kD8WT5vXLqljn",
+    "hash": "8156962672f7b1ca4d1842a961e01d4ba152e5bc",
+    "tracks": 12
+  },
   "https://www.tiketti.fi/tapahtuma/120876": {
     "id": "78mFdLiMS9Rx4QXAJeNyCG",
     "url": "https://open.spotify.com/playlist/78mFdLiMS9Rx4QXAJeNyCG",
@@ -658,6 +694,12 @@
     "url": "https://open.spotify.com/playlist/0AbeDtiiqUxoK4yHgtZ3Zz",
     "hash": "d408c382c7fd4e995a01d827d4e9bdcc1dc788d7",
     "tracks": 12
+  },
+  "https://www.tiketti.fi/tapahtuma/122796": {
+    "id": "2StQueQ0FaKfLwOmh2FzEb",
+    "url": "https://open.spotify.com/playlist/2StQueQ0FaKfLwOmh2FzEb",
+    "hash": "f02d834febe5ba295a4c9adbf0618d516dcfb620",
+    "tracks": 10
   },
   "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140": {
     "id": "0tPdnnJI2SqQYK3HnaduJP",

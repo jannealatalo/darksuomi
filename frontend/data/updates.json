@@ -1,5 +1,535 @@
 [
   {
+    "day": "2026-12-03",
+    "gigs": [
+      {
+        "id": 795,
+        "city": "helsinki",
+        "artist": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
+        "venue": "Lepakkomies",
+        "place": "Helsinki",
+        "date": "2026-12-16T20:00:00",
+        "genres": [
+          "rock"
+        ]
+      },
+      {
+        "id": 796,
+        "city": "helsinki",
+        "artist": "Blue Bear Records, Stiletti & Xonoring – BLUE XMAS -PIKKUJOULUT",
+        "venue": "Lepakkomies",
+        "place": "Helsinki",
+        "date": "2026-12-17T20:00:00",
+        "genres": [
+          "rock"
+        ]
+      },
+      {
+        "id": 797,
+        "city": "helsinki",
+        "artist": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
+        "venue": "Lepakkomies",
+        "place": "Helsinki",
+        "date": "2026-12-31T19:00:00",
+        "genres": [
+          "indie"
+        ]
+      },
+      {
+        "id": 790,
+        "city": "helsinki",
+        "artist": "Krypta, Hauta Wizard",
+        "venue": "On the Rocks",
+        "place": "Helsinki",
+        "date": "2027-01-01T20:00:00",
+        "genres": [
+          "black metal",
+          "finnish rock",
+          "progressive rock"
+        ]
+      },
+      {
+        "id": 806,
+        "city": "helsinki",
+        "artist": "Arseeni, JWS, Sprii.",
+        "venue": "Tiivistämö",
+        "place": "Helsinki",
+        "date": "2027-01-08T18:00:00",
+        "genres": [
+          "hardcore",
+          "hip hop",
+          "rap"
+        ]
+      },
+      {
+        "id": 799,
+        "city": "helsinki",
+        "artist": "Pois alta!: Kolaus + Jumalvauhti + Gag Reflex",
+        "venue": "Lepakkomies",
+        "place": "Helsinki",
+        "date": "2027-01-15T20:00:00",
+        "genres": [
+          "techno",
+          "powerviolence",
+          "grindcore"
+        ]
+      },
+      {
+        "id": 780,
+        "city": "helsinki",
+        "artist": "Silmien Takana: VIRTA – Yhdessä",
+        "venue": "G Livelab",
+        "place": "Helsinki",
+        "date": "2027-01-16T20:00:00",
+        "genres": [
+          "jazz",
+          "folk",
+          "post-rock"
+        ]
+      },
+      {
+        "id": 800,
+        "city": "helsinki",
+        "artist": "Bullet Trauma + Soul Gutter + Off the Grid + Mörv",
+        "venue": "Lepakkomies",
+        "place": "Helsinki",
+        "date": "2027-01-28T20:00:00",
+        "genres": [
+          "crossover",
+          "thrash metal",
+          "hardcore"
+        ]
+      },
+      {
+        "id": 819,
+        "city": "helsinki",
+        "artist": "Risto + Nicholas Francett",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-02-05T19:00:00",
+        "genres": [
+          "indie",
+          "experimental",
+          "rock"
+        ]
+      },
+      {
+        "id": 801,
+        "city": "helsinki",
+        "artist": "Bastards + Abnormi + Perikunta",
+        "venue": "Lepakkomies",
+        "place": "Helsinki",
+        "date": "2027-02-06T20:00:00",
+        "genres": [
+          "hardcore punk",
+          "grindcore",
+          "punk"
+        ]
+      },
+      {
+        "id": 826,
+        "city": "helsinki",
+        "artist": "EASY The Eagles Tribute Band",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-02-25T19:00:00",
+        "genres": [
+          "classic rock",
+          "rock",
+          "soft rock"
+        ]
+      },
+      {
+        "id": 812,
+        "city": "helsinki",
+        "artist": "MAMMA",
+        "venue": "Dubrovnik",
+        "place": "Helsinki",
+        "date": "2027-02-26T00:00:00",
+        "genres": [
+          "noise",
+          "hip hop",
+          "experimental"
+        ]
+      },
+      {
+        "id": 827,
+        "city": "helsinki",
+        "artist": "Lämpiöklubi: Maria Kalaniemi & Pekko Käppi: Tåreportens Pärla, Kyynelportin helmi",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-02-26T19:00:00",
+        "genres": [
+          "accordion",
+          "folk",
+          "finnish folk"
+        ]
+      },
+      {
+        "id": 781,
+        "city": "helsinki",
+        "artist": "Silmien Takana: Herra Ylppö – Omaehtoisuus",
+        "venue": "G Livelab",
+        "place": "Helsinki",
+        "date": "2027-02-26T20:00:00",
+        "genres": [
+          "rock",
+          "alternative rock",
+          "post-punk"
+        ]
+      },
+      {
+        "id": 792,
+        "city": "helsinki",
+        "artist": "SKATE PUNK 4 LIFE! High School Dropouts goes 2002, Teresa Banks, Broken Trend, Lame Duck",
+        "venue": "On the Rocks",
+        "place": "Helsinki",
+        "date": "2027-02-27T20:00:00",
+        "genres": [
+          "skate punk",
+          "punk rock",
+          "melodic punk"
+        ]
+      },
+      {
+        "id": 828,
+        "city": "helsinki",
+        "artist": "Lemonator",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-03-06T19:00:00",
+        "genres": [
+          "power pop",
+          "rock",
+          "pop"
+        ]
+      },
+      {
+        "id": 829,
+        "city": "helsinki",
+        "artist": "Dave Lindholm",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-03-10T19:00:00",
+        "genres": [
+          "singer-songwriter",
+          "blues",
+          "rock"
+        ]
+      },
+      {
+        "id": 813,
+        "city": "helsinki",
+        "artist": "Svart Ridå",
+        "venue": "Kuudes Linja",
+        "place": "Helsinki",
+        "date": "2027-03-18T19:00:00",
+        "genres": [
+          "rock",
+          "indie"
+        ]
+      },
+      {
+        "id": 785,
+        "city": "helsinki",
+        "artist": "Pariisin Kevät",
+        "venue": "Tavastia Klubi",
+        "place": "Helsinki",
+        "date": "2027-03-19T19:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "alternative"
+        ]
+      },
+      {
+        "id": 782,
+        "city": "helsinki",
+        "artist": "Silmien Takana: Erja Lyytinen – Kitaristi-idolit",
+        "venue": "G Livelab",
+        "place": "Helsinki",
+        "date": "2027-03-20T20:00:00",
+        "genres": [
+          "blues",
+          "blues rock"
+        ]
+      },
+      {
+        "id": 89,
+        "city": "oulu",
+        "artist": "Pariisin Kevät",
+        "venue": "Tarkastamo",
+        "place": "Oulu",
+        "date": "2027-03-25T20:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "alternative"
+        ]
+      },
+      {
+        "id": 793,
+        "city": "helsinki",
+        "artist": "Awake Again – levyjulkkarit, Lastout",
+        "venue": "On the Rocks",
+        "place": "Helsinki",
+        "date": "2027-03-28T20:00:00",
+        "genres": [
+          "post-hardcore",
+          "alternative metal",
+          "metal"
+        ]
+      },
+      {
+        "id": 129,
+        "city": "turku",
+        "artist": "PARIISIN KEVÄT",
+        "venue": "Logomo",
+        "place": "Turku",
+        "date": "2027-04-02T00:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "alternative"
+        ]
+      },
+      {
+        "id": 281,
+        "city": "tampere",
+        "artist": "Pariisin Kevät",
+        "venue": "Tavara-asema",
+        "place": "Tampere",
+        "date": "2027-04-09T19:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "alternative"
+        ]
+      },
+      {
+        "id": 783,
+        "city": "helsinki",
+        "artist": "Silmien Takana: Lyyti – Runous",
+        "venue": "G Livelab",
+        "place": "Helsinki",
+        "date": "2027-04-16T20:00:00",
+        "genres": [
+          "singer-songwriter",
+          "dream pop"
+        ]
+      },
+      {
+        "id": 87,
+        "city": "oulu",
+        "artist": "Litku Klemetti",
+        "venue": "45 Special",
+        "place": "Oulu",
+        "date": "2027-04-24T20:00:00",
+        "genres": [
+          "indie",
+          "lo-fi"
+        ]
+      },
+      {
+        "id": 841,
+        "city": "helsinki",
+        "artist": "Pariisin Kevät",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-04-30T19:00:00",
+        "genres": [
+          "indie",
+          "electronic",
+          "alternative"
+        ]
+      },
+      {
+        "id": 843,
+        "city": "helsinki",
+        "artist": "Hymyilevä Apollo",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-05-05T18:00:00",
+        "genres": [
+          "punk",
+          "rock",
+          "alternative rock"
+        ]
+      },
+      {
+        "id": 90,
+        "city": "oulu",
+        "artist": "Happoradio",
+        "venue": "Tullisali",
+        "place": "Oulu",
+        "date": "2027-05-08T18:00:00",
+        "genres": [
+          "rock",
+          "suomirock",
+          "pop"
+        ]
+      },
+      {
+        "id": 786,
+        "city": "helsinki",
+        "artist": "SKOR & Marko Hietala: Music of King Crimson",
+        "venue": "Tavastia Klubi",
+        "place": "Helsinki",
+        "date": "2027-05-12T19:00:00",
+        "genres": [
+          "rap",
+          "psycho rap",
+          "underground rap"
+        ]
+      },
+      {
+        "id": 847,
+        "city": "helsinki",
+        "artist": "Rebekka Holi",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-05-14T19:00:00",
+        "genres": [
+          "indie",
+          "alternative",
+          "folk"
+        ]
+      },
+      {
+        "id": 848,
+        "city": "helsinki",
+        "artist": "Tinyhawk & Bizzarro",
+        "venue": "Sellosali",
+        "place": "Espoo",
+        "date": "2027-05-20T19:00:00",
+        "genres": [
+          "instrumental rock",
+          "psychedelic",
+          "progressive rock"
+        ]
+      },
+      {
+        "id": 778,
+        "city": "helsinki",
+        "artist": "Sonic Rites 2027: YOB (USA), Sunniva, Radien, K L P S (SWE), Patriarchy (USA), T. Jarva & The Dark Place, Abysmal Rites, Enisum (ITA), Pääkallo, HEATHE (DK), Inter Arma (USA), Lana Del Rabies (USA), Kylesa (USA), Witchcraft (SWE), Rats Will Feast, Kahtia, Folk-Lauri, Hämnd (SWE), Unkind, Tonne, Disaffect (SCO), Moodie Black (USA)",
+        "venue": "Ääniwalli (Sonic Rites)",
+        "place": "Helsinki",
+        "date": "2027-05-21T00:00:00",
+        "genres": [
+          "doom metal",
+          "sludge",
+          "stoner metal"
+        ]
+      },
+      {
+        "id": 779,
+        "city": "helsinki",
+        "artist": "Sonic Rites 2027: YOB (USA), Sunniva, Radien, K L P S (SWE), Patriarchy (USA), T. Jarva & The Dark Place, Abysmal Rites, Enisum (ITA), Pääkallo, HEATHE (DK), Inter Arma (USA), Lana Del Rabies (USA), Kylesa (USA), Witchcraft (SWE), Rats Will Feast, Kahtia, Folk-Lauri, Hämnd (SWE), Unkind, Tonne, Disaffect (SCO), Moodie Black (USA)",
+        "venue": "Ääniwalli (Sonic Rites)",
+        "place": "Helsinki",
+        "date": "2027-05-22T00:00:00",
+        "genres": [
+          "doom metal",
+          "sludge",
+          "stoner metal"
+        ]
+      },
+      {
+        "id": 802,
+        "city": "helsinki",
+        "artist": "Goldrust plays Neil Young & Crazy Horse",
+        "venue": "KULT",
+        "place": "Helsinki",
+        "date": "2027-05-27T19:00:00",
+        "genres": [
+          "classic rock",
+          "singer-songwriter",
+          "folk"
+        ]
+      },
+      {
+        "id": 275,
+        "city": "tampere",
+        "artist": "Ilta Eteläpuistossa 2027: Battle Beast, Doom Unit",
+        "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+        "place": "Tampere",
+        "date": "2027-07-08T00:00:00",
+        "genres": [
+          "heavy metal",
+          "power metal",
+          "metal"
+        ]
+      },
+      {
+        "id": 276,
+        "city": "tampere",
+        "artist": "Ilta Eteläpuistossa 2027: Vesterinen Yhtyeineen, Väyliö's Ultimate Jukebox",
+        "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+        "place": "Tampere",
+        "date": "2027-07-09T00:00:00",
+        "genres": [
+          "rock",
+          "pop"
+        ]
+      },
+      {
+        "id": 277,
+        "city": "tampere",
+        "artist": "Ilta Eteläpuistossa 2027: J. Karjalainen",
+        "venue": "Eteläpuisto (Ilta Eteläpuistossa)",
+        "place": "Tampere",
+        "date": "2027-07-10T00:00:00",
+        "genres": [
+          "singer-songwriter",
+          "blues",
+          "rock"
+        ]
+      },
+      {
+        "id": 125,
+        "city": "turku",
+        "artist": "Down by the Laituri (DBTL) 2027: Robin Packalen, Bess, Juha Tapio, Ahti, Neon 2, Minttu",
+        "venue": "Tuomiokirkkotori (DBTL)",
+        "place": "Turku",
+        "date": "2027-07-29T00:00:00",
+        "genres": [
+          "pop",
+          "psychobilly",
+          "gospel"
+        ]
+      },
+      {
+        "id": 126,
+        "city": "turku",
+        "artist": "Down by the Laituri (DBTL) 2027: Kaija Koo, Portion Boys, Suurlähettiläät, Komiat, Viivi, Sara Bee, Aliisa Syrjä, Eini",
+        "venue": "Tuomiokirkkotori (DBTL)",
+        "place": "Turku",
+        "date": "2027-07-30T00:00:00",
+        "genres": [
+          "pop",
+          "iskelmä",
+          "dance"
+        ]
+      },
+      {
+        "id": 127,
+        "city": "turku",
+        "artist": "Down by the Laituri (DBTL) 2027: Vesterinen Yhtyeineen, KAJ, Elastinen, Ricky Tick Big Band & Julkinen Sana, Happoradio, Kaukua, Evelina, Dog Hustlers",
+        "venue": "Tuomiokirkkotori (DBTL)",
+        "place": "Turku",
+        "date": "2027-07-31T00:00:00",
+        "genres": [
+          "rock",
+          "pop",
+          "hip hop"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 36
+    }
+  },
+  {
     "day": "2026-12-02",
     "gigs": [
       {

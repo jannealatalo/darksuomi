@@ -84,6 +84,40 @@
       75
     ]
   },
+  "Alesso": {
+    "genres": [
+      "house",
+      "electronic",
+      "progressive house"
+    ],
+    "display": "Alesso",
+    "mbid": "addb00fd-733c-4223-8fdf-f78be2488acd",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1927026",
+      "spotify": "https://open.spotify.com/artist/4AVFqumd2ogHFlRbKIjp1t",
+      "deezer": "https://www.deezer.com/artist/1188009",
+      "lastfm": "https://www.last.fm/music/Alesso",
+      "genius": "https://genius.com/artists/Alesso",
+      "homepage": "http://alessoworld.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/alesso",
+      "apple": "https://music.apple.com/se/artist/432464201",
+      "x": "https://twitter.com/alesso",
+      "facebook": "https://www.facebook.com/AlessoOfficial",
+      "instagram": "https://www.instagram.com/alesso/",
+      "tiktok": "https://www.tiktok.com/@alesso",
+      "songkick": "https://www.songkick.com/artists/4329851",
+      "soundcloud": "https://soundcloud.com/alesso",
+      "tidal": "https://tidal.com/artist/3923117",
+      "wikidata": "https://www.wikidata.org/wiki/Q965455",
+      "youtube": "https://www.youtube.com/channel/UC05i95k-w8CvrtZ-yGTob7A",
+      "wikipedia": "https://en.wikipedia.org/wiki/Alesso"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      81,
+      82
+    ]
+  },
   "Amorphis": {
     "genres": [
       "progressive metal",
@@ -324,6 +358,21 @@
       29
     ]
   },
+  "Bee": {
+    "genres": [
+      "soul",
+      "hip hop",
+      "neo-soul"
+    ],
+    "display": "Bee",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-12-03",
+    "eventIds": [
+      81,
+      82
+    ]
+  },
   "Beleth’s Trumpet": {
     "genres": [
       "black metal"
@@ -416,6 +465,40 @@
       76
     ]
   },
+  "Blind Channel": {
+    "genres": [
+      "alternative metal",
+      "alternative rock",
+      "violent pop"
+    ],
+    "display": "Blind Channel",
+    "mbid": "84cae50d-bdab-4597-89a3-0ebb06ca2247",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/5377470",
+      "spotify": "https://open.spotify.com/artist/3L58J6a7f0jyy2p6f3MSAs",
+      "deezer": "https://www.deezer.com/artist/6264218",
+      "youtube": "https://www.youtube.com/watch?v=1o6W7mFZ-Bw",
+      "lastfm": "https://www.last.fm/music/Blind+Channel",
+      "genius": "https://genius.com/artists/Blind-channel",
+      "homepage": "https://www.blindchannelofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/blind-channel",
+      "apple": "https://music.apple.com/de/artist/844843839",
+      "x": "https://twitter.com/BlindChannelFIN",
+      "facebook": "https://www.facebook.com/BlindChannelBand",
+      "instagram": "https://www.instagram.com/blindchannel/",
+      "tiktok": "https://www.tiktok.com/@blindchannel",
+      "songkick": "https://www.songkick.com/artists/8111443",
+      "soundcloud": "https://soundcloud.com/blindchannel-1",
+      "tidal": "https://tidal.com/artist/5490355",
+      "wikidata": "https://www.wikidata.org/wiki/Q27554412",
+      "wikipedia": "https://en.wikipedia.org/wiki/Blind_Channel"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      81,
+      82
+    ]
+  },
   "BLOODRED HOURGLASS": {
     "genres": [
       "melodic death metal",
@@ -443,6 +526,18 @@
     "fetched": "2026-11-21",
     "eventIds": [
       24
+    ]
+  },
+  "Blue Christmas": {
+    "genres": [],
+    "display": "Blue_Christmas",
+    "mbid": "a8e1499a-0df9-44c5-b88d-38fa34ab2ee3",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5nmeaOwF94l56vazjCGliV"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      62
     ]
   },
   "Brymir": {
@@ -745,33 +840,6 @@
       50
     ]
   },
-  "Erja Lyytinen": {
-    "genres": [
-      "blues",
-      "blues rock"
-    ],
-    "display": "Erja Lyytinen",
-    "mbid": "b58cf0ab-c421-4628-8989-b4aa12e8ed76",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/1613298",
-      "spotify": "https://open.spotify.com/artist/73i095FtGSlyCoudRYl6MD",
-      "homepage": "https://erjalyytinen.com/",
-      "instagram": "https://www.instagram.com/erjalyytinen/",
-      "tidal": "https://tidal.com/artist/3604009",
-      "wikidata": "https://www.wikidata.org/wiki/Q654939",
-      "youtube": "https://www.youtube.com/user/ErjaLyytinenOfficial",
-      "wikipedia": "https://en.wikipedia.org/wiki/Erja_Lyytinen",
-      "genius": "https://genius.com/artists/Erja-lyytinen",
-      "rateYourMusic": "https://rateyourmusic.com/artist/erja_lyytinen",
-      "x": "https://twitter.com/erjalyytinen",
-      "facebook": "https://www.facebook.com/erjalyytinen",
-      "songkick": "https://www.songkick.com/artists/188048"
-    },
-    "fetched": "2026-11-23",
-    "eventIds": [
-      62
-    ]
-  },
   "FERNET UNDERGROUND": {
     "genres": [
       "power pop",
@@ -806,22 +874,6 @@
     "fetched": "2026-11-21",
     "eventIds": [
       43
-    ]
-  },
-  "Friends": {
-    "genres": [
-      "indie",
-      "indie pop",
-      "pop"
-    ],
-    "display": "Friends",
-    "mbid": null,
-    "links": {
-      "spotify": "https://open.spotify.com/artist/0Z7zcsIphrPDnfZj9Ppqw0"
-    },
-    "fetched": "2026-11-21",
-    "eventIds": [
-      62
     ]
   },
   "Goats of Doom": {
@@ -860,6 +912,22 @@
     "fetched": "2026-11-21",
     "eventIds": [
       17
+    ]
+  },
+  "Good boys": {
+    "genres": [
+      "hip hop",
+      "rap"
+    ],
+    "display": "Good Boys",
+    "mbid": "4167aaf0-c4ca-4f9f-806e-97f49868f362",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/481237",
+      "spotify": "https://open.spotify.com/artist/79hIs89TAEz3EhIuYAJ4bU"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      84
     ]
   },
   "Graham Bonnet": {
@@ -989,6 +1057,31 @@
       43
     ]
   },
+  "Happoradio": {
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ],
+    "display": "Happoradio",
+    "mbid": "5d9e1ac7-2eea-4d9a-9697-9cdc3544dddb",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/383792",
+      "homepage": "http://www.happoradio.net/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/happoradio",
+      "facebook": "https://www.facebook.com/HapporadioOfficial",
+      "instagram": "https://www.instagram.com/happoradio/",
+      "songkick": "https://www.songkick.com/artists/75716",
+      "wikidata": "https://www.wikidata.org/wiki/Q2757200",
+      "youtube": "https://www.youtube.com/channel/UC-AFBOPyntkwr0jl3qo6I1w",
+      "spotify": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd",
+      "wikipedia": "https://en.wikipedia.org/wiki/Happoradio"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      90
+    ]
+  },
   "Heikki Hela & Marzi Nyman": {
     "genres": [],
     "display": "Heikki Hela & Marzi Nyman",
@@ -1088,6 +1181,34 @@
     "fetched": "2026-11-19",
     "eventIds": [
       45
+    ]
+  },
+  "Ida": {
+    "genres": [
+      "slowcore",
+      "indie",
+      "indie rock"
+    ],
+    "display": "Ida",
+    "mbid": "19c960a1-703e-48e4-8286-37b3aee7a09c",
+    "links": {
+      "bandcamp": "https://idamusic.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/536920",
+      "spotify": "https://open.spotify.com/artist/59sabZEdH1o4BqCUzXGmd7",
+      "deezer": "https://www.deezer.com/artist/344142431",
+      "lastfm": "https://www.last.fm/music/Ida",
+      "homepage": "http://www.idamusic.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/ida",
+      "facebook": "https://www.facebook.com/Ida-130541196984234",
+      "apple": "https://music.apple.com/gb/artist/6086891",
+      "tidal": "https://tidal.com/artist/15454",
+      "wikidata": "https://www.wikidata.org/wiki/Q5986894",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ida_(band)"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      81,
+      82
     ]
   },
   "Insomnium": {
@@ -1408,6 +1529,32 @@
       10
     ]
   },
+  "Kuumaa": {
+    "genres": [
+      "pop"
+    ],
+    "display": "KUUMAA",
+    "mbid": "cf9e32d3-940b-4424-9505-148eb60ffb01",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7537284",
+      "spotify": "https://open.spotify.com/artist/3YC5DVJDjyazvB8hxJSybr",
+      "deezer": "https://www.deezer.com/artist/12467592",
+      "lastfm": "https://www.last.fm/music/KUUMAA",
+      "homepage": "http://www.kuumaakuumaa.fi/",
+      "facebook": "https://www.facebook.com/kuumaavirallinen",
+      "instagram": "https://www.instagram.com/kuumaavirallinen/",
+      "songkick": "https://www.songkick.com/artists/9115804",
+      "apple": "https://music.apple.com/fi/artist/1232979075",
+      "tidal": "https://tidal.com/artist/8762897",
+      "wikidata": "https://www.wikidata.org/wiki/Q38022199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kuumaa"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      85,
+      86
+    ]
+  },
   "KÄTYRLAUMA": {
     "genres": [
       "hardcore",
@@ -1456,6 +1603,29 @@
     "fetched": "2026-11-21",
     "eventIds": [
       43
+    ]
+  },
+  "Litku Klemetti": {
+    "genres": [
+      "indie",
+      "lo-fi"
+    ],
+    "display": "Litku Klemetti",
+    "mbid": "ada4bd5c-9ac0-414a-a2f1-5e7836b7b27e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/5571156",
+      "spotify": "https://open.spotify.com/artist/3Z5GO6d7DMSBeSlNBophOR",
+      "deezer": "https://www.deezer.com/artist/11666123",
+      "instagram": "https://www.instagram.com/litkuklemetti/",
+      "apple": "https://music.apple.com/fi/artist/1193238375",
+      "tidal": "https://tidal.com/artist/8418026",
+      "wikidata": "https://www.wikidata.org/wiki/Q28720741",
+      "wikipedia": "https://en.wikipedia.org/wiki/Litku_Klemetti",
+      "facebook": "https://www.facebook.com/litkuyhtye"
+    },
+    "fetched": "2026-11-23",
+    "eventIds": [
+      87
     ]
   },
   "Lordi": {

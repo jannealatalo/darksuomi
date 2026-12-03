@@ -271,7 +271,7 @@
     "room": "Logi-sali",
     "id": 3,
     "artists": [
-      "FLAME JAZZ"
+      "MIKKO PELLINEN"
     ],
     "genres": []
   },
@@ -1812,14 +1812,16 @@
     "venue": "Logomo",
     "city": "Turku",
     "date": "2027-03-25T00:00:00",
-    "ticketUrl": "https://logomo.fi/tapahtuma/kuumaa",
+    "ticketUrl": "https://logomo.lippu.fi/event/KUUMAA/168750/413865/details",
     "eventUrl": "https://logomo.fi/tapahtuma/kuumaa",
     "room": "Logomo-sali",
     "id": 122,
     "artists": [
       "KUUMAA"
     ],
-    "genres": []
+    "genres": [
+      "pop"
+    ]
   },
   {
     "artist": "Jaakko Kulta",
@@ -1924,6 +1926,24 @@
       "ILMAVOIMIEN SOITTOKUNTA"
     ],
     "genres": []
+  },
+  {
+    "artist": "PARIISIN KEVÄT",
+    "venue": "Logomo",
+    "city": "Turku",
+    "date": "2027-04-02T00:00:00",
+    "ticketUrl": "https://logomo.fi/tapahtuma/pariisin-kevat",
+    "eventUrl": "https://logomo.fi/tapahtuma/pariisin-kevat",
+    "room": "Teatro",
+    "id": 129,
+    "artists": [
+      "PARIISIN KEVÄT"
+    ],
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
+    ]
   },
   {
     "artist": "THE ROCK ORCHESTRA BY CANDLELIGHT",
@@ -2093,7 +2113,14 @@
     "artists": [
       "SKOR & Marko Hietala"
     ],
-    "genres": []
+    "genres": [
+      "rap",
+      "psycho rap",
+      "underground rap",
+      "metal",
+      "heavy metal",
+      "hard rock"
+    ]
   },
   {
     "artist": "WITCHCRAFT (SE) + support",
@@ -2160,9 +2187,13 @@
       "electro",
       "disco",
       "pop",
+      "iskelmä",
       "finnish pop",
-      "rap",
+      "soul",
       "hip hop",
+      "neo-soul",
+      "jazz",
+      "rap",
       "indie pop",
       "psychobilly"
     ]
@@ -2196,9 +2227,13 @@
       "electro",
       "disco",
       "pop",
+      "iskelmä",
       "finnish pop",
-      "rap",
+      "soul",
       "hip hop",
+      "neo-soul",
+      "jazz",
+      "rap",
       "indie pop",
       "psychobilly"
     ]
@@ -2229,10 +2264,20 @@
       "singer-songwriter",
       "blues",
       "pop",
+      "finnish rock",
       "jonnerap",
       "plugg",
+      "slowcore",
+      "indie",
+      "indie rock",
+      "folk",
       "electronic",
-      "rap"
+      "rap",
+      "drum and bass",
+      "soul",
+      "r&b",
+      "liquid funk",
+      "dnb"
     ]
   },
   {
@@ -2242,7 +2287,22 @@
     "date": "2027-07-29T00:00:00",
     "ticketUrl": "https://www.ticketmaster.fi/dbtl",
     "eventUrl": "https://dbtl.fi/#2027-07-29",
-    "id": 125
+    "id": 125,
+    "artists": [
+      "Robin Packalen",
+      "Bess",
+      "Juha Tapio",
+      "Ahti",
+      "Neon 2",
+      "Minttu"
+    ],
+    "genres": [
+      "pop",
+      "psychobilly",
+      "gospel",
+      "folk metal",
+      "rap"
+    ]
   },
   {
     "artist": "Down by the Laituri (DBTL) 2027: Kaija Koo, Portion Boys, Suurlähettiläät, Komiat, Viivi, Sara Bee, Aliisa Syrjä, Eini",
@@ -2251,7 +2311,26 @@
     "date": "2027-07-30T00:00:00",
     "ticketUrl": "https://www.ticketmaster.fi/dbtl",
     "eventUrl": "https://dbtl.fi/#2027-07-30",
-    "id": 126
+    "id": 126,
+    "artists": [
+      "Kaija Koo",
+      "Portion Boys",
+      "Suurlähettiläät",
+      "Komiat",
+      "Viivi",
+      "Sara Bee",
+      "Aliisa Syrjä",
+      "Eini"
+    ],
+    "genres": [
+      "pop",
+      "iskelmä",
+      "dance",
+      "rap",
+      "suomirock",
+      "oldies",
+      "tango"
+    ]
   },
   {
     "artist": "Down by the Laituri (DBTL) 2027: Vesterinen Yhtyeineen, KAJ, Elastinen, Ricky Tick Big Band & Julkinen Sana, Happoradio, Kaukua, Evelina, Dog Hustlers",
@@ -2260,7 +2339,27 @@
     "date": "2027-07-31T00:00:00",
     "ticketUrl": "https://www.ticketmaster.fi/dbtl",
     "eventUrl": "https://dbtl.fi/#2027-07-31",
-    "id": 127
+    "id": 127,
+    "artists": [
+      "Vesterinen Yhtyeineen",
+      "KAJ",
+      "Elastinen",
+      "Ricky Tick Big Band & Julkinen Sana",
+      "Happoradio",
+      "Kaukua",
+      "Evelina",
+      "Dog Hustlers"
+    ],
+    "genres": [
+      "rock",
+      "pop",
+      "hip hop",
+      "rap",
+      "jazz",
+      "suomirock",
+      "dance",
+      "suomi dance"
+    ]
   },
   {
     "artist": "POHJOLA HEAVY JAZZ GROUP",

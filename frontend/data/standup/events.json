@@ -1,18 +1,5 @@
 [
   {
-    "title": "Joka v*tun keskiviikko: Laura Haimila",
-    "venue": "Semifinal",
-    "city": "Helsinki",
-    "date": "2026-12-02T18:00:00",
-    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-02/joka-vtun-keskiviikko-laura-haimila/121637/",
-    "eventUrl": "https://tavastiaklubi.fi/events/2026-12-02/joka-vtun-keskiviikko-laura-haimila/121637/",
-    "source": "darksuomi",
-    "price": "20 € ovelta",
-    "age": "K-18",
-    "status": "sold out",
-    "room": "Semifinal"
-  },
-  {
     "title": "Sami Hedberg - Lupa nauraa",
     "venue": "Finlandia-talo",
     "city": "Helsinki",
@@ -116,7 +103,8 @@
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2026-12-12/kult-live-yllatysten-ilta-stand-up-show-joulukuu/",
     "source": "darksuomi",
     "price": "alk. 26,50€",
-    "age": "K-18"
+    "age": "K-18",
+    "status": "sold out"
   },
   {
     "title": "Club Act!One",
@@ -215,6 +203,26 @@
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq4l6ssqq",
     "source": "helsinki-api",
     "age": "K-18",
+    "price": "Vapaa pääsy"
+  },
+  {
+    "title": "A Very Nerdy Cabaret",
+    "venue": "Tekstin talo",
+    "city": "Helsinki",
+    "date": "2026-12-29T20:00:00",
+    "ticketUrl": "https://www.facebook.com/share/1G3JBD3RpH/",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrddwc55y",
+    "source": "helsinki-api",
+    "price": "Vapaa pääsy"
+  },
+  {
+    "title": "A Very Nerdy Cabaret",
+    "venue": "Tekstin talo",
+    "city": "Helsinki",
+    "date": "2026-12-30T20:00:00",
+    "ticketUrl": "https://www.facebook.com/share/1G3JBD3RpH/",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrddwc7pu",
+    "source": "helsinki-api",
     "price": "Vapaa pääsy"
   },
   {
@@ -528,6 +536,16 @@
     "date": "2027-04-15T19:00:00",
     "ticketUrl": "https://www.lippu.fi/artist/sinkkustandup-ilta/sinkku-stand-up-ilta-4292219/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agq6tgpoka",
+    "source": "espoo-api",
+    "age": "K-18"
+  },
+  {
+    "title": "Jukka Rasila: Henkilökohtaista",
+    "venue": "Sellosali",
+    "city": "Espoo",
+    "date": "2027-04-22T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/jukka-rasila-henkiloekohtaista-sellosali-22453856/",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrdcvhdxm",
     "source": "espoo-api",
     "age": "K-18"
   },

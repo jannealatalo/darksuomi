@@ -730,10 +730,10 @@
     "artist": "Inariveljet, Ville Leinonen & Hot Heros",
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
-    "date": "2026-12-04T21:00:00",
+    "date": "2026-12-04T20:30:00",
     "ticketUrl": "https://app.cluby.com/vastavirta/events/inariveljet-ville-leinonen-hot-heros/jnwr1oa",
     "eventUrl": "https://www.facebook.com/events/s/inariveljet-ville-leinonen-hot/29548432771443012/",
-    "doors": "21:00",
+    "doors": "20:30",
     "price": "13 € / 15 €",
     "room": "Vastavirta-Klubi (alakerta)",
     "venueDefault": "rock",
@@ -870,10 +870,10 @@
     "artist": "Vacuous (uk), Dome Runner, Throat, Sisar",
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
-    "date": "2026-12-05T20:30:00",
+    "date": "2026-12-05T21:00:00",
     "ticketUrl": "https://app.cluby.com/vastavirta/events/vacuous-uk-dome-runner-throat-sisar/opj3p6a",
     "eventUrl": "https://www.facebook.com/events/1563750082431064",
-    "doors": "20:30",
+    "doors": "21:00",
     "price": "15 € / 18 €",
     "room": "Vastavirta-Klubi (alakerta)",
     "venueDefault": "rock",
@@ -1007,6 +1007,9 @@
       "MALAMUTE"
     ],
     "genres": [
+      "electronic",
+      "instrumental",
+      "lo-fi",
       "indie",
       "powerpop"
     ]
@@ -1122,6 +1125,9 @@
       "CRANEIUM"
     ],
     "genres": [
+      "electronic",
+      "instrumental",
+      "lo-fi",
       "stoner doom",
       "doom metal",
       "rock",
@@ -1886,12 +1892,12 @@
     "genres": []
   },
   {
-    "artist": "Never Obey Again (ITA), Balance Breach, Silence The Echo",
+    "artist": "Never Obey Again (ITA), Balance Breach, Silence The Echo, Lastout",
     "venue": "Tullikamarin Klubi",
     "city": "Tampere",
     "date": "2027-01-13T18:00:00",
-    "ticketUrl": "https://tullikamari.fi/tapahtumat/never-obey-again-ita-balance-breach-silence-the-echo-13-01-2027/",
-    "eventUrl": "https://tullikamari.fi/tapahtumat/never-obey-again-ita-balance-breach-silence-the-echo-13-01-2027/",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/never-obey-again-ita-balance-breach-silence-the-echo-lastout-13-01-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/never-obey-again-ita-balance-breach-silence-the-echo-lastout-13-01-2027/",
     "doors": "18:00",
     "price": "alk. 25€, ovelta 28€",
     "age": "K-18",
@@ -1900,11 +1906,13 @@
     "artists": [
       "Never Obey Again",
       "Balance Breach",
-      "Silence The Echo"
+      "Silence The Echo",
+      "Lastout"
     ],
     "genres": [
       "alternative metal",
-      "metalcore"
+      "metalcore",
+      "pop punk"
     ]
   },
   {
@@ -2254,24 +2262,28 @@
     ]
   },
   {
-    "artist": "Sara",
+    "artist": "Sara, Ainoa",
     "venue": "Pakkahuone",
     "city": "Tampere",
     "date": "2027-01-30T19:00:00",
-    "ticketUrl": "https://tullikamari.fi/tapahtumat/sara-30-01-2027/",
-    "eventUrl": "https://tullikamari.fi/tapahtumat/sara-30-01-2027/",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/sara-ainoa-30-01-2027/",
     "doors": "19:00",
     "price": "alk. 29,50€, ovelta 32€",
     "age": "K-18",
     "room": "Pakkahuone",
     "id": 57,
     "artists": [
-      "Sara"
+      "Sara",
+      "Ainoa"
     ],
     "genres": [
       "alternative rock",
       "alternative metal",
-      "alternative"
+      "alternative",
+      "rock",
+      "pop",
+      "finnish pop"
     ]
   },
   {
@@ -2344,7 +2356,13 @@
     "artists": [
       "Waltari"
     ],
-    "genres": []
+    "genres": [
+      "crossover",
+      "experimental",
+      "metal",
+      "alternative",
+      "progressive metal"
+    ]
   },
   {
     "artist": "ISKELMÄ GAALA 2027",
@@ -2450,7 +2468,7 @@
     "eventUrl": "https://glivelab.fi/tampere/events/saamelaisten-kansallispaiva-wimme-rinne-6af6d339112c7db0ae3f5ba8/",
     "id": 143,
     "artists": [
-      "Saamelaisten kansallispäivä"
+      "Wimme & Rinne"
     ],
     "genres": []
   },
@@ -3190,7 +3208,9 @@
     "artists": [
       "KUUMAA"
     ],
-    "genres": []
+    "genres": [
+      "pop"
+    ]
   },
   {
     "artist": "ELLIMEI + Aali",
@@ -3223,7 +3243,9 @@
     "artists": [
       "KUUMAA"
     ],
-    "genres": []
+    "genres": [
+      "pop"
+    ]
   },
   {
     "artist": "The Ghost Of Bruce Springsteen & The E Street Band",
@@ -3653,6 +3675,26 @@
     "genres": [
       "rock",
       "pop"
+    ]
+  },
+  {
+    "artist": "Pariisin Kevät",
+    "venue": "Tavara-asema",
+    "city": "Tampere",
+    "date": "2027-04-09T19:00:00",
+    "ticketUrl": "https://tavara-asema.fi/ohjelma/pariisin-kevat-09-04-2027/",
+    "eventUrl": "https://tavara-asema.fi/ohjelma/pariisin-kevat-09-04-2027/",
+    "doors": "19:00",
+    "price": "alk. 32,50€, ovelta 35€",
+    "age": "K-18",
+    "id": 281,
+    "artists": [
+      "Pariisin Kevät"
+    ],
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
     ]
   },
   {
@@ -4453,7 +4495,18 @@
     "date": "2027-07-08T00:00:00",
     "ticketUrl": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
     "eventUrl": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/#2027-07-08",
-    "id": 275
+    "id": 275,
+    "artists": [
+      "Battle Beast",
+      "Doom Unit"
+    ],
+    "genres": [
+      "heavy metal",
+      "power metal",
+      "metal",
+      "hard rock",
+      "finnish metal"
+    ]
   },
   {
     "artist": "Ilta Eteläpuistossa 2027: Vesterinen Yhtyeineen, Väyliö's Ultimate Jukebox",
@@ -4462,7 +4515,15 @@
     "date": "2027-07-09T00:00:00",
     "ticketUrl": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
     "eventUrl": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/#2027-07-09",
-    "id": 276
+    "id": 276,
+    "artists": [
+      "Vesterinen Yhtyeineen",
+      "Väyliö's Ultimate Jukebox"
+    ],
+    "genres": [
+      "rock",
+      "pop"
+    ]
   },
   {
     "artist": "Ilta Eteläpuistossa 2027: J. Karjalainen",
@@ -4471,7 +4532,16 @@
     "date": "2027-07-10T00:00:00",
     "ticketUrl": "https://www.lippu.fi/artist/ilta-etelapuistossa/",
     "eventUrl": "https://www.propromotion.fi/j-karjalainen-vesterinen-yhtyeineen-ja-battle-beast-tahdittavat-kolmipaivaista-ilta-etelapuistossa-tapahtumaa-tampereella/#2027-07-10",
-    "id": 277
+    "id": 277,
+    "artists": [
+      "J. Karjalainen"
+    ],
+    "genres": [
+      "singer-songwriter",
+      "blues",
+      "rock",
+      "pop"
+    ]
   },
   {
     "artist": "Tammerfest 2027: Zen Café, Kaija Koo, Aliisa Syrjä, Maija Vilkkumaa, Miljoonasade, Olavi Uusivirta, Pete Parkkonen, Popeda",
@@ -4493,8 +4563,10 @@
       "Popeda"
     ],
     "genres": [
-      "pop",
       "rock",
+      "pop",
+      "finnish rock",
+      "iskelmä",
       "singer-songwriter",
       "suomirock",
       "idols",
@@ -4569,8 +4641,10 @@
       "Popeda"
     ],
     "genres": [
-      "pop",
       "rock",
+      "pop",
+      "finnish rock",
+      "iskelmä",
       "singer-songwriter",
       "suomirock",
       "idols",
@@ -4597,8 +4671,10 @@
       "Popeda"
     ],
     "genres": [
-      "pop",
       "rock",
+      "pop",
+      "finnish rock",
+      "iskelmä",
       "singer-songwriter",
       "suomirock",
       "idols",

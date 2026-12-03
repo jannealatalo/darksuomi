@@ -90,6 +90,32 @@
       31
     ]
   },
+  "AAVIKKO": {
+    "genres": [
+      "electronic",
+      "instrumental",
+      "lo-fi"
+    ],
+    "display": "Aavikko",
+    "mbid": "bceb4b98-11a7-4ba7-a498-e73a8c9274f1",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/48890",
+      "spotify": "https://open.spotify.com/artist/1LoNboa0WL0Wa4KUCajaqJ",
+      "deezer": "https://www.deezer.com/artist/121660",
+      "rateYourMusic": "https://rateyourmusic.com/artist/aavikko",
+      "facebook": "https://www.facebook.com/AavikkoOfficial",
+      "instagram": "https://www.instagram.com/aavikko_official/",
+      "songkick": "https://www.songkick.com/artists/452214",
+      "wikidata": "https://www.wikidata.org/wiki/Q303815",
+      "youtube": "https://www.youtube.com/@aavikkoofficial9935",
+      "wikipedia": "https://en.wikipedia.org/wiki/Aavikko"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      197,
+      198
+    ]
+  },
   "AEONIAN SORROW": {
     "genres": [
       "gothic doom metal",
@@ -160,6 +186,27 @@
     "eventIds": [
       8,
       172
+    ]
+  },
+  "Ainoa": {
+    "genres": [
+      "rock",
+      "pop",
+      "finnish pop"
+    ],
+    "display": "Ainoa",
+    "mbid": "91a76022-33cf-4c35-bff8-a9dbbb7669e7",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4goWWlm3PN5QUEac5vlsrL",
+      "instagram": "https://www.instagram.com/ainoaminna/",
+      "tiktok": "https://www.tiktok.com/@ainoaminna",
+      "apple": "https://music.apple.com/us/artist/1763847499",
+      "wikidata": "https://www.wikidata.org/wiki/Q135212722",
+      "youtube": "https://www.youtube.com/@Ainoamusiikki"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      57
     ]
   },
   "Aivoproteesi": {
@@ -695,6 +742,39 @@
     "fetched": "2026-11-20",
     "eventIds": [
       49
+    ]
+  },
+  "Battle Beast": {
+    "genres": [
+      "heavy metal",
+      "power metal",
+      "metal"
+    ],
+    "display": "Battle Beast",
+    "mbid": "d0cb5651-e1f2-4ffb-8ae1-b4b263af75fa",
+    "links": {
+      "bandcamp": "https://battlebeastband.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/469142",
+      "discogs": "https://www.discogs.com/artist/2118616",
+      "spotify": "https://open.spotify.com/artist/7k5jeohQCF20a8foBD9ize",
+      "deezer": "https://www.deezer.com/artist/400967",
+      "lastfm": "https://www.last.fm/music/Battle+Beast",
+      "homepage": "https://battlebeast.fi/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/battle-beast",
+      "metalArchives": "https://www.metal-archives.com/bands/Battle_Beast/3540325827",
+      "apple": "https://music.apple.com/de/artist/412807070",
+      "x": "https://twitter.com/BattleBeast",
+      "facebook": "https://www.facebook.com/battlebeastofficial",
+      "instagram": "https://www.instagram.com/battlebeastband/",
+      "songkick": "https://www.songkick.com/artists/4062726",
+      "tidal": "https://tidal.com/artist/3866638",
+      "wikidata": "https://www.wikidata.org/wiki/Q810980",
+      "youtube": "https://www.youtube.com/channel/UCP-WfBfH4Tl3qpk-kua7fGg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Battle_Beast_(band)"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      275
     ]
   },
   "Benjamin": {
@@ -1302,6 +1382,30 @@
     "fetched": "2026-11-21",
     "eventIds": [
       46
+    ]
+  },
+  "Doom Unit": {
+    "genres": [
+      "hard rock",
+      "heavy metal",
+      "finnish metal"
+    ],
+    "display": "Doom Unit",
+    "mbid": "7b68c6c9-2be3-4940-b8fc-ed4830099c63",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1650896",
+      "homepage": "http://www.doomunit.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/doom_unit",
+      "x": "https://twitter.com/DOOMUNIT",
+      "facebook": "https://www.facebook.com/doomunit1",
+      "songkick": "https://www.songkick.com/artists/2666326",
+      "wikidata": "https://www.wikidata.org/wiki/Q5297069",
+      "spotify": "https://open.spotify.com/artist/4qb82fknNpR3TQGbpmhMxC",
+      "wikipedia": "https://en.wikipedia.org/wiki/Doom_Unit"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      275
     ]
   },
   "Dross": {
@@ -2559,6 +2663,32 @@
       37
     ]
   },
+  "J. Karjalainen": {
+    "genres": [
+      "singer-songwriter",
+      "blues",
+      "rock"
+    ],
+    "display": "J. Karjalainen",
+    "mbid": "ee03c284-c6dc-49b5-ba31-e388157f6ed3",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/284662",
+      "spotify": "https://open.spotify.com/artist/03WFRA66hsZpJ5rqylE0vQ",
+      "deezer": "https://www.deezer.com/artist/244401",
+      "homepage": "http://jkarjalainen.fi/",
+      "instagram": "https://www.instagram.com/jkarjalainenvirallinen/",
+      "apple": "https://music.apple.com/fi/artist/33073286",
+      "tidal": "https://tidal.com/artist/66707",
+      "wikidata": "https://www.wikidata.org/wiki/Q462180",
+      "wikipedia": "https://en.wikipedia.org/wiki/J._Karjalainen",
+      "facebook": "https://www.facebook.com/jkarjalainenvirallinen",
+      "songkick": "https://www.songkick.com/artists/256087"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      277
+    ]
+  },
   "Jaakko & Jay": {
     "genres": [
       "folk punk",
@@ -2850,6 +2980,35 @@
     "fetched": "2026-11-21",
     "eventIds": [
       196
+    ]
+  },
+  "Kaija Koo": {
+    "genres": [
+      "pop",
+      "iskelmä"
+    ],
+    "display": "Kaija Koo",
+    "mbid": "446455f2-7d62-45ca-a7ef-53c1c676ac5c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/540499",
+      "spotify": "https://open.spotify.com/artist/60UkyJpgRSEUtcVTasRFEq",
+      "deezer": "https://www.deezer.com/artist/250169",
+      "genius": "https://genius.com/artists/Kaija-koo",
+      "homepage": "http://www.kaijakoo.fi/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/kaija_koo",
+      "facebook": "https://www.facebook.com/KaijaKooofficial",
+      "instagram": "https://www.instagram.com/KaijaKooofficial/",
+      "songkick": "https://www.songkick.com/artists/8427578",
+      "apple": "https://music.apple.com/fi/artist/28453369",
+      "tidal": "https://tidal.com/artist/19148",
+      "wikidata": "https://www.wikidata.org/wiki/Q668823",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kaija_Koo"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      263,
+      264,
+      265
     ]
   },
   "Kalandra": {
@@ -3236,6 +3395,32 @@
       109
     ]
   },
+  "KUUMAA": {
+    "genres": [
+      "pop"
+    ],
+    "display": "KUUMAA",
+    "mbid": "cf9e32d3-940b-4424-9505-148eb60ffb01",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7537284",
+      "spotify": "https://open.spotify.com/artist/3YC5DVJDjyazvB8hxJSybr",
+      "deezer": "https://www.deezer.com/artist/12467592",
+      "lastfm": "https://www.last.fm/music/KUUMAA",
+      "homepage": "http://www.kuumaakuumaa.fi/",
+      "facebook": "https://www.facebook.com/kuumaavirallinen",
+      "instagram": "https://www.instagram.com/kuumaavirallinen/",
+      "songkick": "https://www.songkick.com/artists/9115804",
+      "apple": "https://music.apple.com/fi/artist/1232979075",
+      "tidal": "https://tidal.com/artist/8762897",
+      "wikidata": "https://www.wikidata.org/wiki/Q38022199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kuumaa"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      271,
+      272
+    ]
+  },
   "Kyösti Mäkimattila": {
     "genres": [
       "tango",
@@ -3330,6 +3515,24 @@
     "fetched": "2026-11-21",
     "eventIds": [
       73
+    ]
+  },
+  "Lastout": {
+    "genres": [
+      "pop punk",
+      "alternative metal"
+    ],
+    "display": "Lastout",
+    "mbid": "53401e3c-82c3-456b-86a6-c3f5f93eb53c",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7vQfNVb9azE2sgkWDOCUd2",
+      "instagram": "https://www.instagram.com/lastoutband/",
+      "wikidata": "https://www.wikidata.org/wiki/Q122585841",
+      "youtube": "https://www.youtube.com/@LASTOUTOFFICIAL"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      49
     ]
   },
   "Laura Voutilainen": {
@@ -7062,7 +7265,8 @@
     },
     "fetched": "2026-11-19",
     "eventIds": [
-      76
+      76,
+      276
     ]
   },
   "Ville Ahonen": {

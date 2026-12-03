@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "festivals": [
     {
       "key": "madnessanddeath",
@@ -132,7 +132,20 @@
       "facebook": "https://www.facebook.com/profile.php?id=100064182454054",
       "note": "Black metal, two days. One more band to be announced. 2-day ticket 73,50 € (70 € with a Fuusio member card), K18.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": [
+        "GJALLAR",
+        "SARGEIST",
+        "WARMOON LORD",
+        "ORDER OF NOSFERAT",
+        "WORMPHLEGM",
+        "OLD SORCERY",
+        "EPÄKRISTUS",
+        "STORMPYRE",
+        "VITRIOLIC",
+        "DØDMOON",
+        "KERZENLICHT"
+      ]
     },
     {
       "key": "steelfest",
@@ -287,7 +300,31 @@
       "facebook": "https://www.facebook.com/sonicritesfestival",
       "note": "Doom, sludge, post-metal, industrial and darker alternative rock.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": [
+        "YOB",
+        "Sunniva",
+        "Radien",
+        "K L P S",
+        "Patriarchy",
+        "T. Jarva & The Dark Place",
+        "Abysmal Rites",
+        "Enisum",
+        "Pääkallo",
+        "HEATHE",
+        "Inter Arma",
+        "Lana Del Rabies",
+        "Kylesa",
+        "Witchcraft",
+        "Rats Will Feast",
+        "Kahtia",
+        "Folk-Lauri",
+        "Hämnd",
+        "Unkind",
+        "Tonne",
+        "Disaffect",
+        "Moodie Black"
+      ]
     },
     {
       "key": "teurastamo",
@@ -464,7 +501,8 @@
       "facebook": null,
       "note": "For when you want something totally different: three days of humppa, a dance camp and dance-band evenings in the fortress tent. Bands confirmed: YOU (FI) – humppa dance lessons are included, so no excuses. And, no blast beats, just oom-pah – so leave the corpse paint at home. 🪗",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": []
     },
     {
       "key": "provinssi",
@@ -477,25 +515,25 @@
         "2027-07-03"
       ],
       "acts": [
-        "helmi marleena",
-        "LÄHIÖBOTOX",
-        "MELO",
-        "Children of Bodom",
-        "JVG",
-        "EMNW",
-        "Mirella",
-        "Bullet For My Valentine",
         "Blind Channel",
-        "Zen Café",
-        "Efka Crush",
         "I Prevail",
-        "Beast In Black",
-        "VIIVI",
+        "EMNW",
+        "Children of Bodom",
+        "Mirella",
         "Joker Out",
-        "Hevisaurus",
+        "Bullet For My Valentine",
+        "JVG",
+        "LÄHIÖBOTOX",
         "Huora",
+        "MELO",
+        "Efka Crush",
+        "Hevisaurus",
+        "Beast In Black",
+        "OLGA",
         "SPEED",
-        "OLGA"
+        "helmi marleena",
+        "VIIVI",
+        "Zen Café"
       ],
       "byDay": null,
       "site": "https://www.provinssi.fi/",
@@ -503,28 +541,28 @@
       "instagram": "provinssi",
       "facebook": "https://www.facebook.com/Provinssifestival",
       "note": null,
-      "lineupChanged": "2026-12-02",
+      "lineupChanged": "2026-12-03",
       "past": false,
       "artists": [
-        "I Prevail",
-        "MELO",
-        "Zen Café",
-        "SPEED",
-        "Hevisaurus",
-        "Beast In Black",
-        "EMNW",
         "Blind Channel",
+        "I Prevail",
+        "EMNW",
+        "Children of Bodom",
+        "Mirella",
         "Joker Out",
         "Bullet For My Valentine",
-        "Huora",
-        "LÄHIÖBOTOX",
         "JVG",
+        "LÄHIÖBOTOX",
+        "Huora",
+        "MELO",
         "Efka Crush",
-        "Mirella",
+        "Hevisaurus",
+        "Beast In Black",
         "OLGA",
+        "SPEED",
         "helmi marleena",
         "VIIVI",
-        "Children of Bodom"
+        "Zen Café"
       ]
     },
     {
@@ -680,7 +718,14 @@
       "facebook": "https://www.facebook.com/propromotion",
       "note": "Three evening concerts in the park, doors 18:00, ends 22:00. K18.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": [
+        "Battle Beast",
+        "Doom Unit",
+        "Vesterinen Yhtyeineen",
+        "Väyliö's Ultimate Jukebox",
+        "J. Karjalainen"
+      ]
     },
     {
       "key": "ruisrock",
@@ -856,7 +901,8 @@
       "facebook": "https://www.facebook.com/profile.php?id=100087412902807",
       "note": "A summer festival of tribute bands, 16–22 on the Saturday of the Noitakäräjät week. Line-up out in spring 2027.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": []
     },
     {
       "key": "porijazz",
@@ -1095,7 +1141,31 @@
       "facebook": "https://www.facebook.com/karjurockfestivaali",
       "note": "\"The world's toughest countryside festival\" – its 20th year.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": [
+        "Mustasch",
+        "Sleepy Sleepers",
+        "Komiat",
+        "Mouhous",
+        "Happoradio",
+        "Petri Nygård",
+        "Dingo",
+        "Yölintu",
+        "Virve Rosti",
+        "Freeman & Menneisyyden Vangit",
+        "Kake Randelin",
+        "Frederik",
+        "Pasi ja Anssi",
+        "Tauski",
+        "Poju",
+        "Janne Hurme",
+        "Luuvitonen & Sumu Bid Band",
+        "Katariina Juselius",
+        "Puolikuu",
+        "Keiski & ENO",
+        "Eve",
+        "Ani"
+      ]
     },
     {
       "key": "mellakka",
@@ -1186,7 +1256,18 @@
       "facebook": "https://www.facebook.com/profile.php?id=61583809937745",
       "note": null,
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": [
+        "Arttu Wiskari",
+        "Roope Salminen & Koirat",
+        "Evelina",
+        "Pete Parkkonen",
+        "Sara Bee",
+        "Senya",
+        "Portion Boys",
+        "Michael Monroe",
+        "Mansesteri"
+      ]
     },
     {
       "key": "saimaapunk",
@@ -1328,7 +1409,32 @@
       "facebook": "https://www.facebook.com/downbythelaituri",
       "note": "Turku's city festival turns 40; one more act still to come for each day.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": [
+        "Kaija Koo",
+        "Portion Boys",
+        "Vesterinen Yhtyeineen",
+        "KAJ",
+        "Suurlähettiläät",
+        "Robin Packalen",
+        "Bess",
+        "Juha Tapio",
+        "Komiat",
+        "Elastinen",
+        "Ricky Tick Big Band & Julkinen Sana",
+        "Happoradio",
+        "Viivi",
+        "Benjamin",
+        "Ahti",
+        "Neon 2",
+        "Kaukua",
+        "Sara Bee",
+        "Evelina",
+        "Minttu",
+        "Aliisa Syrjä",
+        "Eini",
+        "Dog Hustlers"
+      ]
     },
     {
       "key": "kuopiorock",
@@ -1702,7 +1808,8 @@
       "facebook": "https://www.facebook.com/balticmetalstorm",
       "note": "Metal and rock in Turku's Linnanpuisto, its second year.",
       "lineupChanged": "2026-12-02",
-      "past": false
+      "past": false,
+      "artists": []
     },
     {
       "key": "hellsinki",

@@ -1,4 +1,51 @@
 {
+  "Ahti": {
+    "genres": [
+      "folk metal",
+      "rap"
+    ],
+    "display": "Ahti",
+    "mbid": "bcf703b0-7069-4788-8836-972034112611",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/2E93OTghhH2JKYUWt48gFK",
+      "deezer": "https://www.deezer.com/artist/8585000",
+      "facebook": "https://www.facebook.com/Ahtiofficial",
+      "instagram": "https://www.instagram.com/ahtipeltonen/",
+      "apple": "https://music.apple.com/fi/artist/484967284",
+      "tidal": "https://tidal.com/artist/7139054",
+      "wikidata": "https://www.wikidata.org/wiki/Q116589716",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Ahti_Peltonen"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      125
+    ]
+  },
+  "Aliisa Syrjä": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Aliisa Syrjä",
+    "mbid": "2cf08034-54b2-4c26-ac89-78e3e75e58eb",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/13674865",
+      "spotify": "https://open.spotify.com/artist/22MRXgWTSxSeQG9NLCMezd",
+      "deezer": "https://www.deezer.com/artist/154238372",
+      "apple": "https://music.apple.com/gb/artist/1599971112",
+      "instagram": "https://www.instagram.com/aliisasyrja/",
+      "soundcloud": "https://soundcloud.com/aliisasyrja",
+      "tidal": "https://tidal.com/artist/29705806",
+      "wikidata": "https://www.wikidata.org/wiki/Q115632134",
+      "youtube": "https://www.youtube.com/channel/UCGRQcY-Ao6whf2v1dWP0zRg",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Aliisa_Syrj%C3%A4",
+      "genius": "https://genius.com/artists/Aliisa-syrja",
+      "tiktok": "https://www.tiktok.com/@aliisasyrja"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      126
+    ]
+  },
   "Amania": {
     "genres": [
       "alternative rock",
@@ -300,6 +347,21 @@
       56
     ]
   },
+  "Bee": {
+    "genres": [
+      "soul",
+      "hip hop",
+      "neo-soul"
+    ],
+    "display": "Bee",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-12-03",
+    "eventIds": [
+      118,
+      119
+    ]
+  },
   "BEN'S DIAPERS": {
     "genres": [
       "power pop"
@@ -356,6 +418,33 @@
     "eventIds": [
       118,
       119
+    ]
+  },
+  "Bess": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Bess",
+    "mbid": "0b039a3e-9239-4088-ae74-ff9900b6163a",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7534132",
+      "spotify": "https://open.spotify.com/artist/63RF3q8ejWJup6nAPb3KLw",
+      "deezer": "https://www.deezer.com/artist/200469107",
+      "lastfm": "https://www.last.fm/music/Bess",
+      "genius": "https://genius.com/artists/Bess",
+      "rateYourMusic": "https://rateyourmusic.com/artist/bess-4",
+      "facebook": "https://www.facebook.com/bessvirallinen",
+      "instagram": "https://www.instagram.com/bessofficial/",
+      "tiktok": "https://www.tiktok.com/@bessyess",
+      "apple": "https://music.apple.com/us/artist/1520229620",
+      "tidal": "https://tidal.com/artist/3510998",
+      "wikidata": "https://www.wikidata.org/wiki/Q47542004",
+      "youtube": "https://www.youtube.com/channel/UCz3svEvwV-rUSL8Hk-gXPCQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Bess_(singer)"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      125
     ]
   },
   "Bizi": {
@@ -591,6 +680,26 @@
       11
     ]
   },
+  "COSTEE": {
+    "genres": [],
+    "display": "Costee",
+    "mbid": "a0c4e7d6-dc6e-4505-9077-52f3a57f2014",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7214454",
+      "spotify": "https://open.spotify.com/artist/3I4GcOB25cSJHa9d7Bsgji",
+      "deezer": "https://www.deezer.com/artist/14230995",
+      "facebook": "https://www.facebook.com/costee",
+      "instagram": "https://www.instagram.com/costeee/",
+      "apple": "https://music.apple.com/gb/artist/1351896843",
+      "tidal": "https://tidal.com/artist/9577887",
+      "wikidata": "https://www.wikidata.org/wiki/Q57943867",
+      "wikipedia": "https://en.wikipedia.org/wiki/Costee"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      123
+    ]
+  },
   "Crackwhore": {
     "genres": [
       "grindcore",
@@ -676,6 +785,26 @@
       66
     ]
   },
+  "Dog Hustlers": {
+    "genres": [
+      "dance",
+      "suomi dance"
+    ],
+    "display": "DOG HUSTLERS",
+    "mbid": "c9d2d4c4-896b-460c-b577-93a0faf0b169",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/3BH7RY390iBJjKx696bIpb",
+      "deezer": "https://www.deezer.com/artist/237076741",
+      "instagram": "https://www.instagram.com/doghustlers/",
+      "tiktok": "https://www.tiktok.com/@doghustlers",
+      "apple": "https://music.apple.com/fi/artist/1712105380",
+      "tidal": "https://tidal.com/artist/42939731"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      127
+    ]
+  },
   "Edicti": {
     "genres": [
       "rap"
@@ -703,6 +832,56 @@
     "fetched": "2026-12-01",
     "eventIds": [
       28
+    ]
+  },
+  "Eini": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Eini",
+    "mbid": "b30eb6db-0f60-4874-9d11-0a77f6b79112",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/643649",
+      "spotify": "https://open.spotify.com/artist/6yTTkPtwPo2PEkQF4SScwM",
+      "deezer": "https://www.deezer.com/artist/249753",
+      "genius": "https://genius.com/artists/Eini",
+      "homepage": "http://eini.fi/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/eini",
+      "facebook": "https://www.facebook.com/einifi",
+      "apple": "https://music.apple.com/fi/artist/203891374",
+      "tidal": "https://tidal.com/artist/18294",
+      "wikidata": "https://www.wikidata.org/wiki/Q3381124",
+      "youtube": "https://www.youtube.com/user/EiniTiimi",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Eini"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      126
+    ]
+  },
+  "Elastinen": {
+    "genres": [
+      "hip hop",
+      "rap"
+    ],
+    "display": "Elastinen",
+    "mbid": "147074e5-3ac8-478b-a852-daf4326281af",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/173447",
+      "spotify": "https://open.spotify.com/artist/7DdW8Ert3Z36hb1FkaZWiI",
+      "deezer": "https://www.deezer.com/artist/272825",
+      "homepage": "http://www.elastinen.com/",
+      "x": "https://twitter.com/ElastinenRR",
+      "facebook": "https://www.facebook.com/Elastinen",
+      "instagram": "https://www.instagram.com/elastinen/",
+      "apple": "https://music.apple.com/fi/artist/34525999",
+      "tidal": "https://tidal.com/artist/6575",
+      "wikidata": "https://www.wikidata.org/wiki/Q2678115",
+      "wikipedia": "https://en.wikipedia.org/wiki/Elastinen"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      127
     ]
   },
   "emma & matilda": {
@@ -742,6 +921,33 @@
     "fetched": "2026-11-24",
     "eventIds": [
       5
+    ]
+  },
+  "Evelina": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Evelina",
+    "mbid": "a7b9112e-0e3d-464c-a089-97040a68533b",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4432827",
+      "spotify": "https://open.spotify.com/artist/3KgHd8tKiKYsazNkydQgYM",
+      "deezer": "https://www.deezer.com/artist/195097",
+      "lastfm": "https://www.last.fm/music/Evelina",
+      "homepage": "http://evelina.fi/",
+      "facebook": "https://www.facebook.com/evelinavirallinen",
+      "instagram": "https://www.instagram.com/evelinavirallinen/",
+      "tiktok": "https://www.tiktok.com/@oonevelina",
+      "songkick": "https://www.songkick.com/artists/908261",
+      "apple": "https://music.apple.com/gb/artist/308833286",
+      "tidal": "https://tidal.com/artist/5952917",
+      "wikidata": "https://www.wikidata.org/wiki/Q21013044",
+      "youtube": "https://www.youtube.com/channel/UCeklL0nAgMWeiFFSVy0EFOA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Evelina_(singer)"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      127
     ]
   },
   "F": {
@@ -914,6 +1120,31 @@
       120
     ]
   },
+  "Happoradio": {
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ],
+    "display": "Happoradio",
+    "mbid": "5d9e1ac7-2eea-4d9a-9697-9cdc3544dddb",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/383792",
+      "homepage": "http://www.happoradio.net/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/happoradio",
+      "facebook": "https://www.facebook.com/HapporadioOfficial",
+      "instagram": "https://www.instagram.com/happoradio/",
+      "songkick": "https://www.songkick.com/artists/75716",
+      "wikidata": "https://www.wikidata.org/wiki/Q2757200",
+      "youtube": "https://www.youtube.com/channel/UC-AFBOPyntkwr0jl3qo6I1w",
+      "spotify": "https://open.spotify.com/artist/088hJWSolrJNzoNBo2cyOd",
+      "wikipedia": "https://en.wikipedia.org/wiki/Happoradio"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      127
+    ]
+  },
   "Hatebreeder": {
     "genres": [
       "hardcore",
@@ -995,6 +1226,33 @@
     "fetched": "2026-11-21",
     "eventIds": [
       23
+    ]
+  },
+  "Ida": {
+    "genres": [
+      "slowcore",
+      "indie",
+      "indie rock"
+    ],
+    "display": "Ida",
+    "mbid": "19c960a1-703e-48e4-8286-37b3aee7a09c",
+    "links": {
+      "bandcamp": "https://idamusic.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/536920",
+      "spotify": "https://open.spotify.com/artist/59sabZEdH1o4BqCUzXGmd7",
+      "deezer": "https://www.deezer.com/artist/344142431",
+      "lastfm": "https://www.last.fm/music/Ida",
+      "homepage": "http://www.idamusic.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/ida",
+      "facebook": "https://www.facebook.com/Ida-130541196984234",
+      "apple": "https://music.apple.com/gb/artist/6086891",
+      "tidal": "https://tidal.com/artist/15454",
+      "wikidata": "https://www.wikidata.org/wiki/Q5986894",
+      "wikipedia": "https://en.wikipedia.org/wiki/Ida_(band)"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      120
     ]
   },
   "ILMAVOIMIEN SOITTOKUNTA": {
@@ -1184,6 +1442,34 @@
       102
     ]
   },
+  "Juha Tapio": {
+    "genres": [
+      "pop",
+      "gospel"
+    ],
+    "display": "Juha Tapio",
+    "mbid": "f11a8b5c-93ef-42bd-97bc-d93d00538a9d",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/709424",
+      "spotify": "https://open.spotify.com/artist/7yD78gcA2QR0sRQM4Lj7sM",
+      "deezer": "https://www.deezer.com/artist/247291",
+      "homepage": "https://www.juhatapio.com/",
+      "instagram": "https://www.instagram.com/juhatapioofficial/",
+      "apple": "https://music.apple.com/fi/artist/15135261",
+      "tidal": "https://tidal.com/artist/12089",
+      "wikidata": "https://www.wikidata.org/wiki/Q4349538",
+      "wikipedia": "https://en.wikipedia.org/wiki/Juha_Tapio",
+      "lastfm": "https://www.last.fm/music/Juha+Tapio",
+      "genius": "https://genius.com/artists/Juha-tapio",
+      "rateYourMusic": "https://rateyourmusic.com/artist/juha_tapio",
+      "facebook": "https://www.facebook.com/juhatapio",
+      "songkick": "https://www.songkick.com/artists/86953"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      125
+    ]
+  },
   "JULIET JONESIN SYDÄN": {
     "genres": [
       "rock",
@@ -1220,6 +1506,64 @@
       59
     ]
   },
+  "Kaija Koo": {
+    "genres": [
+      "pop",
+      "iskelmä"
+    ],
+    "display": "Kaija Koo",
+    "mbid": "446455f2-7d62-45ca-a7ef-53c1c676ac5c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/540499",
+      "spotify": "https://open.spotify.com/artist/60UkyJpgRSEUtcVTasRFEq",
+      "deezer": "https://www.deezer.com/artist/250169",
+      "genius": "https://genius.com/artists/Kaija-koo",
+      "homepage": "http://www.kaijakoo.fi/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/kaija_koo",
+      "facebook": "https://www.facebook.com/KaijaKooofficial",
+      "instagram": "https://www.instagram.com/KaijaKooofficial/",
+      "songkick": "https://www.songkick.com/artists/8427578",
+      "apple": "https://music.apple.com/fi/artist/28453369",
+      "tidal": "https://tidal.com/artist/19148",
+      "wikidata": "https://www.wikidata.org/wiki/Q668823",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kaija_Koo"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      118,
+      119,
+      126
+    ]
+  },
+  "KAJ": {
+    "genres": [
+      "pop"
+    ],
+    "display": "KAJ",
+    "mbid": "f9655d9e-fd87-4f64-be7d-0bd0fe17f19d",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/15776187",
+      "spotify": "https://open.spotify.com/artist/4blbIMKwfzTxHGvN0Est1t",
+      "deezer": "https://www.deezer.com/artist/1130309",
+      "homepage": "https://www.humorgruppenkaj.com/",
+      "apple": "https://music.apple.com/fi/artist/560526152",
+      "instagram": "https://www.instagram.com/humorgruppen.kaj/",
+      "tidal": "https://tidal.com/artist/3874562",
+      "wikidata": "https://www.wikidata.org/wiki/Q28153804",
+      "youtube": "https://www.youtube.com/channel/UCES2WzhPIl9BkvA2nnCRGlw",
+      "wikipedia": "https://en.wikipedia.org/wiki/KAJ_(group)",
+      "lastfm": "https://www.last.fm/music/Kaj",
+      "genius": "https://genius.com/artists/Kaj",
+      "rateYourMusic": "https://rateyourmusic.com/artist/kaj-2",
+      "facebook": "https://www.facebook.com/humorgruppenkaj",
+      "tiktok": "https://www.tiktok.com/@humorgruppen.kaj",
+      "songkick": "https://www.songkick.com/artists/10210496"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      127
+    ]
+  },
   "Kantør": {
     "genres": [
       "melodic death metal"
@@ -1238,6 +1582,19 @@
     "fetched": "2026-11-28",
     "eventIds": [
       108
+    ]
+  },
+  "Kaukua": {
+    "genres": [],
+    "display": "KAUKUA",
+    "mbid": "1ab062bd-f483-4a94-903b-253ac8eecf8f",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/1B08DZQt5VNw92l8bm8jwZ",
+      "instagram": "https://www.instagram.com/kaukuaa/"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      127
     ]
   },
   "keiju": {
@@ -1324,6 +1681,32 @@
       51
     ]
   },
+  "Komiat": {
+    "genres": [
+      "oldies",
+      "tango"
+    ],
+    "display": "Komiat",
+    "mbid": "0f166e94-a6af-44ae-a1d9-f0712d44304a",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/11422244",
+      "spotify": "https://open.spotify.com/artist/3AmLhgSu80YTQarQMWXwna",
+      "deezer": "https://www.deezer.com/artist/52395812",
+      "homepage": "https://www.komiat.com/",
+      "facebook": "https://www.facebook.com/komiatofficial",
+      "instagram": "https://www.instagram.com/komiatofficial/",
+      "tiktok": "https://www.tiktok.com/@komiatofficial",
+      "apple": "https://music.apple.com/fi/artist/1438731905",
+      "tidal": "https://tidal.com/artist/10445241",
+      "wikidata": "https://www.wikidata.org/wiki/Q61104532",
+      "youtube": "https://www.youtube.com/@KomiatOfficial",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Komiat_(yhtye)"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      126
+    ]
+  },
   "Kriso": {
     "genres": [
       "hip hop",
@@ -1341,6 +1724,31 @@
     "fetched": "2026-11-21",
     "eventIds": [
       80
+    ]
+  },
+  "KUUMAA": {
+    "genres": [
+      "pop"
+    ],
+    "display": "KUUMAA",
+    "mbid": "cf9e32d3-940b-4424-9505-148eb60ffb01",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7537284",
+      "spotify": "https://open.spotify.com/artist/3YC5DVJDjyazvB8hxJSybr",
+      "deezer": "https://www.deezer.com/artist/12467592",
+      "lastfm": "https://www.last.fm/music/KUUMAA",
+      "homepage": "http://www.kuumaakuumaa.fi/",
+      "facebook": "https://www.facebook.com/kuumaavirallinen",
+      "instagram": "https://www.instagram.com/kuumaavirallinen/",
+      "songkick": "https://www.songkick.com/artists/9115804",
+      "apple": "https://music.apple.com/fi/artist/1232979075",
+      "tidal": "https://tidal.com/artist/8762897",
+      "wikidata": "https://www.wikidata.org/wiki/Q38022199",
+      "wikipedia": "https://en.wikipedia.org/wiki/Kuumaa"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      122
     ]
   },
   "Kätfish": {
@@ -1647,6 +2055,41 @@
       41
     ]
   },
+  "Marko Hietala": {
+    "genres": [
+      "metal",
+      "heavy metal",
+      "hard rock"
+    ],
+    "display": "Marko Hietala",
+    "mbid": "7244f99c-e056-412c-836d-b3933bb51229",
+    "links": {
+      "bandcamp": "https://markohietala.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/414354",
+      "discogs": "https://www.discogs.com/artist/384947",
+      "spotify": "https://open.spotify.com/artist/1wxqEChITRFleb24XXWhYF",
+      "deezer": "https://www.deezer.com/artist/264969",
+      "lastfm": "https://www.last.fm/music/Marko+Hietala",
+      "genius": "https://genius.com/artists/Marco-hietala",
+      "homepage": "https://marko-hietala.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/marko-hietala",
+      "metalArchives": "https://www.metal-archives.com/artists/Marco_Hietala/2025",
+      "apple": "https://music.apple.com/fi/artist/264611177",
+      "x": "https://twitter.com/MarkoHietala_",
+      "facebook": "https://www.facebook.com/markohietalaofficial",
+      "instagram": "https://www.instagram.com/marko_hietala_official/",
+      "tiktok": "https://www.tiktok.com/@markohietala",
+      "songkick": "https://www.songkick.com/artists/2687276",
+      "soundcloud": "https://soundcloud.com/marko-hietala-official",
+      "tidal": "https://tidal.com/artist/3556376",
+      "wikidata": "https://www.wikidata.org/wiki/Q505493",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marko_Hietala"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      124
+    ]
+  },
   "Maustetytöt": {
     "genres": [
       "indie pop",
@@ -1674,6 +2117,27 @@
       52,
       118,
       119
+    ]
+  },
+  "MELO": {
+    "genres": [
+      "drum and bass",
+      "soul",
+      "r&b"
+    ],
+    "display": "Melo",
+    "mbid": "77a98968-16a6-4b86-86a4-76cf0bf35906",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/7577794",
+      "spotify": "https://open.spotify.com/artist/4FHSjUpacxrQeyXkOyX6hz",
+      "deezer": "https://www.deezer.com/artist/183872",
+      "facebook": "https://www.facebook.com/MELOplease",
+      "instagram": "https://www.instagram.com/meloplease/",
+      "tidal": "https://tidal.com/artist/3815365"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      120
     ]
   },
   "Michael Monroe": {
@@ -1727,6 +2191,22 @@
     "fetched": "2026-11-24",
     "eventIds": [
       100
+    ]
+  },
+  "Minttu": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Minttu",
+    "mbid": "3764d859-446e-45d3-af0e-3be7f00cbad7",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/2WR0rtZhH9gTe9sDeafqKr",
+      "apple": "https://music.apple.com/fi/artist/1804909747",
+      "tidal": "https://tidal.com/artist/7688643"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      125
     ]
   },
   "Miseria Ultima": {
@@ -2341,7 +2821,8 @@
     "fetched": "2026-11-25",
     "eventIds": [
       118,
-      119
+      119,
+      125
     ]
   },
   "Ropsu": {
@@ -2438,6 +2919,27 @@
     "fetched": "2026-11-19",
     "eventIds": [
       26
+    ]
+  },
+  "Sara Bee": {
+    "genres": [
+      "pop",
+      "rap"
+    ],
+    "display": "Sara Bee",
+    "mbid": "65c4418c-251d-4cba-be7d-30989643f610",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5kvgJ8cZWc3pGpIHhksKTb",
+      "deezer": "https://www.deezer.com/artist/6495457",
+      "instagram": "https://www.instagram.com/beeltsu/",
+      "soundcloud": "https://soundcloud.com/sarabee-music",
+      "apple": "https://music.apple.com/fi/artist/904373316",
+      "tidal": "https://tidal.com/artist/10307425",
+      "tiktok": "https://www.tiktok.com/@beeltsu"
+    },
+    "fetched": "2026-11-27",
+    "eventIds": [
+      126
     ]
   },
   "SATU LII": {
@@ -2704,7 +3206,8 @@
     },
     "fetched": "2026-11-24",
     "eventIds": [
-      50
+      50,
+      126
     ]
   },
   "Suvi Teräsniska": {
@@ -3168,6 +3671,30 @@
     "fetched": "2026-11-24",
     "eventIds": [
       30
+    ]
+  },
+  "Vesterinen Yhtyeineen": {
+    "genres": [
+      "rock",
+      "pop"
+    ],
+    "display": "Vesterinen yhtyeineen",
+    "mbid": "b91290c6-5677-4d53-9c32-5b00a634fb73",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1790234",
+      "spotify": "https://open.spotify.com/artist/5VqqouYMb1I1IZHzEGqkMh",
+      "homepage": "https://vesterinenyhtyeineen.fi/",
+      "instagram": "https://www.instagram.com/vesterinenyhtyeineen/",
+      "wikidata": "https://www.wikidata.org/wiki/Q5217076",
+      "youtube": "https://www.youtube.com/@VesterinenYhtyeineen",
+      "wikipedia": "https://en.wikipedia.org/wiki/Vesterinen_Yhtyeineen",
+      "lastfm": "https://www.last.fm/music/Vesterinen%2Byhtyeineen",
+      "facebook": "https://www.facebook.com/VesterinenYhtyeineen",
+      "songkick": "https://www.songkick.com/artists/2593716"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      127
     ]
   },
   "Ville Ahonen": {
