@@ -221,7 +221,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Weekly TikTok videos (tiktok_video.py): emailed, not committed
-tiktok/
 # Claude Code's personal permission settings: never commit
 .claude/settings.local.json

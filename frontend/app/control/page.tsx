@@ -75,7 +75,7 @@ export default function ControlPage() {
             <div key={label} className="panel px-4 py-3">
               <div className="text-3xl font-black tabular-nums glow" style={{ color: colour ?? "var(--hi)" }}>{value}</div>
               <div className="text-[11px] tracking-[0.2em] uppercase text-[var(--accent)] mt-1">{label}</div>
-              <div className="text-[11px] text-[var(--dim)] mt-0.5 truncate">{sub}</div>
+              <div className="text-[11px] text-[var(--dim)] mt-0.5 leading-snug break-words">{sub}</div>
             </div>
           ))}
         </section>
@@ -231,7 +231,6 @@ export default function ControlPage() {
             {([
               ["Run nightly scrape", `${ACTIONS_URL}/workflows/nightly-scrape.yml`],
               ["Instagram draft", `${ACTIONS_URL}/workflows/instagram-weekly.yml`],
-              ["TikTok video", `${ACTIONS_URL}/workflows/tiktok-weekly.yml`],
               ["All run logs", ACTIONS_URL],
               ["Daily updates", "/updates"],
               ["Festivals", "/festivals"],
