@@ -34,6 +34,12 @@ MUSIC_CATS = re.compile(r"^event_cat-(musiikkitapahtumat|metallifestivaalit|rock
                         r"maailmanmusiikki|show-dinner-keikat|orkesterit)")
 NOT_MUSIC_CATS = re.compile(r"^event_cat-(stand-up|komedia|runot|luennot|burles|elamanhallinta|"
                             r"sirkus|kabaree|tanssi)")
+# Music events the site leaves without a category or genre, so the filter in
+# parse_cards drops them. Keyed by the event's page slug; the line-up is typed
+# in from the event page, as the festivals' known_acts are.
+UNTAGGED_MUSIC = {
+    "extreme-vocal-night": "Extreme Vocal Night: Admire the Grim, Dead Undying, Umbraion",
+}
 
 
 def page_url(n: int) -> str:
@@ -51,18 +57,18 @@ def parse_cards(html: str, kind: str = "music") -> list[dict]:
     for li in soup.select("li.wp-block-post.event"):
         classes = li.get("class", [])
         genres = [c.removeprefix("genres-") for c in classes if c.startswith("genres-")]
-        if kind == "comedy":
-            if not any(COMEDY_CATS.match(c) for c in classes):
-                continue
-        else:
-            is_music = any(MUSIC_CATS.match(c) for c in classes) or bool(genres)
-            if not is_music or any(NOT_MUSIC_CATS.match(c) for c in classes):
-                continue
-
         link = li.select_one(".event-card__title a")
         meta = li.select_one(".event-card__meta")
         if not (link and meta):
             continue
+        typed = UNTAGGED_MUSIC.get(link["href"].rstrip("/").rsplit("/", 1)[-1])
+        if kind == "comedy":
+            if not any(COMEDY_CATS.match(c) for c in classes):
+                continue
+        else:
+            is_music = any(MUSIC_CATS.match(c) for c in classes) or bool(genres) or typed is not None
+            if not is_music or any(NOT_MUSIC_CATS.match(c) for c in classes):
+                continue
         text = " ".join(meta.get_text(" ", strip=True).split())
         m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", text)
         if not m:
@@ -76,7 +82,7 @@ def parse_cards(html: str, kind: str = "music") -> list[dict]:
         ticket = next((a["href"] for a in li.select("a[href]")
                        if "osta" in a.get_text().lower()), link["href"])
         event = {
-            "artist": " ".join(link.get_text(" ", strip=True).split()),
+            "artist": typed or " ".join(link.get_text(" ", strip=True).split()),
             "venue": VENUE,
             "city": CITY,
             "date": f"{y:04d}-{mo:02d}-{d:02d}T{hh:02d}:{mm}:00",

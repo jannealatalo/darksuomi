@@ -8135,6 +8135,31 @@
     ]
   },
   {
+    "artist": "Extreme Vocal Night: Admire the Grim, Dead Undying, Umbraion",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-02-04T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/extreme-vocal-night-kulttuuritehdas-korjaamo-22419071/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/extreme-vocal-night/",
+    "venueGenres": [],
+    "doors": "19:00",
+    "price": "15 € / 18 €",
+    "age": "K-18",
+    "id": 861,
+    "artists": [
+      "Admire the Grim",
+      "Dead Undying",
+      "Umbraion"
+    ],
+    "genres": [
+      "melodic death metal",
+      "industrial metal",
+      "death metal",
+      "industrial death metal",
+      "nu metal"
+    ]
+  },
+  {
     "artist": "After Work: Bolognasta Wieniin",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
@@ -8472,6 +8497,30 @@
       "punk",
       "hardcore",
       "crust punk"
+    ]
+  },
+  {
+    "artist": "Italo Disco",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-02-06T20:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/italo-disco-kulttuuritehdas-korjaamo-22478623/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/italo-disco/",
+    "venueGenres": [
+      "elektroninen-musiikki-edm",
+      "pop"
+    ],
+    "doors": "20:00",
+    "price": "33,90 € / 33,90 €",
+    "age": "K-18",
+    "room": "Vaunusali",
+    "id": 862,
+    "artists": [
+      "Italo Disco"
+    ],
+    "genres": [
+      "italo disco",
+      "spotify"
     ]
   },
   {

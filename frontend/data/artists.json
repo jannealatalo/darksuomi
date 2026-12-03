@@ -9786,6 +9786,15 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Italo Disco": {
+    "source": "lastfm",
+    "matchedName": "Italo Disco",
+    "tags": [
+      "italo disco",
+      "spotify"
+    ],
+    "fetched": "2026-12-03"
+  },
   "Iterum Nata": {
     "source": "lastfm",
     "matchedName": "Iterum Nata",
@@ -24467,6 +24476,11 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-28"
+  },
+  "Umbraion": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-03"
   },
   "UMO": {
     "source": "lastfm",
