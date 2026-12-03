@@ -1,0 +1,261 @@
+/* Vault terminal skin: green phosphor on black, scanlines, inverted headers,
+   square panels. It sits on top of vice.css, so only the look changes. */
+.vice-room.theme-vault {
+  --display: "Courier New", Consolas, "Lucida Console", monospace;
+  --body: "Courier New", Consolas, "Lucida Console", monospace;
+  --phosphor: #3dff7a;
+  --phosphor-dim: #1f9a4a;
+  --phosphor-faint: #14572a;
+  --cream: #c8ffd6;
+  --dim: #5fbf7f;
+  --panel: rgba(2, 12, 6, 0.88);
+  --ok: #3dff7a;
+  --warn: #ffb000;
+  --bad: #ff5a3c;
+  --yellow: #3dff7a;
+  --orange: #3dff7a;
+  --pink: #3dff7a;
+  --teal: #3dff7a;
+  background: radial-gradient(ellipse at 50% 30%, #0c2214 0%, #040b06 65%, #000 100%);
+  color: var(--cream);
+  font-family: var(--body);
+  text-shadow: 0 0 4px rgba(61, 255, 122, 0.35);
+}
+
+/* Scanlines over the whole screen, instead of the sunset grid floor. */
+.vice-room.theme-vault::after {
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: auto;
+  transform: none;
+  opacity: 1;
+  z-index: 2;
+  background-size: auto;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0, 0, 0, 0.28) 2px 3px);
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+/* Header */
+.theme-vault .vice-sub {
+  transform: none;
+  font-family: var(--display);
+  color: var(--phosphor-dim);
+  letter-spacing: 0.2em;
+}
+.theme-vault .vice-title {
+  transform: none;
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: var(--phosphor);
+  filter: none;
+  text-shadow: 0 0 10px rgba(61, 255, 122, 0.7), 0 0 2px #e9ffef;
+}
+.theme-vault .vice-pill {
+  clip-path: none;
+  background: transparent;
+  border: 1px solid var(--phosphor-dim);
+  color: var(--phosphor);
+}
+.theme-vault .vice-stars {
+  color: var(--phosphor);
+  text-shadow: 0 0 8px rgba(61, 255, 122, 0.6);
+  font-size: 0.95rem;
+}
+.theme-vault .vice-star.is-off {
+  color: var(--phosphor-faint);
+}
+
+/* Ticker: a bar of inverted phosphor */
+.theme-vault .vice-ticker {
+  background: var(--phosphor);
+  border-color: var(--phosphor);
+  color: #03210f;
+  text-shadow: none;
+}
+.theme-vault .vice-ticker-group {
+  font-family: var(--display);
+  letter-spacing: 0.06em;
+}
+.theme-vault .vice-ticker-group span {
+  color: #03210f;
+}
+.theme-vault .vice-ticker-group span:first-child {
+  color: #03210f;
+  font-weight: 700;
+}
+
+/* Stat tiles: square, with a phosphor edge */
+.theme-vault .vice-card {
+  clip-path: none;
+  background: var(--panel);
+  border: 1px solid var(--phosphor-dim);
+  box-shadow: inset 0 0 0 1px rgba(61, 255, 122, 0.06);
+}
+.theme-vault .vice-card::before {
+  width: 3px;
+  background: var(--phosphor);
+}
+.theme-vault .vice-card.is-bad::before {
+  background: var(--bad);
+}
+.theme-vault .vice-num {
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+  color: var(--phosphor);
+  font-family: var(--display);
+  text-shadow: 0 0 10px rgba(61, 255, 122, 0.6);
+}
+.theme-vault .vice-card.is-bad .vice-num {
+  color: var(--bad);
+  text-shadow: 0 0 10px rgba(255, 90, 60, 0.6);
+}
+.theme-vault .vice-label {
+  font-family: var(--display);
+  letter-spacing: 0.08em;
+  color: var(--phosphor-dim);
+}
+
+/* Panels with an inverted title bar */
+.theme-vault .vice-section {
+  background: var(--panel);
+  border: 1px solid var(--phosphor-dim);
+}
+.theme-vault .vice-section-title {
+  margin: -1rem -1rem 0.9rem;
+  padding: 0.4rem 0.7rem;
+  background: var(--phosphor);
+  color: #03210f;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  text-shadow: none;
+}
+.theme-vault .vice-section-title::before {
+  display: none;
+}
+.theme-vault .vice-hint,
+.theme-vault .vice-hint a {
+  color: #03210f;
+}
+.theme-vault .vice-hint a {
+  text-decoration: underline;
+}
+
+/* Lamps: the amber and red stay, the green is phosphor */
+.theme-vault .vice-lamp {
+  box-shadow: 0 0 6px currentColor;
+}
+
+/* Missions */
+.theme-vault .vice-mission {
+  background: transparent;
+  border: 1px dashed var(--phosphor-faint);
+  border-left: 3px solid var(--phosphor-dim);
+}
+.theme-vault .vice-mission.is-bad {
+  border-left-color: var(--bad);
+}
+.theme-vault .vice-mission.is-run {
+  border-left-color: var(--phosphor);
+}
+.theme-vault .vice-mission-name {
+  font-family: var(--display);
+  color: var(--phosphor);
+  text-shadow: 0 0 6px rgba(61, 255, 122, 0.45);
+}
+.theme-vault .vice-chip {
+  font-family: var(--display);
+  border-style: solid;
+}
+.theme-vault .vice-chip.is-ok,
+.theme-vault .vice-chip.is-run {
+  color: var(--phosphor);
+}
+.theme-vault .vice-mission-when {
+  color: var(--phosphor);
+}
+.theme-vault .vice-mission-detail a {
+  color: var(--phosphor);
+}
+
+/* Last night */
+.theme-vault .vice-clear {
+  color: var(--phosphor);
+  font-family: var(--display);
+}
+.theme-vault .vice-fail {
+  border-bottom: 1px dashed var(--phosphor-faint);
+}
+.theme-vault .vice-fail-step,
+.theme-vault .vice-subhead {
+  color: var(--phosphor);
+}
+.theme-vault .vice-subhead {
+  font-family: var(--display);
+}
+
+/* Bars: phosphor for the good nights, red for the failed ones */
+.theme-vault .vice-bar-shown {
+  background: var(--phosphor);
+  box-shadow: 0 0 8px rgba(61, 255, 122, 0.5);
+}
+.theme-vault .vice-bar-hidden {
+  background: var(--phosphor-faint);
+}
+.theme-vault .vice-bar-fail {
+  background: var(--bad);
+  box-shadow: 0 0 8px rgba(255, 90, 60, 0.5);
+}
+.theme-vault .vice-bar-quiet {
+  background: var(--phosphor-dim);
+}
+.theme-vault .vice-bar-count {
+  color: var(--phosphor);
+}
+.theme-vault .vice-swatch.is-shown {
+  background: var(--phosphor);
+}
+.theme-vault .vice-swatch.is-hidden {
+  background: var(--phosphor-faint);
+}
+
+/* Districts and festivals */
+.theme-vault .vice-district-name {
+  font-family: var(--display);
+  color: var(--phosphor);
+  letter-spacing: 0.08em;
+}
+.theme-vault .vice-venue,
+.theme-vault .vice-fest {
+  border-bottom-color: var(--phosphor-faint);
+}
+.theme-vault .vice-venue-name,
+.theme-vault .vice-fest-link {
+  color: var(--cream);
+}
+.theme-vault .vice-fest-link:hover,
+.theme-vault .vice-back:hover {
+  color: #e9ffef;
+}
+.theme-vault .vice-venue-count,
+.theme-vault .vice-fest-acts {
+  color: var(--phosphor);
+}
+
+/* Footer */
+.theme-vault .vice-back {
+  font-family: var(--display);
+  color: var(--phosphor);
+}
+.theme-vault .vice-footer {
+  color: var(--phosphor-dim);
+}

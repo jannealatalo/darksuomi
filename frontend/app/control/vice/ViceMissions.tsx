@@ -15,8 +15,15 @@ type Run = {
   event: string;
 };
 
-/** The scheduled jobs as missions: each one's latest GitHub Actions run and next start. */
-export default function ViceMissions({ jobs, repo }: { jobs: Job[]; repo: string }) {
+/** Status words per skin. */
+const WORDS = {
+  vice: { ok: "Passed", bad: "Failed", run: "On the move", idle: "Standby", okDetail: "Mission passed", badDetail: "Mission failed", runDetail: "Running now" },
+  vault: { ok: "Complete", bad: "Failed", run: "Working", idle: "Idle", okDetail: "Task complete", badDetail: "Task failed", runDetail: "Running now" },
+} as const;
+
+/** The scheduled jobs as missions (or tasks): each one's latest GitHub Actions run and next start. */
+export default function ViceMissions({ jobs, repo, theme = "vice" }: { jobs: Job[]; repo: string; theme?: "vice" | "vault" }) {
+  const words = WORDS[theme];
   const [runs, setRuns] = useState<Run[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   // Set after the page loads: the page is prerendered, so no clock reads while rendering.
@@ -57,7 +64,7 @@ export default function ViceMissions({ jobs, repo }: { jobs: Job[]; repo: string
                 : null;
 
           let tone: "ok" | "bad" | "run" | "idle" = "idle";
-          let chip = "Standby";
+          let chip: string = words.idle;
           let detail = job.inside
             ? `Runs inside ${job.inside.toLowerCase()}`
             : job.where === "This PC"
@@ -65,12 +72,12 @@ export default function ViceMissions({ jobs, repo }: { jobs: Job[]; repo: string
               : "No run yet";
           if (running) {
             tone = "run";
-            chip = "On the move";
-            detail = "Running now";
+            chip = words.run;
+            detail = words.runDetail;
           } else if (latest) {
             tone = latest.conclusion === "success" ? "ok" : "bad";
-            chip = latest.conclusion === "success" ? "Passed" : "Failed";
-            if (now !== null) detail = `${tone === "ok" ? "Mission passed" : "Mission failed"} · ${ago(latest.updated_at, now)}`;
+            chip = tone === "ok" ? words.ok : words.bad;
+            if (now !== null) detail = `${tone === "ok" ? words.okDetail : words.badDetail} · ${ago(latest.updated_at, now)}`;
           } else if (job.workflow && error) {
             detail = "Status unavailable";
           }

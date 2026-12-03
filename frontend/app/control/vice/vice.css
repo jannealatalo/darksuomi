@@ -493,6 +493,12 @@
   width: 0.7rem;
   height: 0.7rem;
 }
+.vice-swatch.is-shown {
+  background: linear-gradient(180deg, var(--yellow), var(--orange) 45%, var(--pink));
+}
+.vice-swatch.is-hidden {
+  background: rgba(131, 56, 236, 0.7);
+}
 
 /* Districts: venue board */
 .vice-districts {
