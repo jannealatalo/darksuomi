@@ -80,6 +80,29 @@ export default function ControlPage() {
           ))}
         </section>
 
+        {/* Quick actions */}
+        <section className="panel p-4">
+          <h2 className="panel-title"><span>Quick actions</span></h2>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-3">
+            {([
+              ["Run nightly scrape", `${ACTIONS_URL}/workflows/nightly-scrape.yml`],
+              ["Instagram draft", `${ACTIONS_URL}/workflows/instagram-weekly.yml`],
+              ["All run logs", ACTIONS_URL],
+              ["Daily updates", "/updates"],
+              ["Festivals", "/festivals"],
+              ["Release radar", "/releases"],
+              ["Stand-up", "/standup"],
+              ["Band directory", "/bands"],
+              ["Seattle", "/seattle"],
+            ] as const).map(([label, href]) => (
+              <a key={label} href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                className="panel px-3 py-3 text-center text-xs tracking-[0.15em] uppercase text-[var(--hi)] hover:border-[var(--pink)] hover:text-[var(--pink)] transition-colors">
+                {label}
+              </a>
+            ))}
+          </div>
+        </section>
+
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-5">
           {/* Scheduled jobs */}
           <section className="panel p-4 min-w-0 lg:col-span-3">
@@ -223,29 +246,6 @@ export default function ControlPage() {
             </ul>
           </section>
         </div>
-
-        {/* Quick actions */}
-        <section className="panel p-4">
-          <h2 className="panel-title"><span>Quick actions</span></h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-9 gap-3">
-            {([
-              ["Run nightly scrape", `${ACTIONS_URL}/workflows/nightly-scrape.yml`],
-              ["Instagram draft", `${ACTIONS_URL}/workflows/instagram-weekly.yml`],
-              ["All run logs", ACTIONS_URL],
-              ["Daily updates", "/updates"],
-              ["Festivals", "/festivals"],
-              ["Release radar", "/releases"],
-              ["Stand-up", "/standup"],
-              ["Band directory", "/bands"],
-              ["Seattle", "/seattle"],
-            ] as const).map(([label, href]) => (
-              <a key={label} href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="panel px-3 py-3 text-center text-xs tracking-[0.15em] uppercase text-[var(--hi)] hover:border-[var(--pink)] hover:text-[var(--pink)] transition-colors">
-                {label}
-              </a>
-            ))}
-          </div>
-        </section>
 
         <p className="text-[10px] text-center text-[var(--dim)] tracking-[0.3em]">
           DARK SUOMI CONTROL ROOM · DATA AS OF THE LAST DEPLOY · LIVE JOB STATUS FROM GITHUB
