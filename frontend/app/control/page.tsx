@@ -237,6 +237,7 @@ export default function ControlPage() {
               ["Release radar", "/releases"],
               ["Stand-up", "/standup"],
               ["Band directory", "/bands"],
+              ["Seattle", "/seattle"],
             ] as const).map(([label, href]) => (
               <a key={label} href={href} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                 className="panel px-3 py-3 text-center text-xs tracking-[0.15em] uppercase text-[var(--hi)] hover:border-[var(--pink)] hover:text-[var(--pink)] transition-colors">
