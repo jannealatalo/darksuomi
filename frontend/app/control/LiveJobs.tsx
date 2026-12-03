@@ -22,7 +22,7 @@ const helsinkiWall = (d: Date) =>
  * Next time a simple cron ("m h * * dow" or "m h * * *") fires after `now`:
  * UTC for GitHub's crons, Helsinki time (summer time included) for QStash's.
  */
-function nextRun(cron: string, now: Date, helsinki = false): Date {
+export function nextRun(cron: string, now: Date, helsinki = false): Date {
   const [m, h, , , dow] = cron.split(" ");
   const today = new Date(helsinki ? helsinkiWall(now) : now.getTime());
   for (let add = 0; add < 8; add++) {
@@ -34,21 +34,21 @@ function nextRun(cron: string, now: Date, helsinki = false): Date {
   return now;
 }
 
-function ago(iso: string, now: number): string {
+export function ago(iso: string, now: number): string {
   const min = Math.round((now - Date.parse(iso)) / 60000);
   if (min < 60) return `${min} min ago`;
   if (min < 48 * 60) return `${Math.round(min / 60)} h ago`;
   return `${Math.round(min / 1440)} d ago`;
 }
 
-function until(d: Date, now: number): string {
+export function until(d: Date, now: number): string {
   const min = Math.max(0, Math.round((d.getTime() - now) / 60000));
   if (min < 60) return `in ${min} min`;
   if (min < 48 * 60) return `in ${Math.floor(min / 60)} h ${min % 60} min`;
   return `in ${Math.round(min / 1440)} d`;
 }
 
-const fiTime = (d: Date) =>
+export const fiTime = (d: Date) =>
   d.toLocaleString("fi-FI", { timeZone: "Europe/Helsinki", weekday: "short", hour: "2-digit", minute: "2-digit" });
 
 /** Each job's latest GitHub Actions run (public API, no token) and next start. */
