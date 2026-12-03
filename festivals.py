@@ -55,6 +55,7 @@ NOTE = ("Day split not announced yet: every announced act is listed on every "
 # Saatanalle, Harsh Ways and Pirtinvirta from the user. Not found: the
 # Humppafestivaali.
 FACEBOOK: dict[str, str] = {
+    "kesamosso": "moysanmusaklubi",
     "turkusaatanalle": "profile.php?id=100064182454054",
     "harshways": "profile.php?id=100094905880057",
     "pirtinvirta": "profile.php?id=61573563642905",
@@ -236,6 +237,13 @@ FESTIVALS: list[dict] = [
      "dates": ("2027-05-21", "2027-05-22"),
      "acts": ("https://www.sonicrites.com/", 'a[href^="/program/"]:not([href="/program/"])'),
      "note": "Doom, sludge, post-metal, industrial and darker alternative rock."},
+    {"key": "kesamosso", "name": "Kesä Mössö", "city": "Lahti", "place": "Mukkula",
+     "site": "https://moysa.fi/kesa-mosso", "instagram": "kesamosso",
+     # Möysän Musaklubi's festival: the site has a tab per day, each a list of
+     # acts (the dates are in the tab titles only, so they're fixed here).
+     "dates": ("2027-06-18", "2027-06-19"),
+     "day_lists": ("https://moysa.fi/kesa-mosso", "div.km-artistit", "h3.km-artisti-nimi"),
+     "note": "Three stages in 2027: pop, rock and metal. K-18."},
     {"key": "karjurock", "name": "Karjurock", "city": "Uusikaupunki", "place": "Lokalahti, Nopperla",
      "site": "https://karjurock.fi/", "instagram": "karjurockfestivaali",
      "tickets": "https://www.ticketmaster.fi/karjurock",
@@ -397,6 +405,14 @@ def scrape(fest: dict) -> dict | None:
             found = names(sec.select(selector))
             if day and found:
                 by_day.setdefault(day.isoformat(), []).extend(found)
+            acts += [a for a in found if a not in acts]
+    elif "day_lists" in fest:
+        # One list of acts per festival day, in day order (Kesä Mössö's tabs).
+        url, list_sel, name_sel = fest["day_lists"]
+        for day, lst in zip(days, soup(url).select(list_sel)):
+            found = names(lst.select(name_sel))
+            if found:
+                by_day[day.isoformat()] = found
             acts += [a for a in found if a not in acts]
     elif "day_cards" in fest:
         # One card per act holding its name and its day (Karjurock).

@@ -434,6 +434,63 @@
       ]
     },
     {
+      "key": "kesamosso",
+      "name": "Kesä Mössö",
+      "city": "Lahti",
+      "place": "Mukkula",
+      "days": [
+        "2027-06-18",
+        "2027-06-19"
+      ],
+      "acts": [
+        "Tehosekoitin",
+        "Apulanta",
+        "Behm",
+        "Sleepy Sleepers",
+        "Amorphis",
+        "D-A-D",
+        "Insomnium",
+        "Cemetery Skyline",
+        "The Eternal",
+        "ENTWINE",
+        "J. Karjalainen",
+        "Popeda",
+        "Kake Randelin",
+        "Miljoonasade",
+        "Neljänsuora",
+        "Josén Pimeä Puoli"
+      ],
+      "byDay": {
+        "2027-06-18": [
+          "Tehosekoitin",
+          "Apulanta",
+          "Behm",
+          "Sleepy Sleepers",
+          "Amorphis",
+          "D-A-D",
+          "Insomnium",
+          "Cemetery Skyline",
+          "The Eternal",
+          "ENTWINE"
+        ],
+        "2027-06-19": [
+          "J. Karjalainen",
+          "Popeda",
+          "Kake Randelin",
+          "Miljoonasade",
+          "Neljänsuora",
+          "Josén Pimeä Puoli"
+        ]
+      },
+      "site": "https://moysa.fi/kesa-mosso",
+      "tickets": null,
+      "instagram": "kesamosso",
+      "facebook": "https://www.facebook.com/moysanmusaklubi",
+      "note": "Three stages in 2027: pop, rock and metal. K-18.",
+      "lineupChanged": "2026-12-03",
+      "past": false
+    },
+    {
       "key": "nummirock",
       "name": "Nummirock",
       "city": "Kauhajoki",

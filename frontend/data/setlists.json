@@ -9460,7 +9460,78 @@
       "city": "Haddon Heights",
       "songs": 12
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2025-07-12",
+    "to": "2026-11-28",
+    "songs": [
+      {
+        "name": "After Midnight",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "No Saving Grace",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
+      {
+        "name": "Creeper",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Bullshit on Parade (Napoleon Complex)",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "One Lump Sum",
+        "encore": false,
+        "cover": null,
+        "playedPct": 60
+      },
+      {
+        "name": "Put The Money In The Bag",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Breaking Free",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Petty Threats",
+        "encore": false,
+        "cover": null,
+        "playedPct": 67
+      },
+      {
+        "name": "Really Cruel Agenda",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "No Friend's Best",
+        "encore": false,
+        "cover": null,
+        "playedPct": 47
+      },
+      {
+        "name": "Hard Copies",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      }
+    ]
   },
   "Desperate Measures": {
     "mbid": "73594e60-14bb-4301-9c21-24d27fc30b2f",
@@ -13337,7 +13408,7 @@
   "Fox Lake": {
     "mbid": "d5a66bb2-c0ef-48cc-abfd-6debde3b0088",
     "url": "https://www.setlist.fm/setlists/fox-lake-3bf20880.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/fox-lake/2026/loudmouth-stage-louisville-ky-534893bd.html",
       "date": "2026-09-19",
@@ -13345,7 +13416,60 @@
       "city": "Louisville",
       "songs": 9
     },
-    "status": "no-finnish-shows"
+    "status": "ok",
+    "basedOn": 15,
+    "from": "2026-04-01",
+    "to": "2026-09-19",
+    "songs": [
+      {
+        "name": "Go 4 the Throat",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Cold Hard Truth",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "For the Love of the Game",
+        "encore": false,
+        "cover": null,
+        "playedPct": 80
+      },
+      {
+        "name": "Pure Adrenaline",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Real Fast",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Excessive Damage",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      },
+      {
+        "name": "Dog Eat Dog",
+        "encore": false,
+        "cover": null,
+        "playedPct": 87
+      },
+      {
+        "name": "Freestyle",
+        "encore": false,
+        "cover": null,
+        "playedPct": 93
+      }
+    ]
   },
   "Frank Zappa Memorial Pancake Breakfast": {
     "mbid": "7c17d6ff-d157-417e-ab23-7bda514ffbfb",
@@ -13578,7 +13702,7 @@
   "Frigg": {
     "mbid": "498c206d-0fc7-40da-8386-0b59068f8068",
     "url": "https://www.setlist.fm/setlists/frigg-3d7559b.html",
-    "fetched": "2026-11-27",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/frigg/2025/kings-place-hall-one-london-england-3475903.html",
       "date": "2025-05-29",
@@ -13586,7 +13710,8 @@
       "city": "London",
       "songs": 18
     },
-    "status": "no-finnish-shows"
+    "status": "too-few-setlists",
+    "basedOn": 1
   },
   "Frostbite Terror": {
     "mbid": "6aec54b7-f0d8-47ff-a62a-e00b4f817e3d",
@@ -13687,7 +13812,8 @@
       "city": "Dublin",
       "songs": 1
     },
-    "status": "no-finnish-shows"
+    "status": "too-few-setlists",
+    "basedOn": 2
   },
   "Garbagemen": {
     "mbid": "d99430f9-da2f-40a3-b992-35667fa4a7c9",
@@ -29940,7 +30066,7 @@
   "Meret": {
     "mbid": "7483d4a9-aff2-4fea-9e01-d8a6b61e4f20",
     "url": "https://www.setlist.fm/setlists/meret-3bfa54d4.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/meret/2026/asterion-teatro-buenos-aires-argentina-437e9fd3.html",
       "date": "2026-08-29",
@@ -29948,7 +30074,8 @@
       "city": "Buenos Aires",
       "songs": 7
     },
-    "status": "no-finnish-shows"
+    "status": "too-few-setlists",
+    "basedOn": 1
   },
   "Messiah Paratroops": {
     "mbid": "894b56a7-3e52-461c-a4f0-9d6d81d13732",
@@ -34032,7 +34159,7 @@
   "ORBITER": {
     "mbid": "c5185a58-c37b-48d5-bdcf-13110a3df46d",
     "url": "https://www.setlist.fm/setlists/orbiter-bf07d1e.html",
-    "fetched": "2026-11-24",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/orbiter/2025/the-krypt-spooky-bar-and-stage-tallinn-estonia-b5d85b2.html",
       "date": "2025-01-10",
@@ -34040,7 +34167,8 @@
       "city": "Tallinn",
       "songs": 6
     },
-    "status": "no-finnish-shows"
+    "status": "too-few-setlists",
+    "basedOn": 1
   },
   "Orvokki": {
     "mbid": "d024bce3-b20d-4da6-948e-d0855f64ab79",
@@ -40364,7 +40492,7 @@
   "sane": {
     "mbid": "27842916-ef0b-4009-98bc-ec625152e846",
     "url": "https://www.setlist.fm/setlists/sane-33d1a05d.html",
-    "fetched": "2026-11-20",
+    "fetched": "2026-12-03",
     "latest": {
       "url": "https://www.setlist.fm/setlist/sane/2026/tvrava-brod-slavonski-brod-croatia-2371042b.html",
       "date": "2026-08-29",
@@ -40372,7 +40500,8 @@
       "city": "Slavonski Brod",
       "songs": 3
     },
-    "status": "no-finnish-shows"
+    "status": "too-few-setlists",
+    "basedOn": 1
   },
   "Santana": {
     "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632",
