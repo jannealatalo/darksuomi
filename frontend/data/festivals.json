@@ -488,7 +488,25 @@
       "facebook": "https://www.facebook.com/moysanmusaklubi",
       "note": "Three stages in 2027: pop, rock and metal. K-18.",
       "lineupChanged": "2026-12-03",
-      "past": false
+      "past": false,
+      "artists": [
+        "Tehosekoitin",
+        "Apulanta",
+        "Behm",
+        "Sleepy Sleepers",
+        "Amorphis",
+        "D-A-D",
+        "Insomnium",
+        "Cemetery Skyline",
+        "The Eternal",
+        "ENTWINE",
+        "J. Karjalainen",
+        "Popeda",
+        "Kake Randelin",
+        "Miljoonasade",
+        "Neljänsuora",
+        "Josén Pimeä Puoli"
+      ]
     },
     {
       "key": "nummirock",
@@ -1003,16 +1021,20 @@
         "2027-07-16",
         "2027-07-17"
       ],
-      "acts": [],
+      "acts": [
+        "Omnium Gatherum"
+      ],
       "byDay": null,
       "site": "https://darkriverfestival.com/",
       "tickets": null,
       "instagram": "dark_river_festival",
       "facebook": "https://www.facebook.com/kymidarkriver",
       "note": null,
-      "lineupChanged": "2026-12-01",
+      "lineupChanged": "2026-12-03",
       "past": false,
-      "artists": []
+      "artists": [
+        "Omnium Gatherum"
+      ]
     },
     {
       "key": "ilosaarirock",

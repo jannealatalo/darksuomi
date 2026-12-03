@@ -158,7 +158,10 @@ FESTIVALS: list[dict] = [
      "place": "Kyminlinna", "site": "https://darkriverfestival.com/",
      "instagram": "dark_river_festival",
      # The 2027 dates are only in a news post (3.11.2026), without the year.
-     "dates": ("2027-07-16", "2027-07-17")},
+     "dates": ("2027-07-16", "2027-07-17"),
+     # The first act, announced on Instagram in late November 2026; more are
+     # typed in here as they are announced.
+     "known_acts": ["Omnium Gatherum"]},
     {"key": "ilosaarirock", "name": "Ilosaarirock", "city": "Joensuu", "place": "Laulurinne",
      "site": "https://ilosaarirock.fi/", "instagram": "ilosaarirock",
      "acts": ("https://ilosaarirock.fi/ohjelma/", ".sg-artists-list__item-title")},
