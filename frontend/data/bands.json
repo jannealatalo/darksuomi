@@ -212,7 +212,8 @@
     },
     "fetched": "2026-11-20",
     "eventIds": [
-      303
+      303,
+      861
     ]
   },
   "Aeonian Sorrow": {
@@ -238,7 +239,8 @@
     },
     "fetched": "2026-11-19",
     "eventIds": [
-      98
+      98,
+      875
     ]
   },
   "After Work": {
@@ -1337,6 +1339,20 @@
       567
     ]
   },
+  "ASPESTI": {
+    "genres": [],
+    "display": "Aspesti",
+    "mbid": "b80bf900-61d4-46c3-a5ea-b418dd75412b",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/18341796",
+      "homepage": "http://aspesti.com/",
+      "spotify": "https://open.spotify.com/artist/6q9o7ESTlnaLCsuFYh91A5"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      869
+    ]
+  },
   "Aspesti": {
     "genres": [],
     "display": "Aspesti",
@@ -2212,7 +2228,8 @@
     },
     "fetched": "2026-11-19",
     "eventIds": [
-      66
+      66,
+      876
     ]
   },
   "Bublicans": {
@@ -2997,7 +3014,8 @@
     },
     "fetched": "2026-11-24",
     "eventIds": [
-      313
+      313,
+      861
     ]
   },
   "Death Hawks": {
@@ -6217,6 +6235,22 @@
       335
     ]
   },
+  "Italo Disco": {
+    "genres": [
+      "italo disco",
+      "spotify"
+    ],
+    "display": "Italo Disco",
+    "mbid": "cb7a7a39-f38d-49f8-b259-9acdac138c35",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1528495",
+      "spotify": "https://open.spotify.com/artist/7IM38fZAXfZcvmPsRWiGlx"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      862
+    ]
+  },
   "J. Karjalainen": {
     "genres": [
       "singer-songwriter",
@@ -7267,6 +7301,30 @@
       469
     ]
   },
+  "Kaunis Kuolematon": {
+    "genres": [
+      "doom metal"
+    ],
+    "display": "Kaunis Kuolematon",
+    "mbid": "95b6eca9-289f-4993-b788-172627220477",
+    "links": {
+      "bandcamp": "https://kauniskuolematon.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3797357",
+      "spotify": "https://open.spotify.com/artist/325i7BW7vMnVBl9YWdT6zN",
+      "deezer": "https://www.deezer.com/artist/5545597",
+      "homepage": "http://kauniskuolematon.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Kaunis_Kuolematon/3540373021",
+      "facebook": "https://www.facebook.com/KaunisKuolematon",
+      "soundcloud": "https://soundcloud.com/kauniskuolematon",
+      "apple": "https://music.apple.com/fi/artist/656097674",
+      "tidal": "https://tidal.com/artist/5436738",
+      "youtube": "https://www.youtube.com/channel/UC1Vhl3RKqAemhbiDfV6z8YA"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      875
+    ]
+  },
   "Kausti": {
     "genres": [
       "rock",
@@ -8082,6 +8140,27 @@
       828
     ]
   },
+  "Lempi Elo": {
+    "genres": [
+      "folk",
+      "jazz",
+      "indie"
+    ],
+    "display": "Lempi Elo",
+    "mbid": "c67ea1fd-fcb6-4881-bac8-e03167ae5345",
+    "links": {
+      "bandcamp": "https://lempielo.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/9370609",
+      "spotify": "https://open.spotify.com/artist/2Uy3vg4OPMHIKwPwMR1D3s",
+      "homepage": "https://www.lempielo.com/",
+      "facebook": "https://www.facebook.com/lempielo",
+      "youtube": "https://www.youtube.com/@lempielo"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      866
+    ]
+  },
   "Length Of Time": {
     "genres": [
       "metalcore",
@@ -8179,7 +8258,8 @@
     "fetched": "2026-11-23",
     "eventIds": [
       475,
-      733
+      733,
+      874
     ]
   },
   "Loboda": {
@@ -9415,6 +9495,20 @@
       465
     ]
   },
+  "Midjungards": {
+    "genres": [],
+    "display": "Midjungards",
+    "mbid": "1d6964dd-fea2-4b41-8f63-a225c6210870",
+    "links": {
+      "homepage": "https://www.midjungards.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Midjungards/3540521950",
+      "spotify": "https://open.spotify.com/artist/5IwEEpE2ZKApTIAQe9XZk0"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      757
+    ]
+  },
   "Mikkey Dee with Friends": {
     "genres": [
       "hard rock",
@@ -9579,6 +9673,29 @@
       646
     ]
   },
+  "Mira Luoti": {
+    "genres": [
+      "pop",
+      "pmmp"
+    ],
+    "display": "Mira Luoti",
+    "mbid": "794bf2d0-0ba8-41a8-9dfa-2df30b85d08a",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/695030",
+      "spotify": "https://open.spotify.com/artist/5j9mMB9gew9wNCvFJWiNho",
+      "deezer": "https://www.deezer.com/artist/794735",
+      "facebook": "https://www.facebook.com/MiraLuotiOfficial",
+      "instagram": "https://www.instagram.com/miraluoti/",
+      "apple": "https://music.apple.com/gb/artist/202119049",
+      "tidal": "https://tidal.com/artist/5896869",
+      "wikidata": "https://www.wikidata.org/wiki/Q273959",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mira_Luoti"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      818
+    ]
+  },
   "Mirkka": {
     "genres": [],
     "display": "Mirkka",
@@ -9678,6 +9795,31 @@
     "fetched": "2026-11-24",
     "eventIds": [
       284
+    ]
+  },
+  "Moodie Black": {
+    "genres": [
+      "hip hop",
+      "experimental hip-hop",
+      "industrial hip-hop"
+    ],
+    "display": "Moodie Black",
+    "mbid": "7b2a68f7-aac7-4103-b56e-31e63e5f02f6",
+    "links": {
+      "bandcamp": "https://moodieblackdeath.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3322213",
+      "homepage": "http://noiserap.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/moodie_black",
+      "x": "https://twitter.com/moodieblack1",
+      "facebook": "https://www.facebook.com/moodieblackmusic",
+      "soundcloud": "https://soundcloud.com/moodie-black",
+      "youtube": "https://www.youtube.com/channel/UCZyGtcKa9CSs4aYF-TjK83Q",
+      "spotify": "https://open.spotify.com/artist/3rd7jOmgOraHucrcvhYVy6"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      778,
+      779
     ]
   },
   "MOON WALKER": {
@@ -9897,6 +10039,23 @@
       696
     ]
   },
+  "Mörv": {
+    "genres": [
+      "black metal",
+      "crust",
+      "blackened crust"
+    ],
+    "display": "mörv",
+    "mbid": "e8cad0bb-d0d2-4d42-972e-614520d64ace",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/2sc1DJ1pMwWQDAJI79sz8p",
+      "instagram": "https://www.instagram.com/morvmercenaries/"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      800
+    ]
+  },
   "Naakka": {
     "genres": [
       "ebm",
@@ -10038,7 +10197,54 @@
     },
     "fetched": "2026-11-23",
     "eventIds": [
-      538
+      538,
+      870
+    ]
+  },
+  "Nia Archives": {
+    "genres": [
+      "jungle",
+      "drum and bass",
+      "neo-soul"
+    ],
+    "display": "Nia Archives",
+    "mbid": "09d6b57e-9cd9-4a74-b7cb-842b8443a1cd",
+    "links": {
+      "bandcamp": "https://archivesnia.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/9824716",
+      "spotify": "https://open.spotify.com/artist/7BMR0fwtEvzGtK4rNGdoiQ",
+      "deezer": "https://www.deezer.com/artist/96293712",
+      "lastfm": "https://www.last.fm/music/Nia+Archives",
+      "rateYourMusic": "https://rateyourmusic.com/artist/nia-archives",
+      "x": "https://twitter.com/archives_nia",
+      "instagram": "https://www.instagram.com/archives.nia/",
+      "soundcloud": "https://soundcloud.com/nia-archives",
+      "apple": "https://music.apple.com/gb/artist/1515978311",
+      "tidal": "https://tidal.com/artist/19813635",
+      "wikidata": "https://www.wikidata.org/wiki/Q115955868",
+      "youtube": "https://www.youtube.com/channel/UCPvyR4rtKZbge2hx4WzOY7A",
+      "wikipedia": "https://en.wikipedia.org/wiki/Nia_Archives"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
+    ]
+  },
+  "Nicce": {
+    "genres": [
+      "alternative",
+      "rock"
+    ],
+    "display": "Nicce",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5KXQh7jhuqx1eVni5EtQtt"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      865
     ]
   },
   "Nick Cavea suomeksi": {
@@ -10118,6 +10324,23 @@
     "fetched": "2026-11-19",
     "eventIds": [
       172
+    ]
+  },
+  "Niillas Holmberg": {
+    "genres": [],
+    "display": "Niillas Holmberg",
+    "mbid": "3d60141a-c877-4024-ac4f-c972df71c753",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/3160267",
+      "spotify": "https://open.spotify.com/artist/1NWzRTetaiM6b6cHSpdl7Z",
+      "tidal": "https://tidal.com/artist/6344131",
+      "wikidata": "https://www.wikidata.org/wiki/Q17608016",
+      "youtube": "https://www.youtube.com/channel/UCTAnbGOF8Dx05ZmIeUgk-qQ",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Niillas_Holmberg"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      817
     ]
   },
   "Nile": {
@@ -10413,6 +10636,23 @@
       694
     ]
   },
+  "Off the Grid": {
+    "genres": [
+      "lo-fi",
+      "ambient",
+      "down tempo"
+    ],
+    "display": "Off the Grid",
+    "mbid": "e12da352-2c1a-4466-bfbc-da10e1e6d29b",
+    "links": {
+      "bandcamp": "https://offthegriduk.bandcamp.com/",
+      "spotify": "https://open.spotify.com/artist/0lRKkNz8WZiWqPR9Bkc7bT"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      800
+    ]
+  },
   "OLGA": {
     "genres": [
       "pop",
@@ -10465,6 +10705,53 @@
     "fetched": "2026-11-23",
     "eventIds": [
       493
+    ]
+  },
+  "Olli Halonen": {
+    "genres": [],
+    "display": "Olli Halonen",
+    "mbid": "77bb800c-be25-47e2-882a-ae20c343fdf1",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/3381926",
+      "wikidata": "https://www.wikidata.org/wiki/Q110322527",
+      "spotify": "https://open.spotify.com/artist/60Y18YWbhlUOQZZHYih2ts",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Olli_Halonen_(laulaja)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      820
+    ]
+  },
+  "Omnivortex": {
+    "genres": [
+      "death metal",
+      "technical death metal"
+    ],
+    "display": "Omnivortex",
+    "mbid": "cc4f88dc-bdef-4bfb-9c55-6170ba61a631",
+    "links": {
+      "bandcamp": "https://omnivortexofficial.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/15478229",
+      "discogs": "https://www.discogs.com/artist/8286980",
+      "spotify": "https://open.spotify.com/artist/7qUbOOQOeYnq0cUUIU5SEO",
+      "deezer": "https://www.deezer.com/artist/103305082",
+      "lastfm": "https://www.last.fm/music/Omnivortex",
+      "genius": "https://genius.com/artists/Omnivortex-finland",
+      "homepage": "https://www.omnivortexofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/omnivortex",
+      "metalArchives": "https://www.metal-archives.com/bands/Omnivortex/3540476285",
+      "apple": "https://music.apple.com/fi/artist/1526818481",
+      "x": "https://twitter.com/Omnivortexband",
+      "facebook": "https://www.facebook.com/omnivortexofficial",
+      "instagram": "https://www.instagram.com/omnivortexofficial/",
+      "songkick": "https://www.songkick.com/artists/10160536",
+      "soundcloud": "https://soundcloud.com/omnivortexofficial",
+      "tidal": "https://tidal.com/artist/20804548",
+      "youtube": "https://www.youtube.com/channel/UCziTgDbLPar8ZIg0a1Ckx1w"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      760
     ]
   },
   "ONEVIOLIN": {
@@ -10711,6 +10998,35 @@
       515
     ]
   },
+  "Pariisin Kevät": {
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
+    ],
+    "display": "Pariisin Kevät",
+    "mbid": "94c49e49-ce70-4bba-a36b-79047ccb0f73",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1984505",
+      "spotify": "https://open.spotify.com/artist/2Bj3YsSKo7O5bj3Ku6z1Ny",
+      "deezer": "https://www.deezer.com/artist/81315",
+      "homepage": "http://www.pariisinkevat.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pariisin_kevat",
+      "x": "https://twitter.com/pariisinkevat",
+      "facebook": "https://www.facebook.com/pariisinkevat",
+      "songkick": "https://www.songkick.com/artists/785610",
+      "apple": "https://music.apple.com/fi/artist/254888196",
+      "tidal": "https://tidal.com/artist/26616",
+      "wikidata": "https://www.wikidata.org/wiki/Q7137078",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pariisin_Kev%C3%A4t"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      742,
+      785,
+      841
+    ]
+  },
   "Party Cannon": {
     "genres": [
       "brutal death metal",
@@ -10745,6 +11061,31 @@
     "fetched": "2026-11-19",
     "eventIds": [
       130
+    ]
+  },
+  "Patriarchy": {
+    "genres": [
+      "darkwave",
+      "synthpop",
+      "ebm"
+    ],
+    "display": "Patriarchy",
+    "mbid": "2b5cc091-3c4f-4ba3-881c-e01005b17832",
+    "links": {
+      "bandcamp": "https://patriarchy.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/7500577",
+      "spotify": "https://open.spotify.com/artist/6iA1dQ8FgTN96un4zy5eki",
+      "deezer": "https://www.deezer.com/artist/64647252",
+      "facebook": "https://www.facebook.com/actuallypatriarchy",
+      "instagram": "https://www.instagram.com/_patriarchy_/",
+      "songkick": "https://www.songkick.com/artists/10172363",
+      "apple": "https://music.apple.com/gb/artist/1462162004",
+      "tidal": "https://tidal.com/artist/15663592"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      778,
+      779
     ]
   },
   "Peer Günt": {
@@ -10804,6 +11145,29 @@
     "fetched": "2026-11-20",
     "eventIds": [
       412
+    ]
+  },
+  "Pekko Käppi": {
+    "genres": [
+      "folk",
+      "psychedelic"
+    ],
+    "display": "Pekko Käppi",
+    "mbid": "9dc1d367-8b0a-49b8-825e-78b88c93d28d",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/293829",
+      "spotify": "https://open.spotify.com/artist/0UMDxlQeIQO1ObwZ2cHrWd",
+      "deezer": "https://www.deezer.com/artist/5147028",
+      "homepage": "http://pekkokappi.com/",
+      "facebook": "https://www.facebook.com/KAPPIPEKKO",
+      "songkick": "https://www.songkick.com/artists/1344241",
+      "tidal": "https://tidal.com/artist/5260258",
+      "wikidata": "https://www.wikidata.org/wiki/Q63113718",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pekko_K%C3%A4ppi"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      827
     ]
   },
   "Pelko": {
@@ -10894,6 +11258,21 @@
     "fetched": "2026-11-20",
     "eventIds": [
       384
+    ]
+  },
+  "Perikunta": {
+    "genres": [
+      "punk",
+      "crust punk"
+    ],
+    "display": "Perikunta",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/3YGEePUJNgJYhkiQag7L03"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      801
     ]
   },
   "Perturbator": {
@@ -10987,6 +11366,18 @@
       90
     ]
   },
+  "Pidot!": {
+    "genres": [],
+    "display": "Pidot",
+    "mbid": "b5ed4469-ece6-4026-94f6-33605c6682d3",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4Hyt0PD6AqnDfpVM9RyJxT"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      483
+    ]
+  },
   "Pihalla": {
     "genres": [],
     "display": "Pihalla",
@@ -11016,6 +11407,18 @@
     "fetched": "2026-11-19",
     "eventIds": [
       38
+    ]
+  },
+  "Pikku Papun orkesteri": {
+    "genres": [],
+    "display": "Pikku Papun Orkesteri",
+    "mbid": "c4da78af-8382-41a2-818c-64c73f5725ee",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4zjeTXXrv082xB0Iv7XrsJ"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      857
     ]
   },
   "Pikku Papun Orkesteri": {
@@ -11084,6 +11487,28 @@
     "fetched": "2026-11-20",
     "eventIds": [
       302
+    ]
+  },
+  "Plutonium 74": {
+    "genres": [
+      "reggae",
+      "funk",
+      "alternative"
+    ],
+    "display": "Plutonium 74",
+    "mbid": "309980a6-0038-4f71-8de9-10c9b060249b",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/671191",
+      "rateYourMusic": "https://rateyourmusic.com/artist/plutonium_74",
+      "facebook": "https://www.facebook.com/pages/Plutonium-74/239117027980",
+      "soundcloud": "https://soundcloud.com/plutonium74",
+      "wikidata": "https://www.wikidata.org/wiki/Q18690111",
+      "spotify": "https://open.spotify.com/artist/0T4Rzxhk4GAhxrdjRmtgvk",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Plutonium_74"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      742
     ]
   },
   "Pohjola Heavy Jazz Group": {
@@ -11297,6 +11722,21 @@
       456
     ]
   },
+  "Pro Widow": {
+    "genres": [
+      "pro widow"
+    ],
+    "display": "Pro Widow",
+    "mbid": "f8a0bc61-60fa-4649-a803-07308f2cad58",
+    "links": {
+      "facebook": "https://www.facebook.com/pages/Pro-Widow/176195915677",
+      "spotify": "https://open.spotify.com/artist/7hvOi1bfXTgiV65kmzVSWV"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      787
+    ]
+  },
   "Psychonaut": {
     "genres": [
       "post-metal",
@@ -11451,6 +11891,38 @@
     "fetched": "2026-11-21",
     "eventIds": [
       539
+    ]
+  },
+  "Rage": {
+    "genres": [
+      "heavy metal",
+      "power metal",
+      "speed metal"
+    ],
+    "display": "Rage",
+    "mbid": "2a90aa9c-d2ff-49fd-a8e5-2463f657eb45",
+    "links": {
+      "bandcamp": "https://rageofficial.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/57566",
+      "discogs": "https://www.discogs.com/artist/354918",
+      "spotify": "https://open.spotify.com/artist/5TJVsWPUaJxBxWfVZQEt2x",
+      "lastfm": "https://www.last.fm/music/Rage",
+      "homepage": "http://www.rage-official.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/rage",
+      "metalArchives": "https://www.metal-archives.com/bands/Rage/900",
+      "facebook": "https://www.facebook.com/RageOfficialBand",
+      "instagram": "https://www.instagram.com/RageOfficialBand/",
+      "apple": "https://music.apple.com/gb/artist/3261481",
+      "tidal": "https://tidal.com/artist/18053227",
+      "wikidata": "https://www.wikidata.org/wiki/Q312428",
+      "youtube": "https://www.youtube.com/channel/UC_ETohsfT1X0H1pbWdFxq3w",
+      "wikipedia": "https://en.wikipedia.org/wiki/Rage_(German_band)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
     ]
   },
   "Rajaton": {
@@ -11918,6 +12390,43 @@
       601
     ]
   },
+  "Robyn": {
+    "genres": [
+      "pop",
+      "electronic",
+      "dance"
+    ],
+    "display": "Robyn",
+    "mbid": "5a8e07d5-d932-4484-a7f7-e700793a9c94",
+    "links": {
+      "bandcamp": "https://robynkonichiwa.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/7928",
+      "discogs": "https://www.discogs.com/artist/37028",
+      "spotify": "https://open.spotify.com/artist/6UE7nl9mha6s8z0wFQFIZ2",
+      "deezer": "https://www.deezer.com/artist/2648",
+      "lastfm": "https://www.last.fm/music/Robyn",
+      "genius": "https://genius.com/artists/Robyn",
+      "homepage": "https://robyn.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/robyn",
+      "x": "https://twitter.com/robynkonichiwa",
+      "facebook": "https://www.facebook.com/6084842529",
+      "instagram": "https://www.instagram.com/robynkonichiwa/",
+      "tiktok": "https://www.tiktok.com/@robynkonichiwa",
+      "songkick": "https://www.songkick.com/artists/537844",
+      "soundcloud": "https://soundcloud.com/robyn",
+      "apple": "https://music.apple.com/se/artist/535211",
+      "tidal": "https://tidal.com/artist/2252",
+      "wikidata": "https://www.wikidata.org/wiki/Q229445",
+      "youtube": "https://www.youtube.com/channel/UCC_JSfQlhrKeA_jNeqhLAiA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Robyn"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
+    ]
+  },
   "Rock-Criminals": {
     "genres": [],
     "display": "Rock-Criminals",
@@ -12252,6 +12761,21 @@
       256
     ]
   },
+  "Safety Jacket": {
+    "genres": [],
+    "display": "Safety Jacket",
+    "mbid": "0207a587-9f74-49de-be1f-1c41351995ab",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5Dn7OEu1e0Tzh53bB6Qugs",
+      "facebook": "https://www.facebook.com/safetyjackett",
+      "instagram": "https://www.instagram.com/safetyjackett/",
+      "apple": "https://music.apple.com/gb/artist/1487432770"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      795
+    ]
+  },
   "Salaliitto": {
     "genres": [
       "alternative rock",
@@ -12335,6 +12859,37 @@
     "fetched": "2026-11-20",
     "eventIds": [
       361
+    ]
+  },
+  "Santana": {
+    "genres": [
+      "rock",
+      "classic rock",
+      "latin"
+    ],
+    "display": "Santana",
+    "mbid": "9a3bf45c-347d-4630-894d-7cf3e8e0b632",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/43790",
+      "discogs": "https://www.discogs.com/artist/30724",
+      "spotify": "https://open.spotify.com/artist/6GI52t8N5F02MxU0g5U69P",
+      "deezer": "https://www.deezer.com/artist/553",
+      "lastfm": "https://www.last.fm/music/Santana",
+      "genius": "https://genius.com/artists/Santana",
+      "homepage": "https://www.santana.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/santana",
+      "x": "https://twitter.com/SantanaCarlos",
+      "facebook": "https://www.facebook.com/Santana",
+      "songkick": "https://www.songkick.com/artists/151868",
+      "apple": "https://music.apple.com/gb/artist/217174",
+      "tidal": "https://tidal.com/artist/33572129",
+      "wikidata": "https://www.wikidata.org/wiki/Q873384",
+      "youtube": "https://www.youtube.com/channel/UCI7pNDDat9jR8TjgF48aBDA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Santana_(band)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      747
     ]
   },
   "SARA": {
@@ -12611,6 +13166,21 @@
       357
     ]
   },
+  "SF-Blues": {
+    "genres": [],
+    "display": "SF-Blues",
+    "mbid": "dd65efb3-05b8-41db-b19a-42404ab58062",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2932327",
+      "wikidata": "https://www.wikidata.org/wiki/Q11891720",
+      "spotify": "https://open.spotify.com/artist/0jgTyqXAymdqIEXH83pAgb",
+      "wikipedia": "https://fi.wikipedia.org/wiki/SF-Blues"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      746
+    ]
+  },
   "Sgt. Slime": {
     "genres": [
       "thrash metal"
@@ -12677,6 +13247,36 @@
     "fetched": "2026-11-27",
     "eventIds": [
       640
+    ]
+  },
+  "Shy FX": {
+    "genres": [
+      "drum and bass",
+      "jungle",
+      "electronic"
+    ],
+    "display": "Shy FX",
+    "mbid": "ee459bd7-9768-4cc2-9452-a09700c4aeaa",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/286",
+      "spotify": "https://open.spotify.com/artist/5oDtp2FC8VqBjTx1aT4P5j",
+      "deezer": "https://www.deezer.com/artist/12186",
+      "lastfm": "https://www.last.fm/music/Shy%20FX",
+      "rateYourMusic": "https://rateyourmusic.com/artist/shy_fx",
+      "x": "https://twitter.com/ShyFX",
+      "facebook": "https://www.facebook.com/ShyFX",
+      "instagram": "https://www.instagram.com/shyfx/",
+      "songkick": "https://www.songkick.com/artists/123523",
+      "apple": "https://music.apple.com/gb/artist/104840452",
+      "tidal": "https://tidal.com/artist/12773",
+      "wikidata": "https://www.wikidata.org/wiki/Q720649",
+      "wikipedia": "https://en.wikipedia.org/wiki/Shy_FX"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
     ]
   },
   "Siamese": {
@@ -12824,6 +13424,63 @@
     "eventIds": [
       369,
       566
+    ]
+  },
+  "SKOR": {
+    "genres": [
+      "rap",
+      "psycho rap",
+      "underground rap"
+    ],
+    "display": "Skor",
+    "mbid": "8e5f11cf-1a61-4718-9a06-b65145ee47ff",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2443961",
+      "homepage": "http://skor.pl/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/skor-2",
+      "facebook": "https://www.facebook.com/eskaoer",
+      "instagram": "https://www.instagram.com/skorsumastyli/"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      786
+    ]
+  },
+  "Slayyyter": {
+    "genres": [
+      "hyperpop",
+      "pop",
+      "electropop"
+    ],
+    "display": "Slayyyter",
+    "mbid": "9058d01e-8afc-47a4-8664-621fb5f159c0",
+    "links": {
+      "bandcamp": "https://slayyyter.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/15382609",
+      "discogs": "https://www.discogs.com/artist/6821117",
+      "spotify": "https://open.spotify.com/artist/4QM5QCHicznALtX885CnZC",
+      "deezer": "https://www.deezer.com/artist/50452132",
+      "lastfm": "https://www.last.fm/music/Slayyyter",
+      "genius": "https://genius.com/artists/Slayyyter",
+      "homepage": "https://www.slayyyter.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/slayyyter",
+      "apple": "https://music.apple.com/us/artist/1424342162",
+      "x": "https://twitter.com/slayyyter",
+      "facebook": "https://www.facebook.com/slayyyter",
+      "instagram": "https://www.instagram.com/slayyyter/",
+      "tiktok": "https://www.tiktok.com/@slayyyter",
+      "songkick": "https://www.songkick.com/artists/9847979",
+      "soundcloud": "https://soundcloud.com/slayyyter",
+      "tidal": "https://tidal.com/artist/10203583",
+      "wikidata": "https://www.wikidata.org/wiki/Q61732169",
+      "youtube": "https://www.youtube.com/@slayyyter",
+      "wikipedia": "https://en.wikipedia.org/wiki/Slayyyter"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
     ]
   },
   "Slomosa": {
@@ -12993,6 +13650,38 @@
       316
     ]
   },
+  "Soul Gutter": {
+    "genres": [
+      "hardcore",
+      "metal",
+      "grindcore"
+    ],
+    "display": "Soul Gutter",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7w3R6OvwrC87IHiESfyUYn"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      800
+    ]
+  },
+  "Sounds Of Delusion": {
+    "genres": [
+      "sludge",
+      "metal",
+      "sludge metal"
+    ],
+    "display": "Sounds Of Delusion",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4upKf56BcnhVZu4DZBQFLc"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      128
+    ]
+  },
   "Speed": {
     "genres": [
       "j-pop",
@@ -13114,6 +13803,19 @@
     "fetched": "2026-11-19",
     "eventIds": [
       231
+    ]
+  },
+  "Sprii.": {
+    "genres": [],
+    "display": "Sprii",
+    "mbid": "58735797-8310-4caf-99fb-8e8bbde1c389",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/285315",
+      "spotify": "https://open.spotify.com/artist/7vaMFSSlbPPdCK0rbXFLpl"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      806
     ]
   },
   "St. Aurora": {
@@ -13272,6 +13974,48 @@
     "fetched": "2026-11-27",
     "eventIds": [
       631
+    ]
+  },
+  "Steve ’n’ Seagulls": {
+    "genres": [
+      "bluegrass",
+      "tribute",
+      "blue grass"
+    ],
+    "display": "Steve ’n’ Seagulls",
+    "mbid": "c463f1c4-d19f-420f-ac88-a7b5afabeeb9",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4404217",
+      "spotify": "https://open.spotify.com/artist/77A9XsX4SDJlhB23yyUwQt",
+      "deezer": "https://www.deezer.com/artist/7700568",
+      "genius": "https://genius.com/artists/Steve-n-seagulls",
+      "homepage": "http://stevenseagulls.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/steve_n_seagulls",
+      "x": "https://twitter.com/SeagullsBand",
+      "facebook": "https://www.facebook.com/Stevenseagulls",
+      "songkick": "https://www.songkick.com/artists/8438728",
+      "apple": "https://music.apple.com/us/artist/981357713",
+      "tidal": "https://tidal.com/artist/20562814",
+      "wikidata": "https://www.wikidata.org/wiki/Q20253020",
+      "youtube": "https://www.youtube.com/channel/UCCmfZuv1KR-WpKt6s-FJPmQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/Steve_%27n%27_Seagulls"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      758
+    ]
+  },
+  "Stiletti": {
+    "genres": [],
+    "display": "Stiletti",
+    "mbid": "2e308e9a-b3bf-412f-be0f-4f4489bf6222",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/3gUuPtkKdT4t2hGS5pneHp",
+      "facebook": "https://www.facebook.com/stilettiyhtye"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      796
     ]
   },
   "Stinkbird": {
@@ -13487,6 +14231,28 @@
       152
     ]
   },
+  "Svart Ridå": {
+    "genres": [
+      "rock",
+      "indie"
+    ],
+    "display": "Svart Ridå",
+    "mbid": "8f63c61e-5fa5-4f98-8339-bb745f0194f2",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/13916557",
+      "spotify": "https://open.spotify.com/artist/2RDTmgr7EdHCN0hmw8XoJM",
+      "deezer": "https://www.deezer.com/artist/150576902",
+      "facebook": "https://www.facebook.com/people/Svart-Rid%C3%A5/100040729868089",
+      "apple": "https://music.apple.com/gb/artist/1593939069",
+      "tidal": "https://tidal.com/artist/29163085",
+      "wikidata": "https://www.wikidata.org/wiki/Q125361382",
+      "youtube": "https://www.youtube.com/channel/UC_hIEJVSnYiCn70cYs5_wYQ"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      813
+    ]
+  },
   "Svarta Havet": {
     "genres": [
       "black metal",
@@ -13563,6 +14329,21 @@
       243
     ]
   },
+  "Säilä": {
+    "genres": [
+      "progressive rock",
+      "art rock"
+    ],
+    "display": "Säilä",
+    "mbid": "8770929d-9ef7-40fc-a49a-0d9d46274128",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/43lBEFWTPDqs2RM1laQ3eV"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      866
+    ]
+  },
   "Sätilä": {
     "genres": [
       "indie"
@@ -13596,6 +14377,26 @@
     "fetched": "2026-11-20",
     "eventIds": [
       315
+    ]
+  },
+  "T. Jarva & The Dark Place": {
+    "genres": [],
+    "display": "T. Jarva & The Dark Place",
+    "mbid": "d73eedf6-74ad-42b0-9925-642687544607",
+    "links": {
+      "bandcamp": "https://tjarvathedarkplace.bandcamp.com/",
+      "spotify": "https://open.spotify.com/artist/3124xiqo2dThgkZ1f2VRQQ",
+      "deezer": "https://www.deezer.com/artist/201961147",
+      "facebook": "https://www.facebook.com/people/T-Jarva-and-the-Dark-Place/100083202711274",
+      "instagram": "https://www.instagram.com/t.jarva.dark.place/",
+      "apple": "https://music.apple.com/gb/artist/1672158045",
+      "tidal": "https://tidal.com/artist/37424114",
+      "youtube": "https://www.youtube.com/channel/UCB0oqVZpSpYmehrButjTkqw"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      778,
+      779
     ]
   },
   "Taemin": {
@@ -13755,6 +14556,24 @@
       567
     ]
   },
+  "Teksti-TV 666": {
+    "genres": [
+      "punk",
+      "post-punk",
+      "noise rock"
+    ],
+    "display": "TEKSTI-TV 666",
+    "mbid": "18fcb1cd-125f-46ce-89a4-dbdf416d1a69",
+    "links": {
+      "bandcamp": "https://teksti-tv666.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3948767",
+      "spotify": "https://open.spotify.com/artist/7z2C1Bdfhs0BHY3TlCOTGj"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      742
+    ]
+  },
   "Teleks": {
     "genres": [
       "pop",
@@ -13809,6 +14628,26 @@
     "fetched": "2026-11-19",
     "eventIds": [
       46
+    ]
+  },
+  "Teresa Banks": {
+    "genres": [
+      "skate punk",
+      "punk rock",
+      "melodic punk"
+    ],
+    "display": "Teresa Banks",
+    "mbid": "1cbb2fb3-2ba6-449d-90a4-b53ba4ac149b",
+    "links": {
+      "bandcamp": "https://teresabanks.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/6677689",
+      "facebook": "https://www.facebook.com/teresabanksband",
+      "instagram": "https://www.instagram.com/teresabanksband/",
+      "spotify": "https://open.spotify.com/artist/2mBcGjYrJfeldWFet5ajnK"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      792
     ]
   },
   "Terror Shark": {
@@ -13884,6 +14723,20 @@
       400,
       520,
       577
+    ]
+  },
+  "The Amy Winehouse Band": {
+    "genres": [],
+    "display": "The Amy Winehouse Band",
+    "mbid": "5c4e7383-81a8-4ce7-9689-5d9255b95e07",
+    "links": {
+      "homepage": "https://theamywinehouseband.com/",
+      "facebook": "https://www.facebook.com/theamywinehouseband",
+      "instagram": "https://www.instagram.com/theamywinehouseband/"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      746
     ]
   },
   "The Baboon Show": {
@@ -13975,6 +14828,32 @@
     "fetched": "2026-11-19",
     "eventIds": [
       79
+    ]
+  },
+  "The Courettes": {
+    "genres": [
+      "garage rock",
+      "garage",
+      "rock"
+    ],
+    "display": "The Courettes",
+    "mbid": "24a80193-f22f-44da-9feb-beabcad342c3",
+    "links": {
+      "bandcamp": "https://thecourettes.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/4511870",
+      "spotify": "https://open.spotify.com/artist/6WgWgrr6uzaekOZjXYKD2E",
+      "deezer": "https://www.deezer.com/artist/8546644",
+      "homepage": "https://www.thecourettes.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the_courettes",
+      "facebook": "https://www.facebook.com/courettes",
+      "apple": "https://music.apple.com/gb/artist/1021964828",
+      "tidal": "https://tidal.com/artist/7111289",
+      "youtube": "https://www.youtube.com/channel/UCLai8vRzfXjAQ53aRUy1CLg"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      748,
+      749
     ]
   },
   "The Creeping Terrors": {
@@ -14086,6 +14965,34 @@
       359
     ]
   },
+  "The Good The Bad and The Zugly": {
+    "genres": [
+      "hardcore punk",
+      "punk"
+    ],
+    "display": "The Good The Bad and The Zugly",
+    "mbid": "2ed544ee-f41e-44c7-a78e-626795953d65",
+    "links": {
+      "bandcamp": "https://thegoodthebadandthezugly.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/2437835",
+      "spotify": "https://open.spotify.com/artist/3YQf0KGXHQ5dSaSPPmUGxT",
+      "deezer": "https://www.deezer.com/artist/1672016",
+      "lastfm": "https://www.last.fm/music/The+Good+The+Bad+and+The+Zugly",
+      "x": "https://twitter.com/Goodbadzug",
+      "facebook": "https://www.facebook.com/goodbadzugly",
+      "instagram": "https://www.instagram.com/goodbadzug/",
+      "songkick": "https://www.songkick.com/artists/4349836",
+      "apple": "https://music.apple.com/gb/artist/550086795",
+      "tidal": "https://tidal.com/artist/4178497",
+      "wikidata": "https://www.wikidata.org/wiki/Q56405164",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Good_The_Bad_and_The_Zugly"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      748,
+      749
+    ]
+  },
   "The Halo Effect": {
     "genres": [
       "melodic death metal",
@@ -14144,6 +15051,40 @@
     "fetched": "2026-11-19",
     "eventIds": [
       11
+    ]
+  },
+  "The Hellacopters": {
+    "genres": [
+      "hard rock",
+      "rock",
+      "garage rock"
+    ],
+    "display": "The Hellacopters",
+    "mbid": "6be97d02-b66e-46d5-931c-0a81087fecbc",
+    "links": {
+      "bandcamp": "https://thehellacopters.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/7336",
+      "discogs": "https://www.discogs.com/artist/261426",
+      "spotify": "https://open.spotify.com/artist/1lsXuaLnHnfL7GoJXKkUtH",
+      "deezer": "https://www.deezer.com/artist/1543",
+      "lastfm": "https://www.last.fm/music/The+Hellacopters",
+      "genius": "https://genius.com/artists/The-hellacopters",
+      "homepage": "http://www.hellacopters.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the_hellacopters",
+      "apple": "https://music.apple.com/ch/artist/8039597",
+      "facebook": "https://www.facebook.com/thehellacopters",
+      "instagram": "https://www.instagram.com/thehellacopters/",
+      "songkick": "https://www.songkick.com/artists/69144",
+      "soundcloud": "https://soundcloud.com/the-hellacopters",
+      "tidal": "https://tidal.com/artist/23962",
+      "wikidata": "https://www.wikidata.org/wiki/Q691018",
+      "youtube": "https://www.youtube.com/channel/UCCXYfoQipr6Unnyb-WKbkjw",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Hellacopters"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      748,
+      749
     ]
   },
   "The Horribly Ones": {
@@ -14221,6 +15162,46 @@
     "fetched": "2026-11-20",
     "eventIds": [
       277
+    ]
+  },
+  "The Moontwins": {
+    "genres": [],
+    "display": "The Moontwins",
+    "mbid": "a935d01d-2065-4a77-bc1f-aa1759e10b27",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5MGAGvXzmpPKmLXqliwi6s",
+      "deezer": "https://www.deezer.com/artist/186986357",
+      "facebook": "https://www.facebook.com/pkkeranen",
+      "tidal": "https://tidal.com/artist/35267831"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      415
+    ]
+  },
+  "The Northern Lights": {
+    "genres": [
+      "synthwave",
+      "electronic",
+      "hip hop"
+    ],
+    "display": "The Northern Lights",
+    "mbid": "af901f5c-ff64-459b-8b0f-143cda6ffe74",
+    "links": {
+      "bandcamp": "https://northernlightsmusic.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/4206708",
+      "spotify": "https://open.spotify.com/artist/1GpwgKzyUlA384o6IKrNIM",
+      "deezer": "https://www.deezer.com/artist/389564",
+      "lastfm": "https://www.last.fm/music/The+Northern+Lights",
+      "apple": "https://music.apple.com/us/artist/590864606",
+      "instagram": "https://www.instagram.com/producernorthernlights/",
+      "soundcloud": "https://soundcloud.com/thenorthernlightsmusic",
+      "tidal": "https://tidal.com/artist/4535094",
+      "youtube": "https://www.youtube.com/channel/UC4u-vstKwq_Wemp7ow508kQ"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      746
     ]
   },
   "The Ocean": {
@@ -14322,6 +15303,71 @@
       309
     ]
   },
+  "The Strokes": {
+    "genres": [
+      "indie rock",
+      "indie",
+      "rock"
+    ],
+    "display": "The Strokes",
+    "mbid": "f181961b-20f7-459e-89de-920ef03c7ed0",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/258",
+      "discogs": "https://www.discogs.com/artist/55980",
+      "spotify": "https://open.spotify.com/artist/0epOFNiUfyON9EYx7Tpr6V",
+      "deezer": "https://www.deezer.com/artist/569",
+      "lastfm": "https://www.last.fm/music/The+Strokes",
+      "genius": "https://genius.com/artists/The-strokes",
+      "homepage": "https://www.thestrokes.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the_strokes",
+      "x": "https://twitter.com/thestrokes",
+      "facebook": "https://www.facebook.com/thestrokes",
+      "instagram": "https://www.instagram.com/thestrokes/",
+      "songkick": "https://www.songkick.com/artists/34230",
+      "soundcloud": "https://soundcloud.com/thestrokes",
+      "apple": "https://music.apple.com/us/artist/560289",
+      "tidal": "https://tidal.com/artist/29037",
+      "wikidata": "https://www.wikidata.org/wiki/Q211583",
+      "youtube": "https://www.youtube.com/channel/UC28OQSWdiW7jkadedZRRyZA",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Strokes"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
+    ]
+  },
+  "The Womack Sisters": {
+    "genres": [
+      "soul",
+      "r&b"
+    ],
+    "display": "The Womack Sisters",
+    "mbid": "d76b40cc-3cff-483e-8ae8-f7551e85fa29",
+    "links": {
+      "bandcamp": "https://thewomacksisters.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/6484486",
+      "spotify": "https://open.spotify.com/artist/6BjLHAiun9TeqC55KB3L6s",
+      "deezer": "https://www.deezer.com/artist/8700030",
+      "homepage": "https://www.thewomacksisters.com/",
+      "facebook": "https://www.facebook.com/thewomacksisters",
+      "instagram": "https://www.instagram.com/thewomacksisters/",
+      "tiktok": "https://www.tiktok.com/@thewomacksisters",
+      "soundcloud": "https://soundcloud.com/thewomacksisters-sc",
+      "apple": "https://music.apple.com/us/artist/1196425245",
+      "tidal": "https://tidal.com/artist/8443560",
+      "wikidata": "https://www.wikidata.org/wiki/Q141758981",
+      "youtube": "https://www.youtube.com/channel/UCGdFEJvu6bxPUGS3Dysb1GQ",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Womack_Sisters"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
+    ]
+  },
   "The Zenith Passage": {
     "genres": [
       "technical death metal",
@@ -14403,6 +15449,24 @@
       258
     ]
   },
+  "Thorbjørn Risager & The Black Tornado": {
+    "genres": [
+      "blues",
+      "blues rock"
+    ],
+    "display": "Thorbjørn Risager & The Black Tornado",
+    "mbid": "98da87f8-a4de-4dfb-a79e-a4c68370a48c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4166718",
+      "homepage": "https://risager.info/",
+      "facebook": "https://www.facebook.com/ThorbjornRisagerAndTheBlackTornado",
+      "spotify": "https://open.spotify.com/artist/1ZH4VWLaW65KivEJmbhhiT"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      747
+    ]
+  },
   "Throat": {
     "genres": [
       "sludge",
@@ -14441,6 +15505,37 @@
     "fetched": "2026-11-28",
     "eventIds": [
       679
+    ]
+  },
+  "Tierra Whack": {
+    "genres": [
+      "hip hop",
+      "rap",
+      "r&b"
+    ],
+    "display": "Tierra Whack",
+    "mbid": "ae952d46-0f36-414c-90d4-f202ea2d4a71",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/4133405",
+      "spotify": "https://open.spotify.com/artist/4lPl9gqgox3JDiaJ1yklKh",
+      "deezer": "https://www.deezer.com/artist/12041350",
+      "lastfm": "https://www.last.fm/music/Tierra+Whack",
+      "genius": "https://genius.com/artists/Tierra-whack",
+      "rateYourMusic": "https://rateyourmusic.com/artist/tierra-whack",
+      "x": "https://twitter.com/TierraWhack",
+      "instagram": "https://www.instagram.com/tierrawhack/",
+      "soundcloud": "https://soundcloud.com/tierrawhack",
+      "apple": "https://music.apple.com/us/artist/1209032442",
+      "tidal": "https://tidal.com/artist/8546050",
+      "wikidata": "https://www.wikidata.org/wiki/Q56292576",
+      "youtube": "https://www.youtube.com/channel/UCu8FLIExXI7of239SoAizlg",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tierra_Whack"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
     ]
   },
   "Tigercub": {
@@ -14619,6 +15714,24 @@
       848
     ]
   },
+  "Tonne": {
+    "genres": [
+      "postpunk",
+      "dreamwave"
+    ],
+    "display": "Tonne",
+    "mbid": "bda97b65-cc1f-40be-b043-76f8b7213bdd",
+    "links": {
+      "bandcamp": "https://tonneblast.bandcamp.com/",
+      "youtube": "https://www.youtube.com/channel/UC7jOQpXSgazSNZEdZkTFwXQ",
+      "spotify": "https://open.spotify.com/artist/5mFqHmepEjX0VYvYQiFKhn"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      778,
+      779
+    ]
+  },
   "Topmost": {
     "genres": [
       "psychedelic",
@@ -14658,6 +15771,70 @@
     "fetched": "2026-11-20",
     "eventIds": [
       305
+    ]
+  },
+  "TOTO": {
+    "genres": [
+      "rock",
+      "classic rock",
+      "progressive rock"
+    ],
+    "display": "Toto",
+    "mbid": "aab5c954-cabe-432e-899e-1c4f99757327",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/3351",
+      "discogs": "https://www.discogs.com/artist/68693",
+      "spotify": "https://open.spotify.com/artist/0PFtn5NtBbbUNbU9EAmIWF",
+      "deezer": "https://www.deezer.com/artist/215",
+      "lastfm": "https://www.last.fm/music/Toto",
+      "genius": "https://genius.com/artists/Toto",
+      "homepage": "http://www.totoofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/toto",
+      "apple": "https://music.apple.com/us/artist/462614",
+      "x": "https://twitter.com/toto99com",
+      "facebook": "https://www.facebook.com/Toto99com",
+      "songkick": "https://www.songkick.com/artists/46215",
+      "tidal": "https://tidal.com/artist/76",
+      "wikidata": "https://www.wikidata.org/wiki/Q207472",
+      "youtube": "https://www.youtube.com/channel/UC05o3YC_kuha3KcPdssU-kA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Toto_(band)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      746
+    ]
+  },
+  "Tove Lo": {
+    "genres": [
+      "pop",
+      "electronic"
+    ],
+    "display": "Tove Lo",
+    "mbid": "56756959-1e78-429c-b897-e1d056cb0225",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/3506702",
+      "spotify": "https://open.spotify.com/artist/4NHQUGzhtTLFvgF5SZesLK",
+      "deezer": "https://www.deezer.com/artist/4103977",
+      "lastfm": "https://www.last.fm/music/Tove+Lo",
+      "genius": "https://genius.com/artists/Tove-lo",
+      "homepage": "http://www.tove-lo.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/tove-lo",
+      "apple": "https://music.apple.com/us/artist/570136838",
+      "x": "https://twitter.com/ToveLo",
+      "facebook": "https://www.facebook.com/tovelo",
+      "instagram": "https://www.instagram.com/tovelo/",
+      "songkick": "https://www.songkick.com/artists/7561184",
+      "soundcloud": "https://soundcloud.com/tovelo",
+      "tidal": "https://tidal.com/artist/4790406",
+      "wikidata": "https://www.wikidata.org/wiki/Q15948790",
+      "youtube": "https://www.youtube.com/channel/UC0sVahwZgKFHjOBaxvm-a7Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Tove_Lo"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      743,
+      744,
+      745
     ]
   },
   "Traitors Among Us": {
@@ -14700,6 +15877,19 @@
     "fetched": "2026-11-20",
     "eventIds": [
       282
+    ]
+  },
+  "Triosis": {
+    "genres": [],
+    "display": "Triosis",
+    "mbid": "3548ba5f-5cb3-4e1c-8e55-0f3624d70a23",
+    "links": {
+      "facebook": "https://www.facebook.com/triosisplus",
+      "spotify": "https://open.spotify.com/artist/3FLWGtQILFjVr2ENqhr8G4"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      818
     ]
   },
   "Tukkanuotta": {

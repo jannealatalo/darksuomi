@@ -338,31 +338,6 @@
     ]
   },
   {
-    "artist": "Mikko Alatalo - MAALAISPOJAN MATKAKERTOMUS",
-    "venue": "Tarkastamo",
-    "city": "Oulu",
-    "date": "2026-12-03T19:00:00",
-    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/mikko-alatalo-maalaispojan-matkakertomus/",
-    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/mikko-alatalo-maalaispojan-matkakertomus/",
-    "price": "34,90€",
-    "doors": "19:00",
-    "schedule": [
-      {
-        "time": "20:00",
-        "name": "Mikko Alatalo"
-      }
-    ],
-    "age": "K-18",
-    "detailsFetched": true,
-    "id": 48,
-    "artists": [
-      "Mikko Alatalo"
-    ],
-    "genres": [
-      "rock"
-    ]
-  },
-  {
     "artist": "Uleåborg Distortion Fest Vol 3: DRAGSVIK, KÄTYRLAUMA, MAAILMANLOPPU, FERNET UNDERGROUND",
     "venue": "Tukikohta",
     "city": "Oulu",
@@ -947,6 +922,47 @@
     ]
   },
   {
+    "artist": "Tarkastamo Goes 80's: Peer Günt, Boycott, Ramblers",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-01-29T19:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/tarkastamo-goes-80s-peer-gunt-boycott-ramblers/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/tarkastamo-goes-80s-peer-gunt-boycott-ramblers/",
+    "price": "39,90 € │ VIP 54,90 €",
+    "doors": "19:00",
+    "schedule": [
+      {
+        "time": "20:00",
+        "name": "Ramblers"
+      },
+      {
+        "time": "21:30",
+        "name": "Boycott"
+      },
+      {
+        "time": "23:00",
+        "name": "Peer Günt"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 93,
+    "artists": [
+      "Peer Günt",
+      "Boycott",
+      "Ramblers"
+    ],
+    "genres": [
+      "hard rock",
+      "rock",
+      "classic rock",
+      "finnish rock",
+      "swing",
+      "surf",
+      "jazz"
+    ]
+  },
+  {
     "artist": "Next Metal Wave: Blame Me!, Without Warning",
     "venue": "Hevimesta",
     "city": "Oulu",
@@ -1128,6 +1144,41 @@
     "genres": [
       "symphonic metal",
       "female fronted metal"
+    ]
+  },
+  {
+    "artist": "Oulu Gothic Night: For My Pain..., TBA",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-02-27T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/oulu-gothic-night-for-my-pain-end-of-you-night-after/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/oulu-gothic-night-for-my-pain-end-of-you-night-after/",
+    "price": "29,90 € │ VIP 44,90 €",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "TBA"
+      },
+      {
+        "time": "22:00",
+        "name": "TBA"
+      },
+      {
+        "time": "23:00",
+        "name": "For My Pain..."
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 94,
+    "artists": [
+      "For My Pain..."
+    ],
+    "genres": [
+      "gothic metal",
+      "gothic rock",
+      "metal"
     ]
   },
   {
@@ -1462,6 +1513,23 @@
       "indie",
       "electronic",
       "alternative"
+    ]
+  },
+  {
+    "artist": "Kaunis Kuolematon",
+    "venue": "45 Special",
+    "city": "Oulu",
+    "date": "2027-03-25T20:00:00",
+    "doors": "20:00",
+    "ticketUrl": "https://45special.gapp.fi/event/6b10397ddc9fb386554b8d4d",
+    "eventUrl": "https://45special.gapp.fi/event/6b10397ddc9fb386554b8d4d",
+    "price": "25 /28€ + PM",
+    "id": 91,
+    "artists": [
+      "Kaunis Kuolematon"
+    ],
+    "genres": [
+      "doom metal"
     ]
   },
   {
@@ -1920,6 +1988,31 @@
     "genres": [
       "glam rock",
       "hard rock"
+    ]
+  },
+  {
+    "artist": "Mikko Alatalo - MAALAISPOJAN MATKAKERTOMUS",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-12-03T19:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/mikko-alatalo-maalaispojan-matkakertomus/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/mikko-alatalo-maalaispojan-matkakertomus/",
+    "price": "34,90€",
+    "doors": "19:00",
+    "schedule": [
+      {
+        "time": "20:00",
+        "name": "Mikko Alatalo"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 48,
+    "artists": [
+      "Mikko Alatalo"
+    ],
+    "genres": [
+      "rock"
     ]
   }
 ]

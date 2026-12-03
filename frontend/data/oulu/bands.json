@@ -540,6 +540,28 @@
       62
     ]
   },
+  "Boycott": {
+    "genres": [
+      "hard rock",
+      "rock",
+      "finnish rock"
+    ],
+    "display": "Boycott",
+    "mbid": "9fdd9c2f-a4a6-4221-ba5b-cbd68bd02afd",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/489067",
+      "spotify": "https://open.spotify.com/artist/5SO0HbJrDq3xwQYwIYXUGi",
+      "deezer": "https://www.deezer.com/artist/79482",
+      "apple": "https://music.apple.com/fi/artist/189265805",
+      "tidal": "https://tidal.com/artist/63989",
+      "wikidata": "https://www.wikidata.org/wiki/Q11854568",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Boycott"
+    },
+    "fetched": "2026-11-23",
+    "eventIds": [
+      93
+    ]
+  },
   "Brymir": {
     "genres": [
       "folk metal",
@@ -857,6 +879,34 @@
     "fetched": "2026-11-21",
     "eventIds": [
       41
+    ]
+  },
+  "For My Pain...": {
+    "genres": [
+      "gothic metal",
+      "gothic rock",
+      "metal"
+    ],
+    "display": "For My Pain...",
+    "mbid": "36e912e4-b1ce-48d6-977a-6ce2d928c0a7",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/619891",
+      "spotify": "https://open.spotify.com/artist/6s5biOReFi1Oe9GQOG0nsL",
+      "deezer": "https://www.deezer.com/artist/193881",
+      "metalArchives": "https://www.metal-archives.com/bands/For_My_Pain.../6406",
+      "instagram": "https://www.instagram.com/formypainofficial/",
+      "apple": "https://music.apple.com/fi/artist/309867739",
+      "tidal": "https://tidal.com/artist/3692537",
+      "wikidata": "https://www.wikidata.org/wiki/Q378103",
+      "wikipedia": "https://en.wikipedia.org/wiki/For_My_Pain...",
+      "lastfm": "https://www.last.fm/music/For+My+Pain...",
+      "rateYourMusic": "https://rateyourmusic.com/artist/for_my_pain___",
+      "facebook": "https://www.facebook.com/formypainband",
+      "tiktok": "https://www.tiktok.com/@formypainband"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      94
     ]
   },
   "Fossile": {
@@ -1402,6 +1452,30 @@
       55
     ]
   },
+  "Kaunis Kuolematon": {
+    "genres": [
+      "doom metal"
+    ],
+    "display": "Kaunis Kuolematon",
+    "mbid": "95b6eca9-289f-4993-b788-172627220477",
+    "links": {
+      "bandcamp": "https://kauniskuolematon.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3797357",
+      "spotify": "https://open.spotify.com/artist/325i7BW7vMnVBl9YWdT6zN",
+      "deezer": "https://www.deezer.com/artist/5545597",
+      "homepage": "http://kauniskuolematon.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Kaunis_Kuolematon/3540373021",
+      "facebook": "https://www.facebook.com/KaunisKuolematon",
+      "soundcloud": "https://soundcloud.com/kauniskuolematon",
+      "apple": "https://music.apple.com/fi/artist/656097674",
+      "tidal": "https://tidal.com/artist/5436738",
+      "youtube": "https://www.youtube.com/channel/UC1Vhl3RKqAemhbiDfV6z8YA"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      91
+    ]
+  },
   "Keränen": {
     "genres": [
       "noise",
@@ -1941,6 +2015,27 @@
       51
     ]
   },
+  "Mirella": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Mirella",
+    "mbid": "cf760609-8a36-41ae-89a4-d05792183025",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ",
+      "deezer": "https://www.deezer.com/artist/111257",
+      "instagram": "https://www.instagram.com/mirellavirallinen/",
+      "apple": "https://music.apple.com/fi/artist/128435542",
+      "tidal": "https://tidal.com/artist/10187803",
+      "wikidata": "https://www.wikidata.org/wiki/Q124300953",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mirella_(singer)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      81,
+      82
+    ]
+  },
   "Modem": {
     "genres": [
       "synthpop",
@@ -2152,6 +2247,67 @@
       37
     ]
   },
+  "Pariisin Kevät": {
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
+    ],
+    "display": "Pariisin Kevät",
+    "mbid": "94c49e49-ce70-4bba-a36b-79047ccb0f73",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1984505",
+      "spotify": "https://open.spotify.com/artist/2Bj3YsSKo7O5bj3Ku6z1Ny",
+      "deezer": "https://www.deezer.com/artist/81315",
+      "homepage": "http://www.pariisinkevat.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pariisin_kevat",
+      "x": "https://twitter.com/pariisinkevat",
+      "facebook": "https://www.facebook.com/pariisinkevat",
+      "songkick": "https://www.songkick.com/artists/785610",
+      "apple": "https://music.apple.com/fi/artist/254888196",
+      "tidal": "https://tidal.com/artist/26616",
+      "wikidata": "https://www.wikidata.org/wiki/Q7137078",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pariisin_Kev%C3%A4t"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      81,
+      82,
+      89
+    ]
+  },
+  "Paris Jackson": {
+    "genres": [
+      "jackson family",
+      "grunge",
+      "soul"
+    ],
+    "display": "Paris Jackson",
+    "mbid": "9d1818d3-0d61-4e76-b6c5-5b4883f792fd",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/2281214",
+      "discogs": "https://www.discogs.com/artist/7908000",
+      "spotify": "https://open.spotify.com/artist/11I8qWK4foqycuPFRDFH6e",
+      "deezer": "https://www.deezer.com/artist/59148702",
+      "lastfm": "https://www.last.fm/music/Paris+Jackson",
+      "genius": "https://genius.com/artists/Paris-jackson",
+      "homepage": "https://www.parisjacksonofficial.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/paris-jackson",
+      "apple": "https://music.apple.com/gb/artist/442691924",
+      "x": "https://twitter.com/parisjackson",
+      "facebook": "https://www.facebook.com/officialparismichaelkatherinejackson",
+      "instagram": "https://www.instagram.com/parisjackson/",
+      "tidal": "https://tidal.com/artist/13909382",
+      "wikidata": "https://www.wikidata.org/wiki/Q7137312",
+      "youtube": "https://www.youtube.com/channel/UCmy63O0SRIlz58gwiZhbbIA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Paris_Jackson"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      81,
+      82
+    ]
+  },
   "Pauli Hanhiniemi": {
     "genres": [
       "suomirock",
@@ -2168,6 +2324,28 @@
     "fetched": "2026-11-21",
     "eventIds": [
       30
+    ]
+  },
+  "Peer Günt": {
+    "genres": [
+      "hard rock",
+      "rock",
+      "classic rock"
+    ],
+    "display": "Peer Günt",
+    "mbid": "f41dffcf-2edb-4939-999d-2cc28c7b7daa",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/475654",
+      "spotify": "https://open.spotify.com/artist/7Hi2YhLjJOk6XBTqW2dei0",
+      "deezer": "https://www.deezer.com/artist/156109",
+      "wikidata": "https://www.wikidata.org/wiki/Q2607660",
+      "wikipedia": "https://en.wikipedia.org/wiki/Peer_G%C3%BCnt",
+      "rateYourMusic": "https://rateyourmusic.com/artist/peer_gunt",
+      "facebook": "https://www.facebook.com/peergunt"
+    },
+    "fetched": "2026-11-21",
+    "eventIds": [
+      93
     ]
   },
   "Pietu Arvola": {
@@ -2229,6 +2407,24 @@
     "fetched": "2026-11-21",
     "eventIds": [
       8
+    ]
+  },
+  "Ramblers": {
+    "genres": [
+      "swing",
+      "surf",
+      "jazz"
+    ],
+    "display": "Ramblers",
+    "mbid": "7f6631ad-4477-4948-b423-dbf0b680d68f",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2108847",
+      "wikidata": "https://www.wikidata.org/wiki/Q11889996",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Ramblers_(yhtye)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      93
     ]
   },
   "Rebekka Holi": {

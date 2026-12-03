@@ -3158,6 +3158,30 @@
       14
     ]
   },
+  "Kaunis Kuolematon": {
+    "genres": [
+      "doom metal"
+    ],
+    "display": "Kaunis Kuolematon",
+    "mbid": "95b6eca9-289f-4993-b788-172627220477",
+    "links": {
+      "bandcamp": "https://kauniskuolematon.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3797357",
+      "spotify": "https://open.spotify.com/artist/325i7BW7vMnVBl9YWdT6zN",
+      "deezer": "https://www.deezer.com/artist/5545597",
+      "homepage": "http://kauniskuolematon.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Kaunis_Kuolematon/3540373021",
+      "facebook": "https://www.facebook.com/KaunisKuolematon",
+      "soundcloud": "https://soundcloud.com/kauniskuolematon",
+      "apple": "https://music.apple.com/fi/artist/656097674",
+      "tidal": "https://tidal.com/artist/5436738",
+      "youtube": "https://www.youtube.com/channel/UC1Vhl3RKqAemhbiDfV6z8YA"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      286
+    ]
+  },
   "Keiski & ENO": {
     "genres": [],
     "display": "Keiski & ENO",
@@ -4903,6 +4927,33 @@
     "fetched": "2026-11-21",
     "eventIds": [
       183
+    ]
+  },
+  "Pariisin Kevät": {
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
+    ],
+    "display": "Pariisin Kevät",
+    "mbid": "94c49e49-ce70-4bba-a36b-79047ccb0f73",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1984505",
+      "spotify": "https://open.spotify.com/artist/2Bj3YsSKo7O5bj3Ku6z1Ny",
+      "deezer": "https://www.deezer.com/artist/81315",
+      "homepage": "http://www.pariisinkevat.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pariisin_kevat",
+      "x": "https://twitter.com/pariisinkevat",
+      "facebook": "https://www.facebook.com/pariisinkevat",
+      "songkick": "https://www.songkick.com/artists/785610",
+      "apple": "https://music.apple.com/fi/artist/254888196",
+      "tidal": "https://tidal.com/artist/26616",
+      "wikidata": "https://www.wikidata.org/wiki/Q7137078",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pariisin_Kev%C3%A4t"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      281
     ]
   },
   "Paul Oxley's Unit": {
@@ -6709,6 +6760,31 @@
     "fetched": "2026-11-19",
     "eventIds": [
       72
+    ]
+  },
+  "The Man Eating Tree": {
+    "genres": [
+      "gothic metal",
+      "atmospheric metal",
+      "progressive metal"
+    ],
+    "display": "The Man-Eating Tree",
+    "mbid": "b1ecc401-ddee-42c0-93aa-1fdfdb3e191f",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2289900",
+      "spotify": "https://open.spotify.com/artist/6WXlGSfgUApP9UCG8npAM8",
+      "deezer": "https://www.deezer.com/artist/803636",
+      "homepage": "http://themaneatingtree.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/The_Man-Eating_Tree/3540307664",
+      "x": "https://twitter.com/officialtmet",
+      "facebook": "https://www.facebook.com/themaneatingtree",
+      "instagram": "https://www.instagram.com/themaneatingtreeofficial/",
+      "tidal": "https://tidal.com/artist/3743595",
+      "youtube": "https://www.youtube.com/channel/UCYYs7epwLpILBN7QpsbfHrw"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      286
     ]
   },
   "The Mystic Revelation of Teppo Repo": {

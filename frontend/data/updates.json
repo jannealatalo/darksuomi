@@ -1,5 +1,200 @@
 [
   {
+    "day": "2026-12-04",
+    "gigs": [
+      {
+        "id": 869,
+        "city": "helsinki",
+        "artist": "SINTONEN & SAKARAT, SIMPPA & NEUKUT, ASPESTI, HÖLYNPÖLY",
+        "venue": "Bar Loose",
+        "place": "Helsinki",
+        "date": "2026-12-09T19:30:00",
+        "genres": [
+          "rock"
+        ]
+      },
+      {
+        "id": 864,
+        "city": "helsinki",
+        "artist": "10",
+        "venue": "Semifinal",
+        "place": "Helsinki",
+        "date": "2026-12-10T19:00:00",
+        "genres": [
+          "rock"
+        ],
+        "status": "sold out"
+      },
+      {
+        "id": 131,
+        "city": "turku",
+        "artist": "Despiser, BloodRedNails, Blackment, Dying Reverie",
+        "venue": "Fuusio",
+        "place": "Turku",
+        "date": "2027-01-08T00:00:00",
+        "genres": [
+          "death metal",
+          "metal",
+          "melodic death metal"
+        ]
+      },
+      {
+        "id": 865,
+        "city": "helsinki",
+        "artist": "Tajuttomat (Levyjulkkarit), Nicce",
+        "venue": "Semifinal",
+        "place": "Helsinki",
+        "date": "2027-01-22T20:00:00",
+        "genres": [
+          "alternative",
+          "rock"
+        ]
+      },
+      {
+        "id": 93,
+        "city": "oulu",
+        "artist": "Tarkastamo Goes 80's: Peer Günt, Boycott, Ramblers",
+        "venue": "Tarkastamo",
+        "place": "Oulu",
+        "date": "2027-01-29T19:00:00",
+        "genres": [
+          "hard rock",
+          "rock",
+          "classic rock"
+        ]
+      },
+      {
+        "id": 861,
+        "city": "helsinki",
+        "artist": "Extreme Vocal Night: Admire the Grim, Dead Undying, Umbraion",
+        "venue": "Korjaamo",
+        "place": "Helsinki",
+        "date": "2027-02-04T19:00:00",
+        "genres": [
+          "melodic death metal",
+          "industrial metal",
+          "death metal"
+        ]
+      },
+      {
+        "id": 866,
+        "city": "helsinki",
+        "artist": "Säilä, Lempi Elo, Krampus Vie!",
+        "venue": "Semifinal",
+        "place": "Helsinki",
+        "date": "2027-02-05T20:00:00",
+        "genres": [
+          "progressive rock",
+          "art rock",
+          "folk"
+        ]
+      },
+      {
+        "id": 94,
+        "city": "oulu",
+        "artist": "Oulu Gothic Night: For My Pain..., TBA",
+        "venue": "Tarkastamo",
+        "place": "Oulu",
+        "date": "2027-02-27T20:00:00",
+        "genres": [
+          "gothic metal",
+          "gothic rock",
+          "metal"
+        ]
+      },
+      {
+        "id": 286,
+        "city": "tampere",
+        "artist": "Kaunis Kuolematon, The Man Eating Tree",
+        "venue": "Tullikamarin Klubi",
+        "place": "Tampere",
+        "date": "2027-03-05T20:00:00",
+        "genres": [
+          "doom metal",
+          "gothic metal",
+          "atmospheric metal"
+        ]
+      },
+      {
+        "id": 132,
+        "city": "turku",
+        "artist": "KAUNIS KUOLEMATON – Vapaus Anniversary Tour 2027 + Support: Aeonian Sorrow",
+        "venue": "Logomo",
+        "place": "Turku",
+        "date": "2027-03-19T00:00:00",
+        "genres": [
+          "doom metal",
+          "gothic doom metal"
+        ]
+      },
+      {
+        "id": 875,
+        "city": "helsinki",
+        "artist": "Kaunis Kuolematon, Aeonian Sorrow",
+        "venue": "Ääniwalli",
+        "place": "Helsinki",
+        "date": "2027-03-20T00:00:00",
+        "genres": [
+          "doom metal",
+          "gothic doom metal"
+        ]
+      },
+      {
+        "id": 91,
+        "city": "oulu",
+        "artist": "Kaunis Kuolematon",
+        "venue": "45 Special",
+        "place": "Oulu",
+        "date": "2027-03-25T20:00:00",
+        "genres": [
+          "doom metal"
+        ]
+      },
+      {
+        "id": 874,
+        "city": "helsinki",
+        "artist": "Litku Klemetti",
+        "venue": "Dubrovnik",
+        "place": "Helsinki",
+        "date": "2027-04-02T00:00:00",
+        "genres": [
+          "indie",
+          "lo-fi"
+        ]
+      },
+      {
+        "id": 870,
+        "city": "helsinki",
+        "artist": "NEØV, New Tigers",
+        "venue": "Tiivistämö",
+        "place": "Helsinki",
+        "date": "2027-04-03T20:00:00",
+        "genres": [
+          "shoegaze",
+          "indie pop",
+          "post-rock"
+        ]
+      },
+      {
+        "id": 876,
+        "city": "helsinki",
+        "artist": "Brymir + Support",
+        "venue": "Kannusali",
+        "place": "Espoo",
+        "date": "2027-05-08T19:00:00",
+        "genres": [
+          "folk metal",
+          "melodic death metal",
+          "viking metal"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 1,
+      "turku": 1
+    }
+  },
+  {
     "day": "2026-12-03",
     "gigs": [
       {

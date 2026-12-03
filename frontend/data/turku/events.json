@@ -917,6 +917,31 @@
     "genres": []
   },
   {
+    "artist": "Despiser, BloodRedNails, Blackment, Dying Reverie",
+    "venue": "Fuusio",
+    "city": "Turku",
+    "date": "2027-01-08T00:00:00",
+    "ticketUrl": "https://fuusioturku.fi/events/despiser-bloodrednails-blackment-dying-reverie-nirvana/",
+    "eventUrl": "https://fuusioturku.fi/events/despiser-bloodrednails-blackment-dying-reverie-nirvana/",
+    "room": "Nirvana",
+    "id": 131,
+    "artists": [
+      "Despiser",
+      "BloodRedNails",
+      "Blackment",
+      "Dying Reverie"
+    ],
+    "genres": [
+      "death metal",
+      "metal",
+      "melodic death metal",
+      "suomi metalli",
+      "power metal",
+      "heavy metal",
+      "melodic heavy metal"
+    ]
+  },
+  {
     "artist": "Happea Ja Mysticaa, Los Hewonpaskos, Crackwhore",
     "venue": "Fuusio",
     "city": "Turku",
@@ -1736,6 +1761,24 @@
     ]
   },
   {
+    "artist": "KAUNIS KUOLEMATON – Vapaus Anniversary Tour 2027 + Support: Aeonian Sorrow",
+    "venue": "Logomo",
+    "city": "Turku",
+    "date": "2027-03-19T00:00:00",
+    "ticketUrl": "https://logomo.lippu.fi/event/KAUNIS-KUOLEMATON-+-AEONIAN-SORROW-K-18/168890/414269/details",
+    "eventUrl": "https://logomo.fi/tapahtuma/kaunis-kuolematon-vapaus-anniversary-tour-2027-support-aeonian-sorrow",
+    "room": "Teatro",
+    "id": 132,
+    "artists": [
+      "KAUNIS KUOLEMATON",
+      "Aeonian Sorrow"
+    ],
+    "genres": [
+      "doom metal",
+      "gothic doom metal"
+    ]
+  },
+  {
     "artist": "Pesso",
     "venue": "Dynamo",
     "city": "Turku",
@@ -1943,6 +1986,25 @@
       "indie",
       "electronic",
       "alternative"
+    ]
+  },
+  {
+    "artist": "good boys - VEACE-TOUR",
+    "venue": "Dynamo",
+    "city": "Turku",
+    "date": "2027-04-03T20:30:00",
+    "ticketUrl": "https://www.eventim-light.com/fi/a/66f71ca06036cd257446ccc0/e/6b112614c4e17fd3807b338f",
+    "eventUrl": "https://www.dynamoklubi.com/?page_id=18242",
+    "doors": "20:30",
+    "price": "24,5€",
+    "age": "K-18",
+    "id": 130,
+    "artists": [
+      "good boys"
+    ],
+    "genres": [
+      "hip hop",
+      "rap"
     ]
   },
   {

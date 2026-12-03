@@ -3494,6 +3494,26 @@
     ]
   },
   {
+    "artist": "SINTONEN & SAKARAT, SIMPPA & NEUKUT, ASPESTI, HÖLYNPÖLY",
+    "venue": "Bar Loose",
+    "city": "Helsinki",
+    "date": "2026-12-09T19:30:00",
+    "ticketUrl": "https://barloose.com/live/sintonen-sakarat-simppa-neukut-aspesti-holynpoly/",
+    "eventUrl": "https://barloose.com/live/sintonen-sakarat-simppa-neukut-aspesti-holynpoly/",
+    "venueDefault": "rock",
+    "price": "8€",
+    "id": 869,
+    "artists": [
+      "SINTONEN & SAKARAT",
+      "SIMPPA & NEUKUT",
+      "ASPESTI",
+      "HÖLYNPÖLY"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
     "artist": "Dungen (SE), Pambikallio",
     "venue": "Korjaamo",
     "city": "Helsinki",
@@ -3592,6 +3612,26 @@
       "rock",
       "singer-songwriter",
       "pop"
+    ]
+  },
+  {
+    "id": 864,
+    "artist": "10",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2026-12-10T19:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-10/10/123027/",
+    "status": "sold out",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "19:00",
+    "detailsFetched": "2026-12-04",
+    "artists": [
+      "10"
+    ],
+    "genres": [
+      "rock"
     ]
   },
   {
@@ -7253,6 +7293,28 @@
     "starts": "19:00"
   },
   {
+    "id": 865,
+    "artist": "Tajuttomat (Levyjulkkarit), Nicce",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2027-01-22T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-01-22/tajuttomat-levyjulkkarit-nicce/122990/",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "20:00",
+    "price": "14 € at the door",
+    "detailsFetched": "2026-12-04",
+    "artists": [
+      "Tajuttomat",
+      "Nicce"
+    ],
+    "genres": [
+      "alternative",
+      "rock"
+    ]
+  },
+  {
     "id": 37,
     "artist": "Tuomo - My Thing 20th Anniversary",
     "venue": "Tavastia Klubi",
@@ -8282,6 +8344,32 @@
       "experimental",
       "rock",
       "indie rock"
+    ]
+  },
+  {
+    "id": 866,
+    "artist": "Säilä, Lempi Elo, Krampus Vie!",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2027-02-05T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2027-02-05/saila-lempi-elo-krampus-vie/122989/",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "20:00",
+    "price": "15 € at the door",
+    "detailsFetched": "2026-12-04",
+    "artists": [
+      "Säilä",
+      "Lempi Elo",
+      "Krampus Vie!"
+    ],
+    "genres": [
+      "progressive rock",
+      "art rock",
+      "folk",
+      "jazz",
+      "indie"
     ]
   },
   {
@@ -11426,6 +11514,26 @@
     ]
   },
   {
+    "artist": "Kaunis Kuolematon, Aeonian Sorrow",
+    "venue": "Ääniwalli",
+    "city": "Helsinki",
+    "date": "2027-03-20T00:00:00",
+    "eventUrl": "https://aaniwalli.fi/events/2027-03-20-kaunis_kuolematon_aeonian_sorrow",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/123014",
+    "room": "Room 1",
+    "price": "26 €",
+    "age": "K-18",
+    "id": 875,
+    "artists": [
+      "Kaunis Kuolematon",
+      "Aeonian Sorrow"
+    ],
+    "genres": [
+      "doom metal",
+      "gothic doom metal"
+    ]
+  },
+  {
     "artist": "UMO Helsinki Jazz Orchestra & Satu Sopanen – Taikapeitto",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
@@ -12119,6 +12227,22 @@
     ]
   },
   {
+    "venue": "Dubrovnik",
+    "city": "Helsinki",
+    "date": "2027-04-02T00:00:00",
+    "eventUrl": "https://www.dubrovnik.fi/keikat/litku-klemetti/",
+    "ticketUrl": "https://www.tiketti.fi/litku-klemetti-dubrovnik-helsinki-lippuja/123029",
+    "artist": "Litku Klemetti",
+    "id": 874,
+    "artists": [
+      "Litku Klemetti"
+    ],
+    "genres": [
+      "indie",
+      "lo-fi"
+    ]
+  },
+  {
     "artist": "Emilia Sisco",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
@@ -12246,6 +12370,26 @@
       "Knipi"
     ],
     "genres": []
+  },
+  {
+    "artist": "NEØV, New Tigers",
+    "venue": "Tiivistämö",
+    "city": "Helsinki",
+    "date": "2027-04-03T20:00:00",
+    "starts": "20:00",
+    "ticketUrl": "https://www.tiketti.fi/neov-new-tigers-tiivistamo-helsinki-lippuja/123046",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agrdxi2zha",
+    "age": "K-18",
+    "id": 870,
+    "artists": [
+      "NEØV",
+      "New Tigers"
+    ],
+    "genres": [
+      "shoegaze",
+      "indie pop",
+      "post-rock"
+    ]
   },
   {
     "artist": "Club For Five & Ilmavoimien Big Band: Pave!",
@@ -13287,8 +13431,8 @@
     "artist": "Antti Paalanen",
     "venue": "KULT",
     "city": "Helsinki",
-    "date": "2027-05-06T18:00:00",
-    "ticketUrl": "https://www.lippu.fi/event/kult-live-antti-paalanen-helsingin-kulttuuritalo-22444091/",
+    "date": "2027-05-06T00:00:00",
+    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-06/kult-antti-paalanen/",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-06/kult-antti-paalanen/",
     "venueGenres": [
       "jazz-ja-viihdemusiikki",
@@ -13514,6 +13658,26 @@
     "starts": "19:00"
   },
   {
+    "artist": "Brymir + Support",
+    "venue": "Kannusali",
+    "city": "Espoo",
+    "date": "2027-05-08T19:00:00",
+    "starts": "19:00",
+    "ticketUrl": "https://www.lippu.fi/artist/brymir/brymir-support-k-18-4304042/",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrc2j2bpq",
+    "age": "K-18",
+    "id": 876,
+    "artists": [
+      "Brymir"
+    ],
+    "genres": [
+      "folk metal",
+      "melodic death metal",
+      "viking metal",
+      "symphonic metal"
+    ]
+  },
+  {
     "id": 752,
     "artist": "KUUMAA",
     "venue": "Tavastia Klubi",
@@ -13705,8 +13869,8 @@
     "artist": "Pikku Papun Orkesteri & UMO Helsinki Jazz Orchestra",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-05-18T16:30:00",
-    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Pikku-Papun-Orkesteri-and-UMO/168375/412633/details",
+    "date": "2027-05-18T00:00:00",
+    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-18/pikku-papun-orkesteri-umo-helsinki-jazz-orchestra/",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-18/pikku-papun-orkesteri-umo-helsinki-jazz-orchestra/",
     "venueGenres": [
       "jazz-ja-viihdemusiikki"
@@ -13984,7 +14148,7 @@
     ],
     "age": "K-18",
     "price": "alk. 34,90€",
-    "detailsFetched": "2026-11-26",
+    "detailsFetched": "2026-12-04",
     "id": 633,
     "artists": [
       "Room Full Of Hendrix"
@@ -14367,8 +14531,8 @@
     "artist": "Kansas (US)",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-06-13T18:00:00",
-    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/KANSAS-(US)/168441/412818/details",
+    "date": "2027-06-13T00:00:00",
+    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-06-13/kansas-us/",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-06-13/kansas-us/",
     "venueGenres": [
       "rock-ja-metalli"
@@ -15338,8 +15502,8 @@
     "artist": "Steve Hackett – Best of Genesis & Solo Gems",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-09-29T17:30:00",
-    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Steve-Hackett/168474/412998/details",
+    "date": "2027-09-29T00:00:00",
+    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-09-29/steve-hackett-best-of-genesis-solo-gems/",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-09-29/steve-hackett-best-of-genesis-solo-gems/",
     "venueGenres": [
       "rock-ja-metalli",

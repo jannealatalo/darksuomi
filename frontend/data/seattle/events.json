@@ -1404,7 +1404,7 @@
     "ticketUrl": "https://www.ticketweb.com/event/clock-out-lounge-presents-imprecation-clock-out-lounge-tickets/14931813?theme=clockout",
     "eventUrl": "https://clockoutlounge.com/tm-event/clock-out-lounge-presents-imprecation-w-torture-rack-and-noroth-record-release/",
     "doors": "20:00",
-    "price": "$25.18",
+    "price": "$30.84",
     "id": 497,
     "artists": [
       "Imprecation",
@@ -3426,10 +3426,10 @@
     "artist": "NEO4IC TAKEOVER: [IVY] x Blossom x Kumarion",
     "venue": "Substation",
     "city": "Seattle",
-    "date": "2026-12-12T22:00:00",
+    "date": "2026-12-12T21:00:00",
     "ticketUrl": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-kumarion-tickets-1987553851072",
     "eventUrl": "https://www.eventbrite.com/e/neo4ic-takeover-ivy-x-blossom-x-kumarion-tickets-1987553851072",
-    "doors": "22:00",
+    "doors": "21:00",
     "id": 419,
     "artists": [
       "NEO4IC TAKEOVER"
@@ -4127,6 +4127,20 @@
     "genres": []
   },
   {
+    "artist": "R&B ONLY",
+    "venue": "Showbox SoDo",
+    "city": "Seattle",
+    "date": "2026-12-18T21:00:00",
+    "ticketUrl": "https://www.axs.com/events/1606975/colors-presents-r-b-only-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1606975",
+    "doors": "21:00",
+    "id": 671,
+    "artists": [
+      "R&B ONLY"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Heads Know x Dial Up",
     "venue": "Timbre Room",
     "city": "Seattle",
@@ -4313,6 +4327,31 @@
       "dirty south",
       "memphis rap",
       "southern rap"
+    ]
+  },
+  {
+    "artist": "ZULAN, Sophie Gray",
+    "venue": "Neumos",
+    "city": "Seattle",
+    "date": "2026-12-19T19:00:00",
+    "ticketUrl": "https://www.axs.com/events/1731040/zulan-tickets?skin=neumos",
+    "eventUrl": "https://www.neumos.com/events/detail/zulan-tickets-1731040",
+    "doors": "19:00",
+    "age": "21+",
+    "id": 672,
+    "artists": [
+      "ZULAN",
+      "Sophie Gray"
+    ],
+    "genres": [
+      "argentina",
+      "electronic",
+      "united states",
+      "indie",
+      "folk",
+      "singer-songwriter",
+      "pop",
+      "colorado"
     ]
   },
   {
@@ -5269,6 +5308,25 @@
     ]
   },
   {
+    "artist": "SCHOOL OF ROCK - New Wave & Nu Metal",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-01-10T12:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-new-wave-nu-metal-10-jan",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-new-wave-nu-metal-10-jan",
+    "doors": "12:00",
+    "id": 675,
+    "artists": [
+      "SCHOOL OF ROCK"
+    ],
+    "genres": [
+      "hard rock",
+      "soundtrack",
+      "rock",
+      "stand-up"
+    ]
+  },
+  {
     "artist": "Brake Down, RockMomEnough, The Basement Seattle",
     "venue": "The Funhouse",
     "city": "Seattle",
@@ -5376,21 +5434,18 @@
     ]
   },
   {
-    "artist": "Stylust",
+    "artist": "Stylust x Jaenga",
     "venue": "Substation",
     "city": "Seattle",
     "date": "2027-01-14T21:00:00",
-    "ticketUrl": "https://www.eventbrite.com/e/stylust-tickets-2004678558533",
-    "eventUrl": "https://www.eventbrite.com/e/stylust-tickets-2004678558533",
+    "ticketUrl": "https://www.eventbrite.com/e/stylust-x-jaenga-tickets-2004678558533",
+    "eventUrl": "https://www.eventbrite.com/e/stylust-x-jaenga-tickets-2004678558533",
     "doors": "21:00",
     "id": 429,
     "artists": [
-      "Stylust"
+      "Stylust x Jaenga"
     ],
-    "genres": [
-      "electronic",
-      "good"
-    ]
+    "genres": []
   },
   {
     "artist": "Rock Out, Feed Seattle!",
@@ -5559,6 +5614,20 @@
     "id": 296,
     "artists": [
       "Pigs On The Wing"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Blade Rave",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-01-16T22:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/blade-rave-16-jan",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/blade-rave-16-jan",
+    "doors": "22:00",
+    "id": 676,
+    "artists": [
+      "Blade Rave"
     ],
     "genres": []
   },
@@ -5821,6 +5890,25 @@
     "genres": []
   },
   {
+    "artist": "SCHOOL OF ROCK - Vulfpeck & Neo Soul",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-01-23T12:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-vulfpeck-neo-soul-23-jan",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-vulfpeck-neo-soul-23-jan",
+    "doors": "12:00",
+    "id": 677,
+    "artists": [
+      "SCHOOL OF ROCK"
+    ],
+    "genres": [
+      "hard rock",
+      "soundtrack",
+      "rock",
+      "stand-up"
+    ]
+  },
+  {
     "artist": "Whole Lotta Homme (all ages)",
     "venue": "Clock-Out Lounge",
     "city": "Seattle",
@@ -5891,6 +5979,42 @@
       "progressive trance",
       "electronic",
       "tech-trance"
+    ]
+  },
+  {
+    "artist": "THE TRL PARTY: The Ultimate 2000s Throwback Party",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-01-23T22:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/the-trl-party-the-ultimate-2000s-throwback-party-23-jan",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/the-trl-party-the-ultimate-2000s-throwback-party-23-jan",
+    "doors": "22:00",
+    "id": 678,
+    "artists": [
+      "The Ultimate 2000s Throwback Party"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "SCHOOL OF ROCK - Led Zeppelin, Fleetwood Mac & British Invasion",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-01-24T10:30:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-led-zeppelin-fleetwood-mac-british-invasion-24-jan",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/school-of-rock-led-zeppelin-fleetwood-mac-british-invasion-24-jan",
+    "doors": "10:30",
+    "id": 679,
+    "artists": [
+      "SCHOOL OF ROCK",
+      "Fleetwood Mac & British Invasion"
+    ],
+    "genres": [
+      "hard rock",
+      "soundtrack",
+      "rock",
+      "stand-up",
+      "classic rock",
+      "blues"
     ]
   },
   {
@@ -6021,6 +6145,29 @@
       "pop",
       "indie pop",
       "singer-songwriter"
+    ]
+  },
+  {
+    "artist": "Girl of Glass, Azshara, Surfaced",
+    "venue": "The Funhouse",
+    "city": "Seattle",
+    "date": "2027-01-27T18:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/girl-of-glass-some-tours-were-never-enough-act-two-27-jan",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/girl-of-glass-some-tours-were-never-enough-act-two-27-jan",
+    "doors": "18:00",
+    "age": "All ages",
+    "price": "$20.67",
+    "id": 680,
+    "artists": [
+      "Girl of Glass",
+      "Azshara",
+      "Surfaced"
+    ],
+    "genres": [
+      "deathcore",
+      "metalcore",
+      "melodic metalcore",
+      "hardcore"
     ]
   },
   {
@@ -6568,6 +6715,23 @@
     "genres": [
       "country",
       "americana"
+    ]
+  },
+  {
+    "artist": "Blastoyz",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-02-05T22:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/blastoyz-tickets-2005726569161",
+    "eventUrl": "https://www.eventbrite.com/e/blastoyz-tickets-2005726569161",
+    "doors": "22:00",
+    "id": 684,
+    "artists": [
+      "Blastoyz"
+    ],
+    "genres": [
+      "psytrance",
+      "full-on"
     ]
   },
   {
@@ -8302,7 +8466,7 @@
     ]
   },
   {
-    "artist": "Forrest Nolan - Indie Movie Soundtrack Live",
+    "artist": "FORREST NOLAN - Indie Movie Soundtrack Live",
     "venue": "Bottlerocket Social Hall Seattle",
     "city": "Seattle",
     "date": "2027-03-22T20:00:00",
@@ -8311,7 +8475,7 @@
     "doors": "20:00",
     "id": 614,
     "artists": [
-      "Forrest Nolan"
+      "FORREST NOLAN"
     ],
     "genres": [
       "indie pop",

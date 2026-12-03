@@ -1,4 +1,30 @@
 {
+  "Aeonian Sorrow": {
+    "genres": [
+      "gothic doom metal",
+      "doom metal"
+    ],
+    "display": "Aeonian Sorrow",
+    "mbid": "c9fa37ed-f8da-4d1b-a919-b1ed8b79adb9",
+    "links": {
+      "bandcamp": "https://aeoniansorrow.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/6398849",
+      "spotify": "https://open.spotify.com/artist/5MKv3s6qLAASgv80ilSAN0",
+      "deezer": "https://www.deezer.com/artist/13393547",
+      "homepage": "http://www.aeoniansorrow.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Aeonian_Sorrow/3540438810",
+      "instagram": "https://www.instagram.com/aeoniansorrow/",
+      "soundcloud": "https://soundcloud.com/aeoniansorrow",
+      "tidal": "https://tidal.com/artist/42030568",
+      "youtube": "https://www.youtube.com/channel/UC89ZTlVgSThRUkSFpafJdLw",
+      "x": "https://twitter.com/AeonianSorrow",
+      "facebook": "https://www.facebook.com/aeoniansorrowofficial"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      132
+    ]
+  },
   "Ahti": {
     "genres": [
       "folk metal",
@@ -495,6 +521,48 @@
       31
     ]
   },
+  "Blackment": {
+    "genres": [
+      "power metal",
+      "heavy metal",
+      "melodic death metal"
+    ],
+    "display": "Blackment",
+    "mbid": "80cb3a1a-b170-4fb6-9c08-c62f1fdb6404",
+    "links": {
+      "bandcamp": "https://blackment.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/6959509",
+      "spotify": "https://open.spotify.com/artist/72ILPbncAHKDmfJxWYuIaw",
+      "deezer": "https://www.deezer.com/artist/56526152",
+      "metalArchives": "https://www.metal-archives.com/bands/Blackment/3540438457",
+      "x": "https://twitter.com/BlackmentFin",
+      "facebook": "https://www.facebook.com/blackmentofficial",
+      "instagram": "https://www.instagram.com/blackmentfin/",
+      "apple": "https://music.apple.com/fi/artist/1447977037",
+      "tidal": "https://tidal.com/artist/10779677",
+      "youtube": "https://www.youtube.com/channel/UC-f_Pynv3z9Eeryys35Y9dg"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      131
+    ]
+  },
+  "BloodRedNails": {
+    "genres": [
+      "metal",
+      "death metal",
+      "suomi metalli"
+    ],
+    "display": "BloodRedNails",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/6HBtpJA5M4QcZxI0frcOBS"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      131
+    ]
+  },
   "BrainTerror": {
     "genres": [],
     "display": "Brainterror",
@@ -767,6 +835,25 @@
       70
     ]
   },
+  "Despiser": {
+    "genres": [
+      "death metal",
+      "metal",
+      "melodic death metal"
+    ],
+    "display": "Despiser",
+    "mbid": "fe245f99-01ab-4270-81d6-1e37c1ce2858",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5G75DiKSEjJr4KIVozMQ8B",
+      "instagram": "https://www.instagram.com/despiserband/",
+      "youtube": "https://www.youtube.com/@despiser",
+      "facebook": "https://www.facebook.com/Despiser"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      131
+    ]
+  },
   "Devinity": {
     "genres": [
       "electronic"
@@ -803,6 +890,25 @@
     "fetched": "2026-12-03",
     "eventIds": [
       127
+    ]
+  },
+  "Dying Reverie": {
+    "genres": [
+      "melodic death metal",
+      "death metal",
+      "metal"
+    ],
+    "display": "Dying Reverie",
+    "mbid": "ff4a9df4-3cf6-4b71-b224-600737a4e6c9",
+    "links": {
+      "facebook": "https://www.facebook.com/p/Dying-Reverie-61577863677201",
+      "instagram": "https://www.instagram.com/dyingreverieband/",
+      "tiktok": "https://www.tiktok.com/@dying.reverie",
+      "spotify": "https://open.spotify.com/artist/3DqCUe4rBZsgYhHunUDGFh"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      131
     ]
   },
   "Edicti": {
@@ -1041,6 +1147,22 @@
     "fetched": "2026-11-24",
     "eventIds": [
       72
+    ]
+  },
+  "good boys": {
+    "genres": [
+      "hip hop",
+      "rap"
+    ],
+    "display": "Good Boys",
+    "mbid": "4167aaf0-c4ca-4f9f-806e-97f49868f362",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/481237",
+      "spotify": "https://open.spotify.com/artist/79hIs89TAEz3EhIuYAJ4bU"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      130
     ]
   },
   "Grande Mahogany": {
@@ -1595,6 +1717,30 @@
     "fetched": "2026-12-03",
     "eventIds": [
       127
+    ]
+  },
+  "KAUNIS KUOLEMATON": {
+    "genres": [
+      "doom metal"
+    ],
+    "display": "Kaunis Kuolematon",
+    "mbid": "95b6eca9-289f-4993-b788-172627220477",
+    "links": {
+      "bandcamp": "https://kauniskuolematon.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/3797357",
+      "spotify": "https://open.spotify.com/artist/325i7BW7vMnVBl9YWdT6zN",
+      "deezer": "https://www.deezer.com/artist/5545597",
+      "homepage": "http://kauniskuolematon.com/",
+      "metalArchives": "https://www.metal-archives.com/bands/Kaunis_Kuolematon/3540373021",
+      "facebook": "https://www.facebook.com/KaunisKuolematon",
+      "soundcloud": "https://soundcloud.com/kauniskuolematon",
+      "apple": "https://music.apple.com/fi/artist/656097674",
+      "tidal": "https://tidal.com/artist/5436738",
+      "youtube": "https://www.youtube.com/channel/UC1Vhl3RKqAemhbiDfV6z8YA"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      132
     ]
   },
   "keiju": {
@@ -2169,6 +2315,20 @@
       48
     ]
   },
+  "MIKKO PELLINEN": {
+    "genres": [],
+    "display": "Mikko Pellinen",
+    "mbid": "3056c497-a511-4afd-bfc0-205b7da2013e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2946428",
+      "homepage": "http://www.mikkopellinen.com/",
+      "spotify": "https://open.spotify.com/artist/1zkw86Gxdb6GUhGM3MdalA"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      3
+    ]
+  },
   "Miljoonasade": {
     "genres": [
       "suomirock",
@@ -2207,6 +2367,26 @@
     "fetched": "2026-11-21",
     "eventIds": [
       125
+    ]
+  },
+  "Mirella": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Mirella",
+    "mbid": "cf760609-8a36-41ae-89a4-d05792183025",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/5m8QXFAKCuty66pOzy9aPZ",
+      "deezer": "https://www.deezer.com/artist/111257",
+      "instagram": "https://www.instagram.com/mirellavirallinen/",
+      "apple": "https://music.apple.com/fi/artist/128435542",
+      "tidal": "https://tidal.com/artist/10187803",
+      "wikidata": "https://www.wikidata.org/wiki/Q124300953",
+      "wikipedia": "https://en.wikipedia.org/wiki/Mirella_(singer)"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      120
     ]
   },
   "Miseria Ultima": {
@@ -2303,6 +2483,24 @@
     "fetched": "2026-11-19",
     "eventIds": [
       95
+    ]
+  },
+  "Neon 2": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Neon 2",
+    "mbid": "9a8925d4-22e2-4d69-8928-7d5fdce12a0c",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/532491",
+      "homepage": "http://www.neon2.fi/",
+      "wikidata": "https://www.wikidata.org/wiki/Q18032057",
+      "spotify": "https://open.spotify.com/artist/2hKALVwoWfBVYA8bcRBpcN",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Neon_2"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      125
     ]
   },
   "New Age Doom": {
@@ -2510,6 +2708,33 @@
       37
     ]
   },
+  "PARIISIN KEVÄT": {
+    "genres": [
+      "indie",
+      "electronic",
+      "alternative"
+    ],
+    "display": "Pariisin Kevät",
+    "mbid": "94c49e49-ce70-4bba-a36b-79047ccb0f73",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/1984505",
+      "spotify": "https://open.spotify.com/artist/2Bj3YsSKo7O5bj3Ku6z1Ny",
+      "deezer": "https://www.deezer.com/artist/81315",
+      "homepage": "http://www.pariisinkevat.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/pariisin_kevat",
+      "x": "https://twitter.com/pariisinkevat",
+      "facebook": "https://www.facebook.com/pariisinkevat",
+      "songkick": "https://www.songkick.com/artists/785610",
+      "apple": "https://music.apple.com/fi/artist/254888196",
+      "tidal": "https://tidal.com/artist/26616",
+      "wikidata": "https://www.wikidata.org/wiki/Q7137078",
+      "wikipedia": "https://en.wikipedia.org/wiki/Pariisin_Kev%C3%A4t"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      129
+    ]
+  },
   "Pauliina Kokkonen": {
     "genres": [],
     "display": "Pauliina Kokkonen",
@@ -2618,6 +2843,30 @@
     "fetched": "2026-11-24",
     "eventIds": [
       44
+    ]
+  },
+  "Portion Boys": {
+    "genres": [
+      "dance",
+      "rap"
+    ],
+    "display": "Portion Boys",
+    "mbid": "4d7d135f-cf43-4f1e-9f5c-6b31bacd5f31",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/04UpsyroM3wyQYwhYd9mSv",
+      "deezer": "https://www.deezer.com/artist/5673413",
+      "homepage": "https://portionboys.fi/",
+      "facebook": "https://www.facebook.com/portionboys",
+      "instagram": "https://www.instagram.com/portionboysofficial/",
+      "apple": "https://music.apple.com/gb/artist/646300904",
+      "tidal": "https://tidal.com/artist/5848778",
+      "wikidata": "https://www.wikidata.org/wiki/Q44794377",
+      "youtube": "https://www.youtube.com/channel/UC_XFRH7Der1T_vwpEk-wy5w",
+      "wikipedia": "https://en.wikipedia.org/wiki/Portion_Boys"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      126
     ]
   },
   "Progeny of Sun": {
@@ -2796,6 +3045,19 @@
       111
     ]
   },
+  "Ricky Tick Big Band & Julkinen Sana": {
+    "genres": [
+      "jazz",
+      "hip hop"
+    ],
+    "display": "Ricky-Tick Big Band & Julkinen Sana",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-12-04",
+    "eventIds": [
+      127
+    ]
+  },
   "Robin Packalen": {
     "genres": [
       "pop",
@@ -2907,6 +3169,32 @@
       114
     ]
   },
+  "SANNI": {
+    "genres": [
+      "pop",
+      "electronic"
+    ],
+    "display": "Sanni",
+    "mbid": "06c77409-da80-4bac-a4d1-0c402300a32e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/3319785",
+      "spotify": "https://open.spotify.com/artist/7meg3neLTT2WR1LDjL8jze",
+      "deezer": "https://www.deezer.com/artist/1532852",
+      "rateYourMusic": "https://rateyourmusic.com/artist/sanni",
+      "x": "https://twitter.com/sannivirallinen",
+      "facebook": "https://www.facebook.com/sannivirallinen",
+      "instagram": "https://www.instagram.com/sannivirallinen/",
+      "tidal": "https://tidal.com/artist/29122350",
+      "wikidata": "https://www.wikidata.org/wiki/Q10577548",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Sanni_(laulaja)",
+      "youtube": "https://www.youtube.com/channel/UCRzwqGCGiDc2H6XwgPNZq9g"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      118,
+      119
+    ]
+  },
   "SARA": {
     "genres": [
       "alternative rock",
@@ -3005,6 +3293,26 @@
     "fetched": "2026-11-20",
     "eventIds": [
       85
+    ]
+  },
+  "SKOR": {
+    "genres": [
+      "rap",
+      "psycho rap",
+      "underground rap"
+    ],
+    "display": "Skor",
+    "mbid": "8e5f11cf-1a61-4718-9a06-b65145ee47ff",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2443961",
+      "homepage": "http://skor.pl/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/skor-2",
+      "facebook": "https://www.facebook.com/eskaoer",
+      "instagram": "https://www.instagram.com/skorsumastyli/"
+    },
+    "fetched": "2026-12-04",
+    "eventIds": [
+      124
     ]
   },
   "SNIPE DRIVE": {

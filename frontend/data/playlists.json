@@ -35,6 +35,12 @@
     "hash": "6782a35d447de6dee6806b464a3ab131f0b5393a",
     "tracks": 9
   },
+  "https://glivelab.fi/events/silmien-takana-herra-ylppo-omaehtoisuus-6aa90482b7a25a2b008f62cc/": {
+    "id": "0woWzc4KHKaNeHbzNWVg15",
+    "url": "https://open.spotify.com/playlist/0woWzc4KHKaNeHbzNWVg15",
+    "hash": "4530ef6b1f437c731e9f549118a879a4f3b07ea0",
+    "tracks": 13
+  },
   "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/": {
     "id": "4apnDbWLyS2CSxxEAUSRWS",
     "url": "https://open.spotify.com/playlist/4apnDbWLyS2CSxxEAUSRWS",
@@ -70,6 +76,12 @@
     "url": "https://open.spotify.com/playlist/1yH20hjU22xBycIoWx5Y5C",
     "hash": "91e222420fed9034564ebabf462d0c09359c6eb4",
     "tracks": 8
+  },
+  "https://kauppa.krapinpaja.fi/product/jonna-tervomaa-k2027": {
+    "id": "54SNR0qxDyoxJPuoFaTKFx",
+    "url": "https://open.spotify.com/playlist/54SNR0qxDyoxJPuoFaTKFx",
+    "hash": "2d3d0ede52b27c5dd9e3d669d4da22f87aba0d26",
+    "tracks": 9
   },
   "https://kauppa.krapinpaja.fi/product/kotiteollisuus-s2026": {
     "id": "3a7qlEnIwWeYkuGt0zykqA",
@@ -172,6 +184,12 @@
     "url": "https://open.spotify.com/playlist/1YNveFlVjlyE0S7PtJ1iJb",
     "hash": "a0530cbe8f04ee3b08939dc63719582bfcff1697",
     "tracks": 18
+  },
+  "https://kulttuuritalo.lippu.fi/event/WHITECHAPEL-Burn-Forever-Tour-K-18/167396/406714/details": {
+    "id": "7LAcQuPikwOlZojC1w6Gdl",
+    "url": "https://open.spotify.com/playlist/7LAcQuPikwOlZojC1w6Gdl",
+    "hash": "c37315a62412ec52a0d339b0ed58e51987297098",
+    "tracks": 15
   },
   "https://tapahtumat.hel.fi/fi/events/helsinki:agq2zhxoya": {
     "id": "0CGxmeRvoiOVLekI4THbHV",
@@ -281,6 +299,12 @@
     "hash": "f9982e04936ad68ccf9439a8f5d202b5daefff62",
     "tracks": 15
   },
+  "https://tavastiaklubi.fi/events/2027-02-05/saila-lempi-elo-krampus-vie/122989/": {
+    "id": "539RfbBAsuCkEH9fICi2TJ",
+    "url": "https://open.spotify.com/playlist/539RfbBAsuCkEH9fICi2TJ",
+    "hash": "d063ea1288226ac6121e34a4a31a80710cb631f6",
+    "tracks": 20
+  },
   "https://tavastiaklubi.fi/events/2027-02-12/signs-of-the-swarm-usa/120715/": {
     "id": "55kXCD64TNgnPt3ql5SJOW",
     "url": "https://open.spotify.com/playlist/55kXCD64TNgnPt3ql5SJOW",
@@ -304,6 +328,24 @@
     "url": "https://open.spotify.com/playlist/5YzXnDu5NfP90lh6VGhcqf",
     "hash": "d7a54477ec41160802fa7e7e02e5c6d83701f610",
     "tracks": 12
+  },
+  "https://tavastiaklubi.fi/events/2027-02-26/huora-lahiobotox/121056/": {
+    "id": "6uSfxef5ICNC990lgMs1kA",
+    "url": "https://open.spotify.com/playlist/6uSfxef5ICNC990lgMs1kA",
+    "hash": "040a465202addf652e4e24b74b09cac3db938454",
+    "tracks": 32
+  },
+  "https://tavastiaklubi.fi/events/2027-02-27/huora-lahiobotox/121492/": {
+    "id": "2bgUr1duBcP5CKcFLGcsR6",
+    "url": "https://open.spotify.com/playlist/2bgUr1duBcP5CKcFLGcsR6",
+    "hash": "2310abbcb5a2d4fd28dd8522c27403668a2e2ef4",
+    "tracks": 32
+  },
+  "https://tavastiaklubi.fi/events/2027-03-03/sunnan-swe/121312/": {
+    "id": "538gslNDDkF0Ib6EFmZrxU",
+    "url": "https://open.spotify.com/playlist/538gslNDDkF0Ib6EFmZrxU",
+    "hash": "2c61be9c263b5dff1b1631c053fe70fa287aef49",
+    "tracks": 9
   },
   "https://www.dubrovnik.fi/keikat/maustetytot/": {
     "id": "1fPJM2YAhKV2uApk1KwiD4",
@@ -356,8 +398,8 @@
   "https://www.lippu.fi/artist/tulisuudelma/": {
     "id": "4FLKyiF8J6bWLNnIbOR6FW",
     "url": "https://open.spotify.com/playlist/4FLKyiF8J6bWLNnIbOR6FW",
-    "hash": "384b00350a49130970893645ed5a2c60c3f3778c",
-    "tracks": 14
+    "hash": "20f91f5e13f6e300620f68fc21f959bc15608f78",
+    "tracks": 11
   },
   "https://www.lippu.fi/artist/vermilia/vermilia-noiduin-4274188/": {
     "id": "6pS4Sm1WJnJjOwIIDzfoNO",
@@ -437,6 +479,12 @@
     "hash": "904b3b429db0537a84167af162297107dd6f21eb",
     "tracks": 24
   },
+  "https://www.lippu.fi/event/pussy-riot-riot-days-kulttuuritehdas-korjaamo-22212356/?affiliate=ADV&language=fi": {
+    "id": "2JYltTbErJF10t3FxYTzHV",
+    "url": "https://open.spotify.com/playlist/2JYltTbErJF10t3FxYTzHV",
+    "hash": "31f600fb08664c3073a91580bea60815a6024e16",
+    "tracks": 5
+  },
   "https://www.lippu.fi/event/rokki-raikaa-pikkujoulut-rokki-raikaa-kaupungin-suurimmat-rokit-myyrmaki-halli-21726282/": {
     "id": "3RwRJKvSR9XjhmBp3N5VVY",
     "url": "https://open.spotify.com/playlist/3RwRJKvSR9XjhmBp3N5VVY",
@@ -460,6 +508,12 @@
     "url": "https://open.spotify.com/playlist/0pbQRQpJcWgPo27fAeKcKE",
     "hash": "e415d7d79af2943cb2116eba928dfa6ad8c6ba43",
     "tracks": 28
+  },
+  "https://www.netticket.fi/classic-rock-show-next-chapter": {
+    "id": "0EwaMJVydPRHitP7dse5GI",
+    "url": "https://open.spotify.com/playlist/0EwaMJVydPRHitP7dse5GI",
+    "hash": "8f11307cfc593d393ff920948a292db6e5efa4e5",
+    "tracks": 25
   },
   "https://www.rocks.fi/tapahtumat/allt-swe-avralize-ger-bite-down-swe/": {
     "id": "5ANJ2V3geoNup9ZT4duUj1",
@@ -548,7 +602,7 @@
   "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348": {
     "id": "7BcmvNlETp5GhsDQ82oXU6",
     "url": "https://open.spotify.com/playlist/7BcmvNlETp5GhsDQ82oXU6",
-    "hash": "267d4421cf15529b13dc41238f6832e7b75bcb2e",
+    "hash": "5703a8caf576bf6ad27eaa35e8ef350194af7321",
     "tracks": 43
   },
   "https://www.tiketti.fi/hif-2026-pre-club-on-the-rocks-helsinki-lippuja/120878": {
@@ -704,7 +758,7 @@
   "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140": {
     "id": "0tPdnnJI2SqQYK3HnaduJP",
     "url": "https://open.spotify.com/playlist/0tPdnnJI2SqQYK3HnaduJP",
-    "hash": "f8040226ed110242e012035abc3872edf51c24e1",
+    "hash": "7980517c1abe70ba72c7fa14ac905112ce2dac99",
     "tracks": 8
   },
   "https://www.tiketti.fi/wyatt-e-be-five-the-hierophant-uk-w-radien-bar-loose-lippuja/121030": {

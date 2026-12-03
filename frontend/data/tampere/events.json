@@ -3065,6 +3065,29 @@
     ]
   },
   {
+    "artist": "Kaunis Kuolematon, The Man Eating Tree",
+    "venue": "Tullikamarin Klubi",
+    "city": "Tampere",
+    "date": "2027-03-05T20:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/kaunis-kuolematon-the-man-eating-tree-05-03-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/kaunis-kuolematon-the-man-eating-tree-05-03-2027/",
+    "doors": "20:00",
+    "price": "alk. 22,50€, ovelta 25€",
+    "age": "K-18",
+    "room": "Klubi",
+    "id": 286,
+    "artists": [
+      "Kaunis Kuolematon",
+      "The Man Eating Tree"
+    ],
+    "genres": [
+      "doom metal",
+      "gothic metal",
+      "atmospheric metal",
+      "progressive metal"
+    ]
+  },
+  {
     "artist": "Stig + SVN-kollektiivi",
     "venue": "G Livelab Tampere",
     "city": "Tampere",
