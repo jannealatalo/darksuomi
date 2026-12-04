@@ -1117,6 +1117,55 @@
       ]
     },
     {
+      "key": "vauhtiajot",
+      "name": "Seinäjoen Vauhtiajot",
+      "city": "Seinäjoki",
+      "place": "Kirkkokatu, city centre",
+      "days": [
+        "2027-07-22",
+        "2027-07-23",
+        "2027-07-24"
+      ],
+      "acts": [
+        "Apulanta",
+        "Tehosekoitin",
+        "Juha Tapio",
+        "Erika Vikman",
+        "Klamydia",
+        "KAJ",
+        "Maija Vilkkumaa",
+        "Popeda",
+        "Mikael Gabriel",
+        "Michael Monroe",
+        "Pete Parkkonen",
+        "Kotiteollisuus",
+        "Pikku G",
+        "Dingo",
+        "Jaakko Kulta",
+        "Uniklubi",
+        "Olli Halonen",
+        "Pasi & Anssi",
+        "Raptori",
+        "Günther",
+        "Rednex",
+        "Basic Element",
+        "Pandora",
+        "Akcent",
+        "Solid Base",
+        "Waldos People",
+        "DJ Oku Luukkainen",
+        "Chorale"
+      ],
+      "byDay": null,
+      "site": "https://www.vauhtiajot.fi/",
+      "tickets": "https://www.tiketti.fi/vauhtiajot-2027-kirkkokadun-festivaalialue-seinajoki-lippuja/119544",
+      "instagram": "vauhtiajot",
+      "facebook": "https://www.facebook.com/Vauhtiajot",
+      "note": "Finland's biggest city festival, in its 24th year. K-18.",
+      "lineupChanged": "2026-12-04",
+      "past": false
+    },
+    {
       "key": "tammerfest",
       "name": "Tammerfest",
       "city": "Tampere",
@@ -2089,6 +2138,46 @@
       "lineupChanged": "2026-12-01",
       "past": false,
       "artists": []
+    },
+    {
+      "key": "tapiola",
+      "name": "Tapiola Festivaali",
+      "city": "Espoo",
+      "place": "GolfStar Range, Leppävaara",
+      "days": [
+        "2027-08-20",
+        "2027-08-21"
+      ],
+      "acts": [
+        "Apulanta",
+        "Haloo Helsinki",
+        "Kaija Koo",
+        "Tehosekoitin",
+        "Juha Tapio",
+        "Vesterinen Yhtyeineen",
+        "SANNI",
+        "Pete Parkkonen",
+        "Dingo",
+        "Sara Siipola",
+        "Senya",
+        "Neon 2",
+        "Leavings Orkesteri Solistinaan Timo Rautiainen",
+        "Windows95Man",
+        "Günther",
+        "Basic Element",
+        "ItaloBrothers",
+        "E-Rotic",
+        "Akcent",
+        "Rednex"
+      ],
+      "byDay": null,
+      "site": "https://www.tapiolafestivaali.fi/",
+      "tickets": "https://www.tiketti.fi/tapiola-festivaali-2027-golfstar-leppavaara-espoo-lippuja/120100",
+      "instagram": "tapiolafestivaali",
+      "facebook": "https://www.facebook.com/TapiolaFestivaali",
+      "note": "Two days at GolfStar in Leppävaara, with a retro stage. K-18.",
+      "lineupChanged": "2026-12-04",
+      "past": false
     }
   ]
 }
