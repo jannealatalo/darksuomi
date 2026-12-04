@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/turku", "daily", 0.9),
     page("/bands", "weekly", 0.6),
     page("/festivals", "daily", 0.6),
+    page("/map", "daily", 0.6),
     page("/releases", "daily", 0.5),
     page("/past", "daily", 0.5),
     page("/standup", "daily", 0.4),

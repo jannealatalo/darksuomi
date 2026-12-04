@@ -284,6 +284,9 @@ export default function GigCalendar({
                 <Link href="/festivals" className={NAV_BUTTON} title="Festivals across Finland and their line-ups">
                   Festivals
                 </Link>
+                <Link href="/map" className={NAV_BUTTON} title="Venues on a map, with today's gigs">
+                  Gig map
+                </Link>
                 <Link href="/releases" className={NAV_BUTTON} title="New and upcoming albums and EPs">
                   Release Radar
                 </Link>

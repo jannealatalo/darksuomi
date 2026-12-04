@@ -1,0 +1,262 @@
+{
+  "aitoo": {
+    "lat": 61.33906,
+    "lon": 24.49187,
+    "query": "Aitoo, Pälkäne, Finland",
+    "display": "Aitoo, Pälkäne, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 36720, Suomi / Finland"
+  },
+  "ankea": {
+    "lat": 61.51635,
+    "lon": 23.67025,
+    "query": "Enqvistinkatu, Tampere, Finland",
+    "display": "Enqvistinkatu, Lielahti, Luoteinen suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33400, Suomi / Finland"
+  },
+  "balticmetalstorm": {
+    "lat": 60.43506,
+    "lon": 22.2274,
+    "query": "Linnanpuisto, Turku, Finland",
+    "display": "Linnanpuisto, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, Suomi / Finland"
+  },
+  "blockfest": {
+    "lat": 61.49267,
+    "lon": 23.76606,
+    "query": "Ratina, Tampere, Finland",
+    "display": "Tampereen stadion, 1, Ratinan rantatie, Ratinanranta, Ratina, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
+  },
+  "darkriver": {
+    "lat": 60.50714,
+    "lon": 26.88839,
+    "query": "Kyminlinna, Kotka, Finland",
+    "display": "Kyminlinna, Valtatie 7, Kyminlinna, Kyminkartano, Kotka, Kotkan–Haminan seutukunta, Kymenlaakso, Manner-Suomi, 48230, Suomi / Finland"
+  },
+  "dbtl": {
+    "lat": 60.45226,
+    "lon": 22.27661,
+    "query": "Tuomiokirkkotori, Turku, Finland",
+    "display": "Tuomiokirkkotori, Yliopistonmäki, I, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20500, Suomi / Finland"
+  },
+  "flow": {
+    "lat": 60.18637,
+    "lon": 24.97165,
+    "query": "Suvilahti, Helsinki, Finland",
+    "display": "Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00580, Suomi / Finland"
+  },
+  "harshways": {
+    "lat": 60.45172,
+    "lon": 22.26685,
+    "query": "Kauppatori, Turku, Finland",
+    "display": "Kauppatori, Aninkaistenmäki, VI, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland",
+    "approximate": false
+  },
+  "hellsinki": {
+    "lat": 60.18923,
+    "lon": 24.92238,
+    "query": "Nordis, Helsinki, Finland",
+    "display": "Helsingin jäähalli, 11-13, Nordenskiöldinkatu, Laakso, Läntinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00250, Suomi / Finland"
+  },
+  "humppa": {
+    "lat": 61.06486,
+    "lon": 28.18295,
+    "query": "Lappeenrannan linnoitus, Lappeenranta, Finland",
+    "display": "Lappeenrannan taidemuseo, 8-10, Kristiinankatu, Rapasaari, Linnoitus, Lappeenranta, Lappeenrannan seutukunta, Etelä-Karjala, Manner-Suomi, 53900, Suomi / Finland"
+  },
+  "ilosaarirock": {
+    "lat": 62.59618,
+    "lon": 29.736,
+    "query": "Laulurinne, Joensuu, Finland",
+    "display": "Laulurinne, 3, Linnunlahdentie, Mehtimäki, Linnunlahti, Joensuun kantakaupunki, Joensuu, Joensuun seutukunta, Pohjois-Karjala, Manner-Suomi, 80110, Suomi / Finland"
+  },
+  "iltaetelapuistossa": {
+    "lat": 61.49028,
+    "lon": 23.75283,
+    "query": "Eteläpuisto, Tampere, Finland",
+    "display": "Eteläpuisto, Kaakinmaa, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, Suomi / Finland"
+  },
+  "johnsmith": {
+    "lat": 62.44846,
+    "lon": 25.84537,
+    "query": "Peurunka, Laukaa, Finland",
+    "display": "Peurunka, Laukaa, Jyväskylän seutukunta, Keski-Suomi, Manner-Suomi, 41360, Suomi / Finland"
+  },
+  "jytakesa": {
+    "lat": 60.18637,
+    "lon": 24.97165,
+    "query": "Suvilahti, Helsinki, Finland",
+    "display": "Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00580, Suomi / Finland"
+  },
+  "kaaos": {
+    "lat": 63.09137,
+    "lon": 21.5691,
+    "query": "Vaskiluoto, Vaasa, Finland",
+    "display": "Vaskiluoto, Vaasa, Vaasan seutukunta, Österbotten, Manner-Suomi, 65170, Suomi / Finland"
+  },
+  "kadotus": {
+    "lat": 62.23927,
+    "lon": 25.75462,
+    "query": "Tanssisali Lutakko, Jyväskylä, Finland",
+    "display": "Tanssisali Lutakko, 3, Lutakonaukio, Jyväskylän satama, Lutakko, Kantakaupunki, Jyväskylä, Jyväskylän seutukunta, Keski-Suomi, Manner-Suomi, 40100, Suomi / Finland"
+  },
+  "kaivopuistoblues": {
+    "lat": 60.15646,
+    "lon": 24.95526,
+    "query": "Kaivopuisto park, Helsinki, Finland",
+    "display": "Kaivopuisto, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, Suomi / Finland"
+  },
+  "karjurock": {
+    "lat": 60.64932,
+    "lon": 21.53912,
+    "query": "Nopperla, Uusikaupunki, Finland",
+    "display": "Nopperla, Lokalahti, Uusikaupunki, Vakka-Suomen seutukunta, Varsinais-Suomi, Manner-Suomi, Suomi / Finland",
+    "approximate": false
+  },
+  "kesamosso": {
+    "lat": 60.98207,
+    "lon": 25.6575,
+    "query": "Hämeenkatu 16, Lahti, Finland",
+    "display": "Viet Bao, 16, Hämeenkatu, Keski-Lahti, Lahti, Lahden seutukunta, Päijät-Häme, Manner-Suomi, 15110, Suomi / Finland",
+    "approximate": false
+  },
+  "kuopiorock": {
+    "lat": 62.88644,
+    "lon": 27.69417,
+    "query": "Väinölänniemi, Kuopio, Finland",
+    "display": "Väinölänniemi, Kuopio, Kuopion seutukunta, Pohjois-Savo, Manner-Suomi, 70100, Suomi / Finland"
+  },
+  "madnessanddeath": {
+    "lat": 62.8508,
+    "lon": 27.62786,
+    "query": "Sawohouse, Kuopio, Finland",
+    "display": "Boutique Hotel Sawohouse, 1, Tarhakuja, Levänen, Kuopio, Kuopion seutukunta, Pohjois-Savo, Manner-Suomi, 70780, Suomi / Finland"
+  },
+  "mellakka": {
+    "lat": 61.0017,
+    "lon": 24.45988,
+    "query": "Linnanpuisto, Hämeenlinna, Finland",
+    "display": "Linnanpuisto, Keskusta, Hämeenlinna, Hämeenlinnan seutukunta, Kanta-Häme, Manner-Suomi, Suomi / Finland"
+  },
+  "metallivuori": {
+    "lat": 60.42228,
+    "lon": 22.2528,
+    "query": "Uittamon kansanpuisto, Turku, Finland",
+    "display": "Uittamon kansanpuisto, Uittamo, Skanssi-Uittamo, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, Suomi / Finland"
+  },
+  "nummirock": {
+    "lat": 62.2899,
+    "lon": 22.44285,
+    "query": "Nummijärvi, Kauhajoki, Finland",
+    "display": "Nummijärvi, Kauhajoki, Suupohjan seutukunta, Etelä-Pohjanmaa, Manner-Suomi, 61910, Suomi / Finland"
+  },
+  "pieksfest": {
+    "lat": 62.30161,
+    "lon": 27.16348,
+    "query": "Pieksämäki, Finland",
+    "display": "Pieksämäki, Pieksämäen seutukunta, Etelä-Savo, Manner-Suomi, Suomi / Finland",
+    "approximate": true
+  },
+  "pirtinvirta": {
+    "lat": 62.31253,
+    "lon": 27.8845,
+    "query": "Itsenäisyydenpuisto, Varkaus, Finland",
+    "display": "Itsenäisyydenpuisto, Päiviönsaari, Varkaus, Varkauden seutukunta, Pohjois-Savo, Manner-Suomi, Suomi / Finland"
+  },
+  "porijazz": {
+    "lat": 61.49493,
+    "lon": 21.78505,
+    "query": "Kirjurinluoto, Pori, Finland",
+    "display": "Kirjurinluoto, Pori, Porin seutukunta, Satakunta, Manner-Suomi, Suomi / Finland",
+    "approximate": true
+  },
+  "provinssi": {
+    "lat": 62.75975,
+    "lon": 22.84295,
+    "query": "Törnävä, Seinäjoki, Finland",
+    "display": "Törnävä, Östermyran suuralue, Seinäjoki, Seinäjoen seutukunta, Etelä-Pohjanmaa, Manner-Suomi, 60200, Suomi / Finland",
+    "approximate": true
+  },
+  "puska": {
+    "lat": 60.25211,
+    "lon": 25.04373,
+    "query": "Malmin lentokenttä, Helsinki, Finland",
+    "display": "Malmin lentokenttä, Malmi, Koillinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, Suomi / Finland",
+    "approximate": true
+  },
+  "qstock": {
+    "lat": 65.02158,
+    "lon": 25.45886,
+    "query": "Kuusisaari, Oulu, Finland",
+    "display": "Kuusisaari, Tuira, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, Suomi / Finland"
+  },
+  "ruisrock": {
+    "lat": 60.42562,
+    "lon": 22.13086,
+    "query": "Ruissalo, Turku, Finland",
+    "display": "Ruissalo, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, Suomi / Finland"
+  },
+  "ruossirock": {
+    "lat": 61.98553,
+    "lon": 24.07122,
+    "query": "Vinhan kirjakauppa, Ruovesi, Finland",
+    "display": "Vinhan Kirjakauppa, 15, Ruovedentie, Sointula, Mato-Oja, Ruovesi, Ylä-Pirkanmaan seutukunta, Pirkanmaa, Manner-Suomi, 34600, Suomi / Finland"
+  },
+  "saimaapunk": {
+    "lat": 61.06486,
+    "lon": 28.18295,
+    "query": "Lappeenrannan linnoitus, Lappeenranta, Finland",
+    "display": "Lappeenrannan taidemuseo, 8-10, Kristiinankatu, Rapasaari, Linnoitus, Lappeenranta, Lappeenrannan seutukunta, Etelä-Karjala, Manner-Suomi, 53900, Suomi / Finland"
+  },
+  "sonicrites": {
+    "lat": 60.19527,
+    "lon": 24.94966,
+    "query": "Ääniwalli, Helsinki, Finland",
+    "display": "Ääniwalli, 13 B, Pälkäneentie, Konepaja, Vallilan teollisuusalue, Vallila, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00510, Suomi / Finland"
+  },
+  "steelfest": {
+    "lat": 60.63213,
+    "lon": 24.86602,
+    "query": "Villatehdas, Hyvinkää, Finland",
+    "display": "Villatehdas, Torikatu, Tehdas, Hyvinkää, Helsingin seutukunta, Uusimaa, Manner-Suomi, 05800, Suomi / Finland"
+  },
+  "tammerfest": {
+    "lat": 61.49267,
+    "lon": 23.76606,
+    "query": "Ratina, Tampere, Finland",
+    "display": "Tampereen stadion, 1, Ratinan rantatie, Ratinanranta, Ratina, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland",
+    "approximate": false
+  },
+  "tapiola": {
+    "lat": 60.21825,
+    "lon": 24.80003,
+    "query": "Säterinpuistontie 1, Espoo, Finland",
+    "display": "Golf Park Leppävaara, 1, Säterinpuistontie, Leppäviita, Etelä-Leppävaara, Leppävaara, Suur-Leppävaara, Espoo, Helsingin seutukunta, Uusimaa, Manner-Suomi, 02600, Suomi / Finland"
+  },
+  "teurastamo": {
+    "lat": 60.19033,
+    "lon": 24.97156,
+    "query": "Teurastamo, Helsinki, Finland",
+    "display": "Teurastamo, Hermanninmäki, Hermanni, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, Suomi / Finland"
+  },
+  "turkusaatanalle": {
+    "lat": 60.45036,
+    "lon": 22.25846,
+    "query": "Fuusio, Turku, Finland",
+    "display": "Fuusio, 8a, Humalistonkatu, Puolalanmäki, VII, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland"
+  },
+  "tuska": {
+    "lat": 60.18637,
+    "lon": 24.97165,
+    "query": "Suvilahti, Helsinki, Finland",
+    "display": "Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00580, Suomi / Finland"
+  },
+  "vauhtiajot": {
+    "lat": 62.78506,
+    "lon": 22.83107,
+    "query": "Kirkkokatu, Seinäjoki, Finland",
+    "display": "Kirkkokatu, Uppa, Kantakaupunki, Seinäjoki, Seinäjoen seutukunta, Etelä-Pohjanmaa, Manner-Suomi, 60220, Suomi / Finland"
+  },
+  "wanaja": {
+    "lat": 61.0017,
+    "lon": 24.45988,
+    "query": "Linnanpuisto, Hämeenlinna, Finland",
+    "display": "Linnanpuisto, Keskusta, Hämeenlinna, Hämeenlinnan seutukunta, Kanta-Häme, Manner-Suomi, Suomi / Finland"
+  }
+}

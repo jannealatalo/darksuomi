@@ -1,0 +1,168 @@
+/* Venue markers: grey with no gigs on the day shown, green with them (the number is how many). */
+.gig-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  border: 2px solid #4b5563;
+  background: #1f2937;
+  color: #e5e7eb;
+  font: 700 12px/1 system-ui, sans-serif;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+.gig-marker.is-live {
+  border-color: #86efac;
+  background: #15803d;
+  color: #fff;
+}
+.gig-marker:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+/* Popups in the site's dark palette. */
+.gig-popup-frame .maplibregl-popup-content {
+  max-width: 300px;
+  padding: 12px 14px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: #111827;
+  color: #d1d5db;
+  font-size: 13px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+.gig-popup-frame .maplibregl-popup-close-button {
+  color: #9ca3af;
+  font-size: 18px;
+  padding: 0 6px;
+}
+.gig-popup-frame .maplibregl-popup-tip {
+  border-top-color: #111827;
+  border-bottom-color: #111827;
+}
+.gig-popup-venue {
+  margin: 0 0 2px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #f9a8d4;
+}
+.gig-popup-venue a {
+  color: inherit;
+  text-decoration: underline;
+}
+.gig-popup-day {
+  margin: 0 0 6px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+.gig-popup-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.gig-popup-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  padding: 5px 0;
+  border-top: 1px dashed #374151;
+}
+.gig-popup-time {
+  min-width: 3.2em;
+  font-variant-numeric: tabular-nums;
+  color: #fde68a;
+}
+.gig-popup-artist {
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+}
+.gig-popup-artist:hover {
+  text-decoration: underline;
+}
+.gig-popup-meta {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+/* The next gig of a venue with none on the day picked. */
+.gig-popup-next {
+  margin: 6px 0 2px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+/* Festival markers: a gold star, brighter on the festival's days. */
+.fest-marker {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  border: 2px solid #92400e;
+  background: #fbbf24;
+  color: #1f2937;
+  font: 700 15px/1 system-ui, sans-serif;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+.fest-marker.is-on {
+  background: #f59e0b;
+  box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.45), 0 1px 4px rgba(0, 0, 0, 0.4);
+}
+.gig-marker.is-hidden,
+.fest-marker.is-hidden {
+  display: none;
+}
+
+/* A spot with several venues or festivals: a bigger marker with the count. */
+.gig-marker.is-cluster,
+.fest-marker.is-cluster {
+  width: 34px;
+  height: 34px;
+  border-width: 3px;
+  font-size: 13px;
+}
+
+/* Between the items of a shared spot's popup, and a scrolling popup when there are many. */
+.gig-popup-divider {
+  margin: 10px 0;
+  border: 0;
+  border-top: 1px solid #4b5563;
+}
+/* The popup fits inside the map (which is at least 420px tall), and scrolls when it is longer. */
+.gig-popup-frame .maplibregl-popup-content {
+  max-height: 280px;
+  overflow-y: auto;
+}
+.fest-marker:focus-visible {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+/* Festival popups: the line-up scrolls when it is long. */
+.gig-popup-festival .gig-popup-acts {
+  margin: 0 0 6px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #d1d5db;
+}
+.gig-popup-on {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fde68a;
+}
+.gig-popup-links {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+.gig-popup-links a {
+  color: #f9a8d4;
+  text-decoration: underline;
+}

@@ -1,0 +1,398 @@
+{
+  "45 Special": {
+    "lat": 65.01156,
+    "lon": 25.46494,
+    "query": "Saaristonkatu 4, 90100 Oulu, Finland",
+    "display": "Scandic Oulu City, 4, Saaristonkatu, Ydinkeskusta, I Pokkinen, Keskusta, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90100, Suomi / Finland"
+  },
+  "Alanya Bar": {
+    "lat": 61.5005,
+    "lon": 23.75493,
+    "query": "Alanya Bar, Tampere, Finland",
+    "display": "Bar Alanya, 26, Satakunnankatu, Tammerkoski, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33210, Suomi / Finland"
+  },
+  "Allas Live": {
+    "lat": 60.16698,
+    "lon": 24.95747,
+    "query": "Katajanokanlaituri 2a, 00160 Helsinki, Finland",
+    "display": "Allas Pool, 2a, Katajanokanlaituri, Katajanokka, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00160, Suomi / Finland"
+  },
+  "Apollo Live Club": {
+    "lat": 60.16874,
+    "lon": 24.93891,
+    "query": "Mannerheimintie 16, 00100 Helsinki, Finland",
+    "display": "Apollo Live Club, 16, Mannerheimintie, Keskusta, Kluuvi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  "Apollo Turku": {
+    "lat": 60.45021,
+    "lon": 22.2593,
+    "query": "Humalistonkatu 6, 20100 Turku, Finland",
+    "display": "6, Humalistonkatu, Puolalanmäki, VII, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland"
+  },
+  "Bar Kotelo": {
+    "lat": 61.49532,
+    "lon": 23.80651,
+    "query": "Sammonkatu 50, 33540 Tampere, Finland",
+    "display": "Kotelo, 50, Sammonkatu, Kalevanrinne, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33540, Suomi / Finland"
+  },
+  "Bar Loose": {
+    "lat": 60.1669,
+    "lon": 24.93708,
+    "query": "Annankatu 21, 00100 Helsinki, Finland",
+    "display": "Softtrend, 21, Annankatu, Kamppi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  "Dubrovnik": {
+    "lat": 60.16703,
+    "lon": 24.93425,
+    "query": "Eerikinkatu 11, 00100 Helsinki, Finland",
+    "display": "11, Eerikinkatu, Kamppi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  "Dynamo": {
+    "lat": 60.45083,
+    "lon": 22.27105,
+    "query": "Linnankatu 7, 20100 Turku, Finland",
+    "display": "Dynamo, 7, Linnankatu, Aninkaistenmäki, VI, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland"
+  },
+  "Espoon kulttuurikeskus": {
+    "lat": 60.17756,
+    "lon": 24.80449,
+    "query": "Kulttuuriaukio 2, 02100 Espoo, Finland",
+    "display": "Tapiolan kirjasto, 2, Kulttuuriaukio, Tapiolan keskus, Tapiola, Suur-Tapiola, Espoo, Helsingin seutukunta, Uusimaa, Manner-Suomi, 02100, Suomi / Finland"
+  },
+  "Eteläpuisto (Ilta Eteläpuistossa)": {
+    "lat": 61.49028,
+    "lon": 23.75283,
+    "query": "Eteläpuisto, Tampere, Finland",
+    "display": "Eteläpuisto, Kaakinmaa, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, Suomi / Finland"
+  },
+  "F54": {
+    "lat": null,
+    "lon": null,
+    "query": "F54, Tampere, Finland",
+    "display": null
+  },
+  "Fuusio": {
+    "lat": 60.45064,
+    "lon": 22.25883,
+    "query": "Humalistonkatu 8a, 20100 Turku, Finland",
+    "display": "Kulta Viljaset, 8a, Humalistonkatu, Puolalanmäki, VII, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland"
+  },
+  "Fuusio/ Level 2": {
+    "lat": 60.45064,
+    "lon": 22.25883,
+    "query": "Humalistonkatu 8a, 20100 Turku, Finland",
+    "display": "Kulta Viljaset, 8a, Humalistonkatu, Puolalanmäki, VII, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland"
+  },
+  "G Livelab": {
+    "lat": 60.16382,
+    "lon": 24.94483,
+    "query": "Yrjönkatu 3, 00120 Helsinki, Finland",
+    "display": "3, Yrjönkatu, Kaartinkaupunki, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00120, Suomi / Finland"
+  },
+  "G Livelab Tampere": {
+    "lat": 61.49938,
+    "lon": 23.76226,
+    "query": "Puutarhakatu 1, 33100 Tampere, Finland",
+    "display": "G Livelab, 1, Puutarhakatu, Tammerkoski, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
+  },
+  "Gatorade Center": {
+    "lat": 60.45621,
+    "lon": 22.18684,
+    "query": "Artukaistentie 8, 20210 Turku, Finland",
+    "display": "Turkuhalli, 8, Artukaistentie, Artukainen, Pansio-Jyrkkälä, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20210, Suomi / Finland"
+  },
+  "GolfStar Range (Tapiola Festivaali)": {
+    "lat": 60.21825,
+    "lon": 24.80003,
+    "query": "Säterinpuistontie 1, 02600 Espoo, Finland",
+    "display": "Golf Park Leppävaara, 1, Säterinpuistontie, Leppäviita, Etelä-Leppävaara, Leppävaara, Suur-Leppävaara, Espoo, Helsingin seutukunta, Uusimaa, Manner-Suomi, 02600, Suomi / Finland"
+  },
+  "Hakametsän jäähallin piha-alue (Rokki Raikaa)": {
+    "lat": 61.49585,
+    "lon": 23.82424,
+    "query": "Hakametsän jäähalli, Tampere, Finland",
+    "display": "Tampereen jäähalli, 2, Keltinkatu, Kissanmaa, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33540, Suomi / Finland"
+  },
+  "Helsingin Jäähalli": {
+    "lat": 60.18923,
+    "lon": 24.92238,
+    "query": "Nordenskiöldinkatu 11-13, 00250 Helsinki, Finland",
+    "display": "Helsingin jäähalli, 11-13, Nordenskiöldinkatu, Laakso, Läntinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00250, Suomi / Finland"
+  },
+  "Hevimesta": {
+    "lat": 65.00991,
+    "lon": 25.46949,
+    "query": "Isokatu 36, 90100 Oulu, Finland",
+    "display": "36, Isokatu, III Vanhatulli, Keskusta, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90100, Suomi / Finland"
+  },
+  "Hiedanranta (Ankea Festival)": {
+    "lat": 61.51402,
+    "lon": 23.67397,
+    "query": "Enqvistinkatu, 33270 Tampere, Finland",
+    "display": "Enqvistinkatu, Lielahti, Luoteinen suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33270, Suomi / Finland"
+  },
+  "KULT": {
+    "lat": 60.18837,
+    "lon": 24.94401,
+    "query": "Sturenkatu 4, 00510 Helsinki, Finland",
+    "display": "Kulttuuritalo, 4, Sturenkatu, Alppila, Alppiharju, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00510, Suomi / Finland"
+  },
+  "Kaivopuisto (Kaivopuisto Blues)": {
+    "lat": 60.15646,
+    "lon": 24.95526,
+    "query": "Kaivopuisto park, Helsinki, Finland",
+    "display": "Kaivopuisto, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, Suomi / Finland"
+  },
+  "Kannusali": {
+    "lat": 60.20603,
+    "lon": 24.65306,
+    "query": "Kannusillankatu 4, 02770 Espoo, Finland",
+    "display": "4, Kannusillankatu, Kannusillanmäki, Kirkkojärvi, Espoon keskus, Vanha-Espoo, Espoo, Helsingin seutukunta, Uusimaa, Manner-Suomi, 02770, Suomi / Finland"
+  },
+  "Korjaamo": {
+    "lat": 60.18405,
+    "lon": 24.92061,
+    "query": "Töölönkatu 51, 00250 Helsinki, Finland",
+    "display": "Ratikkamuseo, 51 A, Töölönkatu, Töölö, Taka-Töölö, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00250, Suomi / Finland"
+  },
+  "Krapin Paja": {
+    "lat": 60.41863,
+    "lon": 25.05146,
+    "query": "Rantatie 2, 04310 Tuusula, Finland",
+    "display": "Ravintola Mankeli, 2, Rantatie, Syvärannan Lottamuseo, Rantatie, Tuusula, Helsingin seutukunta, Uusimaa, Manner-Suomi, 04310, Suomi / Finland"
+  },
+  "Kulttuuritalo": {
+    "lat": 60.18837,
+    "lon": 24.94401,
+    "query": "Sturenkatu 4, 00510 Helsinki, Finland",
+    "display": "Kulttuuritalo, 4, Sturenkatu, Alppila, Alppiharju, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00510, Suomi / Finland"
+  },
+  "Kuudes Linja": {
+    "lat": 60.18373,
+    "lon": 24.95955,
+    "query": "Kuudes Linja, Helsinki, Finland",
+    "display": "Kuudes linja, 13b, Hämeentie, Torkkelinmäki, Kallio, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00530, Suomi / Finland"
+  },
+  "Kuusisaari (Qstock)": {
+    "lat": 65.02158,
+    "lon": 25.45886,
+    "query": "Kuusisaari, Oulu, Finland",
+    "display": "Kuusisaari, Tuira, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, Suomi / Finland"
+  },
+  "Lepakkomies": {
+    "lat": 60.18656,
+    "lon": 24.95908,
+    "query": "Helsinginkatu 1, 00500 Helsinki, Finland",
+    "display": "Sörnäinen, 1, Helsinginkatu, Kurvi, Harju, Alppiharju, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00500, Suomi / Finland"
+  },
+  "Logomo": {
+    "lat": 60.45452,
+    "lon": 22.25136,
+    "query": "Köydenpunojankatu 14, 20100 Turku, Finland",
+    "display": "14, Köydenpunojankatu, Juhannuskukkula, Pohjola, Länsikeskus, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20100, Suomi / Finland"
+  },
+  "Musiikkitalo Fuuga": {
+    "lat": 60.44731,
+    "lon": 22.26695,
+    "query": "Itäinen Rantakatu 20, 20800 Turku, Finland",
+    "display": "Itäinen Rantakatu, Kaskenmäki, III, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20800, Suomi / Finland"
+  },
+  "Myyrmäkihalli": {
+    "lat": null,
+    "lon": null,
+    "query": "Myyrmäkihalli, Vantaa, Finland",
+    "display": null
+  },
+  "Nokia Arena": {
+    "lat": 61.49363,
+    "lon": 23.77393,
+    "query": "Kansikatu 3, 33100 Tampere, Finland",
+    "display": "Nokia Arena, 3, Kansikatu, Kalevanharju, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
+  },
+  "Nordis (Hellsinki Metal Festival)": {
+    "lat": 60.18923,
+    "lon": 24.92238,
+    "query": "Nordenskiöldinkatu 11-13, 00250 Helsinki, Finland",
+    "display": "Helsingin jäähalli, 11-13, Nordenskiöldinkatu, Laakso, Läntinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00250, Suomi / Finland"
+  },
+  "Olympiastadion": {
+    "lat": 60.18702,
+    "lon": 24.92724,
+    "query": "Paavo Nurmen tie 1, 00250 Helsinki, Finland",
+    "display": "Helsingin olympiastadion, 1, Paavo Nurmen tie, Eläintarha, Taka-Töölö, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00250, Suomi / Finland"
+  },
+  "On the Rocks": {
+    "lat": 60.17134,
+    "lon": 24.9455,
+    "query": "Mikonkatu 15, 00100 Helsinki, Finland",
+    "display": "Suomen Pakkauskierrätys RINKI Oy, 15, Mikonkatu, Kaisaniemi, Kluuvi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  "Ouluhallin parkkialue (Rokki Raikaa)": {
+    "lat": 65.00752,
+    "lon": 25.50152,
+    "query": "Ouluhallintie 20, 90130 Oulu, Finland",
+    "display": "Ouluhalli, 20, Ouluhallintie, Välkkylä, Raksila, Keskusta, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90130, Suomi / Finland"
+  },
+  "Oulun Energia Areena": {
+    "lat": 65.00818,
+    "lon": 25.49485,
+    "query": "Teuvo Pakkalan katu 11, 90130 Oulu, Finland",
+    "display": "Oulun Energia Areena, 11, Teuvo Pakkalan katu, Välkkylä, Raksila, Keskusta, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90130, Suomi / Finland"
+  },
+  "Oulun Musiikkikeskus": {
+    "lat": 65.02937,
+    "lon": 25.41714,
+    "query": "Leiritie 1, 90100 Oulu, Finland",
+    "display": "Leiritie, Hietasaari, Tuira, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90510, Suomi / Finland"
+  },
+  "Pakkahuone": {
+    "lat": 61.49831,
+    "lon": 23.77666,
+    "query": "Tullikamarin aukio 2, 33100 Tampere, Finland",
+    "display": "Tullikamarin Pakkahuone, 2, Tullikamarin aukio, Tulli, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
+  },
+  "Ruissalo (Ruisrock)": {
+    "lat": 60.44041,
+    "lon": 22.20426,
+    "query": "Ruissalon puistotie, 20100 Turku, Finland",
+    "display": "Ruissalon puistotie, Ruissalo, Keskusta, Jänessaari, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20210, Suomi / Finland"
+  },
+  "Savoy-teatteri": {
+    "lat": 60.16651,
+    "lon": 24.94749,
+    "query": "Savoy-teatteri, Helsinki, Finland",
+    "display": "Savoy-teatteri, 46-48, Kasarmikatu, Kaartinkaupunki, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00130, Suomi / Finland"
+  },
+  "Sellosali": {
+    "lat": 60.21752,
+    "lon": 24.80825,
+    "query": "Sellosali, Espoo, Finland",
+    "display": "Sellosali, 1 A, Viaporintori, Ruusutorppa, Etelä-Leppävaara, Leppävaara, Suur-Leppävaara, Espoo, Helsingin seutukunta, Uusimaa, Manner-Suomi, 02600, Suomi / Finland"
+  },
+  "Semifinal": {
+    "lat": 60.1685,
+    "lon": 24.93297,
+    "query": "Urho Kekkosen katu 6, 00100 Helsinki, Finland",
+    "display": "Tavastia Klubi, 4-6, Urho Kekkosen katu, Kamppi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  "Suvilahti (Flow Festival)": {
+    "lat": 60.187,
+    "lon": 24.97394,
+    "query": "Kaasutehtaankatu 1, 00540 Helsinki, Finland",
+    "display": "Konttori, 1, Kaasutehtaankatu, Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00540, Suomi / Finland"
+  },
+  "Suvilahti (Tuska)": {
+    "lat": 60.187,
+    "lon": 24.97394,
+    "query": "Kaasutehtaankatu 1, 00540 Helsinki, Finland",
+    "display": "Konttori, 1, Kaasutehtaankatu, Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00540, Suomi / Finland"
+  },
+  "Tammerfest": {
+    "lat": null,
+    "lon": null,
+    "query": "Tammerfest, Tampere, Finland",
+    "display": null
+  },
+  "Tarkastamo": {
+    "lat": 65.01323,
+    "lon": 25.46387,
+    "query": "Saaristonkatu 1c, 90100 Oulu, Finland",
+    "display": "Tarkastamo, 1c, Saaristonkatu, Ydinkeskusta, I Pokkinen, Keskusta, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90100, Suomi / Finland"
+  },
+  "Tavara-asema": {
+    "lat": 61.49985,
+    "lon": 23.77529,
+    "query": "Ratapihankatu 33, 33100 Tampere, Finland",
+    "display": "Tavara-asema, 33, Ratapihankatu, Tammela, Tammela B, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
+  },
+  "Tavastia Klubi": {
+    "lat": 60.1685,
+    "lon": 24.93297,
+    "query": "Urho Kekkosen katu 4-6, 00100 Helsinki, Finland",
+    "display": "Tavastia Klubi, 4-6, Urho Kekkosen katu, Kamppi, Eteläinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00100, Suomi / Finland"
+  },
+  "Teurastamo (Teurastamo Festivaali)": {
+    "lat": 60.19058,
+    "lon": 24.9718,
+    "query": "Työpajankatu 2, 00580 Helsinki, Finland",
+    "display": "2, Työpajankatu, Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00580, Suomi / Finland"
+  },
+  "Tiivistämö": {
+    "lat": 60.187,
+    "lon": 24.97394,
+    "query": "Kaasutehtaankatu 1, 00540 Helsinki, Finland",
+    "display": "Konttori, 1, Kaasutehtaankatu, Suvilahti, Kalasatama, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00540, Suomi / Finland"
+  },
+  "Toppila Klubi": {
+    "lat": 65.03527,
+    "lon": 25.44666,
+    "query": "Kapteenintie 24, 90520 Oulu, Finland",
+    "display": "Toppila Klubi, 24, Kapteenintie, Puu-Toppila, Toppila, Koskela, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90520, Suomi / Finland"
+  },
+  "Tukikohta": {
+    "lat": 65.02971,
+    "lon": 25.48366,
+    "query": "Sorvarintie 5, 90530 Oulu, Finland",
+    "display": "Tukikohta, 5, Sorvarintie, Välivainio, Puolivälinkangas, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90530, Suomi / Finland"
+  },
+  "Tulisuudelma": {
+    "lat": 60.29052,
+    "lon": 25.0418,
+    "query": "Hertaksentie 2, 01300 Vantaa, Finland",
+    "display": "Sokos Hotel Vantaa, 2, Hertaksentie, Kukkaketo, Tikkurila, Tikkurilan suuralue, Vantaa, Helsingin seutukunta, Uusimaa, Manner-Suomi, 01300, Suomi / Finland"
+  },
+  "Tullikamarin Klubi": {
+    "lat": 61.49831,
+    "lon": 23.77666,
+    "query": "Tullikamarin aukio 2, 33100 Tampere, Finland",
+    "display": "Tullikamarin Pakkahuone, 2, Tullikamarin aukio, Tulli, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
+  },
+  "Tullisali": {
+    "lat": 64.99355,
+    "lon": 25.4574,
+    "query": "Tyrnäväntie 16, 90400 Oulu, Finland",
+    "display": "Terminaali, 16, Tyrnäväntie, Limingantulli, Nuottasaari, Oulu, Oulun seutukunta, Pohjois-Pohjanmaa, Manner-Suomi, 90400, Suomi / Finland"
+  },
+  "Tuomiokirkkotori (DBTL)": {
+    "lat": 60.45226,
+    "lon": 22.27661,
+    "query": "Tuomiokirkkotori, Turku, Finland",
+    "display": "Tuomiokirkkotori, Yliopistonmäki, I, Keskusta, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, 20500, Suomi / Finland"
+  },
+  "Uittamo (Metallivuori)": {
+    "lat": 60.42228,
+    "lon": 22.2528,
+    "query": "Uittamon kansanpuisto, Turku, Finland",
+    "display": "Uittamon kansanpuisto, Uittamo, Skanssi-Uittamo, Turku, Turun seutukunta, Varsinais-Suomi, Manner-Suomi, Suomi / Finland"
+  },
+  "Varjobaari": {
+    "lat": 61.45027,
+    "lon": 23.84887,
+    "query": "Insinöörinkatu 38, 33720 Tampere, Finland",
+    "display": "Hervannan kirjasto, 38, Insinöörinkatu, Etelä-Hervanta, Hervanta, Kaakkoinen suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33720, Suomi / Finland"
+  },
+  "Vastavirta-klubi": {
+    "lat": 61.5046,
+    "lon": 23.71179,
+    "query": "Pispalan valtatie 39, 33250 Tampere, Finland",
+    "display": "39, Pispalan valtatie, Ylä-Pispala, Pispala, Läntinen suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33250, Suomi / Finland"
+  },
+  "Veikkaus Arena": {
+    "lat": 60.20548,
+    "lon": 24.92915,
+    "query": "Areenankuja 1, 00240 Helsinki, Finland",
+    "display": "Veikkaus Arena, 1, Areenankuja, Keski-Pasila, Pasila, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00240, Suomi / Finland"
+  },
+  "Ääniwalli": {
+    "lat": 60.19509,
+    "lon": 24.95023,
+    "query": "Pälkäneentie 13, 00510 Helsinki, Finland",
+    "display": "13, Pälkäneentie, Konepaja, Vallilan teollisuusalue, Vallila, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00510, Suomi / Finland"
+  },
+  "Ääniwalli (Sonic Rites)": {
+    "lat": 60.19509,
+    "lon": 24.95023,
+    "query": "Pälkäneentie 13, 00510 Helsinki, Finland",
+    "display": "13, Pälkäneentie, Konepaja, Vallilan teollisuusalue, Vallila, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00510, Suomi / Finland"
+  }
+}
