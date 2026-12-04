@@ -160,6 +160,7 @@ FESTIVALS: list[dict] = [
     {"key": "tapiola", "name": "Tapiola Festivaali", "city": "Espoo",
      "place": "GolfStar Range, Leppävaara", "site": "https://www.tapiolafestivaali.fi/",
      "instagram": "tapiolafestivaali",
+     "store": None, "venue": "GolfStar Range (Tapiola Festivaali)",
      "tickets": "https://www.tiketti.fi/tapiola-festivaali-2027-golfstar-leppavaara-espoo-lippuja/120100",
      "dates": ("2027-08-20", "2027-08-21"),
      "acts": ("https://www.tapiolafestivaali.fi/ohjelma/", ".artist-name"),

@@ -42,6 +42,8 @@ export const VENUE_ADDRESSES: Record<string, VenueAddress> = {
   "Espoon kulttuurikeskus": v("Kulttuuriaukio 2", "02100", "Espoo"),
   Sellosali: v("Soittoniekanaukio 1 A", "02600", "Espoo"),
   Kannusali: v("Kannusillankatu 4", "02770", "Espoo"),
+  // Visit Espoo's listing of the range; not yet checked against OpenStreetMap.
+  "GolfStar Range (Tapiola Festivaali)": v("Säterinpuistontie 1", "02600", "Espoo"),
   "Krapin Paja": v("Rantatie 2", "04310", "Tuusula"),
   Tulisuudelma: v("Hertaksentie 2", "01300", "Vantaa"),
   // Tampere
