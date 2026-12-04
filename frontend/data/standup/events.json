@@ -216,6 +216,16 @@
     "price": "Vapaa pääsy"
   },
   {
+    "title": "Comedy Limbo",
+    "venue": "Limbo Bar",
+    "city": "Helsinki",
+    "date": "2026-12-30T19:00:00",
+    "ticketUrl": "https://biletti.fi/e/comedy-limbo-1226-helsinki",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agreaqwqpq",
+    "source": "helsinki-api",
+    "age": "K-18"
+  },
+  {
     "title": "A Very Nerdy Cabaret",
     "venue": "Tekstin talo",
     "city": "Helsinki",
@@ -406,7 +416,8 @@
     "eventUrl": "https://korjaamo.fi/tapahtumat/paivakirjaklubi-55/",
     "source": "korjaamo",
     "price": "25 € / 28 €",
-    "age": "K-18"
+    "age": "K-18",
+    "room": "Kulmasali"
   },
   {
     "title": "Club Act!One",

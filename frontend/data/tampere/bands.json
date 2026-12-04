@@ -696,6 +696,33 @@
       145
     ]
   },
+  "AWAKE AGAIN": {
+    "genres": [
+      "post-hardcore",
+      "alternative metal",
+      "metal"
+    ],
+    "display": "Awake Again",
+    "mbid": "7bd47bdc-2e3d-4313-b705-884085d6866b",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/11228369",
+      "spotify": "https://open.spotify.com/artist/2dwdtOjnNg7wIZoUpPjY5m",
+      "deezer": "https://www.deezer.com/artist/7265324",
+      "lastfm": "https://www.last.fm/music/Awake+Again",
+      "genius": "https://genius.com/artists/Awake-again",
+      "homepage": "https://awakeagainband.com/",
+      "apple": "https://music.apple.com/fi/artist/954230250",
+      "facebook": "https://www.facebook.com/awakeagainband",
+      "tidal": "https://tidal.com/artist/7867362",
+      "wikidata": "https://www.wikidata.org/wiki/Q56403811",
+      "youtube": "https://www.youtube.com/channel/UCplTo9U3YsZDtuOva2NdGSA",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Awake_Again"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      287
+    ]
+  },
   "Ayno": {
     "genres": [
       "rock",
@@ -816,6 +843,30 @@
     "fetched": "2026-11-21",
     "eventIds": [
       7
+    ]
+  },
+  "BEYOND AWARENESS": {
+    "genres": [
+      "metalcore"
+    ],
+    "display": "Beyond Awareness",
+    "mbid": "bc8a571c-3da8-4f47-a05f-808385930110",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4QLBCc2W2uxqr6ZbBMjMBs",
+      "deezer": "https://www.deezer.com/artist/71548372",
+      "homepage": "https://www.rankakustannus.fi/artists/beyond-awareness/",
+      "facebook": "https://www.facebook.com/BeyondAwarenessBand%20",
+      "instagram": "https://www.instagram.com/beyondawarenessband/",
+      "tiktok": "https://www.tiktok.com/@beyondawareness",
+      "apple": "https://music.apple.com/gb/artist/1475915424",
+      "tidal": "https://tidal.com/artist/16520975",
+      "wikidata": "https://www.wikidata.org/wiki/Q122587082",
+      "youtube": "https://www.youtube.com/channel/UCRqb-AzSv1h-sQ_2nUFVUsg",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Beyond_Awareness"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      287
     ]
   },
   "Block of Flats": {
@@ -1526,6 +1577,21 @@
     "fetched": "2026-11-21",
     "eventIds": [
       164
+    ]
+  },
+  "Efka Crush": {
+    "genres": [
+      "electronic",
+      "cloud rap"
+    ],
+    "display": "Efka Crush",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7F5rSmDXew3j6VX4e60dJF"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      293
     ]
   },
   "Einar Solberg": {
@@ -3182,6 +3248,22 @@
       286
     ]
   },
+  "keiju": {
+    "genres": [
+      "rap",
+      "hip hop"
+    ],
+    "display": "Keiju",
+    "mbid": "1498f180-4664-45ee-9efc-ec2a98408b1d",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/78Q5OnbgoyHMj5aHlGljK5",
+      "instagram": "https://www.instagram.com/oikeakeiju/"
+    },
+    "fetched": "2026-11-24",
+    "eventIds": [
+      293
+    ]
+  },
   "Keiski & ENO": {
     "genres": [],
     "display": "Keiski & ENO",
@@ -4706,6 +4788,26 @@
     "fetched": "2026-11-24",
     "eventIds": [
       227
+    ]
+  },
+  "Nössö Nova": {
+    "genres": [
+      "indie pop",
+      "alternative"
+    ],
+    "display": "Nössö Nova",
+    "mbid": "02cc0e14-abbd-4e3e-9590-6a468e0ba15b",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/1GYWQRP9SkDjt9a3CMRbsc",
+      "homepage": "https://nossonova.fi/",
+      "facebook": "https://www.facebook.com/nossonova?locale=fi_FI",
+      "instagram": "https://www.instagram.com/nossonovamusic/",
+      "tidal": "https://tidal.com/artist/31214594",
+      "youtube": "https://www.youtube.com/channel/UCiFSV5ZAEbM6beLKCyKeHwA"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      294
     ]
   },
   "Oiva Vedätys": {
@@ -7466,6 +7568,38 @@
       255
     ]
   },
+  "Waltari": {
+    "genres": [
+      "crossover",
+      "experimental",
+      "metal"
+    ],
+    "display": "Waltari",
+    "mbid": "1b5843cc-3109-4496-888a-1ca5528aa7f9",
+    "links": {
+      "bandcamp": "https://waltari.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/53705",
+      "spotify": "https://open.spotify.com/artist/6IuUpA7uQbkfYhl3oG3ZDv",
+      "deezer": "https://www.deezer.com/artist/65997",
+      "lastfm": "https://www.last.fm/music/Waltari",
+      "homepage": "http://www.waltariband.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/waltari",
+      "metalArchives": "https://www.metal-archives.com/bands/Waltari/4138",
+      "x": "https://twitter.com/WaltariOfficial",
+      "facebook": "https://www.facebook.com/waltarimusic",
+      "instagram": "https://www.instagram.com/waltariofficial/",
+      "songkick": "https://www.songkick.com/artists/92105",
+      "apple": "https://music.apple.com/gb/artist/14638119",
+      "tidal": "https://tidal.com/artist/37450",
+      "wikidata": "https://www.wikidata.org/wiki/Q1569970",
+      "youtube": "https://www.youtube.com/channel/UClDZwGnnySpdv3G8Uc09O-Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Waltari"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      270
+    ]
+  },
   "We Lost The Sea": {
     "genres": [
       "post-metal",
@@ -7579,6 +7713,20 @@
       13
     ]
   },
+  "Wimme & Rinne": {
+    "genres": [],
+    "display": "Wimme & Rinne",
+    "mbid": "af9e983d-43f0-4e0b-81a0-ef80bf046dec",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/5715838",
+      "homepage": "http://wimme-rinne.com/",
+      "spotify": "https://open.spotify.com/artist/4Qjd9FJU8P4urrh3fJzqqC"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      143
+    ]
+  },
   "Witchcraft": {
     "genres": [
       "doom metal",
@@ -7671,6 +7819,30 @@
     "fetched": "2026-11-29",
     "eventIds": [
       146
+    ]
+  },
+  "Zen Café": {
+    "genres": [
+      "rock",
+      "pop",
+      "finnish rock"
+    ],
+    "display": "Zen Café",
+    "mbid": "6ca14d5e-3a33-4696-9e82-bdebe070838e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/264334",
+      "spotify": "https://open.spotify.com/artist/13l03qv7mpBV432l5t8fpq",
+      "lastfm": "https://www.last.fm/music/Zen+cafe",
+      "homepage": "http://www.zencafe.net/",
+      "songkick": "https://www.songkick.com/artists/512498",
+      "wikidata": "https://www.wikidata.org/wiki/Q189437",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zen_Caf%C3%A9"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      263,
+      264,
+      265
     ]
   }
 }

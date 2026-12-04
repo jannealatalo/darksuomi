@@ -1490,7 +1490,7 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/gibby-haynes-butthole-surfers-mania-04-dec",
     "doors": "19:00",
     "age": "21+",
-    "price": "$44.90",
+    "price": "$51.34",
     "id": 150,
     "artists": [
       "Gibby Haynes",
@@ -4371,6 +4371,27 @@
     ]
   },
   {
+    "artist": "Jkyl & Hyde, Klo, Nghtrunr",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2026-12-19T21:00:00",
+    "ticketUrl": "https://www.axs.com/events/1601658/jkyl-hyde-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1601658",
+    "doors": "21:00",
+    "id": 685,
+    "artists": [
+      "Jkyl & Hyde",
+      "Klo",
+      "Nghtrunr"
+    ],
+    "genres": [
+      "dubstep",
+      "indie",
+      "diy",
+      "acoustic"
+    ]
+  },
+  {
     "artist": "GIMME GIMME DISCO",
     "venue": "The Crocodile",
     "city": "Seattle",
@@ -5632,7 +5653,7 @@
     "genres": []
   },
   {
-    "artist": "Red Sky Riot, Drop Sea, No More Enemies",
+    "artist": "Red Sky Riot, Machete Picnic, No More Enemies",
     "venue": "The Funhouse",
     "city": "Seattle",
     "date": "2027-01-17T18:30:00",
@@ -5644,13 +5665,34 @@
     "id": 196,
     "artists": [
       "Red Sky Riot",
-      "Drop Sea",
+      "Machete Picnic",
       "No More Enemies"
     ],
     "genres": [
       "screamo",
       "trancecore",
       "post-hardcore"
+    ]
+  },
+  {
+    "artist": "POD MEETS WORLD",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-01-17T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/pod-meets-world/",
+    "eventUrl": "https://www.stgpresents.org/events/pod-meets-world/",
+    "doors": "20:00",
+    "id": 693,
+    "artists": [
+      "POD MEETS WORLD"
+    ],
+    "genres": [
+      "disney",
+      "nostalgia",
+      "podcast",
+      "abc",
+      "sitcom",
+      "tgif"
     ]
   },
   {
@@ -7418,6 +7460,25 @@
     ]
   },
   {
+    "artist": "Lennon Stella",
+    "venue": "Neptune Theatre",
+    "city": "Seattle",
+    "date": "2027-02-24T20:00:00",
+    "ticketUrl": "https://www.stgpresents.org/events/lennon-stella/",
+    "eventUrl": "https://www.stgpresents.org/events/lennon-stella/",
+    "doors": "20:00",
+    "id": 694,
+    "artists": [
+      "Lennon Stella"
+    ],
+    "genres": [
+      "indie pop",
+      "country",
+      "indie",
+      "folk"
+    ]
+  },
+  {
     "artist": "Sparklmami",
     "venue": "Chop Suey",
     "city": "Seattle",
@@ -8312,7 +8373,8 @@
       "rock",
       "blues",
       "deathcore"
-    ]
+    ],
+    "price": "$39.23"
   },
   {
     "artist": "Teenage Fanclub",
@@ -8990,6 +9052,20 @@
       "indie rock",
       "indie"
     ]
+  },
+  {
+    "artist": "Her New Knife x Flooding",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-04-01T19:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/her-new-knife-x-flooding-tickets-2005942004534",
+    "eventUrl": "https://www.eventbrite.com/e/her-new-knife-x-flooding-tickets-2005942004534",
+    "doors": "19:00",
+    "id": 695,
+    "artists": [
+      "Her New Knife x Flooding"
+    ],
+    "genres": []
   },
   {
     "artist": "Riley Green",
@@ -9753,6 +9829,30 @@
     "genres": []
   },
   {
+    "artist": "Point North, NOT ENOUGH SPACE, Royale Lynn",
+    "venue": "El Corazón",
+    "city": "Seattle",
+    "date": "2027-04-28T18:30:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/point-north-the-monument-world-tour-28-apr",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/point-north-the-monument-world-tour-28-apr",
+    "doors": "18:30",
+    "age": "All ages",
+    "id": 689,
+    "artists": [
+      "Point North",
+      "NOT ENOUGH SPACE",
+      "Royale Lynn"
+    ],
+    "genres": [
+      "pop punk",
+      "alternative rock",
+      "post-hardcore",
+      "metalcore",
+      "hard rock",
+      "alternative metal"
+    ]
+  },
+  {
     "artist": "Lola Young",
     "venue": "WaMu Theater",
     "city": "Seattle",
@@ -10227,7 +10327,8 @@
       "barbarian",
       "overthetop",
       "scenery channel"
-    ]
+    ],
+    "price": "$33.04"
   },
   {
     "artist": "Jhené Aiko",
@@ -10803,6 +10904,20 @@
       "electronic",
       "pop"
     ]
+  },
+  {
+    "artist": "206 Mela – Seattle’s First Punjabi Music Festival",
+    "venue": "The Crocodile",
+    "city": "Seattle",
+    "date": "2027-05-29T18:00:00",
+    "ticketUrl": "https://calendar.thecrocodile.com/shows/206-mela-seattle-s-first-punjabi-music-festival-29-may",
+    "eventUrl": "https://calendar.thecrocodile.com/shows/206-mela-seattle-s-first-punjabi-music-festival-29-may",
+    "doors": "18:00",
+    "id": 688,
+    "artists": [
+      "206 Mela"
+    ],
+    "genres": []
   },
   {
     "artist": "A Perfect Circle",

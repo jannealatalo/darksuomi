@@ -71,6 +71,12 @@
     "hash": "81feac81e0865a5a2581ea9eedd7db167fd2b4d1",
     "tracks": 20
   },
+  "https://kauppa.krapinpaja.fi/product/emilia-sisco-k2027": {
+    "id": "7gHbhEw0SwmM1uLjzjPxBB",
+    "url": "https://open.spotify.com/playlist/7gHbhEw0SwmM1uLjzjPxBB",
+    "hash": "1b11d6fa160924f992ab7f1f70c3b147b451bcf5",
+    "tracks": 8
+  },
   "https://kauppa.krapinpaja.fi/product/irina-s2026": {
     "id": "1yH20hjU22xBycIoWx5Y5C",
     "url": "https://open.spotify.com/playlist/1yH20hjU22xBycIoWx5Y5C",
@@ -173,6 +179,12 @@
     "hash": "0823736cb5b9d16a7f5e63a96d10ebcf8488c2db",
     "tracks": 12
   },
+  "https://kulttuuritalo.lippu.fi/event/Haloo-Helsinki!-20-vuotisjuhlakiertue-lisakeikka/166751/405340/details": {
+    "id": "5s8S0HmlnvrY4Byaa6liaJ",
+    "url": "https://open.spotify.com/playlist/5s8S0HmlnvrY4Byaa6liaJ",
+    "hash": "3e99f97e7758afd6d615064ce309078b0d4c9862",
+    "tracks": 14
+  },
   "https://kulttuuritalo.lippu.fi/event/IMMINENCE-(SWE/165438/400127/details": {
     "id": "7xHJABWBP9JdOHC2683LiB",
     "url": "https://open.spotify.com/playlist/7xHJABWBP9JdOHC2683LiB",
@@ -184,6 +196,12 @@
     "url": "https://open.spotify.com/playlist/1YNveFlVjlyE0S7PtJ1iJb",
     "hash": "a0530cbe8f04ee3b08939dc63719582bfcff1697",
     "tracks": 18
+  },
+  "https://kulttuuritalo.lippu.fi/event/Saxon-Gods-of-Thunder-Tour/167857/410694/details": {
+    "id": "0jkfahPWXLskXcpfj7tZX4",
+    "url": "https://open.spotify.com/playlist/0jkfahPWXLskXcpfj7tZX4",
+    "hash": "0bae59ebd8f5b6d09799446e7279a97d50ba715f",
+    "tracks": 14
   },
   "https://kulttuuritalo.lippu.fi/event/WHITECHAPEL-Burn-Forever-Tour-K-18/167396/406714/details": {
     "id": "7LAcQuPikwOlZojC1w6Gdl",
@@ -347,6 +365,24 @@
     "hash": "2c61be9c263b5dff1b1631c053fe70fa287aef49",
     "tracks": 9
   },
+  "https://tavastiaklubi.fi/events/2027-03-06/vesterinen-yhtyeineen-paluu-tavastialle/121808/": {
+    "id": "0YFgLqExRCIltDHLsT5Iw3",
+    "url": "https://open.spotify.com/playlist/0YFgLqExRCIltDHLsT5Iw3",
+    "hash": "5df6dcbf13e2ef305666eff49ce82f8aa2494d02",
+    "tracks": 14
+  },
+  "https://tavastiaklubi.fi/events/2027-03-07/vesterinen-yhtyeineen-paluu-tavastialle/121810/": {
+    "id": "3BHL75xFab49shnbFEi4Gr",
+    "url": "https://open.spotify.com/playlist/3BHL75xFab49shnbFEi4Gr",
+    "hash": "6858943bdf868f206990c7ce59e6af65f0383a5d",
+    "tracks": 14
+  },
+  "https://tavastiaklubi.fi/events/2027-03-08/despairsray-jpn/119573/": {
+    "id": "0LQ5BFWKDi57nY71RdmiyH",
+    "url": "https://open.spotify.com/playlist/0LQ5BFWKDi57nY71RdmiyH",
+    "hash": "ed73094e143048e38efadd76d09c22d8d6a166e9",
+    "tracks": 9
+  },
   "https://www.dubrovnik.fi/keikat/maustetytot/": {
     "id": "1fPJM2YAhKV2uApk1KwiD4",
     "url": "https://open.spotify.com/playlist/1fPJM2YAhKV2uApk1KwiD4",
@@ -419,6 +455,12 @@
     "hash": "609d81bd77f7318ae9185cd9a117434876efbfbe",
     "tracks": 11
   },
+  "https://www.lippu.fi/event/dave-lindholm-sellosali-22431555/": {
+    "id": "5oEc7eCXpaqMdZz3JMz2Xk",
+    "url": "https://open.spotify.com/playlist/5oEc7eCXpaqMdZz3JMz2Xk",
+    "hash": "422840e8fc997d0188c63f01d4fd188342394a2d",
+    "tracks": 18
+  },
   "https://www.lippu.fi/event/dungen-kulttuuritehdas-korjaamo-21877249/?affiliate=ADV&language=fi": {
     "id": "2upwEbrkpw1hve1CFDxvPG",
     "url": "https://open.spotify.com/playlist/2upwEbrkpw1hve1CFDxvPG",
@@ -443,6 +485,12 @@
     "hash": "ac588549a70a3614ca92ad9c516c13d4b6428235",
     "tracks": 14
   },
+  "https://www.lippu.fi/event/jonna-tervomaa-kulttuuritehdas-korjaamo-22419645/?affiliate=ADV&language=fi": {
+    "id": "5zfI2otGQ6VDus0Z3xK8ry",
+    "url": "https://open.spotify.com/playlist/5zfI2otGQ6VDus0Z3xK8ry",
+    "hash": "cc6f5cb7c8d8ecb6ec54b7f17c2f228dbb854a0b",
+    "tracks": 9
+  },
   "https://www.lippu.fi/event/jukka-nousiainen-sini-suvanto-kulttuuritehdas-korjaamo-22301871/?affiliate=ADV&language=fi": {
     "id": "2MtJIyTaDfhCDa8YmgeKBR",
     "url": "https://open.spotify.com/playlist/2MtJIyTaDfhCDa8YmgeKBR",
@@ -455,6 +503,18 @@
     "hash": "4ebbb5e29fd74058556661c8a1571a8e3cc56422",
     "tracks": 24
   },
+  "https://www.lippu.fi/event/kauko-royhka-90-luvun-absurdismi-kulttuuritehdas-korjaamo-22438109/?affiliate=ADV&language=fi": {
+    "id": "40TIuDEUhZTvQkClJSkLft",
+    "url": "https://open.spotify.com/playlist/40TIuDEUhZTvQkClJSkLft",
+    "hash": "f5fe2b8e8125f9b9bd8cbe729d6c86aaafbfc0ce",
+    "tracks": 11
+  },
+  "https://www.lippu.fi/event/lemonator-sellosali-22431483/": {
+    "id": "6nM7TjD3THExk8CXjh7sRA",
+    "url": "https://open.spotify.com/playlist/6nM7TjD3THExk8CXjh7sRA",
+    "hash": "04ec9d2afdb945aad84fbe522eb736c69ec70080",
+    "tracks": 18
+  },
   "https://www.lippu.fi/event/m-levyjulkkarit-kulttuuritehdas-korjaamo-21905723/?affiliate=ADV&language=fi": {
     "id": "7rr0GzEQE8NmW7h1Yd2zNF",
     "url": "https://open.spotify.com/playlist/7rr0GzEQE8NmW7h1Yd2zNF",
@@ -466,6 +526,18 @@
     "url": "https://open.spotify.com/playlist/6Uu6kMtuY6SLCqmvThbAk5",
     "hash": "bb62c859600ca5284dd05792a92780dc750a68fe",
     "tracks": 10
+  },
+  "https://www.lippu.fi/event/maustetytot-mt-unplugged-espoon-kulttuurikeskus-22119375/": {
+    "id": "2TACCkorjo1ugG0Pt1F05s",
+    "url": "https://open.spotify.com/playlist/2TACCkorjo1ugG0Pt1F05s",
+    "hash": "7bf3aa907ed33327194d4a8aea30b9b162697c6f",
+    "tracks": 16
+  },
+  "https://www.lippu.fi/event/noora-louhimo-inner-goddess-spring-tour-kulttuuritehdas-korjaamo-22339104/?affiliate=ADV&language=fi": {
+    "id": "0OjPkgJVqZqQvdNIJTzXN8",
+    "url": "https://open.spotify.com/playlist/0OjPkgJVqZqQvdNIJTzXN8",
+    "hash": "88db4f687302d3e03126e3fbc869e049d14dcb77",
+    "tracks": 11
   },
   "https://www.lippu.fi/event/noora-louhimo-joulun-hetki-sellosali-22136428/": {
     "id": "3Lij4FZXDyo1L4zsMNxTjE",
@@ -490,6 +562,12 @@
     "url": "https://open.spotify.com/playlist/3RwRJKvSR9XjhmBp3N5VVY",
     "hash": "86d9c55168f2c58eff7b6c428fd2286e7176fd52",
     "tracks": 50
+  },
+  "https://www.lippu.fi/event/sonic-rites-events-presents-brujeria-helsingin-kulttuuritalo-22152082/": {
+    "id": "7plV4Kfdb1whBQugnsdC4E",
+    "url": "https://open.spotify.com/playlist/7plV4Kfdb1whBQugnsdC4E",
+    "hash": "ee4377014b16eb4ad93934d4150c1abe0530c590",
+    "tracks": 31
   },
   "https://www.lippu.fi/event/the-69-eyes-sellosali-21719876/": {
     "id": "12BcGI3lS9kx3VibwSVnyT",
@@ -671,6 +749,12 @@
     "hash": "ba8b1f373e465b697b25bc4ee53c0cedbe89aa1c",
     "tracks": 14
   },
+  "https://www.tiketti.fi/tapahtuma/119018": {
+    "id": "2cGnyXUNVM2LotsRu5glZ6",
+    "url": "https://open.spotify.com/playlist/2cGnyXUNVM2LotsRu5glZ6",
+    "hash": "328cc4c2601aadbb95c4d0f0789a2e9302709686",
+    "tracks": 29
+  },
   "https://www.tiketti.fi/tapahtuma/119847": {
     "id": "1siQ2TFO3lGVToogXH4Y6l",
     "url": "https://open.spotify.com/playlist/1siQ2TFO3lGVToogXH4Y6l",
@@ -712,6 +796,12 @@
     "url": "https://open.spotify.com/playlist/1n6QxbOXx948X3N2dxCVbv",
     "hash": "a745e08c6ed0c3dc0717de2063afa0e940054f14",
     "tracks": 9
+  },
+  "https://www.tiketti.fi/tapahtuma/121222": {
+    "id": "7hNhw4CTTwtDVPQsGr2VJc",
+    "url": "https://open.spotify.com/playlist/7hNhw4CTTwtDVPQsGr2VJc",
+    "hash": "ad172b745b0ebf7ece5bb216131a8dbd31aa4e74",
+    "tracks": 23
   },
   "https://www.tiketti.fi/tapahtuma/121251": {
     "id": "7gPy9p3wgR4BgpG9vcHJbq",

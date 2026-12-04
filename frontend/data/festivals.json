@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "festivals": [
     {
       "key": "madnessanddeath",
@@ -453,6 +453,7 @@
         "Cemetery Skyline",
         "The Eternal",
         "ENTWINE",
+        "KUUMAA",
         "J. Karjalainen",
         "Popeda",
         "Kake Randelin",
@@ -474,6 +475,7 @@
           "ENTWINE"
         ],
         "2027-06-19": [
+          "KUUMAA",
           "J. Karjalainen",
           "Popeda",
           "Kake Randelin",
@@ -487,7 +489,7 @@
       "instagram": "kesamosso",
       "facebook": "https://www.facebook.com/moysanmusaklubi",
       "note": "Three stages in 2027: pop, rock and metal. K-18.",
-      "lineupChanged": "2026-12-03",
+      "lineupChanged": "2026-12-05",
       "past": false,
       "artists": [
         "Tehosekoitin",
@@ -500,6 +502,7 @@
         "Cemetery Skyline",
         "The Eternal",
         "ENTWINE",
+        "KUUMAA",
         "J. Karjalainen",
         "Popeda",
         "Kake Randelin",
@@ -590,25 +593,25 @@
         "2027-07-03"
       ],
       "acts": [
-        "Beast In Black",
-        "Children of Bodom",
         "Blind Channel",
-        "LÄHIÖBOTOX",
-        "Efka Crush",
-        "EMNW",
-        "Joker Out",
-        "MELO",
-        "JVG",
-        "Mirella",
-        "VIIVI",
-        "OLGA",
-        "I Prevail",
         "Bullet For My Valentine",
+        "MELO",
         "Huora",
-        "helmi marleena",
+        "JVG",
+        "Beast In Black",
+        "Zen Café",
         "SPEED",
+        "Mirella",
+        "Children of Bodom",
+        "EMNW",
+        "helmi marleena",
         "Hevisaurus",
-        "Zen Café"
+        "Joker Out",
+        "OLGA",
+        "Efka Crush",
+        "I Prevail",
+        "LÄHIÖBOTOX",
+        "VIIVI"
       ],
       "byDay": null,
       "site": "https://www.provinssi.fi/",
@@ -616,28 +619,28 @@
       "instagram": "provinssi",
       "facebook": "https://www.facebook.com/Provinssifestival",
       "note": null,
-      "lineupChanged": "2026-12-04",
+      "lineupChanged": "2026-12-05",
       "past": false,
       "artists": [
-        "Beast In Black",
-        "Children of Bodom",
         "Blind Channel",
-        "LÄHIÖBOTOX",
-        "Efka Crush",
-        "EMNW",
-        "Joker Out",
-        "MELO",
-        "JVG",
-        "Mirella",
-        "VIIVI",
-        "OLGA",
-        "I Prevail",
         "Bullet For My Valentine",
+        "MELO",
         "Huora",
-        "helmi marleena",
+        "JVG",
+        "Beast In Black",
+        "Zen Café",
         "SPEED",
+        "Mirella",
+        "Children of Bodom",
+        "EMNW",
+        "helmi marleena",
         "Hevisaurus",
-        "Zen Café"
+        "Joker Out",
+        "OLGA",
+        "Efka Crush",
+        "I Prevail",
+        "LÄHIÖBOTOX",
+        "VIIVI"
       ]
     },
     {
@@ -1086,7 +1089,8 @@
       "facebook": "https://www.facebook.com/Metallivuori",
       "note": "Two days of heavy music in Uittamo park by the sea. Line-up to come.",
       "lineupChanged": "2026-12-04",
-      "past": false
+      "past": false,
+      "artists": []
     },
     {
       "key": "johnsmith",
@@ -1109,8 +1113,14 @@
         "Sonata Arctica",
         "Dynazty",
         "Norther",
+        "Sólstafir",
+        "Gaerea",
+        "Entwine",
         "MØL",
-        "Triosphere"
+        "Triosphere",
+        "Laurenne / Louhimo",
+        "Atomirotta",
+        "Eihwar"
       ],
       "byDay": null,
       "site": "https://johnsmith.fi/",
@@ -1118,7 +1128,7 @@
       "instagram": "johnsmithrockfestival",
       "facebook": "https://www.facebook.com/johnsmithrockfestival",
       "note": null,
-      "lineupChanged": "2026-12-01",
+      "lineupChanged": "2026-12-05",
       "past": false,
       "artists": [
         "Accept",
@@ -1131,8 +1141,15 @@
         "Sonata Arctica",
         "Dynazty",
         "Norther",
+        "Sólstafir",
+        "Gaerea",
+        "Entwine",
         "MØL",
-        "Triosphere"
+        "Triosphere",
+        "Laurenne",
+        "Louhimo",
+        "Atomirotta",
+        "Eihwar"
       ]
     },
     {
@@ -1182,7 +1199,36 @@
       "facebook": "https://www.facebook.com/Vauhtiajot",
       "note": "Finland's biggest city festival, in its 24th year. K-18.",
       "lineupChanged": "2026-12-04",
-      "past": false
+      "past": false,
+      "artists": [
+        "Apulanta",
+        "Tehosekoitin",
+        "Juha Tapio",
+        "Erika Vikman",
+        "Klamydia",
+        "KAJ",
+        "Maija Vilkkumaa",
+        "Popeda",
+        "Mikael Gabriel",
+        "Michael Monroe",
+        "Pete Parkkonen",
+        "Kotiteollisuus",
+        "Pikku G",
+        "Dingo",
+        "Jaakko Kulta",
+        "Uniklubi",
+        "Olli Halonen",
+        "Pasi & Anssi",
+        "Raptori",
+        "Günther",
+        "Rednex",
+        "Basic Element",
+        "Pandora",
+        "Akcent",
+        "Solid Base",
+        "Waldos People",
+        "Chorale"
+      ]
     },
     {
       "key": "tammerfest",
@@ -2196,7 +2242,29 @@
       "facebook": "https://www.facebook.com/TapiolaFestivaali",
       "note": "Two days at GolfStar in Leppävaara, with a retro stage. K-18.",
       "lineupChanged": "2026-12-04",
-      "past": false
+      "past": false,
+      "artists": [
+        "Apulanta",
+        "Haloo Helsinki",
+        "Kaija Koo",
+        "Tehosekoitin",
+        "Juha Tapio",
+        "Vesterinen Yhtyeineen",
+        "SANNI",
+        "Pete Parkkonen",
+        "Dingo",
+        "Sara Siipola",
+        "Senya",
+        "Neon 2",
+        "Leavings Orkesteri Solistinaan Timo Rautiainen",
+        "Windows95Man",
+        "Günther",
+        "Basic Element",
+        "ItaloBrothers",
+        "E-Rotic",
+        "Akcent",
+        "Rednex"
+      ]
     }
   ]
 }

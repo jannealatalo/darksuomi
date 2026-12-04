@@ -122,6 +122,11 @@
     "tags": [],
     "fetched": "2026-11-25"
   },
+  "206 Mela": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "25th Anniversary of musicforthemorningafter Pete Yorn solo acoustic": {
     "source": "notfound",
     "tags": [],
@@ -771,6 +776,18 @@
       "russia"
     ],
     "fetched": "2026-11-19"
+  },
+  "Akcent": {
+    "source": "lastfm",
+    "matchedName": "Akcent",
+    "tags": [
+      "dance",
+      "pop",
+      "electronic",
+      "romanian",
+      "eurodance"
+    ],
+    "fetched": "2026-12-04"
   },
   "Akercocke": {
     "source": "lastfm",
@@ -1532,6 +1549,15 @@
     ],
     "fetched": "2026-11-19"
   },
+  "ANTTI AUTIO": {
+    "source": "lastfm",
+    "matchedName": "Antti Autio",
+    "tags": [
+      "indie",
+      "singer-songwriter"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Antti Lötjönen": {
     "source": "lastfm",
     "matchedName": "Antti Lötjönen",
@@ -2147,6 +2173,16 @@
     ],
     "fetched": "2026-12-03"
   },
+  "AWAKE AGAIN": {
+    "source": "lastfm",
+    "matchedName": "Awake Again",
+    "tags": [
+      "post-hardcore",
+      "alternative metal",
+      "metal"
+    ],
+    "fetched": "2026-12-04"
+  },
   "AXEL KALA": {
     "source": "lastfm",
     "matchedName": "axel kala",
@@ -2282,6 +2318,15 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Balboa Son": {
+    "source": "lastfm",
+    "matchedName": "Balboa Son",
+    "tags": [
+      "modern rock",
+      "alternative rock"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Band": {
     "source": "lastfm",
     "matchedName": "The Band",
@@ -2363,6 +2408,17 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-22"
+  },
+  "Basic Element": {
+    "source": "lastfm",
+    "matchedName": "Basic Element",
+    "tags": [
+      "eurodance",
+      "dance",
+      "electronic",
+      "pop"
+    ],
+    "fetched": "2026-12-04"
   },
   "Basskids": {
     "source": "notfound",
@@ -2630,6 +2686,14 @@
       "pop"
     ],
     "fetched": "2026-12-03"
+  },
+  "BEYOND AWARENESS": {
+    "source": "lastfm",
+    "matchedName": "Beyond Awareness",
+    "tags": [
+      "metalcore"
+    ],
+    "fetched": "2026-12-04"
   },
   "Beyond Creation": {
     "source": "lastfm",
@@ -3907,6 +3971,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Chike Ohanwe": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Children Of Bodom": {
     "source": "lastfm",
     "matchedName": "Children of Bodom",
@@ -4179,6 +4248,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-29"
+  },
+  "CNNCT Presents YOTTO+": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Code Black": {
     "source": "lastfm",
@@ -5946,6 +6020,16 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "E-Rotic": {
+    "source": "lastfm",
+    "matchedName": "E-Rotic",
+    "tags": [
+      "eurodance",
+      "dance",
+      "electronic"
+    ],
+    "fetched": "2026-12-04"
+  },
   "E. Sydänpuu & Veren Vangit": {
     "source": "lastfm",
     "matchedName": "E. Sydänpuu & Veren Vangit",
@@ -6159,6 +6243,15 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Eihwar": {
+    "source": "lastfm",
+    "matchedName": "Eihwar",
+    "tags": [
+      "folk",
+      "danheim"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Einar Solberg": {
     "source": "lastfm",
     "matchedName": "Einar Solberg",
@@ -6324,6 +6417,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-22"
+  },
+  "Elämäsi koutsi": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "EMERGENCE DnB": {
     "source": "notfound",
@@ -7054,6 +7152,14 @@
       "iskelmä"
     ],
     "fetched": "2026-11-19"
+  },
+  "Finnair Pilots´ Big Band": {
+    "source": "musicbrainz",
+    "matchedName": "Finnair Pilots’ Big Band",
+    "mbid": "19543a9f-d524-4c25-8ea2-04b29d08a6fd",
+    "country": "FI",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Finntroll": {
     "source": "lastfm",
@@ -8268,6 +8374,18 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "Günther": {
+    "source": "lastfm",
+    "matchedName": "Günther",
+    "tags": [
+      "dance",
+      "pop",
+      "europop",
+      "eurodance",
+      "sexy"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Ha*Ash": {
     "source": "lastfm",
     "matchedName": "Ha*Ash",
@@ -8395,6 +8513,15 @@
       "black metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "Haloo Helsinki": {
+    "source": "lastfm",
+    "matchedName": "Haloo Helsinki!",
+    "tags": [
+      "rock",
+      "punk rock"
+    ],
+    "fetched": "2026-12-04"
   },
   "Haloo Helsinki!": {
     "source": "lastfm",
@@ -8950,6 +9077,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "HELSINKI DEATHFEST": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Helsinki Lit": {
     "source": "notfound",
     "tags": [],
@@ -9022,10 +9154,23 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "Henri Noire": {
+    "source": "musicbrainz",
+    "matchedName": "Henri Noire",
+    "mbid": "3149f482-bf1f-4f4e-8398-cd4f75358b28",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "HEO On The Rocks": {
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Her New Knife x Flooding": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Heretoir": {
     "source": "lastfm",
@@ -9463,6 +9608,11 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "HÖLYNPÖLYÄ": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "I Prevail": {
     "source": "lastfm",
     "matchedName": "I Prevail",
@@ -9650,6 +9800,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-22"
+  },
+  "Ilta sellot": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Iltapäiväkonsertti": {
     "source": "notfound",
@@ -9931,6 +10086,16 @@
     ],
     "fetched": "2026-12-03"
   },
+  "ItaloBrothers": {
+    "source": "lastfm",
+    "matchedName": "Italobrothers",
+    "tags": [
+      "dance",
+      "techno",
+      "hands up"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Iterum Nata": {
     "source": "lastfm",
     "matchedName": "Iterum Nata",
@@ -9939,6 +10104,11 @@
       "rock"
     ],
     "fetched": "2026-11-24"
+  },
+  "Itsenäisyyspäivän juhlakonsertti": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Itsenäisyyspäivän kansalaisjuhla": {
     "source": "notfound",
@@ -10437,6 +10607,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Jesse Jason": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Jesse Kaikuranta": {
     "source": "lastfm",
     "matchedName": "Jesse Kaikuranta",
@@ -10510,6 +10685,14 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Jiri Kuronen": {
+    "source": "musicbrainz",
+    "matchedName": "Jiri Kuronen",
+    "mbid": "6754f093-3e13-4ba5-bd69-f2e89c5aeb29",
+    "country": "FI",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Jiri Nikkinen The Beatles": {
     "source": "notfound",
     "tags": [],
@@ -10522,6 +10705,14 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-21"
+  },
+  "Jkyl & Hyde": {
+    "source": "lastfm",
+    "matchedName": "Jkyl & HYDE",
+    "tags": [
+      "dubstep"
+    ],
+    "fetched": "2026-12-04"
   },
   "Joey Calderazzo": {
     "source": "lastfm",
@@ -11207,6 +11398,14 @@
     "tags": [],
     "fetched": "2026-11-23"
   },
+  "K18": {
+    "source": "lastfm",
+    "matchedName": "K18",
+    "tags": [
+      "k18"
+    ],
+    "fetched": "2026-12-04"
+  },
   "K30 Club": {
     "source": "notfound",
     "tags": [],
@@ -11367,6 +11566,14 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "kanerva": {
+    "source": "musicbrainz",
+    "matchedName": "Kanerva",
+    "mbid": "a72e9e6d-19cf-4a1b-865e-ad7cd4a46307",
+    "country": "FI",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "KANINE": {
     "source": "lastfm",
@@ -11972,6 +12179,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "Klo": {
+    "source": "lastfm",
+    "matchedName": "Klo",
+    "tags": [
+      "indie",
+      "diy",
+      "acoustic"
+    ],
+    "fetched": "2026-12-04"
   },
   "KLR": {
     "source": "musicbrainz",
@@ -12675,6 +12892,11 @@
     "tags": [],
     "fetched": "2026-11-29"
   },
+  "Laulustudio Kaj Chydenius esittää": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Laura Haimila": {
     "source": "musicbrainz",
     "matchedName": "Laura Haimila",
@@ -12699,6 +12921,11 @@
       "iskelmä"
     ],
     "fetched": "2026-11-19"
+  },
+  "Laurenne": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Lauri Sukanen": {
     "source": "notfound",
@@ -12750,6 +12977,11 @@
     "country": null,
     "tags": [],
     "fetched": "2026-11-20"
+  },
+  "Leavings Orkesteri Solistinaan Timo Rautiainen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Leavings-Orkesteri solistinaan Timo Rautiainen": {
     "source": "notfound",
@@ -12859,6 +13091,17 @@
       "polka"
     ],
     "fetched": "2026-11-20"
+  },
+  "Lennon Stella": {
+    "source": "lastfm",
+    "matchedName": "Lennon Stella",
+    "tags": [
+      "indie pop",
+      "country",
+      "indie",
+      "folk"
+    ],
+    "fetched": "2026-12-04"
   },
   "Leo Kraz": {
     "source": "notfound",
@@ -13324,6 +13567,11 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Louhimo": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Louie Blue": {
     "source": "lastfm",
     "matchedName": "Louie Bluie",
@@ -13642,6 +13890,11 @@
     ],
     "fetched": "2026-11-23"
   },
+  "Maailman parhaat laulut": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "MAAILMANLOPPU": {
     "source": "lastfm",
     "matchedName": "Maailmanloppu",
@@ -13669,6 +13922,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "Machete Picnic": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Madmans Esprit": {
     "source": "lastfm",
@@ -14292,6 +14550,16 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Matti Johannes Koivu": {
+    "source": "lastfm",
+    "matchedName": "Matti Johannes Koivu",
+    "tags": [
+      "folk",
+      "singer-songwriter",
+      "acoustic"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Mauled": {
     "source": "lastfm",
     "matchedName": "Mauled",
@@ -14530,6 +14798,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Metallivuori": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "METEOR VORTEX": {
     "source": "musicbrainz",
     "matchedName": "Meteor Vortex",
@@ -14683,6 +14956,11 @@
       "hardcore punk"
     ],
     "fetched": "2026-11-19"
+  },
+  "Mika Eirtovaara": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Mika Maijala": {
     "source": "musicbrainz",
@@ -15894,6 +16172,11 @@
     ],
     "fetched": "2026-11-23"
   },
+  "Nghtrunr": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Nia Archives": {
     "source": "lastfm",
     "matchedName": "Nia Archives",
@@ -16315,6 +16598,15 @@
     ],
     "fetched": "2026-11-29"
   },
+  "NOT ENOUGH SPACE": {
+    "source": "lastfm",
+    "matchedName": "Not Enough Space",
+    "tags": [
+      "metalcore",
+      "post-hardcore"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Nothing But Thieves": {
     "source": "lastfm",
     "matchedName": "Nothing But Thieves",
@@ -16371,6 +16663,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Nuori Tuomas": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Nupu": {
     "source": "musicbrainz",
     "matchedName": "NUPU",
@@ -16403,6 +16700,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Nössö Nova": {
+    "source": "lastfm",
+    "matchedName": "Nössö Nova",
+    "tags": [
+      "indie pop",
+      "alternative"
+    ],
+    "fetched": "2026-12-04"
   },
   "Obsidian": {
     "source": "lastfm",
@@ -16719,6 +17025,20 @@
       "pop"
     ],
     "fetched": "2026-11-19"
+  },
+  "Oona Airola": {
+    "source": "lastfm",
+    "matchedName": "Oona Airola",
+    "tags": [
+      "texicalli records",
+      "kaj chydenius"
+    ],
+    "fetched": "2026-12-04"
+  },
+  "Oona Airola & Jiri Kuronen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Op:l Bastards": {
     "source": "lastfm",
@@ -17048,6 +17368,16 @@
     "country": null,
     "tags": [],
     "fetched": "2026-11-23"
+  },
+  "Pandora": {
+    "source": "lastfm",
+    "matchedName": "Pandora",
+    "tags": [
+      "eurodance",
+      "dance",
+      "pop"
+    ],
+    "fetched": "2026-12-04"
   },
   "PAPERI T": {
     "source": "lastfm",
@@ -17649,6 +17979,15 @@
     ],
     "fetched": "2026-11-18"
   },
+  "Pikku G": {
+    "source": "lastfm",
+    "matchedName": "Pikku G",
+    "tags": [
+      "rap",
+      "hip hop"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Pikku Papun Orkesteri": {
     "source": "musicbrainz",
     "matchedName": "Pikku Papun Orkesteri",
@@ -17795,6 +18134,19 @@
     ],
     "fetched": "2026-11-22"
   },
+  "POD MEETS WORLD": {
+    "source": "lastfm",
+    "matchedName": "Pod Meets World",
+    "tags": [
+      "disney",
+      "nostalgia",
+      "podcast",
+      "abc",
+      "sitcom",
+      "tgif"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Pohjasakka": {
     "source": "lastfm",
     "matchedName": "Pohjasakka",
@@ -17839,6 +18191,16 @@
       "boybands"
     ],
     "fetched": "2026-11-21"
+  },
+  "Point North": {
+    "source": "lastfm",
+    "matchedName": "Point North",
+    "tags": [
+      "pop punk",
+      "alternative rock",
+      "post-hardcore"
+    ],
+    "fetched": "2026-12-04"
   },
   "Pojat": {
     "source": "lastfm",
@@ -18617,6 +18979,16 @@
     "tags": [],
     "fetched": "2026-11-22"
   },
+  "Raptori": {
+    "source": "lastfm",
+    "matchedName": "Raptori",
+    "tags": [
+      "rap",
+      "hip hop",
+      "stand-up"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Rare Maiden": {
     "source": "musicbrainz",
     "matchedName": "Rare Maiden",
@@ -18773,6 +19145,17 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Rednex": {
+    "source": "lastfm",
+    "matchedName": "Rednex",
+    "tags": [
+      "country",
+      "pop",
+      "eurodance",
+      "dance"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Reflexion": {
     "source": "lastfm",
     "matchedName": "Reflexion",
@@ -18790,6 +19173,11 @@
       "death metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "REGGAE UNITED": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Reilukerho": {
     "source": "lastfm",
@@ -19202,6 +19590,11 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Rocks Goes Rap vol. 3": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "ROCKSTARGF": {
     "source": "notfound",
     "tags": [],
@@ -19329,6 +19722,25 @@
       "dark metal"
     ],
     "fetched": "2026-11-30"
+  },
+  "Rottweiler": {
+    "source": "lastfm",
+    "matchedName": "Rottweiler",
+    "tags": [
+      "punk",
+      "techno",
+      "acid house"
+    ],
+    "fetched": "2026-12-04"
+  },
+  "Royale Lynn": {
+    "source": "lastfm",
+    "matchedName": "Royale Lynn",
+    "tags": [
+      "hard rock",
+      "alternative metal"
+    ],
+    "fetched": "2026-12-04"
   },
   "RP Boo": {
     "source": "lastfm",
@@ -19773,6 +20185,11 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "Sami Pitkämö & Chike Ohanwe": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Sami Pitkämö & Klassikot": {
     "source": "notfound",
     "tags": [],
@@ -19920,6 +20337,16 @@
       "experimental"
     ],
     "fetched": "2026-11-23"
+  },
+  "Sara Siipola": {
+    "source": "musicbrainz",
+    "matchedName": "Sara Siipola",
+    "mbid": "57687dd3-197a-43fd-807b-0935a1632891",
+    "country": null,
+    "tags": [
+      "pop"
+    ],
+    "fetched": "2026-12-04"
   },
   "SARGEIST": {
     "source": "lastfm",
@@ -20560,6 +20987,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Sinkku Stand up -ilta": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
+  },
   "Sinkkubileet": {
     "source": "notfound",
     "tags": [],
@@ -20935,6 +21367,15 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Solid Base": {
+    "source": "lastfm",
+    "matchedName": "Solid Base",
+    "tags": [
+      "eurodance",
+      "dance"
+    ],
+    "fetched": "2026-12-04"
+  },
   "SOMBR": {
     "source": "lastfm",
     "matchedName": "sombr",
@@ -20980,6 +21421,11 @@
       "dance"
     ],
     "fetched": "2026-11-19"
+  },
+  "Sonic Rites": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Sons Of Howl": {
     "source": "notfound",
@@ -21624,6 +22070,19 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Stråle": {
+    "source": "lastfm",
+    "matchedName": "Stråle",
+    "tags": [
+      "heavy metal",
+      "rock",
+      "gothic rock",
+      "hardrock",
+      "glam metal",
+      "love metal"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Studio Saturdays": {
     "source": "notfound",
     "tags": [],
@@ -22243,6 +22702,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Talvi-illan pianohetki I ja II": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "TALVIPUUTARHA": {
     "source": "notfound",
@@ -22878,6 +23342,20 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-28"
+  },
+  "The Dead Daisies": {
+    "source": "lastfm",
+    "matchedName": "The Dead Daisies",
+    "tags": [
+      "hard rock",
+      "rock"
+    ],
+    "fetched": "2026-12-04"
+  },
+  "The Dead Dasies": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "The Devil Wears Prada": {
     "source": "lastfm",
@@ -23571,6 +24049,16 @@
     ],
     "fetched": "2026-12-03"
   },
+  "The Valkyrians": {
+    "source": "lastfm",
+    "matchedName": "The Valkyrians",
+    "tags": [
+      "ska",
+      "reggae",
+      "rocksteady"
+    ],
+    "fetched": "2026-12-04"
+  },
   "The Venomous Pinks": {
     "source": "lastfm",
     "matchedName": "The Venomous Pinks",
@@ -24011,6 +24499,11 @@
       "svenskt"
     ],
     "fetched": "2026-11-22"
+  },
+  "Tomi Haustola": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Tomi Nordlund": {
     "source": "musicbrainz",
@@ -25778,6 +26271,16 @@
     "tags": [],
     "fetched": "2026-11-23"
   },
+  "Waldos People": {
+    "source": "lastfm",
+    "matchedName": "Waldo's People",
+    "tags": [
+      "dance",
+      "eurodance",
+      "trance"
+    ],
+    "fetched": "2026-12-04"
+  },
   "Walkin’ Blues-tour": {
     "source": "notfound",
     "tags": [],
@@ -25794,6 +26297,11 @@
       "progressive metal"
     ],
     "fetched": "2026-12-03"
+  },
+  "Waltari Universum": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-04"
   },
   "Waltteri Torikan Joulu": {
     "source": "notfound",
@@ -26088,6 +26596,16 @@
       "psychedelic"
     ],
     "fetched": "2026-11-25"
+  },
+  "Windows95Man": {
+    "source": "lastfm",
+    "matchedName": "Windows95Man",
+    "tags": [
+      "dance",
+      "eurodance",
+      "electronic"
+    ],
+    "fetched": "2026-12-04"
   },
   "Wine Tasting": {
     "source": "notfound",

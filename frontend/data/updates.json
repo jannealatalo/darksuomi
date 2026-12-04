@@ -1,5 +1,227 @@
 [
   {
+    "day": "2026-12-05",
+    "gigs": [
+      {
+        "id": 880,
+        "city": "helsinki",
+        "artist": "9",
+        "venue": "Semifinal",
+        "place": "Helsinki",
+        "date": "2026-12-11T20:00:00",
+        "genres": [
+          "rock"
+        ],
+        "status": "sold out"
+      },
+      {
+        "id": 881,
+        "city": "helsinki",
+        "artist": "Rocks Goes Rap vol. 3: Jesse Jason, Henri Noire, Rottweiler, Nuori Tuomas, DJ Helinä",
+        "venue": "On the Rocks",
+        "place": "Helsinki",
+        "date": "2027-01-07T19:00:00",
+        "genres": [
+          "punk",
+          "techno",
+          "acid house"
+        ]
+      },
+      {
+        "id": 882,
+        "city": "helsinki",
+        "artist": "Blame Me! (levyjulkkarit), Stråle, Balboa Son",
+        "venue": "On the Rocks",
+        "place": "Helsinki",
+        "date": "2027-01-22T20:00:00",
+        "genres": [
+          "metal",
+          "heavy metal",
+          "rock"
+        ]
+      },
+      {
+        "id": 890,
+        "city": "helsinki",
+        "artist": "Waltari Universum",
+        "venue": "Ääniwalli",
+        "place": "Helsinki",
+        "date": "2027-02-05T00:00:00",
+        "genres": [
+          "rock"
+        ]
+      },
+      {
+        "id": 891,
+        "city": "helsinki",
+        "artist": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX",
+        "venue": "Ääniwalli",
+        "place": "Helsinki",
+        "date": "2027-02-20T00:00:00",
+        "genres": [
+          "metal"
+        ]
+      },
+      {
+        "id": 889,
+        "city": "helsinki",
+        "artist": "Nössö Nova",
+        "venue": "Dubrovnik",
+        "place": "Helsinki",
+        "date": "2027-03-12T00:00:00",
+        "genres": [
+          "indie pop",
+          "alternative"
+        ]
+      },
+      {
+        "id": 287,
+        "city": "tampere",
+        "artist": "AWAKE AGAIN – LEVYJULKKARIT + BEYOND AWARENESS",
+        "venue": "F54",
+        "place": "Tampere",
+        "date": "2027-03-27T20:30:00",
+        "genres": [
+          "post-hardcore",
+          "alternative metal",
+          "metal"
+        ]
+      },
+      {
+        "id": 135,
+        "city": "turku",
+        "artist": "Happoradio – Me tarvitsemme toisiamme -konserttisalikiertue 2027",
+        "venue": "Musiikkitalo Fuuga",
+        "place": "Turku",
+        "date": "2027-04-01T19:00:00",
+        "genres": [
+          "rock",
+          "suomirock",
+          "pop"
+        ]
+      },
+      {
+        "id": 902,
+        "city": "helsinki",
+        "artist": "Nössö Nova",
+        "venue": "Espoon kulttuurikeskus",
+        "place": "Espoo",
+        "date": "2027-04-08T19:00:00",
+        "genres": [
+          "indie pop",
+          "alternative"
+        ]
+      },
+      {
+        "id": 294,
+        "city": "tampere",
+        "artist": "Nössö Nova",
+        "venue": "Tullikamarin Klubi",
+        "place": "Tampere",
+        "date": "2027-04-09T20:00:00",
+        "genres": [
+          "indie pop",
+          "alternative"
+        ]
+      },
+      {
+        "id": 892,
+        "city": "helsinki",
+        "artist": "Jarkko Martikainen - Rakkaus ja muita tarinoita",
+        "venue": "Krapin Paja",
+        "place": "Tuusula",
+        "date": "2027-04-16T18:30:00",
+        "genres": [
+          "singer-songwriter",
+          "rock",
+          "progressive rock"
+        ]
+      },
+      {
+        "id": 136,
+        "city": "turku",
+        "artist": "ANTTI AUTIO",
+        "venue": "Logomo",
+        "place": "Turku",
+        "date": "2027-04-17T00:00:00",
+        "genres": [
+          "indie",
+          "singer-songwriter"
+        ]
+      },
+      {
+        "id": 893,
+        "city": "helsinki",
+        "artist": "Honey B & T-Bones",
+        "venue": "Krapin Paja",
+        "place": "Tuusula",
+        "date": "2027-04-23T18:30:00",
+        "genres": [
+          "blues",
+          "blues rock"
+        ]
+      },
+      {
+        "id": 877,
+        "city": "helsinki",
+        "artist": "Tapiola Festivaali 2027: Apulanta, Haloo Helsinki, Kaija Koo, Tehosekoitin, Juha Tapio, Vesterinen Yhtyeineen, SANNI, Pete Parkkonen, Dingo, Sara Siipola, Senya, Neon 2, Leavings Orkesteri Solistinaan Timo Rautiainen, Windows95Man, Günther, Basic Element, ItaloBrothers, E-Rotic, Akcent, Rednex",
+        "venue": "GolfStar Range (Tapiola Festivaali)",
+        "place": "Espoo",
+        "date": "2027-08-20T00:00:00",
+        "genres": [
+          "rock",
+          "punk rock",
+          "punk"
+        ]
+      },
+      {
+        "id": 878,
+        "city": "helsinki",
+        "artist": "Tapiola Festivaali 2027: Apulanta, Haloo Helsinki, Kaija Koo, Tehosekoitin, Juha Tapio, Vesterinen Yhtyeineen, SANNI, Pete Parkkonen, Dingo, Sara Siipola, Senya, Neon 2, Leavings Orkesteri Solistinaan Timo Rautiainen, Windows95Man, Günther, Basic Element, ItaloBrothers, E-Rotic, Akcent, Rednex",
+        "venue": "GolfStar Range (Tapiola Festivaali)",
+        "place": "Espoo",
+        "date": "2027-08-21T00:00:00",
+        "genres": [
+          "rock",
+          "punk rock",
+          "punk"
+        ]
+      },
+      {
+        "id": 97,
+        "city": "oulu",
+        "artist": "The Dead Daisies featuring Kelly Hansen",
+        "venue": "Tullisali",
+        "place": "Oulu",
+        "date": "2027-09-11T19:00:00",
+        "genres": [
+          "hard rock",
+          "rock"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 2,
+      "tampere": 2,
+      "oulu": 1,
+      "turku": 2
+    },
+    "releases": [
+      {
+        "id": "f3a1a356-164f-431a-b226-14ec70b77128",
+        "band": "Alcest",
+        "title": "Live at Hellfest 2022",
+        "type": "Live album",
+        "date": "2026-12-04",
+        "genres": [
+          "shoegaze",
+          "black metal",
+          "post-rock"
+        ]
+      }
+    ]
+  },
+  {
     "day": "2026-12-04",
     "gigs": [
       {

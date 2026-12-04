@@ -12,16 +12,20 @@
     "lastNew": "2026-12-04"
   },
   "helsinki/Dubrovnik": {
-    "maxId": 874,
-    "lastNew": "2026-12-04"
+    "maxId": 889,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Espoon kulttuurikeskus": {
-    "maxId": 857,
-    "lastNew": "2026-12-03"
+    "maxId": 902,
+    "lastNew": "2026-12-05"
   },
   "helsinki/G Livelab": {
     "maxId": 783,
     "lastNew": "2026-12-03"
+  },
+  "helsinki/GolfStar Range (Tapiola Festivaali)": {
+    "maxId": 878,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Helsingin Jäähalli": {
     "maxId": 724,
@@ -40,12 +44,12 @@
     "lastNew": "2026-12-04"
   },
   "helsinki/Korjaamo": {
-    "maxId": 862,
-    "lastNew": "2026-12-04"
+    "maxId": 888,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Krapin Paja": {
-    "maxId": 666,
-    "lastNew": "2026-11-30"
+    "maxId": 893,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Kulttuuritalo": {
     "maxId": 759,
@@ -72,8 +76,8 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/On the Rocks": {
-    "maxId": 793,
-    "lastNew": "2026-12-03"
+    "maxId": 882,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Savoy-teatteri": {
     "maxId": 577,
@@ -84,8 +88,8 @@
     "lastNew": "2026-12-03"
   },
   "helsinki/Semifinal": {
-    "maxId": 866,
-    "lastNew": "2026-12-04"
+    "maxId": 880,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Suvilahti (Flow Festival)": {
     "maxId": 745,
@@ -120,16 +124,16 @@
     "lastNew": "2026-12-02"
   },
   "helsinki/Ääniwalli": {
-    "maxId": 875,
-    "lastNew": "2026-12-04"
+    "maxId": 891,
+    "lastNew": "2026-12-05"
   },
   "helsinki/Ääniwalli (Sonic Rites)": {
     "maxId": 779,
     "lastNew": "2026-12-03"
   },
   "oulu/45 Special": {
-    "maxId": 91,
-    "lastNew": "2026-12-04"
+    "maxId": 95,
+    "lastNew": "2026-12-05"
   },
   "oulu/Hevimesta": {
     "maxId": 76,
@@ -164,8 +168,8 @@
     "lastNew": "2026-11-30"
   },
   "oulu/Tullisali": {
-    "maxId": 90,
-    "lastNew": "2026-12-03"
+    "maxId": 97,
+    "lastNew": "2026-12-05"
   },
   "tampere/Alanya Bar": {
     "maxId": 232,
@@ -180,8 +184,8 @@
     "lastNew": "2026-12-03"
   },
   "tampere/F54": {
-    "maxId": 223,
-    "lastNew": "2026-11-30"
+    "maxId": 287,
+    "lastNew": "2026-12-05"
   },
   "tampere/G Livelab Tampere": {
     "maxId": 262,
@@ -208,12 +212,12 @@
     "lastNew": "2026-12-02"
   },
   "tampere/Tavara-asema": {
-    "maxId": 281,
-    "lastNew": "2026-12-03"
+    "maxId": 291,
+    "lastNew": "2026-12-05"
   },
   "tampere/Tullikamarin Klubi": {
-    "maxId": 286,
-    "lastNew": "2026-12-04"
+    "maxId": 294,
+    "lastNew": "2026-12-05"
   },
   "tampere/Varjobaari": {
     "maxId": 216,
@@ -244,12 +248,12 @@
     "lastNew": "2026-11-30"
   },
   "turku/Logomo": {
-    "maxId": 132,
-    "lastNew": "2026-12-04"
+    "maxId": 136,
+    "lastNew": "2026-12-05"
   },
   "turku/Musiikkitalo Fuuga": {
-    "maxId": 114,
-    "lastNew": "2026-12-01"
+    "maxId": 135,
+    "lastNew": "2026-12-05"
   },
   "turku/Ruissalo (Ruisrock)": {
     "maxId": 120,
@@ -258,5 +262,9 @@
   "turku/Tuomiokirkkotori (DBTL)": {
     "maxId": 127,
     "lastNew": "2026-12-03"
+  },
+  "turku/Uittamo (Metallivuori)": {
+    "maxId": 134,
+    "lastNew": "2026-12-05"
   }
 }

@@ -362,41 +362,6 @@
     ]
   },
   {
-    "artist": "Arppa - Akustisesti saleissa",
-    "venue": "Tarkastamo",
-    "city": "Oulu",
-    "date": "2026-12-04T18:00:00",
-    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/arppa-akustisesti-saleissa/",
-    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/arppa-akustisesti-saleissa/",
-    "price": "34,90€ | VIP 44,90€ (sold out)",
-    "doors": "18:00",
-    "schedule": [
-      {
-        "time": "19:00",
-        "name": "Arppa"
-      },
-      {
-        "time": "19:45",
-        "name": "Väliaika"
-      },
-      {
-        "time": "20:15",
-        "name": "Arppa"
-      }
-    ],
-    "age": "K-18",
-    "detailsFetched": true,
-    "id": 49,
-    "artists": [
-      "Arppa"
-    ],
-    "genres": [
-      "rock",
-      "pop",
-      "indie rock"
-    ]
-  },
-  {
     "artist": "Anvil + Killer (BE), Gobra",
     "venue": "Tullisali",
     "city": "Oulu",
@@ -1338,6 +1303,25 @@
     ]
   },
   {
+    "artist": "Efka Crush + r1",
+    "venue": "45 Special",
+    "city": "Oulu",
+    "date": "2027-03-12T20:30:00",
+    "doors": "20:30",
+    "ticketUrl": "https://45special.gapp.fi/event/6b12d858a5cc3c9f3f3d4c27",
+    "eventUrl": "https://45special.gapp.fi/event/6b12d858a5cc3c9f3f3d4c27",
+    "price": "18 /21€ + PM",
+    "id": 95,
+    "artists": [
+      "Efka Crush",
+      "r1"
+    ],
+    "genres": [
+      "electronic",
+      "cloud rap"
+    ]
+  },
+  {
     "artist": "BLOODRED HOURGLASS + Brymir + Pridian (EE)",
     "venue": "Tullisali",
     "city": "Oulu",
@@ -1991,6 +1975,25 @@
     ]
   },
   {
+    "artist": "The Dead Daisies featuring Kelly Hansen",
+    "venue": "Tullisali",
+    "city": "Oulu",
+    "date": "2027-09-11T19:00:00",
+    "ticketUrl": "https://www.ticketmaster.fi/event/617944217",
+    "eventUrl": "https://www.tullisali.fi/tapahtumat/the-dead-daisies/",
+    "doors": "19:00",
+    "price": "alk. 49,90 €",
+    "age": "K-18",
+    "id": 97,
+    "artists": [
+      "The Dead Daisies"
+    ],
+    "genres": [
+      "hard rock",
+      "rock"
+    ]
+  },
+  {
     "artist": "Mikko Alatalo - MAALAISPOJAN MATKAKERTOMUS",
     "venue": "Tarkastamo",
     "city": "Oulu",
@@ -2013,6 +2016,41 @@
     ],
     "genres": [
       "rock"
+    ]
+  },
+  {
+    "artist": "Arppa - Akustisesti saleissa",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-12-04T18:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/arppa-akustisesti-saleissa/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/arppa-akustisesti-saleissa/",
+    "price": "34,90€ | VIP 44,90€ (sold out)",
+    "doors": "18:00",
+    "schedule": [
+      {
+        "time": "19:00",
+        "name": "Arppa"
+      },
+      {
+        "time": "19:45",
+        "name": "Väliaika"
+      },
+      {
+        "time": "20:15",
+        "name": "Arppa"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 49,
+    "artists": [
+      "Arppa"
+    ],
+    "genres": [
+      "rock",
+      "pop",
+      "indie rock"
     ]
   }
 ]

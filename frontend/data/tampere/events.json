@@ -3040,6 +3040,29 @@
     ]
   },
   {
+    "artist": "keiju, Efka Crush",
+    "venue": "Tullikamarin Klubi",
+    "city": "Tampere",
+    "date": "2027-03-04T19:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/keiju-efka-crush-04-03-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/keiju-efka-crush-04-03-2027/",
+    "doors": "19:00",
+    "price": "alk. 22,50€, ovelta 25€",
+    "age": "K-18",
+    "room": "Klubi",
+    "id": 293,
+    "artists": [
+      "keiju",
+      "Efka Crush"
+    ],
+    "genres": [
+      "rap",
+      "hip hop",
+      "electronic",
+      "cloud rap"
+    ]
+  },
+  {
     "artist": "Huora, Lähiöbotox",
     "venue": "Pakkahuone",
     "city": "Tampere",
@@ -3555,6 +3578,25 @@
     ]
   },
   {
+    "artist": "AWAKE AGAIN – LEVYJULKKARIT + BEYOND AWARENESS",
+    "venue": "F54",
+    "city": "Tampere",
+    "date": "2027-03-27T20:30:00",
+    "ticketUrl": "https://www.lippu.fi/event/awake-again-beyond-awareness-f54-22486152/",
+    "eventUrl": "https://f54.fi/tapahtuma/awake-again-levyjulkkarit-beyond-awareness/",
+    "id": 287,
+    "artists": [
+      "AWAKE AGAIN",
+      "BEYOND AWARENESS"
+    ],
+    "genres": [
+      "post-hardcore",
+      "alternative metal",
+      "metal",
+      "metalcore"
+    ]
+  },
+  {
     "artist": "Pesso (levyjulkkarit) + Edicti",
     "venue": "G Livelab Tampere",
     "city": "Tampere",
@@ -3721,6 +3763,26 @@
     ]
   },
   {
+    "artist": "Nössö Nova",
+    "venue": "Tullikamarin Klubi",
+    "city": "Tampere",
+    "date": "2027-04-09T20:00:00",
+    "ticketUrl": "https://tullikamari.fi/tapahtumat/nosso-nova-09-04-2027/",
+    "eventUrl": "https://tullikamari.fi/tapahtumat/nosso-nova-09-04-2027/",
+    "doors": "20:00",
+    "price": "alk. 20€, ovelta 25€",
+    "age": "K-18",
+    "room": "Klubi",
+    "id": 294,
+    "artists": [
+      "Nössö Nova"
+    ],
+    "genres": [
+      "indie pop",
+      "alternative"
+    ]
+  },
+  {
     "artist": "Sir Elwood Duo: Voitto Auringolle 2027",
     "venue": "G Livelab Tampere",
     "city": "Tampere",
@@ -3769,12 +3831,12 @@
     "genres": []
   },
   {
-    "artist": "Jarkko Martikainen",
+    "artist": "Jarkko Martikainen: Rakkaus ja muita tarinoita",
     "venue": "G Livelab Tampere",
     "city": "Tampere",
     "date": "2027-04-14T19:00:00",
-    "ticketUrl": "https://glivelab.fi/tampere/events/jarkko-martikainen-6af41e2484b2998402973024/",
-    "eventUrl": "https://glivelab.fi/tampere/events/jarkko-martikainen-6af41e2484b2998402973024/",
+    "ticketUrl": "https://glivelab.fi/tampere/events/jarkko-martikainen-rakkaus-ja-muita-tarinoita-6af41e2484b2998402973024/",
+    "eventUrl": "https://glivelab.fi/tampere/events/jarkko-martikainen-rakkaus-ja-muita-tarinoita-6af41e2484b2998402973024/",
     "id": 170,
     "artists": [
       "Jarkko Martikainen"
@@ -4714,6 +4776,22 @@
     "id": 190,
     "artists": [
       "Glow Festival"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "The Dead Dasies (AUS/USA) feat. Kelly Hansen",
+    "venue": "Tavara-asema",
+    "city": "Tampere",
+    "date": "2027-09-10T19:00:00",
+    "ticketUrl": "https://tavara-asema.fi/ohjelma/the-dead-dasies-aus-usa-feat-kelly-hansen-10-09-2027/",
+    "eventUrl": "https://tavara-asema.fi/ohjelma/the-dead-dasies-aus-usa-feat-kelly-hansen-10-09-2027/",
+    "doors": "19:00",
+    "price": "alk. 57€, ovelta 67€",
+    "age": "K-18",
+    "id": 291,
+    "artists": [
+      "The Dead Dasies"
     ],
     "genres": []
   },

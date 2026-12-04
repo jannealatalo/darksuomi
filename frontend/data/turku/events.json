@@ -1971,11 +1971,30 @@
     "genres": []
   },
   {
+    "artist": "Happoradio – Me tarvitsemme toisiamme -konserttisalikiertue 2027",
+    "venue": "Musiikkitalo Fuuga",
+    "city": "Turku",
+    "date": "2027-04-01T19:00:00",
+    "ticketUrl": "https://liput.kulttuuriranta.fi/fi/buyingflow/tickets/16305/24194/",
+    "eventUrl": "https://www.musiikkitalofuuga.fi/events/happoradio-me-tarvitsemme-toisiamme-konserttisalikiertue-2027/",
+    "doors": "19:00",
+    "room": "Konserttisali",
+    "id": 135,
+    "artists": [
+      "Happoradio"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
+  },
+  {
     "artist": "PARIISIN KEVÄT",
     "venue": "Logomo",
     "city": "Turku",
     "date": "2027-04-02T00:00:00",
-    "ticketUrl": "https://logomo.fi/tapahtuma/pariisin-kevat",
+    "ticketUrl": "https://logomo.lippu.fi/event/PARIISIN-KEVAT-K-18/168682/413546/details",
     "eventUrl": "https://logomo.fi/tapahtuma/pariisin-kevat",
     "room": "Teatro",
     "id": 129,
@@ -2127,6 +2146,23 @@
     "genres": [
       "classic rock",
       "rock"
+    ]
+  },
+  {
+    "artist": "ANTTI AUTIO",
+    "venue": "Logomo",
+    "city": "Turku",
+    "date": "2027-04-17T00:00:00",
+    "ticketUrl": "https://logomo.lippu.fi/event/Antti-Autio-K-18/168894/414277/details",
+    "eventUrl": "https://logomo.fi/tapahtuma/antti-autio",
+    "room": "Teatro",
+    "id": 136,
+    "artists": [
+      "ANTTI AUTIO"
+    ],
+    "genres": [
+      "indie",
+      "singer-songwriter"
     ]
   },
   {
@@ -2350,7 +2386,11 @@
     "ticketUrl": "https://metallivuori.fi/liput/",
     "eventUrl": "https://metallivuori.fi/#2027-07-16",
     "note": "Line-up not announced yet.",
-    "id": 133
+    "id": 133,
+    "artists": [
+      "Metallivuori"
+    ],
+    "genres": []
   },
   {
     "artist": "Metallivuori 2027",
@@ -2360,7 +2400,11 @@
     "ticketUrl": "https://metallivuori.fi/liput/",
     "eventUrl": "https://metallivuori.fi/#2027-07-17",
     "note": "Line-up not announced yet.",
-    "id": 134
+    "id": 134,
+    "artists": [
+      "Metallivuori"
+    ],
+    "genres": []
   },
   {
     "artist": "Down by the Laituri (DBTL) 2027: Robin Packalen, Bess, Juha Tapio, Ahti, Neon 2, Minttu",

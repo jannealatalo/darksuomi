@@ -174,6 +174,26 @@
       47
     ]
   },
+  "ANTTI AUTIO": {
+    "genres": [
+      "indie",
+      "singer-songwriter"
+    ],
+    "display": "Antti Autio",
+    "mbid": "bf6c9ae2-2c50-4c51-ab0d-89838bff2b93",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/3KUc1iwMflU36B2qtCnt6n",
+      "lastfm": "https://www.last.fm/music/Antti+Autio",
+      "homepage": "http://www.anttiautio.fi/",
+      "facebook": "https://www.facebook.com/anttiautiovirallinen",
+      "wikidata": "https://www.wikidata.org/wiki/Q29418930",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Antti_Autio"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      136
+    ]
+  },
   "APULANTA": {
     "genres": [
       "rock",
@@ -1264,7 +1284,8 @@
     },
     "fetched": "2026-12-01",
     "eventIds": [
-      127
+      127,
+      135
     ]
   },
   "Hatebreeder": {
@@ -3780,6 +3801,18 @@
       108
     ]
   },
+  "TUPE": {
+    "genres": [],
+    "display": "Tupe.",
+    "mbid": "5236a280-0a77-4ebb-8663-accab615425c",
+    "links": {
+      "spotify": "https://open.spotify.com/artist/4yJlK8mRoESpFoPq3sOAi5"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      123
+    ]
+  },
   "Tupe.": {
     "genres": [],
     "display": "Tupe.",
@@ -4005,6 +4038,23 @@
       127
     ]
   },
+  "Viivi": {
+    "genres": [
+      "pop"
+    ],
+    "display": "Viivi",
+    "mbid": "f3fdf535-53f2-4eaa-9121-029335763281",
+    "links": {
+      "instagram": "https://www.instagram.com/viivimusic/",
+      "wikidata": "https://www.wikidata.org/wiki/Q110322505",
+      "spotify": "https://open.spotify.com/artist/3OrwN1mr1zEbdm0OqnPphh",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Viivi_Orvasto"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      126
+    ]
+  },
   "Ville Ahonen": {
     "genres": [],
     "display": "Ville Ahonen",
@@ -4148,6 +4198,28 @@
     "fetched": "2026-11-24",
     "eventIds": [
       93
+    ]
+  },
+  "Zen Café": {
+    "genres": [
+      "rock",
+      "pop",
+      "finnish rock"
+    ],
+    "display": "Zen Café",
+    "mbid": "6ca14d5e-3a33-4696-9e82-bdebe070838e",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/264334",
+      "spotify": "https://open.spotify.com/artist/13l03qv7mpBV432l5t8fpq",
+      "lastfm": "https://www.last.fm/music/Zen+cafe",
+      "homepage": "http://www.zencafe.net/",
+      "songkick": "https://www.songkick.com/artists/512498",
+      "wikidata": "https://www.wikidata.org/wiki/Q189437",
+      "wikipedia": "https://en.wikipedia.org/wiki/Zen_Caf%C3%A9"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      120
     ]
   }
 }

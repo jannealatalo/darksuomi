@@ -783,6 +783,21 @@
       19
     ]
   },
+  "Efka Crush": {
+    "genres": [
+      "electronic",
+      "cloud rap"
+    ],
+    "display": "Efka Crush",
+    "mbid": null,
+    "links": {
+      "spotify": "https://open.spotify.com/artist/7F5rSmDXew3j6VX4e60dJF"
+    },
+    "fetched": "2026-12-01",
+    "eventIds": [
+      95
+    ]
+  },
   "Ellinoora": {
     "genres": [
       "pop"
@@ -2790,6 +2805,36 @@
     "eventIds": [
       45,
       63
+    ]
+  },
+  "The Dead Daisies": {
+    "genres": [
+      "hard rock",
+      "rock"
+    ],
+    "display": "The Dead Daisies",
+    "mbid": "e935d070-004d-405a-8b9d-1d9e51590b55",
+    "links": {
+      "bandsintown": "https://www.bandsintown.com/a/6084374",
+      "discogs": "https://www.discogs.com/artist/3543811",
+      "deezer": "https://www.deezer.com/artist/4790763",
+      "lastfm": "https://www.last.fm/music/The+Dead+Daisies",
+      "homepage": "http://thedeaddaisies.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/the-dead-daisies",
+      "x": "https://twitter.com/TheDeadDaisies",
+      "facebook": "https://www.facebook.com/TheDeadDaisies",
+      "instagram": "https://www.instagram.com/thedeaddaisies/",
+      "songkick": "https://www.songkick.com/artists/6410229",
+      "soundcloud": "https://soundcloud.com/thedeaddaisies",
+      "tidal": "https://tidal.com/artist/5003677",
+      "wikidata": "https://www.wikidata.org/wiki/Q16829103",
+      "youtube": "https://www.youtube.com/channel/UCoxkhyIxLwNc0cWaJkhbL6g",
+      "spotify": "https://open.spotify.com/artist/6VDAPUov4yNDHyQlPqrpNH",
+      "wikipedia": "https://en.wikipedia.org/wiki/The_Dead_Daisies"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      97
     ]
   },
   "The Fuckings": {

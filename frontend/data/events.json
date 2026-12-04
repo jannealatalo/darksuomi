@@ -3245,6 +3245,21 @@
     "genres": []
   },
   {
+    "artist": "Itsenäisyyspäivän juhlakonsertti (LOPPUUNVARATTU)",
+    "venue": "Espoon kulttuurikeskus",
+    "city": "Espoo",
+    "date": "2026-12-06T14:30:00",
+    "starts": "14:30",
+    "ticketUrl": "https://areena.yle.fi/1-73155362",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrebwq6me",
+    "price": "Vapaa pääsy",
+    "id": 896,
+    "artists": [
+      "Itsenäisyyspäivän juhlakonsertti"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Uli Jon Roth (GER) – The 50th Anniversary of VIRGIN KILLER",
     "venue": "On the Rocks",
     "city": "Helsinki",
@@ -3494,7 +3509,7 @@
     ]
   },
   {
-    "artist": "SINTONEN & SAKARAT, SIMPPA & NEUKUT, ASPESTI, HÖLYNPÖLY",
+    "artist": "SINTONEN & SAKARAT, SIMPPA & NEUKUT, ASPESTI, HÖLYNPÖLYÄ",
     "venue": "Bar Loose",
     "city": "Helsinki",
     "date": "2026-12-09T19:30:00",
@@ -3507,7 +3522,7 @@
       "SINTONEN & SAKARAT",
       "SIMPPA & NEUKUT",
       "ASPESTI",
-      "HÖLYNPÖLY"
+      "HÖLYNPÖLYÄ"
     ],
     "genres": [
       "rock"
@@ -3872,6 +3887,26 @@
     ],
     "genres": [],
     "starts": "18:00"
+  },
+  {
+    "id": 880,
+    "artist": "9",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2026-12-11T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-11/9/123077/",
+    "status": "sold out",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "20:00",
+    "detailsFetched": "2026-12-05",
+    "artists": [
+      "9"
+    ],
+    "genres": [
+      "rock"
+    ]
   },
   {
     "id": 16,
@@ -6099,6 +6134,29 @@
     "detailsFetched": "2026-11-29"
   },
   {
+    "artist": "Rocks Goes Rap vol. 3: Jesse Jason, Henri Noire, Rottweiler, Nuori Tuomas, DJ Helinä",
+    "venue": "On the Rocks",
+    "city": "Helsinki",
+    "date": "2027-01-07T19:00:00",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/123011",
+    "eventUrl": "https://www.rocks.fi/tapahtumat/rocks-goes-rap-vol-3-jesse-jason-henri-noire-rottweiler-nuori-tuomas-dj-helina/",
+    "venueGenres": [
+      "rap"
+    ],
+    "id": 881,
+    "artists": [
+      "Jesse Jason",
+      "Henri Noire",
+      "Rottweiler",
+      "Nuori Tuomas"
+    ],
+    "genres": [
+      "punk",
+      "techno",
+      "acid house"
+    ]
+  },
+  {
     "artist": "STEREOVIZIJA",
     "venue": "Lepakkomies",
     "city": "Helsinki",
@@ -7361,6 +7419,34 @@
     ]
   },
   {
+    "artist": "Blame Me! (levyjulkkarit), Stråle, Balboa Son",
+    "venue": "On the Rocks",
+    "city": "Helsinki",
+    "date": "2027-01-22T20:00:00",
+    "ticketUrl": "https://www.tiketti.fi/tapahtuma/123012",
+    "eventUrl": "https://www.rocks.fi/tapahtumat/blame-me-levyjulkkarit-strale-balboa-son/",
+    "venueGenres": [
+      "metal"
+    ],
+    "id": 882,
+    "artists": [
+      "Blame Me!",
+      "Stråle",
+      "Balboa Son"
+    ],
+    "genres": [
+      "metal",
+      "heavy metal",
+      "rock",
+      "gothic rock",
+      "hardrock",
+      "glam metal",
+      "love metal",
+      "modern rock",
+      "alternative rock"
+    ]
+  },
+  {
     "artist": "FFWD – Hardstyle Club",
     "venue": "Lepakkomies",
     "city": "Helsinki",
@@ -8223,6 +8309,27 @@
     ]
   },
   {
+    "artist": "Waltari Universum",
+    "venue": "Ääniwalli",
+    "city": "Helsinki",
+    "date": "2027-02-05T00:00:00",
+    "eventUrl": "https://aaniwalli.fi/events/2027-02-05-waltari_universum",
+    "ticketUrl": "https://www.tiketti.fi/waltari-universum-aaniwalli-helsinki-lippuja/122959",
+    "room": "Room 1",
+    "venueGenres": [
+      "rock"
+    ],
+    "price": "36 €",
+    "age": "K-18",
+    "id": 890,
+    "artists": [
+      "Waltari Universum"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
     "artist": "After Work: Bolognasta Wieniin",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
@@ -8517,6 +8624,30 @@
     "detailsFetched": "2026-11-29"
   },
   {
+    "artist": "Italo Disco",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-02-06T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/italo-disco-kulttuuritehdas-korjaamo-22478623/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/italo-disco/",
+    "venueGenres": [
+      "elektroninen-musiikki-edm",
+      "pop"
+    ],
+    "doors": "19:00",
+    "price": "33,90 € / 33,90 €",
+    "age": "K-18",
+    "room": "Vaunusali",
+    "id": 862,
+    "artists": [
+      "Italo Disco"
+    ],
+    "genres": [
+      "italo disco",
+      "spotify"
+    ]
+  },
+  {
     "artist": "Helsinki Must Be Destroyed",
     "venue": "On the Rocks",
     "city": "Helsinki",
@@ -8586,30 +8717,6 @@
       "punk",
       "hardcore",
       "crust punk"
-    ]
-  },
-  {
-    "artist": "Italo Disco",
-    "venue": "Korjaamo",
-    "city": "Helsinki",
-    "date": "2027-02-06T20:00:00",
-    "ticketUrl": "https://www.lippu.fi/event/italo-disco-kulttuuritehdas-korjaamo-22478623/?affiliate=ADV&language=fi",
-    "eventUrl": "https://korjaamo.fi/tapahtumat/italo-disco/",
-    "venueGenres": [
-      "elektroninen-musiikki-edm",
-      "pop"
-    ],
-    "doors": "20:00",
-    "price": "33,90 € / 33,90 €",
-    "age": "K-18",
-    "room": "Vaunusali",
-    "id": 862,
-    "artists": [
-      "Italo Disco"
-    ],
-    "genres": [
-      "italo disco",
-      "spotify"
     ]
   },
   {
@@ -9450,6 +9557,26 @@
       "rock",
       "suomirock",
       "finnish rock"
+    ]
+  },
+  {
+    "artist": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX",
+    "venue": "Ääniwalli",
+    "city": "Helsinki",
+    "date": "2027-02-20T00:00:00",
+    "eventUrl": "https://aaniwalli.fi/events/2027-02-20-helsinki_deathfest__caught_in_a_death_metal_vortex",
+    "ticketUrl": "https://www.eventu.al/en/event/11039/finland/helsinki/helsinki-deathfest-caught-death-metal-vortex",
+    "room": "Room 1",
+    "venueGenres": [
+      "metal"
+    ],
+    "age": "K-18",
+    "id": 891,
+    "artists": [
+      "HELSINKI DEATHFEST"
+    ],
+    "genres": [
+      "metal"
     ]
   },
   {
@@ -10420,6 +10547,31 @@
     ]
   },
   {
+    "artist": "Jonna Tervomaa, kanerva",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-03-05T20:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/jonna-tervomaa-kulttuuritehdas-korjaamo-22419645/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/jonna-tervomaa-2/",
+    "venueGenres": [
+      "pop",
+      "rock"
+    ],
+    "doors": "20:00",
+    "price": "35 € / 38 €",
+    "age": "K-18",
+    "room": "Vaunusali",
+    "id": 387,
+    "artists": [
+      "Jonna Tervomaa",
+      "kanerva"
+    ],
+    "genres": [
+      "pop",
+      "rock"
+    ]
+  },
+  {
     "artist": "Solemn Golem, Featherfoot, Swarm",
     "venue": "Bar Loose",
     "city": "Helsinki",
@@ -10463,30 +10615,6 @@
       "post-grunge"
     ],
     "starts": "20:30"
-  },
-  {
-    "artist": "Jonna Tervomaa",
-    "venue": "Korjaamo",
-    "city": "Helsinki",
-    "date": "2027-03-05T21:00:00",
-    "ticketUrl": "https://www.lippu.fi/event/jonna-tervomaa-kulttuuritehdas-korjaamo-22419645/?affiliate=ADV&language=fi",
-    "eventUrl": "https://korjaamo.fi/tapahtumat/jonna-tervomaa-2/",
-    "venueGenres": [
-      "pop",
-      "rock"
-    ],
-    "doors": "21:00",
-    "price": "35 € / 38 €",
-    "age": "K-18",
-    "room": "Vaunusali",
-    "id": 387,
-    "artists": [
-      "Jonna Tervomaa"
-    ],
-    "genres": [
-      "pop",
-      "rock"
-    ]
   },
   {
     "artist": "Maustetytöt - MT Unplugged",
@@ -10809,7 +10937,7 @@
     "detailsFetched": "2026-11-29"
   },
   {
-    "artist": "Noora Louhimo – Inner Goddess Spring Tour 2027 -S- /",
+    "artist": "Noora Louhimo – Inner Goddess Spring Tour 2027 -S- / K18",
     "venue": "Korjaamo",
     "city": "Helsinki",
     "date": "2027-03-11T19:00:00",
@@ -10824,12 +10952,14 @@
     "room": "Vaunusali",
     "id": 388,
     "artists": [
-      "Noora Louhimo"
+      "Noora Louhimo",
+      "K18"
     ],
     "genres": [
       "heavy metal",
       "power metal",
-      "rock"
+      "rock",
+      "k18"
     ],
     "age": "K-18"
   },
@@ -10846,6 +10976,22 @@
       "ARCANUM Henriksen/Seim/Jormin/Ounaskari"
     ],
     "genres": []
+  },
+  {
+    "venue": "Dubrovnik",
+    "city": "Helsinki",
+    "date": "2027-03-12T00:00:00",
+    "eventUrl": "https://www.dubrovnik.fi/keikat/nosso-nova/",
+    "ticketUrl": "https://www.tiketti.fi/nosso-nova-dubrovnik-helsinki-lippuja/122995",
+    "artist": "Nössö Nova",
+    "id": 889,
+    "artists": [
+      "Nössö Nova"
+    ],
+    "genres": [
+      "indie pop",
+      "alternative"
+    ]
   },
   {
     "artist": "Haloo Helsinki! – 20-vuotisjuhlakiertue 2027 (Lisäkonsertti)",
@@ -11296,7 +11442,7 @@
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
     "date": "2027-03-17T19:00:00",
-    "ticketUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrareatku",
+    "ticketUrl": "https://www.lippu.fi/event/espoon-kulttuurikeskus-kaunotar-ja-kummitus-espoon-kulttuurikeskus-22460870/",
     "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrareatku",
     "id": 676,
     "artists": [
@@ -12463,6 +12609,46 @@
     "genres": []
   },
   {
+    "artist": "Efka Crush",
+    "venue": "Korjaamo",
+    "city": "Helsinki",
+    "date": "2027-04-08T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/efka-crush-kulttuuritehdas-korjaamo-22486769/?affiliate=ADV&language=fi",
+    "eventUrl": "https://korjaamo.fi/tapahtumat/efka-crush/",
+    "venueGenres": [
+      "pop"
+    ],
+    "doors": "19:00",
+    "price": "18 € / 20 €",
+    "age": "K-18",
+    "room": "Kulmasali",
+    "id": 888,
+    "artists": [
+      "Efka Crush"
+    ],
+    "genres": [
+      "electronic",
+      "cloud rap"
+    ]
+  },
+  {
+    "artist": "Nössö Nova",
+    "venue": "Espoon kulttuurikeskus",
+    "city": "Espoo",
+    "date": "2027-04-08T19:00:00",
+    "starts": "19:00",
+    "ticketUrl": "https://www.lippu.fi/artist/nosso-nova/noessoe-nova-4303843/",
+    "eventUrl": "https://www.espoo.fi/fi/tapahtumat/espooevents:agrcza73ty",
+    "id": 902,
+    "artists": [
+      "Nössö Nova"
+    ],
+    "genres": [
+      "indie pop",
+      "alternative"
+    ]
+  },
+  {
     "artist": "After Work: Nuoruus",
     "venue": "Espoon kulttuurikeskus",
     "city": "Espoo",
@@ -12691,6 +12877,25 @@
       "metal",
       "doom metal",
       "stoner metal"
+    ]
+  },
+  {
+    "artist": "Jarkko Martikainen - Rakkaus ja muita tarinoita",
+    "venue": "Krapin Paja",
+    "city": "Tuusula",
+    "date": "2027-04-16T18:30:00",
+    "ticketUrl": "https://kauppa.krapinpaja.fi/product/jarkko-martikainen-k2027",
+    "eventUrl": "https://kauppa.krapinpaja.fi/product/jarkko-martikainen-k2027",
+    "doors": "18:30",
+    "price": "33,50 €",
+    "id": 892,
+    "artists": [
+      "Jarkko Martikainen"
+    ],
+    "genres": [
+      "singer-songwriter",
+      "rock",
+      "progressive rock"
     ]
   },
   {
@@ -13133,6 +13338,24 @@
     ],
     "price": "alk. 53,60€",
     "detailsFetched": "2026-11-29"
+  },
+  {
+    "artist": "Honey B & T-Bones",
+    "venue": "Krapin Paja",
+    "city": "Tuusula",
+    "date": "2027-04-23T18:30:00",
+    "ticketUrl": "https://kauppa.krapinpaja.fi/product/honeyb-tbones-k2027",
+    "eventUrl": "https://kauppa.krapinpaja.fi/product/honeyb-tbones-k2027",
+    "doors": "18:30",
+    "price": "35,00 €",
+    "id": 893,
+    "artists": [
+      "Honey B & T-Bones"
+    ],
+    "genres": [
+      "blues",
+      "blues rock"
+    ]
   },
   {
     "artist": "Sir Elwood Duo: Voitto Auringolle",
@@ -13694,7 +13917,8 @@
     ],
     "genres": [
       "pop"
-    ]
+    ],
+    "status": "sold out"
   },
   {
     "artist": "Bianca del Rio – It Gets Bitter",
@@ -13870,8 +14094,8 @@
     "artist": "Pikku Papun Orkesteri & UMO Helsinki Jazz Orchestra",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-05-18T00:00:00",
-    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-18/pikku-papun-orkesteri-umo-helsinki-jazz-orchestra/",
+    "date": "2027-05-18T16:30:00",
+    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Pikku-Papun-Orkesteri-and-UMO/168375/412633/details",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-18/pikku-papun-orkesteri-umo-helsinki-jazz-orchestra/",
     "venueGenres": [
       "jazz-ja-viihdemusiikki"
@@ -13884,8 +14108,8 @@
       }
     ],
     "age": "Ei ikärajaa",
-    "price": "alk. 26,00€",
-    "detailsFetched": "2026-11-26",
+    "price": "alk. 25,90€",
+    "detailsFetched": "2026-12-05",
     "id": 632,
     "artists": [
       "Pikku Papun Orkesteri & UMO Helsinki Jazz Orchestra"
@@ -15305,7 +15529,51 @@
     "ticketUrl": "https://www.tiketti.fi/tapiola-festivaali-2027-golfstar-leppavaara-espoo-lippuja/120100",
     "eventUrl": "https://www.tapiolafestivaali.fi/#2027-08-20",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 877
+    "id": 877,
+    "artists": [
+      "Apulanta",
+      "Haloo Helsinki",
+      "Kaija Koo",
+      "Tehosekoitin",
+      "Juha Tapio",
+      "Vesterinen Yhtyeineen",
+      "SANNI",
+      "Pete Parkkonen",
+      "Dingo",
+      "Sara Siipola",
+      "Senya",
+      "Neon 2",
+      "Leavings Orkesteri Solistinaan Timo Rautiainen",
+      "Windows95Man",
+      "Günther",
+      "Basic Element",
+      "ItaloBrothers",
+      "E-Rotic",
+      "Akcent",
+      "Rednex"
+    ],
+    "genres": [
+      "rock",
+      "punk rock",
+      "punk",
+      "pop",
+      "iskelmä",
+      "suomirock",
+      "gospel",
+      "electronic",
+      "idols",
+      "grunge",
+      "touhou",
+      "vocal trance",
+      "dance",
+      "eurodance",
+      "europop",
+      "sexy",
+      "techno",
+      "hands up",
+      "romanian",
+      "country"
+    ]
   },
   {
     "artist": "Behm",
@@ -15332,7 +15600,51 @@
     "ticketUrl": "https://www.tiketti.fi/tapiola-festivaali-2027-golfstar-leppavaara-espoo-lippuja/120100",
     "eventUrl": "https://www.tapiolafestivaali.fi/#2027-08-21",
     "note": "Day split not announced yet: every announced act is listed on every day until the festival says who plays which day.",
-    "id": 878
+    "id": 878,
+    "artists": [
+      "Apulanta",
+      "Haloo Helsinki",
+      "Kaija Koo",
+      "Tehosekoitin",
+      "Juha Tapio",
+      "Vesterinen Yhtyeineen",
+      "SANNI",
+      "Pete Parkkonen",
+      "Dingo",
+      "Sara Siipola",
+      "Senya",
+      "Neon 2",
+      "Leavings Orkesteri Solistinaan Timo Rautiainen",
+      "Windows95Man",
+      "Günther",
+      "Basic Element",
+      "ItaloBrothers",
+      "E-Rotic",
+      "Akcent",
+      "Rednex"
+    ],
+    "genres": [
+      "rock",
+      "punk rock",
+      "punk",
+      "pop",
+      "iskelmä",
+      "suomirock",
+      "gospel",
+      "electronic",
+      "idols",
+      "grunge",
+      "touhou",
+      "vocal trance",
+      "dance",
+      "eurodance",
+      "europop",
+      "sexy",
+      "techno",
+      "hands up",
+      "romanian",
+      "country"
+    ]
   },
   {
     "id": 77,
@@ -15523,8 +15835,8 @@
     "artist": "Steve Hackett – Best of Genesis & Solo Gems",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-09-29T00:00:00",
-    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-09-29/steve-hackett-best-of-genesis-solo-gems/",
+    "date": "2027-09-29T17:30:00",
+    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/Steve-Hackett/168474/412998/details",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-09-29/steve-hackett-best-of-genesis-solo-gems/",
     "venueGenres": [
       "rock-ja-metalli",
@@ -15538,8 +15850,8 @@
       }
     ],
     "age": "S/K-18",
-    "price": "alk. 26,00€",
-    "detailsFetched": "2026-11-26",
+    "price": "alk. 25,90€",
+    "detailsFetched": "2026-12-05",
     "id": 631,
     "artists": [
       "Steve Hackett"
