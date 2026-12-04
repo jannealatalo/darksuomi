@@ -1070,6 +1070,25 @@
       ]
     },
     {
+      "key": "metallivuori",
+      "name": "Metallivuori",
+      "city": "Turku",
+      "place": "Uittamon kansanpuisto",
+      "days": [
+        "2027-07-16",
+        "2027-07-17"
+      ],
+      "acts": [],
+      "byDay": null,
+      "site": "https://metallivuori.fi/",
+      "tickets": "https://metallivuori.fi/liput/",
+      "instagram": "metallivuori",
+      "facebook": "https://www.facebook.com/Metallivuori",
+      "note": "Two days of heavy music in Uittamo park by the sea. Line-up to come.",
+      "lineupChanged": "2026-12-04",
+      "past": false
+    },
+    {
       "key": "johnsmith",
       "name": "John Smith Rock Festival",
       "city": "Laukaa",

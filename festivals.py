@@ -69,6 +69,7 @@ FACEBOOK: dict[str, str] = {
     "provinssi": "Provinssifestival",
     "vauhtiajot": "Vauhtiajot",
     "tapiola": "TapiolaFestivaali",
+    "metallivuori": "Metallivuori",
     "tuska": "TuskaFestival",
     "iltaetelapuistossa": "propromotion",
     "ruisrock": "ruisrock",
@@ -165,6 +166,14 @@ FESTIVALS: list[dict] = [
      "dates": ("2027-08-20", "2027-08-21"),
      "acts": ("https://www.tapiolafestivaali.fi/ohjelma/", ".artist-name"),
      "note": "Two days at GolfStar in Leppävaara, with a retro stage. K-18."},
+    {"key": "metallivuori", "name": "Metallivuori", "city": "Turku",
+     "place": "Uittamon kansanpuisto", "site": "https://metallivuori.fi/",
+     "instagram": "metallivuori", "store": "turku", "venue": "Uittamo (Metallivuori)",
+     "tickets": "https://metallivuori.fi/liput/",
+     # The dates are on the front page; the line-up comes later. The gig rows go
+     # in before it, titled by the festival, and take the acts once they are out.
+     "dates": ("2027-07-16", "2027-07-17"), "gigs_without_lineup": True,
+     "note": "Two days of heavy music in Uittamo park by the sea. Line-up to come."},
     {"key": "wanaja", "name": "Wanaja Festival", "city": "Hämeenlinna", "place": "Linnanpuisto",
      "site": "https://wanajafestival.fi/", "instagram": "wanajafestival",
      "acts": ("https://wanajafestival.fi/ohjelma/", ".artist-title h3")},
@@ -554,11 +563,14 @@ def gig_days(fest: dict, found: dict) -> list[dict]:
     out = []
     for day in found["days"]:
         lineup = (found["byDay"] or {}).get(day) or found["acts"]
-        gig = {"artist": f"{fest['name']} {year}: {', '.join(lineup)}",
+        title = f"{fest['name']} {year}: {', '.join(lineup)}" if lineup else f"{fest['name']} {year}"
+        gig = {"artist": title,
                "venue": fest["venue"], "city": fest["city"], "date": f"{day}T00:00:00",
                "ticketUrl": fest.get("tickets") or fest["site"],
                "eventUrl": f"{fest['site']}#{day}"}
-        if not found["byDay"] and len(found["days"]) > 1:
+        if not lineup:
+            gig["note"] = "Line-up not announced yet."
+        elif not found["byDay"] and len(found["days"]) > 1:
             gig["note"] = NOTE
         out.append(gig)
     return out
@@ -626,7 +638,8 @@ def main() -> int:
         split = "per day" if found["byDay"] else "no day split"
         print(f"✓ {fest['name']} {found['days'][0]}–{found['days'][-1][5:]}: "
               f"{len(found['acts'])} acts ({split})" + (" – over" if entry["past"] else ""))
-        if "venue" in fest and found["acts"] and not entry["past"] and not args.only:
+        if ("venue" in fest and (found["acts"] or fest.get("gigs_without_lineup"))
+                and not entry["past"] and not args.only):
             events = load_events(fest.get("store"))
             added = merge(gig_days(fest, found), events)
             save_events(events, fest.get("store"))

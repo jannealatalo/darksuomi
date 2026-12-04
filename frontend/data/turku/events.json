@@ -2343,6 +2343,26 @@
     ]
   },
   {
+    "artist": "Metallivuori 2027",
+    "venue": "Uittamo (Metallivuori)",
+    "city": "Turku",
+    "date": "2027-07-16T00:00:00",
+    "ticketUrl": "https://metallivuori.fi/liput/",
+    "eventUrl": "https://metallivuori.fi/#2027-07-16",
+    "note": "Line-up not announced yet.",
+    "id": 133
+  },
+  {
+    "artist": "Metallivuori 2027",
+    "venue": "Uittamo (Metallivuori)",
+    "city": "Turku",
+    "date": "2027-07-17T00:00:00",
+    "ticketUrl": "https://metallivuori.fi/liput/",
+    "eventUrl": "https://metallivuori.fi/#2027-07-17",
+    "note": "Line-up not announced yet.",
+    "id": 134
+  },
+  {
     "artist": "Down by the Laituri (DBTL) 2027: Robin Packalen, Bess, Juha Tapio, Ahti, Neon 2, Minttu",
     "venue": "Tuomiokirkkotori (DBTL)",
     "city": "Turku",
