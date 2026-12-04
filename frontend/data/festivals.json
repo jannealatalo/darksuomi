@@ -437,7 +437,7 @@
       "key": "kesamosso",
       "name": "Kesä Mössö",
       "city": "Lahti",
-      "place": "Mukkula",
+      "place": "Hämeenkatu 16, Lahti",
       "days": [
         "2027-06-18",
         "2027-06-19"
@@ -586,32 +586,32 @@
       "key": "provinssi",
       "name": "Provinssi",
       "city": "Seinäjoki",
-      "place": "Törnävä",
+      "place": "Törnävänsaari, Seinäjoki",
       "days": [
         "2027-07-01",
         "2027-07-02",
         "2027-07-03"
       ],
       "acts": [
-        "Blind Channel",
-        "Bullet For My Valentine",
-        "MELO",
-        "Huora",
-        "JVG",
-        "Beast In Black",
-        "Zen Café",
-        "SPEED",
-        "Mirella",
-        "Children of Bodom",
-        "EMNW",
-        "helmi marleena",
-        "Hevisaurus",
-        "Joker Out",
-        "OLGA",
         "Efka Crush",
+        "SPEED",
+        "VIIVI",
+        "MELO",
+        "Beast In Black",
+        "Hevisaurus",
+        "Blind Channel",
         "I Prevail",
+        "OLGA",
+        "Mirella",
+        "EMNW",
+        "JVG",
+        "Joker Out",
+        "Zen Café",
         "LÄHIÖBOTOX",
-        "VIIVI"
+        "Children of Bodom",
+        "Bullet For My Valentine",
+        "Huora",
+        "helmi marleena"
       ],
       "byDay": null,
       "site": "https://www.provinssi.fi/",
@@ -945,10 +945,30 @@
       ]
     },
     {
+      "key": "aitoo",
+      "name": "Aitoon Kirkastusjuhlat",
+      "city": "Pälkäne",
+      "place": "Aitoo, Honkalantie 4",
+      "days": [
+        "2027-07-10",
+        "2027-07-11",
+        "2027-07-12"
+      ],
+      "acts": [],
+      "byDay": null,
+      "site": "https://www.kirkkarit.com/",
+      "tickets": "https://www.tiketti.fi/aitoon-kirkastusjuhlat-aitoon-honkala-aitoo-lippuja/121980",
+      "instagram": "aitoonkirkastusjuhlat",
+      "facebook": "https://www.facebook.com/aitoonkirkastusjuhlat",
+      "note": "A village rock and pop festival run by volunteers, since 1882. Youth tickets for 12–17.",
+      "lineupChanged": "2026-12-05",
+      "past": false
+    },
+    {
       "key": "puska",
       "name": "Puska Metal Festival",
       "city": "Helsinki",
-      "place": "venue TBA",
+      "place": "Malmi airport, Helsinki (TBC)",
       "days": [
         "2027-07-10"
       ],
@@ -958,7 +978,7 @@
       "tickets": null,
       "instagram": "puskafestival",
       "facebook": "https://www.facebook.com/PuskaMetalFestival",
-      "note": "Free entry, open to all – a DIY metal city festival held since 2010.",
+      "note": "Free entry, open to all – a DIY metal city festival held since 2010. The venue is to be confirmed; the map shows Malmi airport.",
       "lineupChanged": "2026-12-01",
       "past": false,
       "artists": []
@@ -1234,7 +1254,7 @@
       "key": "tammerfest",
       "name": "Tammerfest",
       "city": "Tampere",
-      "place": "Tampere city centre",
+      "place": "Ratina, Tampere",
       "days": [
         "2027-07-22",
         "2027-07-23",
@@ -1714,7 +1734,7 @@
       "key": "harshways",
       "name": "Harsh Ways Fest V",
       "city": "Turku",
-      "place": "private venue",
+      "place": "Turku city centre, location not disclosed yet",
       "days": [
         "2027-07-30",
         "2027-07-31"
@@ -1737,7 +1757,7 @@
       "tickets": null,
       "instagram": "harshwayssyndicate",
       "facebook": "https://www.facebook.com/profile.php?id=100094905880057",
-      "note": "Harsh noise and industrial. A private event – you are invited: entry 70 €, ask Harsh Ways Syndicate for details.",
+      "note": "Harsh noise and industrial. A private event – you are invited: entry 70 €, ask Harsh Ways Syndicate for details. The location is not disclosed yet; the map shows the centre of Turku.",
       "lineupChanged": "2026-12-01",
       "past": false,
       "artists": [

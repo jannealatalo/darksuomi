@@ -16,6 +16,8 @@ export const metadata: Metadata = {
 };
 
 const LINK = "text-pink-300 hover:text-amber-200";
+/** The jump links at the top: every festival, alphabetically. */
+const BY_NAME = [...FESTIVALS].sort((a, b) => a.name.localeCompare(b.name, "fi"));
 // One summer colour per month, for the card edges and month headings.
 const MONTH_COLOURS = ["#fbbf24", "#f472b6", "#22d3ee", "#a3e635", "#fb923c", "#c084fc"];
 
@@ -114,7 +116,7 @@ export default function FestivalsPage() {
           </div>
         </header>
         <nav className="flex flex-wrap gap-2 text-xs mb-8" aria-label="Festivals">
-          {FESTIVALS.map((f) => (
+          {BY_NAME.map((f) => (
             <a key={f.key} href={`#${f.key}`} className="fest-chip text-gray-200">{f.name}</a>
           ))}
         </nav>

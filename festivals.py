@@ -70,6 +70,7 @@ FACEBOOK: dict[str, str] = {
     "vauhtiajot": "Vauhtiajot",
     "tapiola": "TapiolaFestivaali",
     "metallivuori": "Metallivuori",
+    "aitoo": "aitoonkirkastusjuhlat",
     "tuska": "TuskaFestival",
     "iltaetelapuistossa": "propromotion",
     "ruisrock": "ruisrock",
@@ -148,7 +149,7 @@ FESTIVALS: list[dict] = [
     {"key": "nummirock", "name": "Nummirock", "city": "Kauhajoki", "place": "Nummijärvi",
      "site": "https://nummirock.fi/", "instagram": "nummirock",
      "acts": ("https://nummirock.fi/", "ul.bandilogot_container_img li img[alt]")},
-    {"key": "provinssi", "name": "Provinssi", "city": "Seinäjoki", "place": "Törnävä",
+    {"key": "provinssi", "name": "Provinssi", "city": "Seinäjoki", "place": "Törnävänsaari, Seinäjoki",
      "site": "https://www.provinssi.fi/", "instagram": "provinssi",
      "acts": ("https://www.provinssi.fi/", ".artist-card__title")},
     {"key": "vauhtiajot", "name": "Seinäjoen Vauhtiajot", "city": "Seinäjoki",
@@ -195,7 +196,7 @@ FESTIVALS: list[dict] = [
      "place": "Peurunka", "site": "https://johnsmith.fi/", "instagram": "johnsmithrockfestival",
      # The announced acts are headings; the 2026 timetable below them isn't.
      "acts": ("https://johnsmith.fi/ohjelma/", ".notranslate h2.elementor-heading-title")},
-    {"key": "tammerfest", "name": "Tammerfest", "city": "Tampere", "place": "Tampere city centre",
+    {"key": "tammerfest", "name": "Tammerfest", "city": "Tampere", "place": "Ratina, Tampere",
      "site": "https://tammerfest.fi/", "instagram": "tammerfest", "store": "tampere",
      "venue": "Tammerfest", "acts": ("https://tammerfest.fi/ohjelma/", ".artist-title h3")},
     {"key": "kuopiorock", "name": "Kuopiorock", "city": "Kuopio", "place": "Väinölänniemi",
@@ -231,13 +232,13 @@ FESTIVALS: list[dict] = [
      "site": "https://mellakkafestival.fi/", "instagram": "mellakkafestival",
      "tickets": "https://www.tiketti.fi/tapahtuma/122276",
      "acts": ("https://mellakkafestival.fi/", "h3.elementor-heading-title")},
-    {"key": "puska", "name": "Puska Metal Festival", "city": "Helsinki", "place": "venue TBA",
+    {"key": "puska", "name": "Puska Metal Festival", "city": "Helsinki", "place": "Malmi airport, Helsinki (TBC)",
      "site": "https://www.puskafestival.com/", "instagram": "puskafestival",
      # The site gives just "Puska 10.7.2027"; no venue or bands yet. Once a
      # venue is out, set "place" (and "venue" + "acts" for the gig list).
      "dates": ("2027-07-10", "2027-07-10"),
-     "note": "Free entry, open to all – a DIY metal city festival held since 2010."},
-    {"key": "harshways", "name": "Harsh Ways Fest V", "city": "Turku", "place": "private venue",
+     "note": "Free entry, open to all – a DIY metal city festival held since 2010. The venue is to be confirmed; the map shows Malmi airport."},
+    {"key": "harshways", "name": "Harsh Ways Fest V", "city": "Turku", "place": "Turku city centre, location not disclosed yet",
      "site": "https://www.instagram.com/harshwayssyndicate/p/DgQbq1Ate0z/",
      "instagram": "harshwayssyndicate",
      # No website: everything is from the Instagram poster (27.11.2026),
@@ -247,7 +248,7 @@ FESTIVALS: list[dict] = [
                     "Ahola & Silander", "Edge of Decay", "Ochu", "Oklep",
                     "Primitive Isolation Tactics", "R.O.S.", "Rotat"],
      "note": "Harsh noise and industrial. A private event – you are invited: entry 70 €, "
-             "ask Harsh Ways Syndicate for details."},
+             "ask Harsh Ways Syndicate for details. The location is not disclosed yet; the map shows the centre of Turku."},
     {"key": "pirtinvirta", "name": "Pirtinvirran puistojuhlat", "city": "Varkaus",
      "place": "Itsenäisyydenpuisto", "site": "https://pirtinvirranpuistojuhlat.fi/",
      "instagram": "pirtinvirranpuistojuhlat",
@@ -266,7 +267,7 @@ FESTIVALS: list[dict] = [
      "dates": ("2027-05-21", "2027-05-22"),
      "acts": ("https://www.sonicrites.com/", 'a[href^="/program/"]:not([href="/program/"])'),
      "note": "Doom, sludge, post-metal, industrial and darker alternative rock."},
-    {"key": "kesamosso", "name": "Kesä Mössö", "city": "Lahti", "place": "Mukkula",
+    {"key": "kesamosso", "name": "Kesä Mössö", "city": "Lahti", "place": "Hämeenkatu 16, Lahti",
      "site": "https://moysa.fi/kesa-mosso", "instagram": "kesamosso",
      # Möysän Musaklubi's festival: the site has a tab per day, each a list of
      # acts (the dates are in the tab titles only, so they're fixed here).
@@ -344,6 +345,12 @@ FESTIVALS: list[dict] = [
      "venue": "Ratina (Blockfest)"},
     {"key": "porispere", "name": "Porispere", "city": "Pori", "place": "Kirjurinluoto",
      "site": "https://porispere.fi/", "instagram": "porispere"},
+    {"key": "aitoo", "name": "Aitoon Kirkastusjuhlat", "city": "Pälkäne",
+     "place": "Aitoo, Honkalantie 4", "site": "https://www.kirkkarit.com/",
+     "instagram": "aitoonkirkastusjuhlat",
+     "tickets": "https://www.tiketti.fi/aitoon-kirkastusjuhlat-aitoon-honkala-aitoo-lippuja/121980",
+     "dates": ("2027-07-10", "2027-07-12"),
+     "note": "A village rock and pop festival run by volunteers, since 1882. Youth tickets for 12–17."},
     {"key": "saarihelvetti", "name": "SaariHelvetti", "city": "Tampere", "place": "Viikinsaari",
      "site": "https://saarihelvetti.fi/"},
 ]
