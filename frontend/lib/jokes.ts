@@ -119,6 +119,7 @@ export const NO_COOKIE_JOKES = [
   "The only thing following you here is the bassline.",
   "Ad-free, like a forest at 3 am in January.",
   "No algorithm, just a list. Revolutionary.",
+  "Prefer a lot of ads and cookies? Go to www.meteli.net.",
 ];
 
 /** The same date always gets the same joke (stable across page loads). */
