@@ -15,14 +15,14 @@
         "songs": 19
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "3": {
     "setlists": {}
   },
   "4": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "5": {
     "setlists": {
@@ -62,7 +62,7 @@
   },
   "9": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "10": {
     "setlists": {
@@ -75,55 +75,64 @@
         "songs": 11
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "11": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "12": {
     "setlists": {}
   },
   "13": {
+    "setlists": {
+      "Neljä Ruusua": {
+        "url": "https://www.setlist.fm/setlist/nelja-ruusua/2026/tavastia-helsinki-finland-37185df.html",
+        "songs": 25
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "14": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "84": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "85": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "86": {
     "setlists": {}
   },
   "87": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "88": {
     "setlists": {}
   },
   "89": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "90": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "91": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "92": {
     "setlists": {}
   },
   "93": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "94": {
     "setlists": {}
@@ -146,13 +155,23 @@
   },
   "98": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "99": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "100": {
+    "setlists": {}
+  },
+  "101": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "102": {
+    "setlists": {}
+  },
+  "163": {
     "setlists": {}
   },
   "168": {
@@ -160,14 +179,14 @@
   },
   "179": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "181": {
     "setlists": {}
   },
   "183": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "186": {
     "setlists": {}
@@ -212,55 +231,64 @@
   },
   "223": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "224": {
     "setlists": {}
   },
   "225": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "226": {
     "setlists": {}
   },
   "227": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "228": {
     "setlists": {}
   },
   "229": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "230": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "231": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "232": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "233": {
     "setlists": {}
   },
   "234": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "236": {
+    "setlists": {
+      "Airi’s": {
+        "url": "https://www.setlist.fm/setlist/airis/2026/bar-loose-helsinki-finland-437effd3.html",
+        "songs": 9
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "237": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "245": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "246": {
     "setlists": {}
@@ -268,16 +296,25 @@
   "247": {
     "setlists": {}
   },
+  "248": {
+    "setlists": {
+      "HECTOR": {
+        "url": "https://www.setlist.fm/setlist/hector/2026/veikkaus-arena-helsinki-finland-134a8d25.html",
+        "songs": 25
+      }
+    },
+    "checked": "2026-12-06"
+  },
   "265": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "266": {
     "setlists": {}
   },
   "267": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "268": {
     "setlists": {
@@ -286,7 +323,7 @@
         "songs": 11
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "269": {
     "setlists": {}
@@ -299,19 +336,19 @@
   },
   "272": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "283": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "284": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "285": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "286": {
     "setlists": {
@@ -320,7 +357,7 @@
         "songs": 10
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "287": {
     "setlists": {}
@@ -337,21 +374,25 @@
   },
   "291": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "292": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "293": {
     "setlists": {}
   },
   "294": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "295": {
     "setlists": {}
+  },
+  "296": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "312": {
     "setlists": {
@@ -364,7 +405,7 @@
         "songs": 7
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "313": {
     "setlists": {
@@ -373,19 +414,22 @@
         "songs": 14
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "314": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "315": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "316": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "317": {
+    "setlists": {}
   },
   "323": {
     "setlists": {
@@ -396,17 +440,21 @@
     },
     "checked": "2026-12-03"
   },
+  "324": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
   "331": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "339": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "340": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "341": {
     "setlists": {}
@@ -416,7 +464,7 @@
   },
   "343": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "344": {
     "setlists": {}
@@ -426,33 +474,41 @@
   },
   "346": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "347": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "348": {
     "setlists": {}
   },
   "349": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "350": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "351": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "352": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "396": {
     "setlists": {}
   },
   "397": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "398": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "400": {
     "setlists": {
@@ -462,6 +518,14 @@
       }
     },
     "checked": "2026-12-04"
+  },
+  "401": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "402": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "433": {
     "setlists": {
@@ -504,14 +568,17 @@
   },
   "439": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "440": {
     "setlists": {}
   },
   "448": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "449": {
+    "setlists": {}
   },
   "462": {
     "setlists": {
@@ -524,27 +591,45 @@
   },
   "483": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "484": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "485": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "486": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "487": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "489": {
-    "setlists": {},
-    "checked": "2026-12-05"
+    "setlists": {
+      "Samuli Edelmann": {
+        "url": "https://www.setlist.fm/setlist/samuli-edelmann/2026/louhisali-espoo-finland-3b7a68fc.html",
+        "songs": 9
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "490": {
+    "setlists": {
+      "Stam1na": {
+        "url": "https://www.setlist.fm/setlist/stam1na/2026/louhisali-espoo-finland-33716065.html",
+        "songs": 17
+      },
+      "Hyljätyt": {
+        "url": "https://www.setlist.fm/setlist/hyljatyt/2026/louhisali-espoo-finland-2b7c4c76.html",
+        "songs": 7
+      }
+    },
+    "checked": "2026-12-06"
   },
   "538": {
     "setlists": {
@@ -559,9 +644,13 @@
     },
     "checked": "2026-11-30"
   },
+  "539": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
   "563": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "564": {
     "setlists": {
@@ -570,7 +659,7 @@
         "songs": 8
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "565": {
     "setlists": {
@@ -579,11 +668,15 @@
         "songs": 1
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "566": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "567": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "579": {
     "setlists": {
@@ -600,7 +693,7 @@
         "songs": 12
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "636": {
     "setlists": {}
@@ -610,14 +703,65 @@
   },
   "684": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "701": {
+    "setlists": {}
   },
   "711": {
+    "setlists": {
+      "Popeda": {
+        "url": "https://www.setlist.fm/setlist/popeda/2026/tulisuudelma-vantaa-finland-5371ebdd.html",
+        "songs": 2
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "712": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "794": {
     "setlists": {}
+  },
+  "jyvaskyla:1": {
+    "setlists": {}
+  },
+  "jyvaskyla:2": {
+    "setlists": {}
+  },
+  "jyvaskyla:3": {
+    "setlists": {}
+  },
+  "jyvaskyla:4": {
+    "setlists": {}
+  },
+  "jyvaskyla:5": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "lahti:2": {
+    "setlists": {}
+  },
+  "lahti:3": {
+    "setlists": {
+      "Vesala": {
+        "url": "https://www.setlist.fm/setlist/vesala/2026/sibeliustalo-lahti-finland-b7749fa.html",
+        "songs": 18
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "lahti:4": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "lahti:6": {
+    "setlists": {}
+  },
+  "lahti:23": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "oulu:1": {
     "setlists": {
@@ -630,11 +774,11 @@
         "songs": 9
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:2": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:3": {
     "setlists": {
@@ -647,19 +791,23 @@
   },
   "oulu:4": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "oulu:5": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "oulu:17": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:27": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:28": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:29": {
     "setlists": {
@@ -668,22 +816,26 @@
         "songs": 9
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:30": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "oulu:31": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "oulu:36": {
     "setlists": {}
   },
   "oulu:37": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:38": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:39": {
     "setlists": {
@@ -692,7 +844,7 @@
         "songs": 11
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:40": {
     "setlists": {
@@ -705,11 +857,14 @@
   },
   "oulu:41": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "oulu:42": {
+    "setlists": {}
   },
   "oulu:46": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "oulu:47": {
     "setlists": {
@@ -726,19 +881,19 @@
         "songs": 10
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:1": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:2": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:3": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:4": {
     "setlists": {
@@ -747,11 +902,11 @@
         "songs": 1
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:25": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:26": {
     "setlists": {
@@ -769,11 +924,11 @@
         "songs": 7
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:28": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:29": {
     "setlists": {
@@ -790,15 +945,32 @@
   },
   "tampere:30": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:31": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:32": {
-    "setlists": {},
-    "checked": "2026-12-05"
+    "setlists": {
+      "Peer Günt": {
+        "url": "https://www.setlist.fm/setlist/peer-gunt/2026/klubi-tampere-finland-2b7674fe.html",
+        "songs": 25
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "tampere:33": {
+    "setlists": {
+      "Antti Autio": {
+        "url": "https://www.setlist.fm/setlist/antti-autio/2026/pakkahuone-tampere-finland-2b7c80f6.html",
+        "songs": 24
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "tampere:34": {
+    "setlists": {}
   },
   "tampere:95": {
     "setlists": {
@@ -811,68 +983,85 @@
   },
   "tampere:96": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:97": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:98": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:99": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:100": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:101": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:102": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:103": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:104": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:105": {
     "setlists": {}
   },
   "tampere:106": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "tampere:107": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "tampere:108": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "tampere:114": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:115": {
     "setlists": {}
   },
   "tampere:116": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:117": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:118": {
     "setlists": {}
   },
   "tampere:119": {
+    "setlists": {
+      "Pihlaja": {
+        "url": "https://www.setlist.fm/setlist/pihlaja/2026/g-livelab-tampere-finland-6b7a6a1a.html",
+        "songs": 18
+      }
+    },
+    "checked": "2026-12-06"
+  },
+  "tampere:120": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:184": {
     "setlists": {
@@ -882,6 +1071,19 @@
       }
     },
     "checked": "2026-11-23"
+  },
+  "tampere:185": {
+    "setlists": {
+      "PORTION BOYS": {
+        "url": "https://www.setlist.fm/setlist/portion-boys/2026/nokia-arena-tampere-finland-33484455.html",
+        "songs": 30
+      },
+      "Arttu Wiskari": {
+        "url": "https://www.setlist.fm/setlist/arttu-wiskari/2026/nokia-arena-tampere-finland-4b752766.html",
+        "songs": 10
+      }
+    },
+    "checked": "2026-12-06"
   },
   "tampere:191": {
     "setlists": {
@@ -902,27 +1104,39 @@
         "songs": 11
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:194": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "tampere:195": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "tampere:196": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "tampere:222": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:1": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "turku:3": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "turku:4": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "turku:45": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:46": {
     "setlists": {
@@ -935,11 +1149,11 @@
   },
   "turku:47": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:56": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:57": {
     "setlists": {
@@ -948,37 +1162,53 @@
         "songs": 16
       }
     },
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:58": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:59": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:60": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:61": {
     "setlists": {}
   },
   "turku:62": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "turku:63": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "turku:64": {
+    "setlists": {},
+    "checked": "2026-12-06"
   },
   "turku:73": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:74": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
   },
   "turku:75": {
     "setlists": {},
-    "checked": "2026-12-05"
+    "checked": "2026-12-06"
+  },
+  "turku:76": {
+    "setlists": {},
+    "checked": "2026-12-06"
+  },
+  "turku:97": {
+    "setlists": {},
+    "checked": "2026-12-06"
   }
 }

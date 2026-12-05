@@ -32,8 +32,8 @@
     "lastNew": "2026-12-01"
   },
   "helsinki/KULT": {
-    "maxId": 802,
-    "lastNew": "2026-12-03"
+    "maxId": 907,
+    "lastNew": "2026-12-06"
   },
   "helsinki/Kaivopuisto (Kaivopuisto Blues)": {
     "maxId": 747,
@@ -76,20 +76,20 @@
     "lastNew": "2026-11-30"
   },
   "helsinki/On the Rocks": {
-    "maxId": 882,
-    "lastNew": "2026-12-05"
+    "maxId": 905,
+    "lastNew": "2026-12-06"
   },
   "helsinki/Savoy-teatteri": {
-    "maxId": 577,
-    "lastNew": "2026-11-30"
+    "maxId": 913,
+    "lastNew": "2026-12-06"
   },
   "helsinki/Sellosali": {
     "maxId": 850,
     "lastNew": "2026-12-03"
   },
   "helsinki/Semifinal": {
-    "maxId": 880,
-    "lastNew": "2026-12-05"
+    "maxId": 903,
+    "lastNew": "2026-12-06"
   },
   "helsinki/Suvilahti (Flow Festival)": {
     "maxId": 745,
@@ -130,6 +130,30 @@
   "helsinki/Ääniwalli (Sonic Rites)": {
     "maxId": 779,
     "lastNew": "2026-12-03"
+  },
+  "jyvaskyla/Jyväskylän Paviljonki": {
+    "maxId": 48,
+    "lastNew": "2026-12-06"
+  },
+  "jyvaskyla/Tanssisali Lutakko": {
+    "maxId": 4,
+    "lastNew": "2026-12-06"
+  },
+  "kuopio/Kuopion Musiikkikeskus": {
+    "maxId": 58,
+    "lastNew": "2026-12-06"
+  },
+  "lahti/Finlandia-klubi": {
+    "maxId": 14,
+    "lastNew": "2026-12-06"
+  },
+  "lahti/Möysän Musaklubi": {
+    "maxId": 25,
+    "lastNew": "2026-12-06"
+  },
+  "lahti/Sibelius-talo": {
+    "maxId": 22,
+    "lastNew": "2026-12-06"
   },
   "oulu/45 Special": {
     "maxId": 95,

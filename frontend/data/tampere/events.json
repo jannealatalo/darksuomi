@@ -1045,26 +1045,21 @@
     ]
   },
   {
-    "artist": "Taneli Harma, KoKuFa (Konsta, Kusti & Faarao)",
+    "artist": "Taneli Harma, KoKuFa jama",
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
     "date": "2026-12-11T20:00:00",
-    "ticketUrl": "https://vastavirta.net/",
-    "eventUrl": "https://vastavirta.net/#2026-12-11-2000",
+    "ticketUrl": "https://facebook.com/events/s/taneli-harma-ja-kokufa-jama-va/4730841507195951/",
+    "eventUrl": "https://facebook.com/events/s/taneli-harma-ja-kokufa-jama-va/4730841507195951/",
     "doors": "20:00",
     "price": "Vapaa pääsy",
     "room": "Terassi Pub Yläkerta",
     "id": 109,
     "artists": [
       "Taneli Harma",
-      "KoKuFa (Konsta",
-      "Kusti & Faarao)"
+      "KoKuFa jama"
     ],
-    "genres": [
-      "rock",
-      "metal",
-      "supergroup"
-    ]
+    "genres": []
   },
   {
     "artist": "Luxury Toys (levyjulkkarit) + Jann Wilde & The Neon Comets",
@@ -1402,8 +1397,8 @@
     "venue": "Vastavirta-klubi",
     "city": "Tampere",
     "date": "2026-12-18T19:00:00",
-    "ticketUrl": "https://vastavirta.net/",
-    "eventUrl": "https://vastavirta.net/#2026-12-18-1900",
+    "ticketUrl": "https://facebook.com/events/s/oudot-ajat-mopin-uusi-akustine/1599875615505115/",
+    "eventUrl": "https://facebook.com/events/s/oudot-ajat-mopin-uusi-akustine/1599875615505115/",
     "doors": "19:00",
     "price": "Vapaa pääsy",
     "room": "Terassi Pub Yläkerta",

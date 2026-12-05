@@ -3908,27 +3908,6 @@
     "note": "Likely another secret, traditional gig of KUUMAA (to be confirmed)."
   },
   {
-    "id": 903,
-    "artist": "8",
-    "venue": "Semifinal",
-    "city": "Helsinki",
-    "date": "2026-12-12T20:00:00",
-    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
-    "status": "sold out",
-    "venueDefault": "rock",
-    "age": "K-18",
-    "room": "Semifinal",
-    "doors": "20:00",
-    "detailsFetched": "2026-12-05",
-    "artists": [
-      "8"
-    ],
-    "genres": [
-      "rock"
-    ],
-    "note": "Likely another secret, traditional gig of KUUMAA (to be confirmed)."
-  },
-  {
     "id": 16,
     "artist": "Käärijä",
     "venue": "Tavastia Klubi",
@@ -4340,6 +4319,27 @@
       "post-rock"
     ],
     "status": "sold out"
+  },
+  {
+    "id": 903,
+    "artist": "8",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2026-12-12T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
+    "status": "sold out",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "20:00",
+    "detailsFetched": "2026-12-05",
+    "artists": [
+      "8"
+    ],
+    "genres": [
+      "rock"
+    ],
+    "note": "Likely another secret, traditional gig of KUUMAA (to be confirmed)."
   },
   {
     "id": 18,
@@ -5181,6 +5181,24 @@
     "id": 704,
     "artists": [
       "Klub Olkatoppaus"
+    ],
+    "genres": [
+      "dj night"
+    ]
+  },
+  {
+    "artist": "Club Infektio",
+    "venue": "On the Rocks",
+    "city": "Helsinki",
+    "date": "2026-12-18T23:30:00",
+    "ticketUrl": "https://www.rocks.fi/tapahtumat/club-infektio/",
+    "eventUrl": "https://www.rocks.fi/tapahtumat/club-infektio/",
+    "venueGenres": [
+      "dj"
+    ],
+    "id": 905,
+    "artists": [
+      "Club Infektio"
     ],
     "genres": [
       "dj night"
@@ -6899,6 +6917,24 @@
       "UNCHARTED TERRITORIES"
     ],
     "genres": []
+  },
+  {
+    "artist": "Hevisaurus - Saurusvoimaa Räyh!",
+    "venue": "Savoy-teatteri",
+    "city": "Helsinki",
+    "date": "2027-01-16T14:00:00",
+    "starts": "14:00",
+    "ticketUrl": "http://www.savoyteatteri.fi/fi/tapahtumat/event/FD2435CAD485CBD6163E264C1C440F6B/Hevisaurus_-_Saurusvoimaa_Rayh_",
+    "eventUrl": "https://tapahtumat.hel.fi/fi/events/kulke:70197",
+    "id": 913,
+    "artists": [
+      "Hevisaurus"
+    ],
+    "genres": [
+      "heavy metal",
+      "power metal",
+      "dinosaur metal"
+    ]
   },
   {
     "artist": "Peer Günt",
@@ -8956,6 +8992,34 @@
       "folk"
     ],
     "starts": "18:00"
+  },
+  {
+    "artist": "Sinkku Stand up -ilta",
+    "venue": "KULT",
+    "city": "Helsinki",
+    "date": "2027-02-12T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/sinkku-stand-up-ilta-helsingin-kulttuuritalo-22494705/",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-02-12/kult-sinkku-stand-up-ilta/",
+    "venueGenres": [
+      "stand-up-ja-viihde"
+    ],
+    "doors": "18:00",
+    "schedule": [
+      {
+        "time": "19:00",
+        "name": "Show starts"
+      }
+    ],
+    "age": "K-18",
+    "price": "alk. 32,50€",
+    "detailsFetched": "2026-12-06",
+    "id": 906,
+    "artists": [
+      "Sinkku Stand up -ilta"
+    ],
+    "genres": [
+      "stand-up"
+    ]
   },
   {
     "artist": "Olli Halonen",
@@ -13663,8 +13727,8 @@
     "artist": "Antti Paalanen",
     "venue": "KULT",
     "city": "Helsinki",
-    "date": "2027-05-06T00:00:00",
-    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-06/kult-antti-paalanen/",
+    "date": "2027-05-06T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/kult-live-antti-paalanen-helsingin-kulttuuritalo-22444091/",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-05-06/kult-antti-paalanen/",
     "venueGenres": [
       "jazz-ja-viihdemusiikki",
@@ -13679,7 +13743,7 @@
     ],
     "age": "K-18",
     "price": "alk. 32,00€",
-    "detailsFetched": "2026-11-26",
+    "detailsFetched": "2026-12-06",
     "id": 630,
     "artists": [
       "Antti Paalanen"
@@ -13713,7 +13777,7 @@
     "age": "K-18",
     "room": "Tavastia-klubi",
     "doors": "19:00",
-    "detailsFetched": "2026-11-28",
+    "detailsFetched": "2026-12-06",
     "artists": [
       "Thurston Moore Group"
     ],
@@ -13722,7 +13786,8 @@
       "psychedelic",
       "experimental",
       "noise rock"
-    ]
+    ],
+    "price": "52 € at the door"
   },
   {
     "artist": "Reflexion, MELANKOLIA",
@@ -14677,6 +14742,36 @@
     ]
   },
   {
+    "artist": "Absoluuttinen Nollapiste",
+    "venue": "KULT",
+    "city": "Helsinki",
+    "date": "2027-06-11T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/kult-live-absoluuttinen-nollapiste-helsingin-kulttuuritalo-22490098/",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-06-11/kult-absoluuttinen-nollapiste/",
+    "venueGenres": [
+      "rock-ja-metalli"
+    ],
+    "doors": "19:00",
+    "schedule": [
+      {
+        "time": "20:00",
+        "name": "Show starts"
+      }
+    ],
+    "age": "K-18",
+    "price": "alk. 35,00€",
+    "detailsFetched": "2026-12-06",
+    "id": 907,
+    "artists": [
+      "Absoluuttinen Nollapiste"
+    ],
+    "genres": [
+      "progressive rock",
+      "rock",
+      "alternative"
+    ]
+  },
+  {
     "artist": "FOO FIGHTERS - TAKE COVER TOUR",
     "venue": "Olympiastadion",
     "city": "Helsinki",
@@ -14764,16 +14859,16 @@
     "artist": "Kansas (US)",
     "venue": "Kulttuuritalo",
     "city": "Helsinki",
-    "date": "2027-06-13T00:00:00",
-    "ticketUrl": "https://kulttuuritalo.fi/tapahtuma/2027-06-13/kansas-us/",
+    "date": "2027-06-13T18:00:00",
+    "ticketUrl": "https://kulttuuritalo.lippu.fi/event/KANSAS-(US)/168441/412818/details",
     "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-06-13/kansas-us/",
     "venueGenres": [
       "rock-ja-metalli"
     ],
     "doors": "18:00",
     "age": "S/K-18",
-    "price": "alk. 26,00€",
-    "detailsFetched": "2026-11-26",
+    "price": "alk. 28,00€",
+    "detailsFetched": "2026-12-06",
     "id": 629,
     "artists": [
       "Kansas"

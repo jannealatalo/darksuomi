@@ -56,6 +56,19 @@
           "reason": "✗ Baltic Metal Storm: 403 Client Error: Forbidden for url: https://balticmetalstorm.fi/"
         }
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "failed": [
+        {
+          "step": "scraper_tulisuudelma.py",
+          "reason": "✗ Could not fetch Tulisuudelma: 403 Client Error: Forbidden for url: https://tulisuudelma.fi/"
+        },
+        {
+          "step": "festivals.py",
+          "reason": "✗ Baltic Metal Storm: 403 Client Error: Forbidden for url: https://balticmetalstorm.fi/"
+        }
+      ]
     }
   ]
 }

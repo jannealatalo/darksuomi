@@ -1,5 +1,65 @@
 [
   {
+    "day": "2026-12-06",
+    "gigs": [
+      {
+        "id": 903,
+        "city": "helsinki",
+        "artist": "8",
+        "venue": "Semifinal",
+        "place": "Helsinki",
+        "date": "2026-12-12T20:00:00",
+        "genres": [
+          "rock"
+        ],
+        "status": "sold out"
+      },
+      {
+        "id": 913,
+        "city": "helsinki",
+        "artist": "Hevisaurus - Saurusvoimaa Räyh!",
+        "venue": "Savoy-teatteri",
+        "place": "Helsinki",
+        "date": "2027-01-16T14:00:00",
+        "genres": [
+          "heavy metal",
+          "power metal",
+          "dinosaur metal"
+        ]
+      },
+      {
+        "id": 907,
+        "city": "helsinki",
+        "artist": "Absoluuttinen Nollapiste",
+        "venue": "KULT",
+        "place": "Helsinki",
+        "date": "2027-06-11T19:00:00",
+        "genres": [
+          "progressive rock",
+          "rock",
+          "alternative"
+        ]
+      }
+    ],
+    "hidden": {
+      "helsinki": 2
+    },
+    "releases": [
+      {
+        "id": "bf9718f9-f09c-4076-a0f9-961aa4ac0927",
+        "band": "Absoluuttinen nollapiste",
+        "title": "Magneettipohjoinen",
+        "type": "Album",
+        "date": "2026-11-20",
+        "genres": [
+          "progressive rock",
+          "rock",
+          "alternative"
+        ]
+      }
+    ]
+  },
+  {
     "day": "2026-12-05",
     "gigs": [
       {

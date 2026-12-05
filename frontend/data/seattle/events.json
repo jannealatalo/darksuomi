@@ -1190,28 +1190,6 @@
     ]
   },
   {
-    "artist": "The Meteors, MuerteMen, Yotes",
-    "venue": "The Funhouse",
-    "city": "Seattle",
-    "date": "2026-12-02T19:00:00",
-    "ticketUrl": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
-    "eventUrl": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
-    "doors": "19:00",
-    "age": "21+",
-    "price": "$27.11",
-    "id": 184,
-    "artists": [
-      "The Meteors",
-      "MuerteMen",
-      "Yotes"
-    ],
-    "genres": [
-      "psychobilly",
-      "rockabilly",
-      "horror punk"
-    ]
-  },
-  {
     "artist": "Little Venom, Tripe, Understater",
     "venue": "Chop Suey",
     "city": "Seattle",
@@ -1876,7 +1854,7 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/mammoth-nw-presents-guilt-trip-05-dec",
     "doors": "19:00",
     "age": "All ages",
-    "price": "$32.53",
+    "price": "$38.97",
     "id": 151,
     "artists": [
       "Guilt Trip",
@@ -3337,7 +3315,7 @@
     "eventUrl": "https://www.elcorazonseattle.com/shows/the-emo-night-tour-12-dec",
     "doors": "20:00",
     "age": "21+",
-    "price": "$27.11",
+    "price": "$33.04",
     "id": 153,
     "artists": [
       "The Emo Night"
@@ -3451,6 +3429,20 @@
     "genres": [
       "dj night"
     ]
+  },
+  {
+    "artist": "NOAH COINFLIP X AZMITO",
+    "venue": "Timbre Room",
+    "city": "Seattle",
+    "date": "2026-12-12T22:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/12/noah-coinflip-x-azmito",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/12/noah-coinflip-x-azmito",
+    "doors": "22:00",
+    "id": 701,
+    "artists": [
+      "NOAH COINFLIP X AZMITO"
+    ],
+    "genres": []
   },
   {
     "artist": "SCHOOL OF ROCK: Season Preview",
@@ -4355,6 +4347,20 @@
     ]
   },
   {
+    "artist": "Enchanted Ravens: Santa’s Naughty List",
+    "venue": "Cherry",
+    "city": "Seattle",
+    "date": "2026-12-19T19:00:00",
+    "ticketUrl": "https://www.kremwerk.com/upcoming/2026/12/19/santas-naughty-list",
+    "eventUrl": "https://www.kremwerk.com/upcoming/2026/12/19/santas-naughty-list",
+    "doors": "19:00",
+    "id": 703,
+    "artists": [
+      "Enchanted Ravens"
+    ],
+    "genres": []
+  },
+  {
     "artist": "Party Girl – A Night Of Party Girl Anthems",
     "venue": "Chop Suey",
     "city": "Seattle",
@@ -4888,6 +4894,31 @@
     ]
   },
   {
+    "artist": "High On Fire, ZEKE",
+    "venue": "Showbox",
+    "city": "Seattle",
+    "date": "2027-01-01T20:00:00",
+    "ticketUrl": "https://www.axs.com/events/1612168/high-on-fire-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1612168",
+    "doors": "20:00",
+    "id": 696,
+    "artists": [
+      "High On Fire",
+      "ZEKE"
+    ],
+    "genres": [
+      "stoner metal",
+      "doom metal",
+      "sludge",
+      "stoner rock",
+      "hardcore punk",
+      "punk",
+      "punk rock",
+      "hardcore",
+      "speedrock"
+    ]
+  },
+  {
     "artist": "Fisher",
     "venue": "WaMu Theater",
     "city": "Seattle",
@@ -4990,6 +5021,26 @@
     "genres": []
   },
   {
+    "artist": "90’s vs. 2000’s Dance Party!, All4Doras + + DJ Dance Dance + Lo Knows",
+    "venue": "Neumos",
+    "city": "Seattle",
+    "date": "2027-01-02T21:00:00",
+    "ticketUrl": "https://www.axs.com/events/1631688/90s-vs-2000s-dance-party-tickets?skin=neumos",
+    "eventUrl": "https://www.neumos.com/events/detail/90s-vs-2000s-dance-party-tickets-1631688",
+    "doors": "21:00",
+    "age": "21+",
+    "id": 698,
+    "artists": [
+      "90’s vs. 2000’s Dance Party!",
+      "All4Doras",
+      "+ DJ Dance Dance",
+      "Lo Knows"
+    ],
+    "genres": [
+      "dj night"
+    ]
+  },
+  {
     "artist": "Pachanga",
     "venue": "Timbre Room",
     "city": "Seattle",
@@ -5062,6 +5113,31 @@
     ]
   },
   {
+    "artist": "Ninajirachi, iKeda",
+    "venue": "Showbox SoDo",
+    "city": "Seattle",
+    "date": "2027-01-06T20:00:00",
+    "ticketUrl": "https://www.axs.com/events/1619476/ninajirachi-tickets?skin=showboxpresents&src=AEGLIVE_WSHBXSEA030115VEN001",
+    "eventUrl": "https://www.showboxpresents.com/events/detail/1619476",
+    "doors": "20:00",
+    "id": 697,
+    "artists": [
+      "Ninajirachi",
+      "iKeda"
+    ],
+    "genres": [
+      "hyperpop",
+      "electro house",
+      "electropop",
+      "electronic",
+      "bubblegum bass",
+      "house",
+      "electroclash",
+      "wonky",
+      "grime"
+    ]
+  },
+  {
     "artist": "palettes, Zailee Haze + waltzerr",
     "venue": "Barboza",
     "city": "Seattle",
@@ -5127,6 +5203,29 @@
       "thrash metal",
       "progressive metal",
       "united states"
+    ]
+  },
+  {
+    "artist": "Mycon, Heldscalla, Echo Expanse @ Substation",
+    "venue": "Substation",
+    "city": "Seattle",
+    "date": "2027-01-08T19:00:00",
+    "ticketUrl": "https://www.eventbrite.com/e/mycon-heldscalla-echo-expanse-substation-tickets-2006007987892",
+    "eventUrl": "https://www.eventbrite.com/e/mycon-heldscalla-echo-expanse-substation-tickets-2006007987892",
+    "doors": "19:00",
+    "id": 707,
+    "artists": [
+      "Mycon",
+      "Heldscalla",
+      "Echo Expanse @ Substation"
+    ],
+    "genres": [
+      "sludge",
+      "doom metal",
+      "stoner",
+      "post-metal",
+      "stoner metal",
+      "sludge metal"
     ]
   },
   {
@@ -5362,6 +5461,20 @@
       "Brake Down",
       "RockMomEnough",
       "The Basement Seattle"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Ve'ondre Mitchell",
+    "venue": "Chop Suey",
+    "city": "Seattle",
+    "date": "2027-01-10T17:30:00",
+    "ticketUrl": "https://www.ticketweb.com/event/veondre-mitchell-chop-suey-tickets/15089823?REFID=clientsitewp",
+    "eventUrl": "https://chopsuey.com/tm-event/veondre-mitchell/",
+    "doors": "17:30",
+    "id": 708,
+    "artists": [
+      "Ve'ondre Mitchell"
     ],
     "genres": []
   },
@@ -6283,6 +6396,27 @@
     "genres": [
       "rap",
       "hip hop"
+    ]
+  },
+  {
+    "artist": "Hi Crime, Kelp Wanted, Rae",
+    "venue": "Chop Suey",
+    "city": "Seattle",
+    "date": "2027-01-28T19:00:00",
+    "ticketUrl": "https://www.ticketweb.com/event/hi-crime-kelp-wanted-rae-chop-suey-tickets/15082083?REFID=clientsitewp",
+    "eventUrl": "https://chopsuey.com/tm-event/hi-crime-kelp-wanted-rae/",
+    "doors": "19:00",
+    "id": 709,
+    "artists": [
+      "Hi Crime",
+      "Kelp Wanted",
+      "Rae"
+    ],
+    "genres": [
+      "indie pop",
+      "raekwon",
+      "house",
+      "dance"
     ]
   },
   {
@@ -7854,6 +7988,34 @@
       "Michael Kosta"
     ],
     "genres": []
+  },
+  {
+    "artist": "Knoll w/ Undulation, Smearing, Knoll , Undulation , Smearing",
+    "venue": "Clock-Out Lounge",
+    "city": "Seattle",
+    "date": "2027-03-05T20:00:00",
+    "ticketUrl": "https://www.ticketweb.com/event/clock-out-lounge-presents-knollw-clock-out-lounge-tickets/15085333?theme=clockout",
+    "eventUrl": "https://clockoutlounge.com/tm-event/clock-out-lounge-presents-knoll-w-undulation-plus-guests-tba/",
+    "doors": "20:00",
+    "price": "$23.12",
+    "id": 716,
+    "artists": [
+      "Knoll",
+      "Undulation",
+      "Smearing",
+      "Knoll",
+      "Undulation",
+      "Smearing"
+    ],
+    "genres": [
+      "deathgrind",
+      "grindcore",
+      "death metal",
+      "black metal",
+      "blackened death metal",
+      "hardcore",
+      "united states"
+    ]
   },
   {
     "artist": "Brothel in Belize",
@@ -10692,6 +10854,28 @@
     ]
   },
   {
+    "artist": "The Meteors, MuerteMen, Yotes",
+    "venue": "The Funhouse",
+    "city": "Seattle",
+    "date": "2027-05-21T19:00:00",
+    "ticketUrl": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
+    "eventUrl": "https://www.elcorazonseattle.com/shows/the-meteors-02-dec",
+    "doors": "19:00",
+    "age": "21+",
+    "price": "$27.11",
+    "id": 184,
+    "artists": [
+      "The Meteors",
+      "MuerteMen",
+      "Yotes"
+    ],
+    "genres": [
+      "psychobilly",
+      "rockabilly",
+      "horror punk"
+    ]
+  },
+  {
     "artist": "Los Tigres del Norte",
     "venue": "WaMu Theater",
     "city": "Seattle",
@@ -10906,7 +11090,7 @@
     ]
   },
   {
-    "artist": "206 Mela – Seattle’s First Punjabi Music Festival",
+    "artist": "206 MELA – Seattle’s First Punjabi Music Festival",
     "venue": "The Crocodile",
     "city": "Seattle",
     "date": "2027-05-29T18:00:00",
@@ -10915,7 +11099,7 @@
     "doors": "18:00",
     "id": 688,
     "artists": [
-      "206 Mela"
+      "206 MELA"
     ],
     "genres": []
   },

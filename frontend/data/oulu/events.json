@@ -449,31 +449,6 @@
     ]
   },
   {
-    "artist": "Erika Vikman - Syksy 2026",
-    "venue": "Tarkastamo",
-    "city": "Oulu",
-    "date": "2026-12-05T20:00:00",
-    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/erika-vikman-syksy-2026/",
-    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/erika-vikman-syksy-2026/",
-    "price": "39,90€ | VIP 54,90€",
-    "doors": "20:00",
-    "schedule": [
-      {
-        "time": "21:00",
-        "name": "Erika Vikman"
-      }
-    ],
-    "age": "K-18",
-    "detailsFetched": true,
-    "id": 50,
-    "artists": [
-      "Erika Vikman"
-    ],
-    "genres": [
-      "pop"
-    ]
-  },
-  {
     "artist": "Adi L Hasla",
     "venue": "Toppila Klubi",
     "city": "Oulu",
@@ -2051,6 +2026,31 @@
       "rock",
       "pop",
       "indie rock"
+    ]
+  },
+  {
+    "artist": "Erika Vikman - Syksy 2026",
+    "venue": "Tarkastamo",
+    "city": "Oulu",
+    "date": "2027-12-05T20:00:00",
+    "ticketUrl": "https://tarkastamo-oulu.fi/tapahtumat/erika-vikman-syksy-2026/",
+    "eventUrl": "https://tarkastamo-oulu.fi/tapahtumat/erika-vikman-syksy-2026/",
+    "price": "39,90€ | VIP 54,90€",
+    "doors": "20:00",
+    "schedule": [
+      {
+        "time": "21:00",
+        "name": "Erika Vikman"
+      }
+    ],
+    "age": "K-18",
+    "detailsFetched": true,
+    "id": 50,
+    "artists": [
+      "Erika Vikman"
+    ],
+    "genres": [
+      "pop"
     ]
   }
 ]

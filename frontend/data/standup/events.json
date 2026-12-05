@@ -1,37 +1,5 @@
 [
   {
-    "title": "Sami Hedberg - Lupa nauraa",
-    "venue": "Finlandia-talo",
-    "city": "Helsinki",
-    "date": "2026-12-05T18:00:00",
-    "ticketUrl": "https://www.lupanauraa.com/",
-    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agphe7ljfe",
-    "source": "helsinki-api",
-    "age": "K-18",
-    "price": "44,90€"
-  },
-  {
-    "title": "Club Act!One",
-    "venue": "Studio Pasila",
-    "city": "Helsinki",
-    "date": "2026-12-05T19:00:00",
-    "ticketUrl": "https://www.lippu.fi/eventseries/club-actone-2039568/?affiliate=ADV&language=fi",
-    "eventUrl": "https://tapahtumat.hel.fi/fi/events/lippupiste:21462271",
-    "source": "helsinki-api",
-    "age": "K-18"
-  },
-  {
-    "title": "Roast Me Cupid – Stand-up-komiikkaa rakkaudesta",
-    "venue": "Eurohostel",
-    "city": "Helsinki",
-    "date": "2026-12-05T20:00:00",
-    "ticketUrl": "https://www.instagram.com/eurohostelhelsinki/",
-    "eventUrl": "https://tapahtumat.hel.fi/fi/events/helsinki:agq4i7pyqq",
-    "source": "helsinki-api",
-    "age": "K-18",
-    "price": "Vapaa pääsy"
-  },
-  {
     "title": "Joka v*tun keskiviikko: Teemu Vesterinen",
     "venue": "Semifinal",
     "city": "Helsinki",
@@ -375,6 +343,17 @@
     "ticketUrl": "https://www.lippu.fi/eventseries/club-actone-2039568/?affiliate=ADV&language=fi",
     "eventUrl": "https://tapahtumat.hel.fi/fi/events/lippupiste:22452306",
     "source": "helsinki-api",
+    "age": "K-18"
+  },
+  {
+    "title": "Sinkku Stand up -ilta",
+    "venue": "KULT",
+    "city": "Helsinki",
+    "date": "2027-02-12T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/sinkku-stand-up-ilta-helsingin-kulttuuritalo-22494705/",
+    "eventUrl": "https://kulttuuritalo.fi/tapahtuma/2027-02-12/kult-sinkku-stand-up-ilta/",
+    "source": "darksuomi",
+    "price": "alk. 32,50€",
     "age": "K-18"
   },
   {

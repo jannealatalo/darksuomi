@@ -1818,19 +1818,6 @@
       150
     ]
   },
-  "Faarao)": {
-    "genres": [],
-    "display": "Faarao",
-    "mbid": "22a54073-9967-45bf-844b-75d1e997c045",
-    "links": {
-      "discogs": "https://www.discogs.com/artist/1855213",
-      "spotify": "https://open.spotify.com/artist/7jRTD7toTEx1iQm8ocuPJj"
-    },
-    "fetched": "2026-11-21",
-    "eventIds": [
-      109
-    ]
-  },
   "Fantasia": {
     "genres": [
       "r&b",
@@ -3515,20 +3502,6 @@
     "fetched": "2026-11-21",
     "eventIds": [
       163
-    ]
-  },
-  "Kusti": {
-    "genres": [
-      "rock",
-      "metal",
-      "supergroup"
-    ],
-    "display": "Kusti",
-    "mbid": null,
-    "links": {},
-    "fetched": "2026-11-21",
-    "eventIds": [
-      109
     ]
   },
   "KUUMAA": {

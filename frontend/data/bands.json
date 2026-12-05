@@ -157,6 +157,35 @@
       205
     ]
   },
+  "Abhorrence": {
+    "genres": [
+      "death metal",
+      "old school death metal",
+      "hardcore"
+    ],
+    "display": "Abhorrence",
+    "mbid": "cbeb312e-e39a-4341-a138-e0939549667d",
+    "links": {
+      "bandcamp": "https://abhorrencefin.bandcamp.com/",
+      "bandsintown": "https://www.bandsintown.com/a/15535480",
+      "discogs": "https://www.discogs.com/artist/398670",
+      "spotify": "https://open.spotify.com/artist/6dp4fVlzjLr7wSGIsJ5BCn",
+      "deezer": "https://www.deezer.com/artist/68884",
+      "lastfm": "https://www.last.fm/music/Abhorrence",
+      "rateYourMusic": "https://rateyourmusic.com/artist/abhorrence",
+      "metalArchives": "https://www.metal-archives.com/bands/Abhorrence/688",
+      "facebook": "https://www.facebook.com/AbhorrenceFIN",
+      "songkick": "https://www.songkick.com/artists/554014",
+      "apple": "https://music.apple.com/gb/artist/270419457",
+      "tidal": "https://tidal.com/artist/4516104",
+      "wikidata": "https://www.wikidata.org/wiki/Q320685",
+      "wikipedia": "https://en.wikipedia.org/wiki/Abhorrence"
+    },
+    "fetched": "2026-12-06",
+    "eventIds": [
+      891
+    ]
+  },
   "Abnormi": {
     "genres": [
       "punk",
@@ -172,6 +201,33 @@
     "fetched": "2026-12-03",
     "eventIds": [
       801
+    ]
+  },
+  "Absoluuttinen Nollapiste": {
+    "genres": [
+      "progressive rock",
+      "rock",
+      "alternative"
+    ],
+    "display": "Absoluuttinen nollapiste",
+    "mbid": "c507f7cc-d4f4-4ab6-a072-8c7653960a94",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/516365",
+      "spotify": "https://open.spotify.com/artist/6f5ZnOofUzNf4uYw2oJeNQ",
+      "deezer": "https://www.deezer.com/artist/272589",
+      "lastfm": "https://www.last.fm/music/Absoluuttinen+nollapiste",
+      "homepage": "http://absoluuttinennollapiste.fi/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/absoluuttinen_nollapiste",
+      "x": "https://twitter.com/absot",
+      "facebook": "https://www.facebook.com/absoluuttinennollapiste",
+      "soundcloud": "https://soundcloud.com/absoluuttinennollapiste",
+      "wikidata": "https://www.wikidata.org/wiki/Q2360697",
+      "youtube": "https://www.youtube.com/channel/UCHru6099ngXNhupRoEULJuA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Absoluuttinen_Nollapiste"
+    },
+    "fetched": "2026-12-06",
+    "eventIds": [
+      907
     ]
   },
   "Abysmal Rites": {
@@ -5753,6 +5809,30 @@
     "eventIds": [
       331,
       781
+    ]
+  },
+  "Hevisaurus": {
+    "genres": [
+      "heavy metal",
+      "power metal",
+      "dinosaur metal"
+    ],
+    "display": "Hevisaurus",
+    "mbid": "c964b49c-5482-4282-8980-f18501004368",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2183502",
+      "spotify": "https://open.spotify.com/artist/04wwRPFGcvENSA7EIQBJwC",
+      "homepage": "http://www.hevisaurus.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/hevisaurus",
+      "metalArchives": "https://www.metal-archives.com/bands/Hevisaurus/3540292784",
+      "facebook": "https://www.facebook.com/HevisaurusOfficial",
+      "wikidata": "https://www.wikidata.org/wiki/Q1573235",
+      "wikipedia": "https://en.wikipedia.org/wiki/Hevisaurus",
+      "youtube": "https://www.youtube.com/user/HevisaurusVEVO"
+    },
+    "fetched": "2026-12-03",
+    "eventIds": [
+      913
     ]
   },
   "Hissun Kissun": {
@@ -12662,6 +12742,26 @@
     "fetched": "2026-11-19",
     "eventIds": [
       196
+    ]
+  },
+  "Rippikoulu": {
+    "genres": [
+      "death metal",
+      "old school death metal",
+      "death doom metal"
+    ],
+    "display": "Rippikoulu",
+    "mbid": "9ac60dc4-239b-40c6-bbbe-3c8f73c799a2",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/811380",
+      "homepage": "http://koti.mbnet.fi/rippikou/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/rippikoulu",
+      "metalArchives": "https://www.metal-archives.com/bands/Rippikoulu/18921",
+      "spotify": "https://open.spotify.com/artist/4piurbxtyGbgNoQL0Ul6yI"
+    },
+    "fetched": "2026-12-06",
+    "eventIds": [
+      891
     ]
   },
   "Rise To Fall": {
