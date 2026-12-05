@@ -517,6 +517,12 @@ def gig_tags(title: str, cache: dict, overrides: dict,
     Y", "Y Tribute") gets the covered bands' tags: the tribute act itself is
     rarely known to Last.fm, or is a namesake. Its own tags are the fallback.
     """
+    # A show whose title is not a band's name ("Alice – Amazing Circus Show":
+    # a circus, not the Italian singer Alice) is marked "show": true in
+    # genre-config's artistOverrides. Its title is not split or looked up, so
+    # the gig gets the venue's category and no band's links.
+    if any(v.get("show") and k.casefold() == title.casefold() for k, v in overrides.items()):
+        return [title], []
     resolved = [(act, resolve_artist(act, cache, overrides, refresh))
                 for act in parse_title(title)]
     # "Jonna Tervomaa: Talvehtijat + Kanerva": the colon rule took the part

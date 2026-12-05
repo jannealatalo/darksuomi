@@ -3337,12 +3337,10 @@
     "age": "S, osa katsomosta K-18",
     "id": 213,
     "artists": [
-      "Alice"
+      "Alice – Amazing Circus Show"
     ],
     "genres": [
-      "pop",
-      "progressive rock",
-      "rock"
+      "stand-up"
     ],
     "price": "alk. 26,00€",
     "detailsFetched": "2026-11-29"
@@ -4695,7 +4693,7 @@
     ]
   },
   {
-    "artist": "Michael Monroe acoustic solo",
+    "artist": "Michael Monroe – acoustic solo",
     "venue": "Krapin Paja",
     "city": "Tuusula",
     "date": "2026-12-17T18:30:00",
@@ -4705,12 +4703,12 @@
     "price": "33,50 €",
     "id": 465,
     "artists": [
-      "Michael Monroe acoustic solo"
+      "Michael Monroe"
     ],
     "genres": [
       "hard rock",
       "glam rock",
-      "punk rock"
+      "rock"
     ]
   },
   {

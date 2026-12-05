@@ -526,20 +526,6 @@
       343
     ]
   },
-  "Alice": {
-    "genres": [
-      "pop",
-      "progressive rock",
-      "rock"
-    ],
-    "display": "Alice",
-    "mbid": null,
-    "links": {},
-    "fetched": "2026-11-19",
-    "eventIds": [
-      213
-    ]
-  },
   "Aliisa Syrjä": {
     "genres": [
       "pop"
@@ -9799,20 +9785,7 @@
     "fetched": "2026-11-24",
     "eventIds": [
       5,
-      6
-    ]
-  },
-  "Michael Monroe acoustic solo": {
-    "genres": [
-      "hard rock",
-      "glam rock",
-      "punk rock"
-    ],
-    "display": "Michael Monroe acoustic solo",
-    "mbid": null,
-    "links": {},
-    "fetched": "2026-11-23",
-    "eventIds": [
+      6,
       465
     ]
   },
