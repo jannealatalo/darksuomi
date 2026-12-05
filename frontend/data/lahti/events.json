@@ -1,0 +1,247 @@
+[
+  {
+    "artist": "Puolustusvoimien varusmiessoittokunta: ProG",
+    "venue": "Finlandia-klubi",
+    "city": "Lahti",
+    "date": "2026-12-01T19:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/puolustusvoimien-varusmiessoittokunta-prog/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/puolustusvoimien-varusmiessoittokunta-prog/",
+    "id": 2,
+    "artists": [
+      "Puolustusvoimien varusmiessoittokunta"
+    ],
+    "genres": [
+      "pop",
+      "rock",
+      "alternative rock",
+      "alternative",
+      "choir"
+    ]
+  },
+  {
+    "artist": "Vesala – Laulumailla-konserttisalikiertue 2026",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-04T19:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/vesala-laulumailla-konserttisalikiertue-2026/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/vesala-laulumailla-konserttisalikiertue-2026/",
+    "id": 3,
+    "artists": [
+      "Vesala"
+    ],
+    "genres": [
+      "finnish pop",
+      "pop"
+    ]
+  },
+  {
+    "artist": "OLGA – #YOLO CLUB TOUR",
+    "venue": "Finlandia-klubi",
+    "city": "Lahti",
+    "date": "2026-12-04T21:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/olga-yolo-club-tour/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/olga-yolo-club-tour/",
+    "id": 4,
+    "artists": [
+      "OLGA"
+    ],
+    "genres": [
+      "pop",
+      "finnish pop"
+    ]
+  },
+  {
+    "artist": "Ernest Lawson: Jälki-istunto Stand Up Show",
+    "venue": "Finlandia-klubi",
+    "city": "Lahti",
+    "date": "2026-12-05T19:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/ernest-lawson-jalki-istunto-stand-up-show/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/ernest-lawson-jalki-istunto-stand-up-show/",
+    "id": 6,
+    "artists": [
+      "Ernest Lawson"
+    ],
+    "genres": [
+      "stand-up"
+    ]
+  },
+  {
+    "artist": "Atomirotta",
+    "venue": "Möysän Musaklubi",
+    "city": "Lahti",
+    "date": "2026-12-05T21:45:00",
+    "ticketUrl": "https://www.tiketti.fi/atomirotta-moysan-musaklubi-lahti-lippuja/120236",
+    "eventUrl": "https://moysa.fi/tapahtumat/atomirotta-6/",
+    "id": 23,
+    "artists": [
+      "Atomirotta"
+    ],
+    "genres": [
+      "hip hop",
+      "rock"
+    ]
+  },
+  {
+    "artist": "Koko perheen itsenäisyyspäivän juhla",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-06T13:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/koko-perheen-itsenaisyyspaivan-juhla-3/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/koko-perheen-itsenaisyyspaivan-juhla-3/",
+    "id": 7,
+    "artists": [
+      "Koko perheen itsenäisyyspäivän juhla"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Sinfonia Lahti: Itsenäisyyspäivän juhlakonsertti",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-06T15:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/sinfonia-lahti-itsenaisyyspaivan-juhlakonsertti-2/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/sinfonia-lahti-itsenaisyyspaivan-juhlakonsertti-2/",
+    "id": 8,
+    "artists": [
+      "Sinfonia Lahti"
+    ],
+    "genres": [
+      "classical",
+      "orchestra",
+      "symphony orchestra",
+      "finnish orchestra"
+    ]
+  },
+  {
+    "artist": "Suomi Nauraa – Stand Up Show",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-11T20:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/suomi-nauraa-stand-up-show-4/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/suomi-nauraa-stand-up-show-4/",
+    "id": 12,
+    "artists": [
+      "Suomi Nauraa"
+    ],
+    "genres": [
+      "stand-up"
+    ]
+  },
+  {
+    "artist": "Uusi Show Must Go On – music by Queen",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-12T18:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/uusi-show-must-go-on-music-by-queen/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/uusi-show-must-go-on-music-by-queen/",
+    "id": 13,
+    "artists": [
+      "Uusi Show Must Go On"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Arttu Wiskari",
+    "venue": "Finlandia-klubi",
+    "city": "Lahti",
+    "date": "2026-12-12T21:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/arttu-wiskari-2/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/arttu-wiskari-2/",
+    "id": 14,
+    "artists": [
+      "Arttu Wiskari"
+    ],
+    "genres": [
+      "pop",
+      "singer-songwriter"
+    ]
+  },
+  {
+    "artist": "Peer Günt 50th Anniversary + Blindboünd",
+    "venue": "Möysän Musaklubi",
+    "city": "Lahti",
+    "date": "2026-12-12T21:30:00",
+    "ticketUrl": "https://www.tiketti.fi/peer-gunt-blindbound-moysan-musaklubi-lahti-lippuja/119732",
+    "eventUrl": "https://moysa.fi/tapahtumat/peer-gunt-50th-anniversary-blindbound/",
+    "id": 24,
+    "artists": [
+      "Peer Günt 50th Anniversary",
+      "Blindboünd"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Möysän Nuorisoseuran tanssinäytös – Tonttujen yö",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-13T13:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/moysan-nuorisoseuran-tanssinaytos-tonttujen-yo/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/moysan-nuorisoseuran-tanssinaytos-tonttujen-yo/",
+    "id": 15,
+    "artists": [
+      "Möysän Nuorisoseuran tanssinäytös"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Möysän Nuorisoseuran tanssinäytös – Mitä talvi on?",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-13T17:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/moysan-nuorisoseuran-tanssinaytos-mita-talvi-on/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/moysan-nuorisoseuran-tanssinaytos-mita-talvi-on/",
+    "id": 16,
+    "artists": [
+      "Möysän Nuorisoseuran tanssinäytös"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Sinfonia Lahti: Messias-oratorio",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-17T18:30:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/sinfonia-lahti-messias-oratorio/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/sinfonia-lahti-messias-oratorio/",
+    "id": 19,
+    "artists": [
+      "Sinfonia Lahti"
+    ],
+    "genres": [
+      "classical",
+      "orchestra",
+      "symphony orchestra",
+      "finnish orchestra"
+    ]
+  },
+  {
+    "artist": "Popeda",
+    "venue": "Möysän Musaklubi",
+    "city": "Lahti",
+    "date": "2026-12-18T21:30:00",
+    "ticketUrl": "https://www.tiketti.fi/popeda-moysan-musaklubi-lahti-lippuja/120588",
+    "eventUrl": "https://moysa.fi/tapahtumat/popeda-2/",
+    "id": 25,
+    "artists": [
+      "Popeda"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
+  },
+  {
+    "artist": "Pähkinänsärkijä by the British Festival Ballet",
+    "venue": "Sibelius-talo",
+    "city": "Lahti",
+    "date": "2026-12-21T19:00:00",
+    "ticketUrl": "https://www.sibeliustalo.fi/tapahtumat/pahkinansarkija-by-the-british-festival-ballet/",
+    "eventUrl": "https://www.sibeliustalo.fi/tapahtumat/pahkinansarkija-by-the-british-festival-ballet/",
+    "id": 22,
+    "artists": [
+      "Pähkinänsärkijä by the British Festival Ballet"
+    ],
+    "genres": []
+  }
+]

@@ -1,0 +1,778 @@
+[
+  {
+    "artist": "KUOPION KAUPUNGIN ITSENÄISYYSPÄIVÄN JUHLA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2026-12-06T13:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupungin-itsenaisyyspaivan-juhla-5/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupungin-itsenaisyyspaivan-juhla-5/",
+    "id": 2,
+    "artists": [
+      "KUOPION KAUPUNGIN ITSENÄISYYSPÄIVÄN JUHLA"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2026-12-10T12:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-22/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-22/",
+    "id": 3,
+    "artists": [
+      "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 8: BEETHOVEN & JUHO POHJONEN",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2026-12-10T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/eventseries/name-4139676",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-6-crusell-tommi-hyytinen-2/",
+    "id": 4,
+    "artists": [
+      "KAUSIKONSERTTI 8"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "RAPARPERITAIVAS – SUOMIROCK-MUSIKAALI",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2026-12-12T18:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/raparperitaivas-suomirock-musikaali/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/raparperitaivas-suomirock-musikaali/",
+    "status": "cancelled",
+    "id": 5,
+    "artists": [
+      "RAPARPERITAIVAS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "STAND UP SHOW: KRISSE SALMINEN, MATTI PATRONEN, MIKKO VAISMAA, TEEMU WESTERINEN JA NIKO KIVELÄ",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2026-12-18T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-musiikkikeskus/stand-up-show-4229576/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/stand-up-show-krisse-salminen-matti-patronen-mikko-vaismaa-teemu-westerinen-ja-niko-kivela/",
+    "id": 8,
+    "artists": [
+      "KRISSE SALMINEN",
+      "MATTI PATRONEN",
+      "MIKKO VAISMAA",
+      "TEEMU WESTERINEN JA NIKO KIVELÄ"
+    ],
+    "genres": [
+      "stand-up"
+    ]
+  },
+  {
+    "artist": "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-14T12:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-23/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-23/",
+    "id": 10,
+    "artists": [
+      "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 1: ERTAMO – STRAUSS – ZEMLINSKY",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-14T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/ertamo-strauss-zemlinsky-4293508/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-1-nayttelykuvia-2/",
+    "id": 11,
+    "artists": [
+      "KAUSIKONSERTTI 1"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Yleisöluento: Matkalla vapauteen – Taidemusiikin rajat ja niiden rikkominen osa 1/4",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-19T17:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen/",
+    "id": 12,
+    "artists": [
+      "Yleisöluento"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "ENTISTEN NUORTEN KONSERTTI",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-20T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/keiski-ja-eno/keiski-eno-entisten-nuorten-konsertti-4172370/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/entisten-nuorten-konsertti/",
+    "id": 13,
+    "artists": [
+      "ENTISTEN NUORTEN"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "BLOCKBUSTERS – HITTIELOKUVIEN MUSIIKKIA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-22T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-musiikkikeskus/blockbusters-hittielokuvien-musiikkia-4273622/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/blockbusters-hittielokuvien-musiikkia/",
+    "id": 14,
+    "artists": [
+      "BLOCKBUSTERS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "MAAGIKOT 6 – THE ART OF ILLUSION",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-23T18:30:00",
+    "ticketUrl": "https://www.lippu.fi/event/maagikot-6-the-art-of-illusion-kuopion-musiikkikeskus-22114968/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/maagikot-6-the-art-of-illusion/",
+    "id": 15,
+    "artists": [
+      "MAAGIKOT 6"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "ISMO LEIKOLA – OMASTA MIELESTÄ",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-24T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/ismo-leikola-omasta-mielestae-kuopion-musiikkikeskus-22470887/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/ismo-leikola-omasta-mielesta-2/",
+    "id": 16,
+    "artists": [
+      "ISMO LEIKOLA"
+    ],
+    "genres": [
+      "stand-up"
+    ]
+  },
+  {
+    "artist": "ISMO LEIKOLA – OMASTA MIELESTÄ",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-25T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/ismo-leikola-omasta-mielestae-kuopion-musiikkikeskus-22372383/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/ismo-leikola-omasta-mielesta/",
+    "id": 17,
+    "artists": [
+      "ISMO LEIKOLA"
+    ],
+    "genres": [
+      "stand-up"
+    ]
+  },
+  {
+    "artist": "POLKUJA 2027 –KOREOGRAFIAKILPAILU",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-01-30T10:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/polkuja-2027-koreografiakilpailu/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/polkuja-2027-koreografiakilpailu/",
+    "id": 18,
+    "artists": [
+      "POLKUJA 2027 –KOREOGRAFIAKILPAILU"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "PÄHKINÄNSÄRKIJÄ – KYIV CLASSIC BALLET",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-02T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/paehkinaensaerkijae-kyiv-classic-ballet-kuopion-musiikkikeskus-21778099/%20%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/pahkinansarkija-kyiv-classic-ballet/",
+    "id": 19,
+    "artists": [
+      "PÄHKINÄNSÄRKIJÄ"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-04T12:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-24/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-24/",
+    "id": 20,
+    "artists": [
+      "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 2: GERTS & DUPREE",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-04T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/gerts-dupree-4293526/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-2-gerts-dupree/",
+    "id": 21,
+    "artists": [
+      "KAUSIKONSERTTI 2"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KOLMAS NAINEN: HYVÄÄ JA KAUNISTA -KONSERTTISALIKIERTUE",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-06T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/kolmas-nainen-hyvaeae-ja-kaunista-kuopion-musiikkikeskus-22051871/%20%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kolmas-nainen-hyvaa-ja-kaunista-konserttisalikiertue/",
+    "id": 22,
+    "artists": [
+      "KOLMAS NAINEN"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
+  },
+  {
+    "artist": "ROBIN, IIRO & ATTE TRIO",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-07T16:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/iiro-robin-atte-trio/robin-iiro-atte-trio-4248815/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/robin-iiro-atte-trio/",
+    "id": 23,
+    "artists": [
+      "ROBIN",
+      "IIRO & ATTE TRIO"
+    ],
+    "genres": [
+      "pop",
+      "psychobilly"
+    ]
+  },
+  {
+    "artist": "KAUSIKONSERTTI 3: HARVINAISUUKSIA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-11T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/harvinaisuuksia-4293533/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-1-ertamo-strauss-zemlinsky/",
+    "id": 24,
+    "artists": [
+      "KAUSIKONSERTTI 3"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KIITOS KATRI HELENA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-13T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/name-21499867%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/raparperitaivas-suomirock-musikaali-2/",
+    "id": 25,
+    "artists": [
+      "KIITOS KATRI HELENA"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "DIGIÄ JA TEKNOLOGIOO -messut 2027",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-16T09:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/digia-ja-teknologioo-messut-2027/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/digia-ja-teknologioo-messut-2027/",
+    "id": 26,
+    "artists": [
+      "DIGIÄ JA TEKNOLOGIOO -messut"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "TIKTOK – KUOPIO GOES VIRAL",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-19T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/tiktok-kuopio-goes-viral-4287138/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/tiktok-kuopio-goes-viral/",
+    "id": 27,
+    "artists": [
+      "TIKTOK"
+    ],
+    "genres": [
+      "atmospheric",
+      "ambient",
+      "frippertronics"
+    ]
+  },
+  {
+    "artist": "KUOPIO LAULAA!",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-25T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/kuopio-laulaa-4293707/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopio-laulaa/",
+    "id": 28,
+    "artists": [
+      "KUOPIO LAULAA!"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "TIMO KOTIPELTO & JARKKO AHOLA – VOICES UNLEASHED",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-27T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/timo-kotipelto-jarkko-ahola-voices-unleashed-kuopion-musiikkikeskus-22216957/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/timo-kotipelto-jarkko-ahola-voices-unleashed/",
+    "id": 29,
+    "artists": [
+      "TIMO KOTIPELTO & JARKKO AHOLA"
+    ],
+    "genres": [
+      "power metal",
+      "heavy metal",
+      "melodic metal",
+      "pop",
+      "scandinavian metal"
+    ]
+  },
+  {
+    "artist": "ELÄMÄNI BIISI -KONSERTTI",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-02-28T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/elamani-biisi-kiertue-kuopion-musiikkikeskus-22353726/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/elamani-biisi-konsertti/",
+    "id": 30,
+    "artists": [
+      "ELÄMÄNI BIISI"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 4: OLLI MUSTONEN",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-03-04T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/olli-mustonen-4293537/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-4-olli-mustonen/",
+    "id": 31,
+    "artists": [
+      "OLLI MUSTONEN"
+    ],
+    "genres": [
+      "classical",
+      "piano"
+    ]
+  },
+  {
+    "artist": "SAIMAA – KEVÄT 2027",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-03-05T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/saimaa-kevaet-2027-kuopion-musiikkikeskus-22432001/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/saimaa-kevat-2027/",
+    "id": 32,
+    "artists": [
+      "SAIMAA"
+    ],
+    "genres": [
+      "progressive rock"
+    ]
+  },
+  {
+    "artist": "Yleisöluento: Matkalla vapauteen – Taidemusiikin rajat ja niiden rikkominen osa 2/4",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-03-16T17:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen-2/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen-2/",
+    "id": 33,
+    "artists": [
+      "Yleisöluento"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "emma & matilda – AKUSTINEN KONSERTTISALIKIERTUE 2027",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-03-17T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/emma-matilda-akustinen-konserttisalikiertue-2027-kuopion-musiikkikeskus-22341368/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/emma-matilda-akustinen-konserttisalikiertue-2027/",
+    "id": 34,
+    "artists": [
+      "emma & matilda"
+    ],
+    "genres": [
+      "bedroom pop",
+      "indie pop",
+      "acoustic",
+      "indie"
+    ]
+  },
+  {
+    "artist": "RICKY-TICK BIG BAND & JULKINEN SANA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-03-20T02:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/ricky-tick-big-band-julkinen-sana/ricky-tick-big-band-julkinen-sana-4155241/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/ricky-tick-big-band-julkinen-sana-2/",
+    "id": 35,
+    "artists": [
+      "RICKY-TICK BIG BAND & JULKINEN SANA"
+    ],
+    "genres": [
+      "jazz",
+      "hip hop"
+    ]
+  },
+  {
+    "artist": "MUSIC OF DIVAS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-01T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/music-of-divas-4273589/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/music-of-divas/",
+    "id": 36,
+    "artists": [
+      "MUSIC OF DIVAS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "PAULA KOIVUNIEMI 80 VUOTTA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-02T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/paula-koivuniemi-80-vuotta-kuopion-musiikkikeskus-22398186/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/paula-koivuniemi-80-vuotta/",
+    "id": 37,
+    "artists": [
+      "PAULA KOIVUNIEMI"
+    ],
+    "genres": [
+      "iskelmä",
+      "pop"
+    ]
+  },
+  {
+    "artist": "SEMMARIT – DOSETIT SEKASIN KONSERTTISALEISSA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-03T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/semmarit-dosetit-sekasin-kuopion-musiikkikeskus-22202593/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/semmarit-dosetit-sekaisin/",
+    "id": 38,
+    "artists": [
+      "SEMMARIT"
+    ],
+    "genres": [
+      "choir",
+      "a cappella"
+    ]
+  },
+  {
+    "artist": "Yleisöluento: Matkalla vapauteen – Taidemusiikin rajat ja niiden rikkominen osa 3/4",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-06T17:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen-3/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen-3/",
+    "id": 39,
+    "artists": [
+      "Yleisöluento"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "JYRKI 69 & PEKKO KÄPPI – WIRSIÄ",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-07T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/jyrki-69-pekko-kappi/jyrki-69-pekko-kaeppi-wirsiae-4280392/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/jyrki-69-pekko-kappi-wirsia/",
+    "id": 40,
+    "artists": [
+      "JYRKI 69 & PEKKO KÄPPI"
+    ],
+    "genres": [
+      "gothic rock",
+      "gothic metal",
+      "folk",
+      "psychedelic"
+    ]
+  },
+  {
+    "artist": "KAUSIKONSERTTI 5: AFROAMERIKKALAINEN ILTA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-08T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/afroamerikkalainen-ilta-4293546/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-5-afroamerikkalainen-ilta/",
+    "id": 41,
+    "artists": [
+      "KAUSIKONSERTTI 5"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "YÖLINTU JA RNO ISOISSA VALOISSA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-09T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/yoelintu-ja-rno-isoissa-valoissa-kuopion-musiikkikeskus-22313418/%20",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yolintu-ja-rno-isoissa-valoissa/",
+    "id": 42,
+    "artists": [
+      "YÖLINTU JA RNO ISOISSA VALOISSA"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "NIKO KIVELÄ – SANANVAPAUS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-10T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/name-21542339",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/niko-kivela-sananvapaus/",
+    "id": 43,
+    "artists": [
+      "NIKO KIVELÄ"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 6: SIBELIUS & WAGNER",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-15T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/sibelius-wagner-4293553/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-6-sibelius-wagner/",
+    "id": 44,
+    "artists": [
+      "KAUSIKONSERTTI 6"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "TAPANI KANSA – LAULAJA -MUSIIKKINÄYTELMÄ",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-21T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-musiikkikeskus/tapani-kansa-laulaja-4255368/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/tapani-kansa-laulaja-musiikkinaytelma/",
+    "id": 45,
+    "artists": [
+      "TAPANI KANSA"
+    ],
+    "genres": [
+      "iskelmä",
+      "pop"
+    ]
+  },
+  {
+    "artist": "HALOO HELSINKI 20-VUOTISJUHLAKIERTUE 2027",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-23T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/haloo-helsinki-20-vuotisjuhlakiertue-2027-kuopion-musiikkikeskus-22119052/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/haloo-helsinki-20-vuotisjuhlakiertue-2027-2/",
+    "id": 46,
+    "artists": [
+      "HALOO HELSINKI"
+    ],
+    "genres": [
+      "rock",
+      "punk rock"
+    ]
+  },
+  {
+    "artist": "HALOO HELSINKI 20-VUOTISJUHLAKIERTUE 2027",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-24T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/haloo-helsinki-20-vuotisjuhlakiertue-2027-kuopion-musiikkikeskus-22001908/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/haloo-helsinki-20-vuotisjuhlakiertue-2027/",
+    "id": 47,
+    "artists": [
+      "HALOO HELSINKI"
+    ],
+    "genres": [
+      "rock",
+      "punk rock"
+    ]
+  },
+  {
+    "artist": "KANSALLISEN VETERAANIPÄIVÄN JUHLA",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-27T13:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kansallisen-veteraanipaivan-juhla/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kansallisen-veteraanipaivan-juhla/",
+    "id": 48,
+    "artists": [
+      "KANSALLISEN VETERAANIPÄIVÄN JUHLA"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-29T12:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-25/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-25/",
+    "id": 49,
+    "artists": [
+      "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 7: DANCES CONCERTANTES",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-04-29T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/dances-concertantes-4293560/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-7-dances-concertantes/",
+    "id": 50,
+    "artists": [
+      "KAUSIKONSERTTI 7"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KOKO PERHEEN MUSIIKKISATU: KUINKAS SITTEN KÄVIKÄÄN?",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-05T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/koko-perheen-musiikkisatu-kuinkas-sitten-kaevikaeaen-4291667/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/koko-perheen-musiikkisatu-kuinkas-sitten-kavikaan/",
+    "id": 51,
+    "artists": [
+      "KOKO PERHEEN MUSIIKKISATU"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "SGT. PEPPER’S 60 YEARS: THE BEATLES TRIBUTE SHOW",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-07T19:00:00",
+    "ticketUrl": "https://www.lippu.fi/event/sgt-peppers-60-years-the-beatles-tribute-show-kuopion-musiikkikeskus-22323608/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/sgt-peppers-60-years-the-beatles-tribute-show/",
+    "id": 52,
+    "artists": [
+      "SGT. PEPPER’S 60 YEARS"
+    ],
+    "genres": [
+      "classic rock",
+      "rock"
+    ]
+  },
+  {
+    "artist": "NÄPPÄRIT-KONSERTTI",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-11T18:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/napparit-konsertti-2/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/napparit-konsertti-2/",
+    "id": 53,
+    "artists": [
+      "NÄPPÄRIT-KONSERTTI"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KUOPION NUORISOMUSIIKKI PLAYS MOVIES",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-12T18:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-nuorisomusiikki-plays-movies/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-nuorisomusiikki-plays-movies/",
+    "id": 54,
+    "artists": [
+      "KUOPION NUORISOMUSIIKKI"
+    ],
+    "genres": [
+      "acoustic",
+      "lo-fi",
+      "singer-songwriter",
+      "folk"
+    ]
+  },
+  {
+    "artist": "KUOPION NUORISOMUSIIKKI PLAYS MOVIES",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-13T18:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-nuorisomusiikki-plays-movies-2/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-nuorisomusiikki-plays-movies-2/",
+    "id": 55,
+    "artists": [
+      "KUOPION NUORISOMUSIIKKI"
+    ],
+    "genres": [
+      "acoustic",
+      "lo-fi",
+      "singer-songwriter",
+      "folk"
+    ]
+  },
+  {
+    "artist": "Yleisöluento: Matkalla vapauteen – Taidemusiikin rajat ja niiden rikkominen osa 4/4",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-25T17:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen-4/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/yleisoluento-matkalla-vapauteen-taidemusiikin-rajat-ja-niiden-rikkominen-4/",
+    "id": 56,
+    "artists": [
+      "Yleisöluento"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-27T12:00:00",
+    "ticketUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-26/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kuopion-kaupunginorkesterin-avoin-harjoitus-26/",
+    "id": 57,
+    "artists": [
+      "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "KAUSIKONSERTTI 8: BLACHER & ROOZEMAN",
+    "venue": "Kuopion Musiikkikeskus",
+    "city": "Kuopio",
+    "date": "2027-05-27T18:00:00",
+    "ticketUrl": "https://www.lippu.fi/artist/kuopion-kaupunginorkesteri/blacher-roozeman-4293564/",
+    "eventUrl": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/kausikonsertti-8-blacher-roozeman/",
+    "id": 58,
+    "artists": [
+      "KAUSIKONSERTTI 8"
+    ],
+    "genres": []
+  }
+]

@@ -4,6 +4,11 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "00) The Ghoulstars": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "1-11": {
     "source": "notfound",
     "tags": [],
@@ -588,6 +593,11 @@
       "electronic"
     ],
     "fetched": "2026-11-24"
+  },
+  "AFROAMERIKKALAINEN ILTA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "AFROBEATS TO THE WORLD": {
     "source": "notfound",
@@ -1605,6 +1615,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Anvil Killer": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Any second": {
     "source": "lastfm",
     "matchedName": "Any Second",
@@ -2072,6 +2087,11 @@
     "tags": [],
     "fetched": "2026-11-22"
   },
+  "ATTE TRIO": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Auger": {
     "source": "lastfm",
     "matchedName": "Auger",
@@ -2369,6 +2389,11 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Baritonit Paviljongissa": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Barnyard Pickers": {
     "source": "notfound",
     "tags": [],
@@ -2551,6 +2576,22 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "BEETHOVEN": {
+    "source": "lastfm",
+    "matchedName": "Ludwig van Beethoven",
+    "tags": [
+      "classical",
+      "instrumental",
+      "romantic",
+      "composers"
+    ],
+    "fetched": "2026-12-05"
+  },
+  "BEETHOVEN & JUHO POHJONEN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "BEHERIT": {
     "source": "lastfm",
@@ -2789,6 +2830,16 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "BLACHER": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "BLACHER & ROOZEMAN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "BLACK BEAST": {
     "source": "lastfm",
     "matchedName": "Black Beast",
@@ -3019,6 +3070,14 @@
       "alternative metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "BLOCKBUSTERS": {
+    "source": "musicbrainz",
+    "matchedName": "BlockBusters",
+    "mbid": "fec3fbe0-d564-48b1-b3ea-8f0feca04d8a",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Blondie)": {
     "source": "musicbrainz",
@@ -4234,6 +4293,14 @@
     ],
     "fetched": "2026-11-30"
   },
+  "CLUB FOR FIVE": {
+    "source": "lastfm",
+    "matchedName": "Club For Five",
+    "tags": [
+      "a cappella"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Club V": {
     "source": "notfound",
     "tags": [],
@@ -4722,6 +4789,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-23"
+  },
+  "DANCES CONCERTANTES": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Danger Håt": {
     "source": "lastfm",
@@ -5309,6 +5381,11 @@
       "gothic rock"
     ],
     "fetched": "2026-11-23"
+  },
+  "DIGIÄ JA TEKNOLOGIOO -messut": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Dillinja": {
     "source": "lastfm",
@@ -5930,6 +6007,14 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-27"
+  },
+  "DUPREE": {
+    "source": "lastfm",
+    "matchedName": "Dupree",
+    "tags": [
+      "house"
+    ],
+    "fetched": "2026-12-05"
   },
   "Dustin Nickerson": {
     "source": "musicbrainz",
@@ -6617,6 +6702,11 @@
     ],
     "fetched": "2026-11-30"
   },
+  "ENTISTEN NUORTEN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Entwine": {
     "source": "lastfm",
     "matchedName": "Entwine",
@@ -6665,6 +6755,11 @@
     ],
     "fetched": "2026-11-18"
   },
+  "Erittäin Salainen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Erja Lyytinen": {
     "source": "lastfm",
     "matchedName": "Erja Lyytinen",
@@ -6678,6 +6773,19 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-22"
+  },
+  "Ernest Lawson": {
+    "source": "musicbrainz",
+    "matchedName": "Ernest Lawson",
+    "mbid": "ba6edf66-57fa-4762-bf6c-b737e91ad050",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "ERTAMO": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Escape From The Zoo": {
     "source": "lastfm",
@@ -7862,6 +7970,16 @@
     ],
     "fetched": "2026-11-23"
   },
+  "GERTS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "GERTS & DUPREE": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "GETDOWN SERVICES": {
     "source": "lastfm",
     "matchedName": "Getdown Services",
@@ -8523,6 +8641,15 @@
     ],
     "fetched": "2026-12-04"
   },
+  "HALOO HELSINKI": {
+    "source": "lastfm",
+    "matchedName": "Haloo Helsinki!",
+    "tags": [
+      "rock",
+      "punk rock"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Haloo Helsinki!": {
     "source": "lastfm",
     "matchedName": "Haloo Helsinki!",
@@ -8681,6 +8808,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-23"
+  },
+  "HARVINAISUUKSIA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Hatebreeder": {
     "source": "lastfm",
@@ -9580,6 +9712,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Hyvää joulua": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Häiriköt": {
     "source": "lastfm",
     "matchedName": "Häiriköt",
@@ -9730,6 +9867,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-22"
+  },
+  "IIRO": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "IIRO & ATTE TRIO": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "IKINÄ": {
     "source": "lastfm",
@@ -10077,6 +10224,14 @@
     ],
     "fetched": "2026-11-19"
   },
+  "ISMO LEIKOLA": {
+    "source": "lastfm",
+    "matchedName": "Ismo Leikola",
+    "tags": [
+      "stand-up"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Italo Disco": {
     "source": "lastfm",
     "matchedName": "Italo Disco",
@@ -10375,6 +10530,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "Jannan Joulu": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Janne Hurme": {
     "source": "lastfm",
     "matchedName": "Janne Hurme",
@@ -10401,6 +10561,15 @@
       "glitch-hop"
     ],
     "fetched": "2026-11-24"
+  },
+  "Jari Sillanpää": {
+    "source": "lastfm",
+    "matchedName": "Jari Sillanpää",
+    "tags": [
+      "pop",
+      "iskelmä"
+    ],
+    "fetched": "2026-12-05"
   },
   "Jarkko Ahola": {
     "source": "musicbrainz",
@@ -10941,6 +11110,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Jonna Tervomaa K18": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Jonne": {
     "source": "lastfm",
     "matchedName": "Jonne",
@@ -11055,6 +11229,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Josén Pimeä Puoli K18": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Joulu": {
     "source": "notfound",
     "tags": [],
@@ -11065,10 +11244,25 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "JOULUKONSERTTI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Joulukuun puupuhallus": {
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "JOULULAULUISTA KAUNEIMMAT": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Joulun taikaa": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Joulun taikaa Fuugassa": {
     "source": "notfound",
@@ -11159,6 +11353,18 @@
       "dream pop"
     ],
     "fetched": "2026-11-23"
+  },
+  "JUHO POHJONEN": {
+    "source": "musicbrainz",
+    "matchedName": "Juho Pohjonen",
+    "mbid": "962a67b6-ff6a-4a8e-b5bc-441a0ebbdcce",
+    "country": "FI",
+    "tags": [
+      "classical",
+      "pianist",
+      "finnish pianist"
+    ],
+    "fetched": "2026-12-05"
   },
   "Juho Toivonen": {
     "source": "lastfm",
@@ -11368,10 +11574,46 @@
     ],
     "fetched": "2026-12-03"
   },
+  "JYRKI 69": {
+    "source": "lastfm",
+    "matchedName": "Jyrki 69",
+    "tags": [
+      "gothic rock",
+      "gothic metal"
+    ],
+    "fetched": "2026-12-05"
+  },
+  "JYRKI 69 & PEKKO KÄPPI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Jytää Ja Iskelmää": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Jytää ja iskelmää Dubrovnikissa": {
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-21"
+  },
+  "Jyväskylä Sinfonia": {
+    "source": "musicbrainz",
+    "matchedName": "Jyväskylä Sinfonia",
+    "mbid": "ba4e03f6-4c2f-4f66-8bc8-a9d428756c96",
+    "country": null,
+    "tags": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ],
+    "fetched": "2026-12-05"
+  },
+  "Jyväskylän Kesän avajaiskonsertti": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "K L P S": {
     "source": "lastfm",
@@ -11604,6 +11846,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "KANSALLISEN VETERAANIPÄIVÄN JUHLA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Kansas": {
     "source": "lastfm",
     "matchedName": "Kansas",
@@ -11823,6 +12070,46 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-27"
+  },
+  "KAUSIKONSERTTI 1": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 2": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 3": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 4": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 5": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 6": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 7": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KAUSIKONSERTTI 8": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Kausti": {
     "source": "lastfm",
@@ -12138,6 +12425,11 @@
     ],
     "fetched": "2026-12-03"
   },
+  "Kivivuori Sereno": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Klamydia": {
     "source": "lastfm",
     "matchedName": "Klamydia",
@@ -12258,6 +12550,16 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Koko perheen itsenäisyyspäivän juhla": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KOKO PERHEEN MUSIIKKISATU": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Kokoomus": {
     "source": "notfound",
     "tags": [],
@@ -12285,6 +12587,16 @@
       "pop"
     ],
     "fetched": "2026-11-23"
+  },
+  "KOLMAS NAINEN": {
+    "source": "lastfm",
+    "matchedName": "Kolmas Nainen",
+    "tags": [
+      "rock",
+      "suomirock",
+      "pop"
+    ],
+    "fetched": "2026-12-05"
   },
   "Kolmen Komediakimppa": {
     "source": "notfound",
@@ -12481,6 +12793,11 @@
     "tags": [],
     "fetched": "2026-11-23"
   },
+  "KRISSE SALMINEN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Kristin Key": {
     "source": "lastfm",
     "matchedName": "Kristin Key",
@@ -12534,6 +12851,11 @@
     ],
     "fetched": "2026-11-19"
   },
+  "KUINKAS SITTEN KÄVIKÄÄN?": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Kukkatalo": {
     "source": "lastfm",
     "matchedName": "kukkatalo",
@@ -12561,6 +12883,26 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-29"
+  },
+  "KUOPIO LAULAA!": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KUOPION KAUPUNGIN ITSENÄISYYSPÄIVÄN JUHLA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KUOPION KAUPUNGINORKESTERIN AVOIN HARJOITUS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "KUOPION NUORISOMUSIIKKI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Kuroneko": {
     "source": "lastfm",
@@ -12988,6 +13330,11 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "LEAVINGS-ORKESTERI SOLISTINAAN TIMO RAUTIAINEN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Lecters": {
     "source": "notfound",
     "tags": [],
@@ -13271,6 +13618,20 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "LINDA LAMPENIUS": {
+    "source": "lastfm",
+    "matchedName": "Linda Lampenius",
+    "tags": [
+      "classical",
+      "pop"
+    ],
+    "fetched": "2026-12-05"
+  },
+  "LINDA LAMPENIUS & PERTTU KIVILAAKSO": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Linkin Park Night! Jumpdafuckup DJs": {
     "source": "notfound",
@@ -13889,6 +14250,11 @@
       "jazz rock"
     ],
     "fetched": "2026-11-23"
+  },
+  "MAAGIKOT 6": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Maailman parhaat laulut": {
     "source": "notfound",
@@ -14524,6 +14890,11 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "Matkalla vapauteen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Matkatoimisto": {
     "source": "lastfm",
     "matchedName": "Matkatoimisto",
@@ -14559,6 +14930,11 @@
       "acoustic"
     ],
     "fetched": "2026-12-04"
+  },
+  "MATTI PATRONEN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Mauled": {
     "source": "lastfm",
@@ -14777,6 +15153,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Mestarit lavalla": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Metallica": {
     "source": "lastfm",
@@ -15104,6 +15485,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "MIKKO VAISMAA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Miles Altimera": {
     "source": "notfound",
@@ -15621,6 +16007,17 @@
     ],
     "fetched": "2026-11-24"
   },
+  "MOVIES": {
+    "source": "lastfm",
+    "matchedName": "Movies",
+    "tags": [
+      "acoustic",
+      "lo-fi",
+      "singer-songwriter",
+      "folk"
+    ],
+    "fetched": "2026-12-05"
+  },
   "MPH3": {
     "source": "notfound",
     "tags": [],
@@ -15681,6 +16078,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-23"
+  },
+  "MUSIC OF DIVAS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Music of King Crimson": {
     "source": "notfound",
@@ -15849,6 +16251,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "Möysän Nuorisoseuran tanssinäytös": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "MØL": {
     "source": "lastfm",
@@ -16342,6 +16749,14 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "NIKO KIVELÄ": {
+    "source": "musicbrainz",
+    "matchedName": "Niko Kivelä",
+    "mbid": "a355f81d-f1c0-44d6-a106-4cbf5b90e169",
+    "country": null,
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Nil Desperandum": {
     "source": "lastfm",
     "matchedName": "Nil Desperandum",
@@ -16696,6 +17111,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "NÄPPÄRIT-KONSERTTI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Nättinassut": {
     "source": "notfound",
     "tags": [],
@@ -16946,6 +17366,15 @@
     "country": "FI",
     "tags": [],
     "fetched": "2026-11-21"
+  },
+  "OLLI MUSTONEN": {
+    "source": "lastfm",
+    "matchedName": "Olli Mustonen",
+    "tags": [
+      "classical",
+      "piano"
+    ],
+    "fetched": "2026-12-05"
   },
   "Omega Construct": {
     "source": "musicbrainz",
@@ -17265,6 +17694,11 @@
     ],
     "fetched": "2026-12-03"
   },
+  "Paavolan joulu": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Pachanga": {
     "source": "lastfm",
     "matchedName": "Pachanga",
@@ -17557,6 +17991,15 @@
     ],
     "fetched": "2026-11-22"
   },
+  "PAULA KOIVUNIEMI": {
+    "source": "lastfm",
+    "matchedName": "Paula Koivuniemi",
+    "tags": [
+      "iskelmä",
+      "pop"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Pauli Hanhiniemi": {
     "source": "musicbrainz",
     "matchedName": "Pauli Hanhiniemi",
@@ -17640,6 +18083,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Peer Günt 50th Anniversary": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "PEHMOAINO": {
     "source": "lastfm",
     "matchedName": "Pehmoaino",
@@ -17679,6 +18127,15 @@
     ],
     "fetched": "2026-12-03"
   },
+  "PEKKO KÄPPI": {
+    "source": "lastfm",
+    "matchedName": "Pekko Käppi",
+    "tags": [
+      "folk",
+      "psychedelic"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Pekko Käppi & K:H:H:L": {
     "source": "lastfm",
     "matchedName": "Pekko Käppi & K:H:H:L",
@@ -17697,6 +18154,11 @@
       "traumarock"
     ],
     "fetched": "2026-11-21"
+  },
+  "Pelkonen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Pelle Miljoona & Pispala Punks": {
     "source": "musicbrainz",
@@ -17808,6 +18270,15 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-18"
+  },
+  "PERTTU KIVILAAKSO": {
+    "source": "lastfm",
+    "matchedName": "Perttu Kivilaakso",
+    "tags": [
+      "instrumental",
+      "cello"
+    ],
+    "fetched": "2026-12-05"
   },
   "Perturbator": {
     "source": "lastfm",
@@ -18241,6 +18712,11 @@
     ],
     "fetched": "2026-11-23"
   },
+  "POLKUJA 2027 –KOREOGRAFIAKILPAILU": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Polymoon": {
     "source": "lastfm",
     "matchedName": "Polymoon",
@@ -18620,6 +19096,18 @@
     "tags": [],
     "fetched": "2026-11-21"
   },
+  "Puolustusvoimien varusmiessoittokunta": {
+    "source": "lastfm",
+    "matchedName": "Puolustusvoimien Varusmiessoittokunta",
+    "tags": [
+      "pop",
+      "rock",
+      "alternative rock",
+      "alternative",
+      "choir"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Pure Hex": {
     "source": "lastfm",
     "matchedName": "Pure Hex",
@@ -18690,6 +19178,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "PÄHKINÄNSÄRKIJÄ": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Pähkinänsärkijä by the British Festival Ballet": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Päivien kimallusta": {
     "source": "notfound",
@@ -18904,6 +19402,11 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "RAJATON JOULU": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Rajaton Joulu 2026": {
     "source": "notfound",
     "tags": [],
@@ -18978,6 +19481,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-22"
+  },
+  "RAPARPERITAIVAS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Raptori": {
     "source": "lastfm",
@@ -19344,6 +19852,15 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "RICKY-TICK BIG BAND & JULKINEN SANA": {
+    "source": "lastfm",
+    "matchedName": "Ricky-Tick Big Band & Julkinen Sana",
+    "tags": [
+      "jazz",
+      "hip hop"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Ricky-Tick Big Band & Julkinen Sana -hyväntekeväisyyskonsertti 18.3.2027": {
     "source": "notfound",
     "tags": [],
@@ -19490,6 +20007,15 @@
       "psychobilly"
     ],
     "fetched": "2026-11-22"
+  },
+  "ROBIN": {
+    "source": "lastfm",
+    "matchedName": "Robin",
+    "tags": [
+      "pop",
+      "psychobilly"
+    ],
+    "fetched": "2026-12-05"
   },
   "Robin & Atte Trio": {
     "source": "notfound",
@@ -19673,6 +20199,11 @@
     ],
     "fetched": "2026-12-03"
   },
+  "ROOZEMAN": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Ropsu": {
     "source": "musicbrainz",
     "matchedName": "Ropsu",
@@ -19813,6 +20344,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-20"
+  },
+  "Rusanen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Rusanen & Konttinen": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "RUSH": {
     "source": "lastfm",
@@ -20100,6 +20641,14 @@
     ],
     "fetched": "2026-11-28"
   },
+  "SAIMAA": {
+    "source": "lastfm",
+    "matchedName": "Saimaa",
+    "tags": [
+      "progressive rock"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Saimaan Sävel Festivaali": {
     "source": "notfound",
     "tags": [],
@@ -20215,6 +20764,11 @@
       "pop"
     ],
     "fetched": "2026-11-22"
+  },
+  "Sanat": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Sander Van Doorn": {
     "source": "lastfm",
@@ -20622,6 +21176,15 @@
     ],
     "fetched": "2026-11-22"
   },
+  "SEMMARIT": {
+    "source": "lastfm",
+    "matchedName": "Seminaarinmäen Mieslaulajat",
+    "tags": [
+      "choir",
+      "a cappella"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Senses Fail": {
     "source": "lastfm",
     "matchedName": "Senses Fail",
@@ -20717,6 +21280,11 @@
     "tags": [],
     "fetched": "2026-11-22"
   },
+  "SGT. PEPPER’S 60 YEARS": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Sgt. Slime": {
     "source": "lastfm",
     "matchedName": "Sgt. Slime",
@@ -20810,10 +21378,29 @@
     ],
     "fetched": "2026-11-19"
   },
+  "SIBELIUS": {
+    "source": "lastfm",
+    "matchedName": "Sibelius",
+    "tags": [
+      "classical",
+      "progressive metal"
+    ],
+    "fetched": "2026-12-05"
+  },
+  "SIBELIUS & WAGNER": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Sibelius-lukion JouluShow": {
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Sibeliustalon joululounas": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Sibyl Vane": {
     "source": "lastfm",
@@ -20958,6 +21545,19 @@
     "country": "IN",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "Sinfonia Lahti": {
+    "source": "musicbrainz",
+    "matchedName": "Sinfonia Lahti",
+    "mbid": "ec314f7f-c40d-4c72-9a7c-0d5a23aa3ec9",
+    "country": "FI",
+    "tags": [
+      "classical",
+      "orchestra",
+      "symphony orchestra",
+      "finnish orchestra"
+    ],
+    "fetched": "2026-12-05"
   },
   "Sini Emili": {
     "source": "notfound",
@@ -21828,6 +22428,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "STAND UP SHOW": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Starbucks 30th Annual Hot Java Cool Jazz": {
     "source": "notfound",
@@ -22774,6 +23379,15 @@
     ],
     "fetched": "2026-11-24"
   },
+  "TAPANI KANSA": {
+    "source": "lastfm",
+    "matchedName": "Tapani Kansa",
+    "tags": [
+      "iskelmä",
+      "pop"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Tape B": {
     "source": "lastfm",
     "matchedName": "Tape B",
@@ -22850,6 +23464,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "TEEMU WESTERINEN JA NIKO KIVELÄ": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Teenage Fanclub": {
     "source": "lastfm",
@@ -23223,10 +23842,24 @@
     ],
     "fetched": "2026-11-21"
   },
+  "THE BEATLES": {
+    "source": "lastfm",
+    "matchedName": "The Beatles",
+    "tags": [
+      "classic rock",
+      "rock"
+    ],
+    "fetched": "2026-12-05"
+  },
   "The Beatles Tribute Show": {
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "THE BEATLES TRIBUTE SHOW": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "The Bouncing Souls ‘Born To Be": {
     "source": "notfound",
@@ -23952,6 +24585,11 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "The Rock Orchestra By Candlelight": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "The Rockers": {
     "source": "lastfm",
     "matchedName": "The Rockers",
@@ -24275,6 +24913,16 @@
       "rock"
     ],
     "fetched": "2026-11-18"
+  },
+  "TIKTOK": {
+    "source": "lastfm",
+    "matchedName": "Tiktok",
+    "tags": [
+      "atmospheric",
+      "ambient",
+      "frippertronics"
+    ],
+    "fetched": "2026-12-05"
   },
   "Till Lindemann": {
     "source": "lastfm",
@@ -25025,6 +25673,21 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Turmion Kätilöt (20": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Turmion Kätilöt (21": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Turmion Kätilöt The Ghoulstars": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Tuula Amberla": {
     "source": "lastfm",
     "matchedName": "Tuula Amberla",
@@ -25512,6 +26175,11 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "Uusi Show Must Go On": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "UUSI VUOSI": {
     "source": "notfound",
     "tags": [],
@@ -25658,6 +26326,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "VARASTELEVA JOULUPUKKI": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "Varusmiessoittokunnan reserviläiset": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Vaskien": {
     "source": "notfound",
@@ -26266,6 +26944,16 @@
     ],
     "fetched": "2026-11-24"
   },
+  "WAGNER": {
+    "source": "lastfm",
+    "matchedName": "Richard Wagner",
+    "tags": [
+      "classical",
+      "opera",
+      "romantic"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Waldemar Blom": {
     "source": "notfound",
     "tags": [],
@@ -26856,6 +27544,11 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "Yleisöluento": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Yllätysten ilta -stand up": {
     "source": "notfound",
     "tags": [],
@@ -26997,6 +27690,11 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "YÖLINTU JA RNO ISOISSA VALOISSA": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Zach Bryan": {
     "source": "lastfm",

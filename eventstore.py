@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlsplit
 
 DATA_DIR = Path(__file__).resolve().parent / "frontend" / "data"
 EVENTS_FILE = DATA_DIR / "events.json"
-CITIES = ("tampere", "oulu", "turku")  # experimental sites, separate from Helsinki
+CITIES = ("tampere", "oulu", "turku", "jyvaskyla", "kuopio", "lahti")  # city sites, separate from Helsinki
 HIDDEN_CITIES = ("seattle",)  # not linked anywhere; only gigs and genres
 
 

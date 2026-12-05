@@ -1,0 +1,701 @@
+[
+  {
+    "artist": "Anvil (Ca) Killer (Be)",
+    "venue": "Tanssisali Lutakko",
+    "city": "Jyväskylä",
+    "date": "2026-12-02T18:00:00",
+    "ticketUrl": "https://www.jelmu.net/en/event/anvil-ca-killer-be",
+    "eventUrl": "https://www.jelmu.net/en/event/anvil-ca-killer-be",
+    "doors": "18:00",
+    "venueDefault": "rock",
+    "id": 1,
+    "artists": [
+      "Anvil Killer"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
+    "artist": "Turmion Kätilöt (20:00) The Ghoulstars (18:45)",
+    "venue": "Tanssisali Lutakko",
+    "city": "Jyväskylä",
+    "date": "2026-12-03T18:00:00",
+    "ticketUrl": "https://www.jelmu.net/en/event/turmion-katilot-to-s-k18",
+    "eventUrl": "https://www.jelmu.net/en/event/turmion-katilot-to-s-k18",
+    "doors": "18:00",
+    "venueDefault": "rock",
+    "id": 2,
+    "artists": [
+      "Turmion Kätilöt The Ghoulstars"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
+    "artist": "Turmion Kätilöt (21:00) The Ghoulstars (19:45)",
+    "venue": "Tanssisali Lutakko",
+    "city": "Jyväskylä",
+    "date": "2026-12-04T19:00:00",
+    "ticketUrl": "https://www.jelmu.net/en/event/turmion-katilot-pe-k18",
+    "eventUrl": "https://www.jelmu.net/en/event/turmion-katilot-pe-k18",
+    "doors": "19:00",
+    "venueDefault": "rock",
+    "id": 3,
+    "artists": [
+      "Turmion Kätilöt The Ghoulstars"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
+    "artist": "Arppa – Akustisesti saleissa K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2026-12-05T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/arppa-akustisesti-saleissa-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/arppa-akustisesti-saleissa-k18/",
+    "id": 5,
+    "artists": [
+      "Arppa"
+    ],
+    "genres": [
+      "rock",
+      "pop",
+      "indie rock"
+    ]
+  },
+  {
+    "artist": "Jytää Ja Iskelmää",
+    "venue": "Tanssisali Lutakko",
+    "city": "Jyväskylä",
+    "date": "2026-12-05T21:00:00",
+    "ticketUrl": "https://www.jelmu.net/en/event/jytaa-ja-iskelmaa-3",
+    "eventUrl": "https://www.jelmu.net/en/event/jytaa-ja-iskelmaa-3",
+    "doors": "21:00",
+    "venueDefault": "rock",
+    "id": 4,
+    "artists": [
+      "Jytää Ja Iskelmää"
+    ],
+    "genres": [
+      "rock"
+    ]
+  },
+  {
+    "artist": "Josén Pimeä Puoli K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2026-12-11T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/josen-pimea-puoli-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/josen-pimea-puoli-k18/",
+    "id": 7,
+    "artists": [
+      "Josén Pimeä Puoli K18"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Raskasta Joulua",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2026-12-16T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/raskasta-joulua/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/raskasta-joulua/",
+    "id": 9,
+    "artists": [
+      "Raskasta Joulua"
+    ],
+    "genres": [
+      "metal",
+      "power metal",
+      "heavy metal"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: JAZZinfonia",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-06T15:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-jazzinfonia/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-jazzinfonia/",
+    "id": 12,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Buoasera – Ilta italiassa",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-14T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-buoasera-ilta-italiassa/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-buoasera-ilta-italiassa/",
+    "id": 13,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Lords of the Sound – The Music of Hans Zimmer",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-19T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/lords-of-the-sound-the-music-of-hans-zimmer/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/lords-of-the-sound-the-music-of-hans-zimmer/",
+    "id": 14,
+    "artists": [
+      "Lords of the Sound"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Sanat – Vesala feat. UMO Helsinki Jazz Orchestra",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-22T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/sanat-vesala-feat-umo-helsinki-jazz-orchestra/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/sanat-vesala-feat-umo-helsinki-jazz-orchestra/",
+    "id": 15,
+    "artists": [
+      "Sanat"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "ARTTU WISKARI – Suomi Finland PRKL -konserttisalikiertue",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-23T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/arttu-wiskari-suomi-finland-prkl-konserttisalikiertue/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/arttu-wiskari-suomi-finland-prkl-konserttisalikiertue/",
+    "id": 16,
+    "artists": [
+      "ARTTU WISKARI"
+    ],
+    "genres": [
+      "pop",
+      "singer-songwriter"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Kuvia Suomesta",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-28T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-kuvia-suomesta/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-kuvia-suomesta/",
+    "id": 17,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Kolmas Nainen: Hyvää ja kaunista K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-29T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/kolmas-nainen-hyvaa-ja-kaunista-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/kolmas-nainen-hyvaa-ja-kaunista-k18/",
+    "id": 18,
+    "artists": [
+      "Kolmas Nainen"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
+  },
+  {
+    "artist": "Varusmiessoittokunnan reserviläiset: Erittäin Salainen",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-01-31T16:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/varusmiessoittokunnan-reservilaiset-erittain-salainen/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/varusmiessoittokunnan-reservilaiset-erittain-salainen/",
+    "id": 19,
+    "artists": [
+      "Varusmiessoittokunnan reserviläiset"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "10cc (UK) K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-07T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/10cc-uk-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/10cc-uk-k18/",
+    "id": 20,
+    "artists": [
+      "10cc"
+    ],
+    "genres": [
+      "classic rock",
+      "rock",
+      "pop"
+    ]
+  },
+  {
+    "artist": "THE GRAND STARS ORCHESTRA «The Greatest Film Music Show»",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-08T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/the-grand-stars-orchestra-the-greatest-film-music-show/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/the-grand-stars-orchestra-the-greatest-film-music-show/",
+    "id": 21,
+    "artists": [
+      "THE GRAND STARS ORCHESTRA"
+    ],
+    "genres": [
+      "film music",
+      "soundtrack",
+      "orchestral",
+      "symphonic"
+    ]
+  },
+  {
+    "artist": "Mestarit lavalla – Puhkupillien ja Kipinät-kuoron yhteiskonsertti",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-13T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/mestarit-lavalla-puhkupillien-ja-kipinat-kuoron-yhteiskonsertti/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/mestarit-lavalla-puhkupillien-ja-kipinat-kuoron-yhteiskonsertti/",
+    "id": 22,
+    "artists": [
+      "Mestarit lavalla"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Romantiikan kynnyksellä",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-18T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-romantiikan-kynnyksella/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-romantiikan-kynnyksella/",
+    "id": 23,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Timo Kotipelto & Jarkko Ahola – Voices Unleashed",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-20T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/timo-kotipelto-jarkko-ahola-voices-unleashed/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/timo-kotipelto-jarkko-ahola-voices-unleashed/",
+    "id": 24,
+    "artists": [
+      "Timo Kotipelto & Jarkko Ahola"
+    ],
+    "genres": [
+      "power metal",
+      "heavy metal",
+      "melodic metal",
+      "pop",
+      "scandinavian metal"
+    ]
+  },
+  {
+    "artist": "Jonna Tervomaa K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-20T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jonna-tervomaa-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jonna-tervomaa-k18/",
+    "id": 25,
+    "artists": [
+      "Jonna Tervomaa K18"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Diandra & Bond",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-02-24T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-diandra-bond/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-diandra-bond/",
+    "id": 26,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "The 69 Eyes – Tour Acustica 2027",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-06T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/the-69-eyes-tour-acustica-2027/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/the-69-eyes-tour-acustica-2027/",
+    "id": 27,
+    "artists": [
+      "The 69 Eyes"
+    ],
+    "genres": [
+      "gothic rock",
+      "gothic metal"
+    ]
+  },
+  {
+    "artist": "Asla Jo – Baby Gay Tour S/K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-06T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/asla-jo-baby-gay-tour/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/asla-jo-baby-gay-tour/",
+    "id": 28,
+    "artists": [
+      "Asla Jo"
+    ],
+    "genres": [
+      "indie",
+      "pop"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Nuoret tarinankertojat",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-11T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-nuoret-tarinankertojat/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-nuoret-tarinankertojat/",
+    "id": 29,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Club For Five & Ilmavoimien Big Band: Pave!",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-12T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/club-for-five-ilmavoimien-big-band-pave/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/club-for-five-ilmavoimien-big-band-pave/",
+    "id": 30,
+    "artists": [
+      "Pave!"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Laura Voutilainen – Kerran keväällä 2 K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-12T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/laura-voutilainen-kerran-kevaalla-2-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/laura-voutilainen-kerran-kevaalla-2-k18/",
+    "id": 31,
+    "artists": [
+      "Laura Voutilainen"
+    ],
+    "genres": [
+      "pop",
+      "iskelmä"
+    ]
+  },
+  {
+    "artist": "emma & matilda – Akustinen Konserttisalikiertue 2027",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-19T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/emma-matilda-akustinen-konserttisalikiertue-2027/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/emma-matilda-akustinen-konserttisalikiertue-2027/",
+    "id": 32,
+    "artists": [
+      "emma & matilda"
+    ],
+    "genres": [
+      "bedroom pop",
+      "indie pop",
+      "acoustic",
+      "indie"
+    ]
+  },
+  {
+    "artist": "Saimaa – Kevät 2027",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-03-25T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/saimaa-kevat-2027/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/saimaa-kevat-2027/",
+    "id": 33,
+    "artists": [
+      "Saimaa"
+    ],
+    "genres": [
+      "progressive rock"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Musikaalikonsertti: Do It Like Liza",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-02T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-musikaalikonsertti-do-it-like-liza/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-musikaalikonsertti-do-it-like-liza/",
+    "id": 34,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Maustetytöt: MT Unplugged K18",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-03T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/maustetytot-mt-unplugged-k18/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/maustetytot-mt-unplugged-k18/",
+    "id": 35,
+    "artists": [
+      "Maustetytöt"
+    ],
+    "genres": [
+      "indie pop",
+      "pop"
+    ]
+  },
+  {
+    "artist": "The Rock Orchestra By Candlelight",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-04T19:30:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/the-rock-orchestra-by-candlelight/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/the-rock-orchestra-by-candlelight/",
+    "id": 36,
+    "artists": [
+      "The Rock Orchestra By Candlelight"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Tukholmasta Pariisiin",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-15T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-tukholmasta-pariisiin/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-tukholmasta-pariisiin/",
+    "id": 37,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Haloo Helsinki! 20-vuotisjuhlakiertue 2027",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-16T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/haloo-helsinki-20-vuotisjuhlakiertue-2027/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/haloo-helsinki-20-vuotisjuhlakiertue-2027/",
+    "id": 38,
+    "artists": [
+      "Haloo Helsinki!"
+    ],
+    "genres": [
+      "pop rock",
+      "rock",
+      "suomirock"
+    ]
+  },
+  {
+    "artist": "MNOZIL BRASS: STRAU$$",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-22T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/mnozil-brass-strau/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/mnozil-brass-strau/",
+    "id": 39,
+    "artists": [
+      "MNOZIL BRASS"
+    ],
+    "genres": [
+      "brass"
+    ]
+  },
+  {
+    "artist": "Sgt. Pepper’s 60 Years: The Beatles Tribute Show",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-23T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/sgt-peppers-60-years-the-beatles-tribute-show/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/sgt-peppers-60-years-the-beatles-tribute-show/",
+    "id": 40,
+    "artists": [
+      "Sgt. Pepper’s 60 Years"
+    ],
+    "genres": [
+      "classic rock",
+      "rock"
+    ]
+  },
+  {
+    "artist": "Happoradio: Me tarvitsemme toisiamme -konserttisalikiertue 2027",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-24T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/happoradio-me-tarvitsemme-toisiamme-konserttisalikiertue-2027/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/happoradio-me-tarvitsemme-toisiamme-konserttisalikiertue-2027/",
+    "id": 41,
+    "artists": [
+      "Happoradio"
+    ],
+    "genres": [
+      "rock",
+      "suomirock",
+      "pop"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Vappu á la Rantala & Suosalo",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-04-30T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-vappu-a-la-rantala-suosalo/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-vappu-a-la-rantala-suosalo/",
+    "id": 42,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Vauva ja taaperokonsertti – Säveliä pienille korville",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-05-04T10:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-vauva-ja-taaperokonsertti-savelia-pienille-korville/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-vauva-ja-taaperokonsertti-savelia-pienille-korville/",
+    "id": 43,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Baritonit Paviljongissa: Kivivuori Sereno, Pelkonen, Rusanen & Konttinen",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-05-08T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/baritonit-paviljongissa-kivivuori-sereno-pelkonen-rusanen-konttinen/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/baritonit-paviljongissa-kivivuori-sereno-pelkonen-rusanen-konttinen/",
+    "id": 44,
+    "artists": [
+      "Kivivuori Sereno",
+      "Pelkonen",
+      "Rusanen & Konttinen"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "Jyväskylä Sinfonia: Sibeliuksen päiväkirjoista",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-05-20T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-sibeliuksen-paivakirjoista/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskyla-sinfonia-sibeliuksen-paivakirjoista/",
+    "id": 45,
+    "artists": [
+      "Jyväskylä Sinfonia"
+    ],
+    "genres": [
+      "symphony orchestra",
+      "finnish orchestra",
+      "classical"
+    ]
+  },
+  {
+    "artist": "Semmarit – Dosetit sekasin konserttisaleissa",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-05-21T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/semmarit-dosetit-sekasin-konserttisaleissa/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/semmarit-dosetit-sekasin-konserttisaleissa/",
+    "id": 46,
+    "artists": [
+      "Semmarit"
+    ],
+    "genres": [
+      "choir",
+      "a cappella"
+    ]
+  },
+  {
+    "artist": "Jyväskylän Kesän avajaiskonsertti – Ilta & Jyväskylä Sinfonia",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-07-07T18:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskylan-kesan-avajaiskonsertti-ilta-jyvaskyla-sinfonia/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/jyvaskylan-kesan-avajaiskonsertti-ilta-jyvaskyla-sinfonia/",
+    "id": 47,
+    "artists": [
+      "Jyväskylän Kesän avajaiskonsertti"
+    ],
+    "genres": []
+  },
+  {
+    "artist": "The 12 Tenors – Legacy Tour",
+    "venue": "Jyväskylän Paviljonki",
+    "city": "Jyväskylä",
+    "date": "2027-12-10T19:00:00",
+    "ticketUrl": "https://www.paviljonki.fi/tapahtuma/the-12-tenors-legacy-tour/",
+    "eventUrl": "https://www.paviljonki.fi/tapahtuma/the-12-tenors-legacy-tour/",
+    "id": 48,
+    "artists": [
+      "The 12 Tenors"
+    ],
+    "genres": []
+  }
+]

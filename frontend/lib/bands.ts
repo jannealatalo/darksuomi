@@ -27,6 +27,9 @@ const BANDS_BY_CITY: Record<CityKey, Record<string, BandEntry>> = {
   tampere: tampereBandData as Record<string, BandEntry>,
   oulu: ouluBandData as Record<string, BandEntry>,
   turku: turkuBandData as Record<string, BandEntry>,
+  jyvaskyla: {}, // no band directory yet
+  kuopio: {},
+  lahti: {},
   seattle: {}, // no band directory for the hidden Seattle experiment
 };
 

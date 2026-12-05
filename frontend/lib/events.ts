@@ -3,6 +3,9 @@ import ouluEvents from "../data/oulu/events.json";
 import seattleEvents from "../data/seattle/events.json";
 import turkuEvents from "../data/turku/events.json";
 import tampereEvents from "../data/tampere/events.json";
+import jyvaskylaEvents from "../data/jyvaskyla/events.json";
+import kuopioEvents from "../data/kuopio/events.json";
+import lahtiEvents from "../data/lahti/events.json";
 import genreConfig from "../data/genre-config.json";
 import meta from "../data/meta.json";
 import type { Event } from "../types/events";
@@ -20,6 +23,9 @@ const EVENTS_BY_CITY: Record<CityKey, Event[]> = {
   tampere: (tampereEvents as Event[]).filter(isGig),
   oulu: (ouluEvents as Event[]).filter(isGig),
   turku: (turkuEvents as Event[]).filter(isGig),
+  jyvaskyla: (jyvaskylaEvents as Event[]).filter(isGig),
+  kuopio: (kuopioEvents as Event[]).filter(isGig),
+  lahti: (lahtiEvents as Event[]).filter(isGig),
   seattle: (seattleEvents as Event[]).filter(isGig),
 };
 

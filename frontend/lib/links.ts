@@ -57,6 +57,13 @@ export const VENUE_LINKS: Record<string, string> = {
   "Toppila Klubi": "https://toppilaklubi.fi/",
   "Oulun Musiikkikeskus": "https://www.oulunmusiikkikeskus.fi/",
   "Ouluhallin parkkialue (Rokki Raikaa)": "https://rokkiraikaa.fi/oulu-2027/",
+  // Jyväskylä, Kuopio, Lahti
+  "Jyväskylän Paviljonki": "https://www.paviljonki.fi/tapahtumat/",
+  "Tanssisali Lutakko": "https://lutakko.fi/",
+  "Kuopion Musiikkikeskus": "https://www.kuopionmusiikkikeskus.fi/ohjelmisto/",
+  "Sibelius-talo": "https://www.sibeliustalo.fi/tapahtumakalenteri/",
+  "Finlandia-klubi": "https://www.sibeliustalo.fi/tapahtumakalenteri/",
+  "Möysän Musaklubi": "https://moysa.fi/tapahtumat/",
   // Turku
   Logomo: "https://logomo.fi/tapahtumakalenteri",
   "Musiikkitalo Fuuga": "https://www.musiikkitalofuuga.fi/tapahtumat/",
