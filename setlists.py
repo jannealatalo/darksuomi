@@ -160,6 +160,21 @@ def song_list(setlist: dict) -> list[dict]:
     return songs
 
 
+def full_sets(setlists: list[dict]) -> list[dict]:
+    """
+    Leave out partial setlists: a TV or radio slot, or a fan who noted only
+    the song or two they caught. They would pull the guessed set length
+    down (Portion Boys: six of 15 recent lists had 1-2 songs, so the guess
+    had 4 songs of a usual 11). A list counts as partial when it has under
+    half the songs of a typical long one (the upper quartile of lengths).
+    """
+    if not setlists:
+        return setlists
+    lengths = sorted(len(s["songs"]) for s in setlists)
+    long_set = lengths[(len(lengths) - 1) * 3 // 4]
+    return [s for s in setlists if len(s["songs"]) * 2 >= long_set]
+
+
 def predict(setlists: list[dict]) -> list[dict]:
     """Songs likely to be played, in their usual order."""
     stats: dict[str, dict] = {}
@@ -219,6 +234,7 @@ def build(name: str, country: str | None, mbid: str | None) -> dict:
     if (ambiguous and country is None and setlists
             and not any(s["country"] == "FI" for s in setlists)):
         return {**base, "status": "no-finnish-shows"}
+    setlists = full_sets(setlists)
     if len(setlists) < MIN_SETLISTS:
         return {**base, "status": "too-few-setlists", "basedOn": len(setlists)}
 

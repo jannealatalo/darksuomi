@@ -3817,63 +3817,81 @@
       "songs": 5
     },
     "status": "ok",
-    "basedOn": 15,
-    "from": "2026-06-10",
-    "to": "2026-11-21",
+    "basedOn": 9,
+    "from": "2026-06-12",
+    "to": "2026-08-28",
     "songs": [
       {
         "name": "Kun me diskossa suudeltiin",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 78
       },
       {
         "name": "Monaco",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 78
+      },
+      {
+        "name": "Kahvimaito",
+        "encore": false,
+        "cover": null,
+        "playedPct": 78
       },
       {
         "name": "Tuntematon potilas",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 100
       },
       {
         "name": "Sirpa",
         "encore": false,
         "cover": null,
-        "playedPct": 73
+        "playedPct": 100
+      },
+      {
+        "name": "Meidän biisi",
+        "encore": false,
+        "cover": null,
+        "playedPct": 78
       },
       {
         "name": "Nokkahuilu",
         "encore": false,
         "cover": null,
-        "playedPct": 60
+        "playedPct": 100
+      },
+      {
+        "name": "AAAA",
+        "encore": false,
+        "cover": null,
+        "playedPct": 78
       },
       {
         "name": "Mökkitie",
         "encore": false,
         "cover": null,
-        "playedPct": 87
+        "playedPct": 100
       },
       {
         "name": "Suomen muotoisen pilven alla",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 100
       },
       {
         "name": "Suomi Finland perkele",
         "encore": false,
         "cover": null,
-        "playedPct": 73
+        "playedPct": 89
       },
       {
         "name": "Tässäkö tää oli?",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 89
       }
     ]
   },
@@ -3889,63 +3907,81 @@
       "songs": 5
     },
     "status": "ok",
-    "basedOn": 15,
-    "from": "2026-06-10",
-    "to": "2026-11-21",
+    "basedOn": 9,
+    "from": "2026-06-12",
+    "to": "2026-08-28",
     "songs": [
       {
         "name": "Kun me diskossa suudeltiin",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 78
       },
       {
         "name": "Monaco",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 78
+      },
+      {
+        "name": "Kahvimaito",
+        "encore": false,
+        "cover": null,
+        "playedPct": 78
       },
       {
         "name": "Tuntematon potilas",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 100
       },
       {
         "name": "Sirpa",
         "encore": false,
         "cover": null,
-        "playedPct": 73
+        "playedPct": 100
+      },
+      {
+        "name": "Meidän biisi",
+        "encore": false,
+        "cover": null,
+        "playedPct": 78
       },
       {
         "name": "Nokkahuilu",
         "encore": false,
         "cover": null,
-        "playedPct": 60
+        "playedPct": 100
+      },
+      {
+        "name": "AAAA",
+        "encore": false,
+        "cover": null,
+        "playedPct": 78
       },
       {
         "name": "Mökkitie",
         "encore": false,
         "cover": null,
-        "playedPct": 87
+        "playedPct": 100
       },
       {
         "name": "Suomen muotoisen pilven alla",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 100
       },
       {
         "name": "Suomi Finland perkele",
         "encore": false,
         "cover": null,
-        "playedPct": 73
+        "playedPct": 89
       },
       {
         "name": "Tässäkö tää oli?",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 89
       }
     ]
   },
@@ -39847,33 +39883,75 @@
       "songs": 2
     },
     "status": "ok",
-    "basedOn": 15,
-    "from": "2026-06-18",
+    "basedOn": 7,
+    "from": "2026-06-25",
     "to": "2026-11-27",
     "songs": [
       {
         "name": "Elämän ABC",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 100
+      },
+      {
+        "name": "Näihin hommiin ei synnytä",
+        "encore": false,
+        "cover": null,
+        "playedPct": 71
       },
       {
         "name": "Juhannusyö",
         "encore": false,
         "cover": "Kake Randelin",
-        "playedPct": 60
+        "playedPct": 100
+      },
+      {
+        "name": "Sä et ole yksin",
+        "encore": false,
+        "cover": null,
+        "playedPct": 71
+      },
+      {
+        "name": "Nautin elämästä",
+        "encore": false,
+        "cover": null,
+        "playedPct": 86
+      },
+      {
+        "name": "Koko Suomi tanssii",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
+      },
+      {
+        "name": "Karjala takas",
+        "encore": false,
+        "cover": null,
+        "playedPct": 100
+      },
+      {
+        "name": "Sierralla Nevadaan / Pumppaa / 8-0 / Huuleen",
+        "encore": false,
+        "cover": null,
+        "playedPct": 57
       },
       {
         "name": "Vauhti kiihtyy",
         "encore": false,
         "cover": "Matti ja Teppo",
-        "playedPct": 67
+        "playedPct": 100
+      },
+      {
+        "name": "Samaa taivasta katsotaan",
+        "encore": false,
+        "cover": null,
+        "playedPct": 86
       },
       {
         "name": "Kyläbaari",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 100
       }
     ]
   },
