@@ -212,7 +212,7 @@ function EventItem({
       )}
 
       {past ? (
-        <PastSetlists shows={actualSetlists(event)} />
+        <PastSetlists shows={actualSetlists(event)} bill={(event.artists ?? []).length} />
       ) : (
         <div className="text-sm mt-1">
           <a
@@ -230,7 +230,11 @@ function EventItem({
             setlists={expectedSetlists(event)}
             special={isSpecialShow(event)}
             playlistUrl={playlistUrl(event)}
-            latestShows={latestShows(event).length > 0 ? <LatestShows shows={latestShows(event)} /> : null}
+            latestShows={
+              latestShows(event).length > 0 ? (
+                <LatestShows shows={latestShows(event)} bill={(event.artists ?? []).length} />
+              ) : null
+            }
             bands={event.bands}
           />
         </div>
@@ -272,15 +276,19 @@ function ShowLinks({ show }: { show: ShowLink }) {
   );
 }
 
-/** Upcoming gigs: what each act played at their most recent show anywhere. */
-function LatestShows({ shows }: { shows: ShowLink[] }) {
+/**
+ * Upcoming gigs: what each act played at their most recent show anywhere.
+ * On a bill with several acts the row always names the act, since the
+ * show may belong to any of them.
+ */
+function LatestShows({ shows, bill }: { shows: ShowLink[]; bill: number }) {
   if (shows.length === 0) return null;
-  const many = shows.length > 1;
+  const named = bill > 1;
   return (
     <div className="space-y-0.5 text-sm text-gray-400">
       {shows.map((show) => (
         <p key={show.artist}>
-          Latest show{many && <> of {show.artist}</>}: {show.place}{" "}
+          Latest show{named && <> of {show.artist}</>}: {show.place}{" "}
           {fullDate(show.date)} — <ShowLinks show={show} />
         </p>
       ))}
@@ -289,14 +297,14 @@ function LatestShows({ shows }: { shows: ShowLink[] }) {
 }
 
 /** Past gigs: the actual setlist of that night, once someone has added it. */
-function PastSetlists({ shows }: { shows: ShowLink[] }) {
+function PastSetlists({ shows, bill }: { shows: ShowLink[]; bill: number }) {
   if (shows.length === 0) return null;
-  const many = shows.length > 1;
+  const named = bill > 1;
   return (
     <div className="mt-1 space-y-0.5 text-sm text-gray-300">
       {shows.map((show) => (
         <p key={show.artist}>
-          {many ? <>{show.artist}: </> : <>Setlist of the night: </>}
+          {named ? <>{show.artist}: </> : <>Setlist of the night: </>}
           <ShowLinks show={show} />
         </p>
       ))}
