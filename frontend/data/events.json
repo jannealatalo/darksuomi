@@ -5832,27 +5832,6 @@
     ]
   },
   {
-    "artist": "Krypta",
-    "venue": "On the Rocks",
-    "city": "Helsinki",
-    "date": "2027-01-01T20:00:00",
-    "ticketUrl": "https://www.rocks.fi/tapahtumat/krypta/",
-    "eventUrl": "https://www.rocks.fi/tapahtumat/krypta/",
-    "venueGenres": [
-      "rock"
-    ],
-    "id": 628,
-    "artists": [
-      "Krypta"
-    ],
-    "genres": [
-      "black metal",
-      "finnish rock",
-      "progressive rock",
-      "rock"
-    ]
-  },
-  {
     "artist": "New Year, Same Rock: Stråle, Domination Black, Rylos",
     "venue": "Bar Loose",
     "city": "Helsinki",
@@ -8310,7 +8289,7 @@
     ]
   },
   {
-    "artist": "Waltari Universum",
+    "artist": "Waltari – Universum",
     "venue": "Ääniwalli",
     "city": "Helsinki",
     "date": "2027-02-05T00:00:00",
@@ -8324,10 +8303,14 @@
     "age": "K-18",
     "id": 890,
     "artists": [
-      "Waltari Universum"
+      "Waltari"
     ],
     "genres": [
-      "rock"
+      "crossover",
+      "experimental",
+      "metal",
+      "alternative",
+      "progressive metal"
     ]
   },
   {
@@ -9561,7 +9544,7 @@
     ]
   },
   {
-    "artist": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX",
+    "artist": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX: Abhorrence, Rippikoulu, Cometerium, TBA, TBA",
     "venue": "Ääniwalli",
     "city": "Helsinki",
     "date": "2027-02-20T00:00:00",
@@ -9574,10 +9557,15 @@
     "age": "K-18",
     "id": 891,
     "artists": [
-      "HELSINKI DEATHFEST"
+      "Abhorrence",
+      "Rippikoulu",
+      "Cometerium"
     ],
     "genres": [
-      "metal"
+      "death metal",
+      "old school death metal",
+      "hardcore",
+      "death doom metal"
     ]
   },
   {

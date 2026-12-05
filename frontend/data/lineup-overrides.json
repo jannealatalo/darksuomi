@@ -34,5 +34,13 @@
   "https://korjaamo.fi/tapahtumat/pussy-riot-riot-days/": {
     "artist": "Pussy Riot, New Age Doom",
     "note": "Korjaamo 3.3.2027; \"Riot Days\" is Pussy Riot's show, and New Age Doom supports on the tour"
+  },
+  "https://aaniwalli.fi/events/2027-02-05-waltari_universum": {
+    "artist": "Waltari – Universum",
+    "note": "Ääniwalli 5.2.2027; \"Universum\" is the name of Waltari's own show, not a band"
+  },
+  "https://aaniwalli.fi/events/2027-02-20-helsinki_deathfest__caught_in_a_death_metal_vortex": {
+    "artist": "HELSINKI DEATHFEST – CAUGHT IN A DEATH METAL VORTEX: Abhorrence, Rippikoulu, Cometerium, TBA, TBA",
+    "note": "Ääniwalli 20.2.2027; the page lists Abhorrence, Rippikoulu and Cometerium, and says two more bands will be added (TBA)"
   }
 }
