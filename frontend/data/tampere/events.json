@@ -791,7 +791,7 @@
     ]
   },
   {
-    "artist": "PORTION BOYS",
+    "artist": "PORTION BOYS, Arttu Wiskari",
     "venue": "Nokia Arena",
     "city": "Tampere",
     "date": "2026-12-05T00:00:00",
@@ -800,11 +800,14 @@
     "doors": "17:30",
     "id": 185,
     "artists": [
-      "PORTION BOYS"
+      "PORTION BOYS",
+      "Arttu Wiskari"
     ],
     "genres": [
       "dance",
-      "rap"
+      "rap",
+      "pop",
+      "singer-songwriter"
     ]
   },
   {

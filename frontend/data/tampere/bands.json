@@ -593,6 +593,36 @@
       222
     ]
   },
+  "Arttu Wiskari": {
+    "genres": [
+      "pop",
+      "singer-songwriter"
+    ],
+    "display": "Arttu Wiskari",
+    "mbid": "1031d059-2b65-4fc5-9770-eecbfadf1e6f",
+    "links": {
+      "discogs": "https://www.discogs.com/artist/2999520",
+      "spotify": "https://open.spotify.com/artist/3XqH4FcUOrw2gw7L3BBaDn",
+      "deezer": "https://www.deezer.com/artist/994448",
+      "homepage": "http://www.arttuwiskari.com/",
+      "instagram": "https://www.instagram.com/arttuwiskariofficial/",
+      "apple": "https://music.apple.com/gb/artist/378062269",
+      "tidal": "https://tidal.com/artist/3813031",
+      "wikidata": "https://www.wikidata.org/wiki/Q4801574",
+      "youtube": "https://www.youtube.com/channel/UCS3nTfXXy5i_YKhq7FQytrA",
+      "wikipedia": "https://en.wikipedia.org/wiki/Arttu_Wiskari",
+      "lastfm": "https://www.last.fm/music/Arttu%20Wiskari",
+      "genius": "https://genius.com/artists/Arttu-wiskari",
+      "rateYourMusic": "https://rateyourmusic.com/artist/arttu-wiskari",
+      "x": "https://twitter.com/ArttuWiskari",
+      "facebook": "https://www.facebook.com/arttuwiskari",
+      "songkick": "https://www.songkick.com/artists/4514783"
+    },
+    "fetched": "2026-11-19",
+    "eventIds": [
+      185
+    ]
+  },
   "AS THE SUN FALLS": {
     "genres": [
       "melodic death metal"

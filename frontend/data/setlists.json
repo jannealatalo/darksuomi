@@ -3808,19 +3808,25 @@
   "Arttu Wiskari": {
     "mbid": "1031d059-2b65-4fc5-9770-eecbfadf1e6f",
     "url": "https://www.setlist.fm/setlists/arttu-wiskari-1bd39d9c.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-05",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/arttu-wiskari/2026/sanomatalo-helsinki-finland-5b7f5f14.html",
-      "date": "2026-10-28",
-      "venue": "Sanomatalo",
-      "city": "Helsinki",
-      "songs": 1
+      "url": "https://www.setlist.fm/setlist/arttu-wiskari/2026/circus-live-kuopio-finland-2b716042.html",
+      "date": "2026-11-21",
+      "venue": "Circus Live",
+      "city": "Kuopio",
+      "songs": 5
     },
     "status": "ok",
     "basedOn": 15,
-    "from": "2026-06-01",
-    "to": "2026-10-28",
+    "from": "2026-06-10",
+    "to": "2026-11-21",
     "songs": [
+      {
+        "name": "Kun me diskossa suudeltiin",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
       {
         "name": "Monaco",
         "encore": false,
@@ -3831,13 +3837,13 @@
         "name": "Tuntematon potilas",
         "encore": false,
         "cover": null,
-        "playedPct": 60
+        "playedPct": 67
       },
       {
         "name": "Sirpa",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 73
       },
       {
         "name": "Nokkahuilu",
@@ -3852,16 +3858,10 @@
         "playedPct": 87
       },
       {
-        "name": "AAAA",
-        "encore": false,
-        "cover": null,
-        "playedPct": 53
-      },
-      {
         "name": "Suomen muotoisen pilven alla",
         "encore": false,
         "cover": null,
-        "playedPct": 73
+        "playedPct": 67
       },
       {
         "name": "Suomi Finland perkele",
@@ -3880,19 +3880,25 @@
   "ARTTU WISKARI": {
     "mbid": "1031d059-2b65-4fc5-9770-eecbfadf1e6f",
     "url": "https://www.setlist.fm/setlists/arttu-wiskari-1bd39d9c.html",
-    "fetched": "2026-11-19",
+    "fetched": "2026-12-05",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/arttu-wiskari/2026/sanomatalo-helsinki-finland-5b7f5f14.html",
-      "date": "2026-10-28",
-      "venue": "Sanomatalo",
-      "city": "Helsinki",
-      "songs": 1
+      "url": "https://www.setlist.fm/setlist/arttu-wiskari/2026/circus-live-kuopio-finland-2b716042.html",
+      "date": "2026-11-21",
+      "venue": "Circus Live",
+      "city": "Kuopio",
+      "songs": 5
     },
     "status": "ok",
     "basedOn": 15,
-    "from": "2026-06-01",
-    "to": "2026-10-28",
+    "from": "2026-06-10",
+    "to": "2026-11-21",
     "songs": [
+      {
+        "name": "Kun me diskossa suudeltiin",
+        "encore": false,
+        "cover": null,
+        "playedPct": 53
+      },
       {
         "name": "Monaco",
         "encore": false,
@@ -3903,13 +3909,13 @@
         "name": "Tuntematon potilas",
         "encore": false,
         "cover": null,
-        "playedPct": 60
+        "playedPct": 67
       },
       {
         "name": "Sirpa",
         "encore": false,
         "cover": null,
-        "playedPct": 67
+        "playedPct": 73
       },
       {
         "name": "Nokkahuilu",
@@ -3924,16 +3930,10 @@
         "playedPct": 87
       },
       {
-        "name": "AAAA",
-        "encore": false,
-        "cover": null,
-        "playedPct": 53
-      },
-      {
         "name": "Suomen muotoisen pilven alla",
         "encore": false,
         "cover": null,
-        "playedPct": 73
+        "playedPct": 67
       },
       {
         "name": "Suomi Finland perkele",
@@ -39838,18 +39838,18 @@
   "PORTION BOYS": {
     "mbid": "4d7d135f-cf43-4f1e-9f5c-6b31bacd5f31",
     "url": "https://www.setlist.fm/setlists/portion-boys-23c0c463.html",
-    "fetched": "2026-11-24",
+    "fetched": "2026-12-05",
     "latest": {
-      "url": "https://www.setlist.fm/setlist/portion-boys/2026/lutakonaukio-jyvaskyla-finland-734ade39.html",
-      "date": "2026-08-29",
-      "venue": "Lutakonaukio",
-      "city": "Jyväskylä",
+      "url": "https://www.setlist.fm/setlist/portion-boys/2026/sanomatalo-helsinki-finland-6b7a3686.html",
+      "date": "2026-11-27",
+      "venue": "Sanomatalo",
+      "city": "Helsinki",
       "songs": 2
     },
     "status": "ok",
     "basedOn": 15,
-    "from": "2026-06-06",
-    "to": "2026-08-29",
+    "from": "2026-06-18",
+    "to": "2026-11-27",
     "songs": [
       {
         "name": "Elämän ABC",
@@ -39867,13 +39867,13 @@
         "name": "Vauhti kiihtyy",
         "encore": false,
         "cover": "Matti ja Teppo",
-        "playedPct": 53
+        "playedPct": 67
       },
       {
         "name": "Kyläbaari",
         "encore": false,
         "cover": null,
-        "playedPct": 53
+        "playedPct": 67
       }
     ]
   },

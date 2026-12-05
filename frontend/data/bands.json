@@ -526,6 +526,16 @@
       343
     ]
   },
+  "Alice – Amazing Circus Show": {
+    "genres": [],
+    "display": "Alice – Amazing Circus Show",
+    "mbid": null,
+    "links": {},
+    "fetched": "2026-12-05",
+    "eventIds": [
+      213
+    ]
+  },
   "Aliisa Syrjä": {
     "genres": [
       "pop"
@@ -17395,6 +17405,38 @@
       29,
       30,
       31
+    ]
+  },
+  "Waltari": {
+    "genres": [
+      "crossover",
+      "experimental",
+      "metal"
+    ],
+    "display": "Waltari",
+    "mbid": "1b5843cc-3109-4496-888a-1ca5528aa7f9",
+    "links": {
+      "bandcamp": "https://waltari.bandcamp.com/",
+      "discogs": "https://www.discogs.com/artist/53705",
+      "spotify": "https://open.spotify.com/artist/6IuUpA7uQbkfYhl3oG3ZDv",
+      "deezer": "https://www.deezer.com/artist/65997",
+      "lastfm": "https://www.last.fm/music/Waltari",
+      "homepage": "http://www.waltariband.com/",
+      "rateYourMusic": "https://rateyourmusic.com/artist/waltari",
+      "metalArchives": "https://www.metal-archives.com/bands/Waltari/4138",
+      "x": "https://twitter.com/WaltariOfficial",
+      "facebook": "https://www.facebook.com/waltarimusic",
+      "instagram": "https://www.instagram.com/waltariofficial/",
+      "songkick": "https://www.songkick.com/artists/92105",
+      "apple": "https://music.apple.com/gb/artist/14638119",
+      "tidal": "https://tidal.com/artist/37450",
+      "wikidata": "https://www.wikidata.org/wiki/Q1569970",
+      "youtube": "https://www.youtube.com/channel/UClDZwGnnySpdv3G8Uc09O-Q",
+      "wikipedia": "https://en.wikipedia.org/wiki/Waltari"
+    },
+    "fetched": "2026-12-05",
+    "eventIds": [
+      890
     ]
   },
   "Wasted": {
