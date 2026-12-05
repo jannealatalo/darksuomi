@@ -23,6 +23,13 @@
     "query": "Ratina, Tampere, Finland",
     "display": "Tampereen stadion, 1, Ratinan rantatie, Ratinanranta, Ratina, Keskustan suuralue, Tampere, Tampereen seutukunta, Pirkanmaa, Manner-Suomi, 33100, Suomi / Finland"
   },
+  "bobcat": {
+    "lat": 65.01334,
+    "lon": 24.68588,
+    "query": "Kittiläntie 89, Hailuoto, Finland",
+    "display": "Kittiläntie, Kittilännurkka, Hailuoto (set by hand: Dancing Bobcat Bar is not in OpenStreetMap)",
+    "approximate": true
+  },
   "darkriver": {
     "lat": 60.50714,
     "lon": 26.88839,
@@ -209,6 +216,13 @@
     "lon": 24.94966,
     "query": "Ääniwalli, Helsinki, Finland",
     "display": "Ääniwalli, 13 B, Pälkäneentie, Konepaja, Vallilan teollisuusalue, Vallila, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00510, Suomi / Finland"
+  },
+  "soundvault": {
+    "lat": 60.18425,
+    "lon": 24.96801,
+    "query": "Hanasaaren voimalaitos, Helsinki, Finland",
+    "display": "Hanasaaren voimalaitos, Parrukuja, Hanasaari, Sörnäinen, Keskinen suurpiiri, Helsinki, Helsingin seutukunta, Uusimaa, Manner-Suomi, 00500, Suomi / Finland",
+    "approximate": false
   },
   "steelfest": {
     "lat": 60.63213,

@@ -507,6 +507,14 @@
     ],
     "fetched": "2026-12-03"
   },
+  "Act of Rage": {
+    "source": "lastfm",
+    "matchedName": "Act of Rage",
+    "tags": [
+      "hardstyle"
+    ],
+    "fetched": "2026-12-05"
+  },
   "ACTORS": {
     "source": "lastfm",
     "matchedName": "Actors",
@@ -648,6 +656,16 @@
       "minimal synth"
     ],
     "fetched": "2026-11-19"
+  },
+  "AGNIA": {
+    "source": "lastfm",
+    "matchedName": "Agnia",
+    "tags": [
+      "pop",
+      "power pop",
+      "poprock"
+    ],
+    "fetched": "2026-12-05"
   },
   "Ahola & Silander": {
     "source": "musicbrainz",
@@ -1354,6 +1372,17 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Angerfist": {
+    "source": "lastfm",
+    "matchedName": "Angerfist",
+    "tags": [
+      "hardcore",
+      "gabber",
+      "hardcore techno",
+      "darkcore"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Angine de Poitrine": {
     "source": "lastfm",
     "matchedName": "Angine de Poitrine",
@@ -1696,6 +1725,15 @@
       "punk"
     ],
     "fetched": "2026-11-24"
+  },
+  "Arcando": {
+    "source": "lastfm",
+    "matchedName": "Arcando",
+    "tags": [
+      "electronic",
+      "drum and bass"
+    ],
+    "fetched": "2026-12-05"
   },
   "ARCANUM Henriksen/Seim/Jormin/Ounaskari": {
     "source": "notfound",
@@ -2166,6 +2204,15 @@
     ],
     "fetched": "2026-12-03"
   },
+  "Aversion": {
+    "source": "lastfm",
+    "matchedName": "Aversion",
+    "tags": [
+      "crossover",
+      "thrash metal"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Avin Omar": {
     "source": "musicbrainz",
     "matchedName": "Avin Omar",
@@ -2251,6 +2298,11 @@
       "melodic metalcore"
     ],
     "fetched": "2026-12-03"
+  },
+  "AZTRONAUT": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "BaBa ZuLa": {
     "source": "lastfm",
@@ -2444,6 +2496,16 @@
       "pop"
     ],
     "fetched": "2026-12-04"
+  },
+  "Bass Modulators": {
+    "source": "lastfm",
+    "matchedName": "Bass Modulators",
+    "tags": [
+      "hardstyle",
+      "electronic",
+      "techno"
+    ],
+    "fetched": "2026-12-05"
   },
   "Basskids": {
     "source": "notfound",
@@ -2662,6 +2724,14 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Ben Techy": {
+    "source": "lastfm",
+    "matchedName": "Ben Techy",
+    "tags": [
+      "techno"
+    ],
+    "fetched": "2026-12-05"
+  },
   "BEN'S DIAPERS": {
     "source": "lastfm",
     "matchedName": "Ben's Diapers",
@@ -2677,6 +2747,19 @@
       "pop"
     ],
     "fetched": "2026-11-19"
+  },
+  "BENNETT": {
+    "source": "lastfm",
+    "matchedName": "Bennett",
+    "tags": [
+      "techno",
+      "rap",
+      "pop",
+      "hip hop",
+      "scandinavian",
+      "electronic"
+    ],
+    "fetched": "2026-12-05"
   },
   "Benzo": {
     "source": "lastfm",
@@ -3694,6 +3777,14 @@
     ],
     "fetched": "2026-11-24"
   },
+  "BYORN": {
+    "source": "lastfm",
+    "matchedName": "byorn",
+    "tags": [
+      "hard techno"
+    ],
+    "fetched": "2026-12-05"
+  },
   "BYTHOS": {
     "source": "lastfm",
     "matchedName": "Bythos",
@@ -3764,6 +3855,17 @@
       "disco"
     ],
     "fetched": "2026-11-24"
+  },
+  "Camo & Krooked": {
+    "source": "lastfm",
+    "matchedName": "Camo & Krooked",
+    "tags": [
+      "drum and bass",
+      "liquid funk",
+      "electronic",
+      "neurofunk"
+    ],
+    "fetched": "2026-12-05"
   },
   "Candi Pop!": {
     "source": "notfound",
@@ -5409,6 +5511,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Dimitri K ft. MC Robs": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Dina Ögon": {
     "source": "lastfm",
     "matchedName": "Dina Ögon",
@@ -5797,6 +5904,11 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Don Taco": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
+  },
   "Donna and the Dynamiters": {
     "source": "lastfm",
     "matchedName": "Donna and the Dynamiters",
@@ -5829,6 +5941,22 @@
       "electronic"
     ],
     "fetched": "2026-11-24"
+  },
+  "Doruksen": {
+    "source": "lastfm",
+    "matchedName": "Doruksen",
+    "tags": [
+      "hard techno",
+      "industrial",
+      "ebm",
+      "rave"
+    ],
+    "fetched": "2026-12-05"
+  },
+  "Dr. Peacock ft. Da Mouth of Madness": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Dr. Ushuu": {
     "source": "musicbrainz",
@@ -7687,6 +7815,15 @@
     "tags": [],
     "fetched": "2026-11-18"
   },
+  "Fred V": {
+    "source": "lastfm",
+    "matchedName": "Fred V",
+    "tags": [
+      "drum and bass",
+      "liquid funk"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Frederik": {
     "source": "lastfm",
     "matchedName": "Frederik",
@@ -7925,6 +8062,15 @@
       "breakbeat"
     ],
     "fetched": "2026-12-03"
+  },
+  "Galactixx": {
+    "source": "lastfm",
+    "matchedName": "Galactixx",
+    "tags": [
+      "hardstyle",
+      "electronic"
+    ],
+    "fetched": "2026-12-05"
   },
   "Garbagemen": {
     "source": "lastfm",
@@ -8244,6 +8390,17 @@
       "sludge"
     ],
     "fetched": "2026-11-24"
+  },
+  "GPF": {
+    "source": "lastfm",
+    "matchedName": "GPF",
+    "tags": [
+      "uptempo",
+      "metal",
+      "punk",
+      "hardcore"
+    ],
+    "fetched": "2026-12-05"
   },
   "Gracie Abrams": {
     "source": "lastfm",
@@ -10001,6 +10158,14 @@
     ],
     "fetched": "2026-11-29"
   },
+  "In Verruf": {
+    "source": "lastfm",
+    "matchedName": "IN VERRUF",
+    "tags": [
+      "techno"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Ina Forsman": {
     "source": "lastfm",
     "matchedName": "Ina Forsman",
@@ -11625,6 +11790,17 @@
     ],
     "fetched": "2026-12-03"
   },
+  "K Motionz": {
+    "source": "lastfm",
+    "matchedName": "K Motionz",
+    "tags": [
+      "drum and bass",
+      "electronic",
+      "dnb",
+      "jump up"
+    ],
+    "fetched": "2026-12-05"
+  },
   "K-40 Rave": {
     "source": "notfound",
     "tags": [],
@@ -11776,6 +11952,15 @@
       "death metal"
     ],
     "fetched": "2026-12-03"
+  },
+  "Kalmah": {
+    "source": "lastfm",
+    "matchedName": "Kalmah",
+    "tags": [
+      "melodic death metal",
+      "death metal"
+    ],
+    "fetched": "2026-12-05"
   },
   "Kalmaoke": {
     "source": "notfound",
@@ -12520,6 +12705,15 @@
     ],
     "fetched": "2026-11-20"
   },
+  "Kobosil": {
+    "source": "lastfm",
+    "matchedName": "Kobosil",
+    "tags": [
+      "techno",
+      "electronic"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Kohti Tuhoa": {
     "source": "lastfm",
     "matchedName": "Kohti Tuhoa",
@@ -12735,6 +12929,15 @@
       "hardcore punk"
     ],
     "fetched": "2026-11-18"
+  },
+  "Koven": {
+    "source": "lastfm",
+    "matchedName": "Koven.",
+    "tags": [
+      "dubstep",
+      "electronic"
+    ],
+    "fetched": "2026-12-05"
   },
   "KQ Groove": {
     "source": "notfound",
@@ -13159,6 +13362,14 @@
       "rock"
     ],
     "fetched": "2026-11-19"
+  },
+  "LALOU": {
+    "source": "musicbrainz",
+    "matchedName": "LALOU",
+    "mbid": "f189d514-3b69-4175-8a28-999008581356",
+    "country": "CH",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Lame Duck": {
     "source": "lastfm",
@@ -14294,6 +14505,17 @@
     "tags": [],
     "fetched": "2026-12-04"
   },
+  "Macky Gee": {
+    "source": "lastfm",
+    "matchedName": "Macky Gee",
+    "tags": [
+      "drum and bass",
+      "jump up",
+      "dnb",
+      "electronic"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Madmans Esprit": {
     "source": "lastfm",
     "matchedName": "Madmans Esprit",
@@ -14801,6 +15023,16 @@
     "tags": [],
     "fetched": "2026-11-19"
   },
+  "MARTIN K4RMA": {
+    "source": "lastfm",
+    "matchedName": "MARTIN K4RMA",
+    "tags": [
+      "techno",
+      "electronic",
+      "jungle"
+    ],
+    "fetched": "2026-12-05"
+  },
   "martti servo & Napander": {
     "source": "lastfm",
     "matchedName": "Martti Servo ja Napander",
@@ -14960,6 +15192,11 @@
     "country": null,
     "tags": [],
     "fetched": "2026-12-01"
+  },
+  "MAXED": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "MC4D": {
     "source": "musicbrainz",
@@ -15337,6 +15574,14 @@
       "hardcore punk"
     ],
     "fetched": "2026-11-19"
+  },
+  "Miia Solar": {
+    "source": "lastfm",
+    "matchedName": "Miia Solar",
+    "tags": [
+      "hardstyle"
+    ],
+    "fetched": "2026-12-05"
   },
   "Mika Eirtovaara": {
     "source": "notfound",
@@ -16659,6 +16904,16 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Nicolas Julian": {
+    "source": "lastfm",
+    "matchedName": "Nicolas Julian",
+    "tags": [
+      "pop",
+      "electronic",
+      "trance"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Night Lovell": {
     "source": "lastfm",
     "matchedName": "Night Lovell",
@@ -17038,6 +17293,17 @@
     "tags": [],
     "fetched": "2026-12-03"
   },
+  "NOTMYTYPE": {
+    "source": "lastfm",
+    "matchedName": "NOTMYTYPE",
+    "tags": [
+      "techno",
+      "trance",
+      "hard trance",
+      "hard techno"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Nott": {
     "source": "lastfm",
     "matchedName": "Nott",
@@ -17374,6 +17640,14 @@
       "classical",
       "piano"
     ],
+    "fetched": "2026-12-05"
+  },
+  "OMAKS": {
+    "source": "musicbrainz",
+    "matchedName": "OMAKS",
+    "mbid": "7f73438a-974f-4df7-aef2-be0898b055e8",
+    "country": null,
+    "tags": [],
     "fetched": "2026-12-05"
   },
   "Omega Construct": {
@@ -18374,6 +18648,14 @@
     ],
     "fetched": "2026-11-28"
   },
+  "Phuture Noize": {
+    "source": "lastfm",
+    "matchedName": "Phuture Noize",
+    "tags": [
+      "hardstyle"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Pidot!": {
     "source": "musicbrainz",
     "matchedName": "Pidot",
@@ -18715,6 +18997,19 @@
   "POLKUJA 2027 –KOREOGRAFIAKILPAILU": {
     "source": "notfound",
     "tags": [],
+    "fetched": "2026-12-05"
+  },
+  "POLTERGST": {
+    "source": "lastfm",
+    "matchedName": "POLTERGST",
+    "tags": [
+      "house",
+      "electronic",
+      "germany",
+      "techno",
+      "mainstream house",
+      "hard techno"
+    ],
     "fetched": "2026-12-05"
   },
   "Polymoon": {
@@ -19279,6 +19574,14 @@
     ],
     "fetched": "2026-11-24"
   },
+  "Radical Redemption": {
+    "source": "lastfm",
+    "matchedName": "Radical Redemption",
+    "tags": [
+      "hardstyle"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Radien": {
     "source": "lastfm",
     "matchedName": "radien",
@@ -19620,6 +19923,16 @@
       "european"
     ],
     "fetched": "2026-11-21"
+  },
+  "Rebelion": {
+    "source": "lastfm",
+    "matchedName": "Rebellion",
+    "tags": [
+      "power metal",
+      "heavy metal",
+      "viking metal"
+    ],
+    "fetched": "2026-12-05"
   },
   "Rebo": {
     "source": "lastfm",
@@ -20812,6 +21125,15 @@
     ],
     "fetched": "2026-12-03"
   },
+  "SANTØS": {
+    "source": "lastfm",
+    "matchedName": "Santøs",
+    "tags": [
+      "hard techno",
+      "industrial techno"
+    ],
+    "fetched": "2026-12-05"
+  },
   "SAOR": {
     "source": "lastfm",
     "matchedName": "Saor",
@@ -21411,6 +21733,15 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Sickmode": {
+    "source": "lastfm",
+    "matchedName": "Sickmode",
+    "tags": [
+      "rawstyle",
+      "hardstyle"
+    ],
+    "fetched": "2026-12-05"
+  },
   "SickSense": {
     "source": "lastfm",
     "matchedName": "SickSense",
@@ -21820,6 +22151,18 @@
     "tags": [],
     "fetched": "2026-11-29"
   },
+  "SLVL": {
+    "source": "lastfm",
+    "matchedName": "SLVL",
+    "tags": [
+      "acid",
+      "rave",
+      "hard techno",
+      "industrial techno",
+      "dark techno industrial"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Small Town Murder": {
     "source": "lastfm",
     "matchedName": "Small Town Murder",
@@ -21987,6 +22330,14 @@
     ],
     "fetched": "2026-11-19"
   },
+  "Somewhen": {
+    "source": "lastfm",
+    "matchedName": "somewhen",
+    "tags": [
+      "techno"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Sona Jobarteh": {
     "source": "lastfm",
     "matchedName": "Sona Jobarteh",
@@ -22137,6 +22488,14 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "Sound Rush": {
+    "source": "lastfm",
+    "matchedName": "Sound Rush",
+    "tags": [
+      "hardstyle"
+    ],
+    "fetched": "2026-12-05"
   },
   "Sounds Of Delusion": {
     "source": "lastfm",
@@ -22714,6 +23073,18 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-12-03"
+  },
+  "Subsonic": {
+    "source": "lastfm",
+    "matchedName": "Subsonic",
+    "tags": [
+      "acid",
+      "techno",
+      "hardcore",
+      "drum and bass",
+      "schranz"
+    ],
+    "fetched": "2026-12-05"
   },
   "Suicide Chain": {
     "source": "lastfm",
@@ -23652,6 +24023,14 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-24"
+  },
+  "TGA": {
+    "source": "lastfm",
+    "matchedName": "TGA",
+    "tags": [
+      "techno"
+    ],
+    "fetched": "2026-12-05"
   },
   "THAO": {
     "source": "lastfm",
@@ -24639,6 +25018,17 @@
     ],
     "fetched": "2026-11-19"
   },
+  "The Straikerz": {
+    "source": "lastfm",
+    "matchedName": "The Straikerz",
+    "tags": [
+      "electronic",
+      "catalan",
+      "hardstyle",
+      "rawstyle"
+    ],
+    "fetched": "2026-12-05"
+  },
   "The Strokes": {
     "source": "lastfm",
     "matchedName": "The Strokes",
@@ -25310,6 +25700,16 @@
     "source": "notfound",
     "tags": [],
     "fetched": "2026-11-19"
+  },
+  "Toxic Machinery": {
+    "source": "lastfm",
+    "matchedName": "Toxic Machinery",
+    "tags": [
+      "electonic",
+      "industrial techno",
+      "hard techno"
+    ],
+    "fetched": "2026-12-05"
   },
   "Toxic Tears": {
     "source": "notfound",
@@ -26021,6 +26421,15 @@
     "tags": [],
     "fetched": "2026-11-24"
   },
+  "Undark": {
+    "source": "lastfm",
+    "matchedName": "Undark",
+    "tags": [
+      "ambient",
+      "electronic"
+    ],
+    "fetched": "2026-12-05"
+  },
   "Under the Mistle Tease": {
     "source": "notfound",
     "tags": [],
@@ -26274,6 +26683,11 @@
       "russian pop"
     ],
     "fetched": "2026-11-24"
+  },
+  "Valkrund": {
+    "source": "notfound",
+    "tags": [],
+    "fetched": "2026-12-05"
   },
   "Valley": {
     "source": "lastfm",
@@ -26864,6 +27278,18 @@
       "pagan metal"
     ],
     "fetched": "2026-11-19"
+  },
+  "Vortek’s": {
+    "source": "musicbrainz",
+    "matchedName": "Vortek's",
+    "mbid": "c99cc3ce-5126-4997-8efa-010ec6c96901",
+    "country": "FR",
+    "tags": [
+      "techno",
+      "hard techno",
+      "industrial techno"
+    ],
+    "fetched": "2026-12-05"
   },
   "Vox Rea": {
     "source": "lastfm",
@@ -27723,6 +28149,15 @@
     "country": null,
     "tags": [],
     "fetched": "2026-12-01"
+  },
+  "Zatox": {
+    "source": "lastfm",
+    "matchedName": "Zatox",
+    "tags": [
+      "hardstyle",
+      "techno"
+    ],
+    "fetched": "2026-12-05"
   },
   "Zeke": {
     "source": "lastfm",
