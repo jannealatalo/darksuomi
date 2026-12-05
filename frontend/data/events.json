@@ -3908,6 +3908,27 @@
     "note": "Likely another secret, traditional gig of KUUMAA (to be confirmed)."
   },
   {
+    "id": 903,
+    "artist": "8",
+    "venue": "Semifinal",
+    "city": "Helsinki",
+    "date": "2026-12-12T20:00:00",
+    "ticketUrl": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
+    "status": "sold out",
+    "venueDefault": "rock",
+    "age": "K-18",
+    "room": "Semifinal",
+    "doors": "20:00",
+    "detailsFetched": "2026-12-05",
+    "artists": [
+      "8"
+    ],
+    "genres": [
+      "rock"
+    ],
+    "note": "Likely another secret, traditional gig of KUUMAA (to be confirmed)."
+  },
+  {
     "id": 16,
     "artist": "Käärijä",
     "venue": "Tavastia Klubi",
